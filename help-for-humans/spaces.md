@@ -141,6 +141,12 @@ Edits to a shared Space stay saved on this computer while its connection is unav
 
 A read-only Space cannot accept edits. Rebel explains why the save was refused rather than repeatedly trying. If a document cannot be saved, it stays open when you try to leave the Library, close it or quit, so you can keep your changes.
 
+### With this computer closed
+
+With [Cloud Continuity](cloud-continuity-and-mobile.md) on, a shared Space stored in Google Drive, Amazon S3 or Google Cloud Storage keeps syncing in your cloud while this computer is closed. Teammates' changes reach your phone and the web, and changes you make there reach the Space. A Space that lives only on this computer, or in a folder the Google Drive app syncs, still syncs through this computer.
+
+If a file changed in two places at once, your cloud keeps both copies and pauses that Space. Settings → Workspace → Spaces then shows the choice under **Rebel's kept copies**. Nothing is lost while it waits for you.
+
 Files written in your cloud reach Google Drive-backed Spaces within about a minute in normal conditions. A link to a file still arriving says so. If you need to check a long list, **Sync details** scrolls to show every file and **Apply removals**.
 
 ## Grouping spaces by organisation
