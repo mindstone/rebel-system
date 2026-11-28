@@ -35,9 +35,9 @@ This is the question we get asked most, so here's the exact shape of it — in p
 - **People, not devices.** One person using Rebel on a laptop, a desktop, and a phone is **one** of your 100, not three.
 - **Contractors count too.** Consultants, temps, and other third parties using Rebel for your business count the same as employees.
 - **Automation doesn't count.** Build pipelines, test runners, and other non-interactive systems that don't serve a human aren't seats.
-- **It's who's authorised, not who's logged in.** The count is everyone *authorised* to use Rebel for your organisation at a given time — not how many happen to be active at once. A 120-person company is over the limit even if only 90 are ever using it simultaneously. The flip side: it's a snapshot, not a lifetime tally — people who've left don't keep counting.
+- **It's who's authorised, not who's logged in.** Count everyone who uses Rebel, or is provisioned and authorised to use it, for your organisation at a given time. If 120 people have that access, the organisation is over the limit even when only 90 are active. A company with 120 employees does not automatically have 120 seats. It's a snapshot, not a lifetime tally — people who no longer use or have access to Rebel don't keep counting.
 
-**What counts as "your organisation"?** You, plus any companies you control or that control you — broadly, where there's more than 50% common ownership. So a parent company and its subsidiaries are counted *together* toward the same 100, not as separate allowances. (If your group is genuinely separate legal entities with no controlling stake between them, they're separate organisations.)
+**What counts as "your organisation"?** You, plus entities you control, that control you, or that are under common control with you. Control includes majority ownership or voting rights, and the power to direct management and policies. A parent company and its subsidiaries are counted *together* toward the same 100, not as separate allowances. Separate legal entities do not automatically get separate allowances.
 
 **What counts as "production use"?** Using Rebel to actually do your organisation's work. Reading the code, forking it, testing it, evaluating it, or building on it in a non-production setting is unlimited and free regardless of headcount, as above.
 

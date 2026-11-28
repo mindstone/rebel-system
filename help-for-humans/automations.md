@@ -70,7 +70,7 @@ A few details matter:
 
 - This computer schedules follow this computer's time zone. My cloud schedules keep the time zone chosen for them.
 - Event-triggered automations run where the event happens. They and Rebel's built-ins have no Runs on control, though scheduled built-ins can still run in your cloud while this computer sleeps.
-- Automations made in chat on web or phone run in your cloud. That chat cannot put one on your computer. You can still list, change, pause, delete or run the cloud's copies there. A change to one your computer runs applies to the **cloud's copy**; this computer keeps running its own. Moving it to My cloud there doesn't change this computer's copy, so this computer may still run it. Use the desktop Automations page to change what this computer runs.
+- Automations made in chat on web or phone run in your cloud. You can list, change, pause, delete or run them there. With Cloud continuity, changes sync between your connected computers and cloud, including paused automations. Reconnect your existing Mindstone Cloud on a new computer to bring them with you.
 - In a web or phone chat, state your time zone for wall-clock schedules (for example, “weekdays at 9am, Europe/Berlin”). Otherwise the cloud machine's time zone is used.
 - Before a scheduled run starts, Rebel asks your cloud whether it has already run, so one run doesn't happen in two places. That stops almost all repeats, but it can't promise every run succeeds or that an outside action, like a sent email, never repeats.
 - If this computer cannot reach its cloud, scheduled work can wait even when this computer is awake. That includes when you're signed out of your cloud or a network blocks it. Your cloud can run it only if it already has this computer's automations; otherwise the run may be skipped once it has waited too long. This computer won't run it without hearing from your cloud, in case your cloud already did.
@@ -169,9 +169,13 @@ Your safety rules still apply. An action may wait for your approval or be refuse
 
 That includes memory writes as well as tool actions.
 
+When an automation asks for approval, its card shows what the action will do, Rebel's explanation and the full command when there is one. Read those before deciding. Open **View** to return to the run's conversation.
+
 Automations also respect the price of the model you chose for them: if one outgrows that model, Rebel switches only to an available model that can handle the longer task and costs no more; otherwise it stops with a clear reason instead of quietly upgrading to a pricier model. And because automations run without you, Rebel skips the post-run “was anything worth remembering?” check it uses after your own conversations — it almost never was.
 
 ## Troubleshooting
+
+If an automation fails three times for a problem you can fix, Rebel gives you one notice with a route to the fix. A busy company AI provider is different: scheduled runs can spend up to 15 minutes retrying, so results may arrive later. A longer busy spell can still make the run fail.
 
 ### It shows under “Couldn't load”
 

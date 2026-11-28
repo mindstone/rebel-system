@@ -9,8 +9,8 @@ The Scratchpad is Rebel's quick-capture modal for grabbing a thought before it e
 
 ## See Also
 
-- [keyboard-shortcuts-and-hotkeys](library://rebel-system/help-for-humans/keyboard-shortcuts-and-hotkeys.md) — Full list of shortcuts
-- [memory-description](library://rebel-system/help-for-humans/memory-folders-and-approvals.md) — How memory and notes are organized
+- [keyboard-shortcuts-and-hotkeys](rebel://library/rebel-system%2Fhelp-for-humans%2Fkeyboard-shortcuts-and-hotkeys.md) — Full list of shortcuts
+- [memory-description](rebel://library/rebel-system%2Fhelp-for-humans%2Fmemory-folders-and-approvals.md) — How memory and notes are organized
 
 
 ## Opening the Scratchpad
@@ -37,6 +37,8 @@ Use the left side for rough notes, half-formed ideas, reminders, or text you wan
 - **Auto-save** — your scratchpad text is saved automatically
 - **Private by default** — it lives in your Chief-of-Staff memory area
 - **Recent files strip** — the footer shows recently updated memory notes so you can jump straight into them
+
+If the scratchpad changes elsewhere while you are editing, Rebel shows a conflict notice. Choose **Keep my version** or **Keep external version** before saving continues. A failed save shows an error; keep the Scratchpad open until you have saved or copied any text you need.
 
 
 ## Turning scratchpad text into a proper note

@@ -18,7 +18,7 @@ Rebel does not need your autobiography. It does need a few practical details so 
 
 ### Name and email
 
-Open **Settings → Account & Preferences → Profile** to review and update your profile details.
+Open **Settings → Account & Preferences → Profile** to review your account name and email. Edit **Your name** to change how Rebel addresses you. Your account email is shown here, but is not editable on this page.
 
 ### Timezone
 
@@ -40,9 +40,9 @@ Some Rebel skills and templates use `{COMPANY_NAME}`. It is not a global "who em
 
 Resolution rule:
 
-1. **If the skill is invoked inside a tool call targeting a specific space and that space's `organisation` is set in `<spaces_available>`** → use that organisation's display name.
-2. **Else if the current Chief-of-Staff context has a single `<spaces_available>` org-grouping that covers the active topic** → use that organisation.
-3. **Else** → Rebel should ask: "Which organisation should I use for this — <available organisations>?" It should not infer silently from paths, file contents, or recent message history.
+1. If the skill targets a specific space with an organisation set, use that organisation's name.
+2. Otherwise, if one organisation in the available spaces clearly covers the topic, use that organisation.
+3. Otherwise, Rebel should ask which organisation to use. It should not silently guess from paths, file contents, or recent messages.
 
 ## Good to know
 
@@ -52,6 +52,6 @@ Resolution rule:
 
 ## See also
 
-- [Settings and configuration](library://rebel-system/help-for-humans/settings-and-configuration.md) — where profile, workspace, and advanced settings live
-- [Where Rebel stores things](library://rebel-system/help-for-humans/where-rebel-stores-things.md) — workspace vs app data in plain English
-- [Secrets and passwords](library://rebel-system/help-for-humans/secrets-and-passwords.md) — where sign-ins and access codes are kept
+- [Settings and configuration](rebel://library/rebel-system%2Fhelp-for-humans%2Fsettings-and-configuration.md) — where profile, workspace, and advanced settings live
+- [Where Rebel stores things](rebel://library/rebel-system%2Fhelp-for-humans%2Fwhere-rebel-stores-things.md) — workspace vs app data in plain English
+- [Secrets and passwords](rebel://library/rebel-system%2Fhelp-for-humans%2Fsecrets-and-passwords.md) — where sign-ins and access codes are kept

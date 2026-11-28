@@ -17,9 +17,7 @@ You need Python setup if:
 - ✅ You see errors like "ModuleNotFoundError: No module named 'xyz'"
 - ✅ Someone told you to "install dependencies"
 
-You DON'T need this if:
-- ✅ The script only uses Python's built-in features (like most Mindstone Rebel scripts)
-- ✅ Python is already set up and working for you
+You DON'T need extra package setup if Python is already working and the script only uses its built-in features. If Python and the required packages are already set up, you can run the script directly.
 
 ---
 
@@ -42,23 +40,23 @@ If you prefer to understand each step or troubleshoot issues, here's the manual 
 ### Step 1: Install Python
 
 #### Mac Users:
-Python 3 is usually already installed on modern Macs!
+Python may need to be installed separately. Ask Rebel to check first: a system placeholder can look like Python but open a developer-tools installation prompt instead.
 
-Check by opening Terminal and typing:
+If Python is missing, download and install it from: https://www.python.org/downloads/macos/
+
+After installing, confirm it works in Terminal:
 ```bash
 python3 --version
 ```
 
 If you see something like `Python 3.11.5`, you're good! Skip to Step 2.
 
-If not, download and install from: https://www.python.org/downloads/mac-osx/
-
 #### Windows Users:
 1. Go to: https://www.python.org/downloads/windows/
 2. Download the latest Python installer
 3. **⚠️ IMPORTANT**: During installation, CHECK the box "Add Python to PATH"
 4. Complete the installation
-5. Restart any open terminals or Cursor
+5. Restart any open terminals
 
 Verify it worked by opening Command Prompt and typing (preferred launcher):
 ```bash
@@ -153,7 +151,7 @@ deactivate
 **Solution**: 
 1. Uninstall Python
 2. Reinstall, making sure to check "Add Python to PATH"
-3. Restart your terminal/Cursor
+3. Restart your terminal
 
 ### "Permission denied" (Mac)
 
@@ -235,8 +233,6 @@ Remember: Everyone finds this confusing at first. It gets easier with practice!
 
 ## Related Documentation
 
-- **For AI assistants**: See `skills/coding/Python-setup-and-check.md`
-- **Script guidelines**: See `skills/documentation/writing-scripts.md`
-- **Quick reference**: The scripts in `scripts/` folder show examples
+- [Running skill scripts with dependencies](rebel://library/rebel-system%2Fhelp-for-humans%2Frunning-skill-scripts-with-dependencies.md) — when extra packages are needed
 
 

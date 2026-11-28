@@ -92,11 +92,11 @@ Got the title slightly wrong, or want to tweak a draft before sending? Click int
 
 ### To execute a task:
 
-1. Type any extra context into the item's composer (or leave it blank) and hit **Send** — Rebel starts a new conversation to complete the task. The button reads **Send** on every item; whatever Rebel needs to do, you're handing it off the same way.
+1. Choose **Start**, add any extra context in its box and send it to Rebel. You can stay in Actions while Rebel works. The card shows **Waiting to start**, then **Working**. If a referenced file cannot be opened, the box names it before you send.
 2. Prefer to talk? Use the **mic button** for voice input.
 3. While executing, the task shows a progress indicator.
 
-**Mark done when finished:** Open an item's detail view to toggle **Mark done when finished** — when on, the item leaves your **Active** list the moment you send it, waits in **In progress** while Rebel works, and lands in **Done** once the task genuinely completes. The instruction sticks for the whole job: it survives approvals, questions Rebel asks you along the way, retries, and long tasks that need to pause and pick back up. If the item genuinely needs you again, it comes back to **Active** with the reason on the card — and an item cut short by a crash or a restart returns the same way, with a reason, instead of sitting there looking busy. Leave the toggle off to keep the item in **Active** as it works, exactly as before. There's a global default in Settings, and each item can override it. Your phone follows the same **Active** / **In progress** / needs-you flow. Actions you start on the web keep the instruction and reach **Done** correctly too, though the web Actions screen doesn't yet have a separate **In progress** view of its own.
+**Mark done when finished:** Set this in **Start**'s box. It stays with the job through questions, approvals and retries. Rebel marks the Action done only once it has finished. Drafts to review and work it couldn't finish wait in **Needs you**, with **Mark done**, **Ask for a change** or **Try again** as appropriate. A draft you've edited while Rebel works stays yours.
 
 **Voice input:** Click the mic button to dictate your context instead of typing it.
 
@@ -115,11 +115,13 @@ Your Active list groups items by **Today**, **This Week**, **Future date**, and 
 
 **Batch it.** Select several items and a toolbar appears — schedule, set priority, mark done, or dismiss the whole lot in one go. Handy for triaging a full Actions list in the morning.
 
-**Scheduled means snoozed.** Give an action a future date and it goes quiet: it stays off your Home page until its day arrives, then returns to Today with a subtle highlight so you notice it's back. Items due this week stay visible so deadlines keep their lead time; **Someday** items wait patiently at the bottom until you're ready.
+**Snooze without changing the deadline.** Choose **Snooze** to set an Action aside for 3 days, your own default, or a number of days you pick. It waits in **Snoozed**, showing when it will return, then comes back by itself. Snoozing works on desktop, web and phone and leaves the due date unchanged. Future-dated items also stay off Home until their day; items due this week stay visible so deadlines keep their lead time.
 
 **Changed your mind?** An **Undo** option appears briefly after scheduling, so you can reverse it before it sticks.
 
 **Auto-archived (what Rebel tidied away).** Rebel quietly clears out stale actions — meeting prep for meetings that already happened, "do this today" items from last week, and the like. It doesn't interrupt you to say so, but nothing disappears without a trace: everything it archived lives in the **Handled by Rebel** view — separate from the things *you* dismissed — each with the reason it was cleared and a one-click **Restore**. Your own manually-added actions are never auto-archived. If Rebel tidied away something it shouldn't have, restore it — and stay tuned: teaching Rebel *why* is coming next.
+
+With Cloud continuity, this cleanup can carry on while your computer is off and return to it when it reconnects.
 
 
 ## Today Card Actions
@@ -182,7 +184,7 @@ If you send to a conversation Rebel is busy with while you're looking at a diffe
 >
 > **Rebel:** Added "Write a LinkedIn post about our new feature launch" to Rebel Actions.
 
-Later, open Rebel Actions, click the item, and hit **Send** to have Rebel draft the post — then take it from there in the conversation.
+Later, open Rebel Actions, click the item, and choose **Start** to have Rebel draft the post — then review what it hands back.
 
 
 ## Coaching Insights

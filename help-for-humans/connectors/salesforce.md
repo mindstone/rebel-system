@@ -27,7 +27,7 @@ Salesforce requires you to create an External Client App in your Salesforce org 
 3. Click **Create New External Client App**
 4. Enter a name (e.g. "Mindstone Rebel"), your email, and set **Distribution State** to **Local**
 5. Under **API (Enable OAuth Settings)**, check **Enable OAuth**
-6. Set the **Callback URL** to: `https://rebel-auth.mindstone.com/salesforce/callback`
+6. Set the **Callback URL** to the address Rebel provides during connector setup
 7. Select OAuth Scopes: **Manage user data via APIs (api)** and **Perform requests at any time (refresh_token, offline_access)**
 8. Click **Create**
 

@@ -44,6 +44,8 @@ On the Transformation Engine, open your company's **Settings**:
 
 A person's keys are listed by provider: Anthropic, OpenAI, OpenRouter, Voice (OpenAI or ElevenLabs, whichever your company uses), any custom endpoints, and Fireworks AI. Each row has **Set** (no key yet) or **Replace** (a key is there).
 
+Under each person's Fireworks AI key, you'll see its name, or **Added by hand** if an admin pasted it in. The members CSV export shows the same in its **Fireworks AI key name** column.
+
 If the page says "To change these settings, use Rebel for now", your company hasn't moved its Rebel admin to the Transformation Engine yet; Mindstone will tell you when it has.
 
 ## What each key status means

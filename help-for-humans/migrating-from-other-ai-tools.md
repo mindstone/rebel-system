@@ -18,6 +18,8 @@ Both OpenAI and Anthropic let you export your data. Once you have the export, as
 
 Rebel can extract your custom instructions, memories, conversation patterns, and even convert Custom GPT prompts into Rebel skills.
 
+ChatGPT's newer memory entries and Custom GPT configurations may need to be copied separately. Share those with Rebel if they are missing from your export.
+
 ## From Claude.ai
 
 1. Export your data from [claude.ai](https://claude.ai) → Settings → Privacy → Export Data
@@ -26,7 +28,9 @@ Rebel can extract your custom instructions, memories, conversation patterns, and
 
 Note: Claude.ai's memory feature and Projects must be copied separately — Rebel will guide you through this.
 
+The import preserves useful context as files and memories. It does not recreate your old chats as conversations in Rebel's history.
+
 ## See Also
 
-- [getting-started](library://rebel-system/help-for-humans/getting-started.md) — First steps with Rebel
-- [spaces](library://rebel-system/help-for-humans/spaces.md) — Where your imported content will live
+- [getting-started](rebel://library/rebel-system%2Fhelp-for-humans%2Fgetting-started.md) — First steps with Rebel
+- [spaces](rebel://library/rebel-system%2Fhelp-for-humans%2Fspaces.md) — Where your imported content will live

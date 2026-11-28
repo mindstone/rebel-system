@@ -19,6 +19,8 @@ An app shows saved data until it is refreshed. The date tells you when the data 
 
 Ask Rebel to set up updates when you want them: on a schedule or when you open the app. Updates run through [Automations](library://rebel-system/help-for-humans/automations.md), Rebel's scheduled tasks, where you can change or stop them. Rebel never schedules updates just because you saved an app. When an app has a refresh automation, **Refresh** runs it now.
 
+You can choose **Keep this current** while saving a view as an app, or afterwards. **When I open it** refreshes on opening, at most once every 15 minutes. The app shows its linked update schedules and last runs; open an automation there to change it, or run it now. The last snapshot stays visible while an update runs.
+
 If an update needs your OK, review the request in Rebel. If an update fails, the last saved data stays visible with a notice.
 
 ## Share an app
@@ -26,6 +28,10 @@ If an update needs your OK, review the request in Rebel. If an update fails, the
 Move or copy an app into a shared [Space](library://rebel-system/help-for-humans/spaces.md), a folder you share with your team, through the Library's sharing action. Each person uses their own sign-ins for Connectors, the accounts you link to Rebel, such as your calendar or email; sharing an app never shares your accounts. If you've connected more than one account for a connector, say two email accounts, an app can use each of them, or just the one you pick. An app may keep personal data for each viewer or shared data for everyone in that Space.
 
 The first time an app reads your accounts or acts for you, Rebel may ask you to allow it, saying what it wants to do; you can say no. Your Safety Rules, the limits you set on what Rebel may do without asking, still apply to its actions. See [Connectors and trust](library://rebel-system/help-for-humans/connectors-and-trust.md).
+
+When you open a colleague's app that keeps itself current, Rebel sets up your own updates using your data and connections. Your results do not go back into their shared app. If a needed connector is missing, connect your own account when prompted.
+
+When saving or moving an app, choose any Space you can write to. Your Private Space is the default.
 
 ## Your earlier apps
 

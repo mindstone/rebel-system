@@ -5,29 +5,29 @@ last_updated: "2026-04-16"
 
 # Safe Mode
 
-Safe Mode is Rebel's recovery state. When something goes wrong during startup, Rebel enters Safe Mode so you can still have a conversation and troubleshoot the problem—without the tools that might be causing the issue.
+Safe Mode is Rebel's recovery state. You can restart in Safe Mode to troubleshoot a startup problem without the tools that might be causing it. Conversations still need a working AI connection.
 
 Think of it as the "let's talk this through" mode.
 
-When Safe Mode activates, Rebel automatically opens a troubleshooting conversation to help you figure out what went wrong. No need to hunt for the right button—help starts immediately.
+When Safe Mode starts because of a tool failure or timeout, Rebel opens a troubleshooting conversation. You can also click **Get troubleshooting tips** in the Safe Mode banner.
 
 
 ## See also
 
-- [Troubleshooting](library://rebel-system/help-for-humans/troubleshooting.md) — Common problems and solutions
-- [Diagnostics and Logging](library://rebel-system/help-for-humans/diagnostics-logging.md) — Generating diagnostic bundles for support
+- [Troubleshooting](rebel://library/rebel-system%2Fhelp-for-humans%2Ftroubleshooting.md) — Common problems and solutions
+- [Diagnostics and Logging](rebel://library/rebel-system%2Fhelp-for-humans%2Fdiagnostics-logging.md) — Generating diagnostic bundles for support
 
 
 ## When Safe Mode Activates
 
-Safe Mode activates when Rebel can't start normally. Common triggers:
+Rebel may offer recovery options when it can't start normally:
 
 | Trigger | What happened |
 |---------|---------------|
-| **Startup timeout** | Rebel's tools didn't become ready within 30 seconds |
-| **Startup failure** | Something crashed during initialization |
-| **Startup hang** | Rebel detected it was stuck and recovered automatically (see Emergency Recovery below) |
-| **Your choice** | You clicked "Enter Safe Mode" in the recovery dialog |
+| **Startup timeout** | Tools have not become ready after 30 seconds. Rebel offers recovery options; this alone does not automatically enter Safe Mode. |
+| **Startup failure** | Tools failed to load. Rebel offers recovery options. |
+| **Startup hang** | Startup is taking too long. You can choose **Restart in Safe Mode** (see Emergency Recovery below). |
+| **Your choice** | You chose Safe Mode from recovery options or **Settings → Advanced → Safe Mode**. |
 | **Command line** | The app was launched with `--safe-mode` flag |
 
 When Safe Mode activates, Rebel remembers why. This helps with troubleshooting—you'll see the reason in the Safe Mode banner at the top of the window.
@@ -35,15 +35,13 @@ When Safe Mode activates, Rebel remembers why. This helps with troubleshooting�
 
 ## Emergency Recovery
 
-If Rebel detects that startup is completely stuck—not just slow, but frozen—it triggers emergency recovery. This is the "nothing's happening at all" scenario.
+If startup takes too long, Rebel can show a recovery screen.
 
-Emergency recovery:
-1. Detects that critical startup steps aren't progressing
-2. Safely interrupts the stuck process
-3. Enters Safe Mode automatically
-4. Opens a troubleshooting conversation to help you fix the underlying issue
+1. Choose **Continue Waiting** if you want to give startup more time.
+2. Choose **Restart in Safe Mode** to troubleshoot with tools disabled.
+3. If the restart does not complete, the screen offers **Force Quit**. Reopen Rebel afterwards.
 
-You don't need to do anything. If Rebel hangs on startup, it recovers itself. The troubleshooting conversation will explain what happened and suggest next steps.
+Recovery needs your choice on this screen. It cannot guarantee that every startup freeze will fix itself.
 
 
 ## What's Different in Safe Mode
@@ -68,13 +66,11 @@ Rebel can still help you think through problems, draft text, and discuss what mi
 When you're in Safe Mode, a banner appears at the top of the window showing:
 
 - Why Safe Mode activated
-- When it happened
-- An error category (if applicable)
-- A reference ID for support (if you need to share with someone helping you)
+- When it happened, an error category, and a support reference ID, when available, in the banner's tooltip
 
 The banner includes an **Exit & Restart** button to restart Rebel normally once you've addressed the issue (see "Exiting Safe Mode" below). The same controls also appear in the **Safe Mode** section of **Settings → Advanced**.
 
-Since Safe Mode now opens a troubleshooting conversation automatically, you'll already be in a helpful dialogue about what went wrong. If you need to restart troubleshooting later, click the banner to begin a new diagnostic conversation.
+If you need to start troubleshooting, click **Get troubleshooting tips** in the banner.
 
 
 ## Common Causes and Fixes
@@ -137,15 +133,15 @@ If you're stuck in a loop of entering Safe Mode, or the cause isn't clear:
 3. Under **Download Diagnostic Logs**, choose **Standard (.md)** or **Detailed (.zip)** to create a report or bundle
 4. Share this with support or someone helping you troubleshoot
 
-The diagnostic bundle includes redacted logs and system state that help identify what went wrong. See [Diagnostics and Logging](library://rebel-system/help-for-humans/diagnostics-logging.md) for what's included and privacy protections.
+The diagnostic bundle includes redacted logs and system state that help identify what went wrong. Review it before sharing. See [Diagnostics and Logging](rebel://library/rebel-system%2Fhelp-for-humans%2Fdiagnostics-logging.md) for what's included and privacy protections.
 
 
 ## Rebel Knows It's in Safe Mode
 
-When Safe Mode activates, Rebel immediately starts a troubleshooting conversation. It already knows:
+In a Safe Mode troubleshooting conversation, Rebel already knows:
 
 - That tools are unavailable
 - Why Safe Mode was triggered
 - What you might try to fix the problem
 
-This conversation starts automatically—no need to ask "Why am I in Safe Mode?" Rebel will walk you through likely causes and suggest fixes based on what went wrong. If you need more help, just continue the conversation.
+This conversation starts automatically for tool failures and timeouts. For other entries into Safe Mode, use **Get troubleshooting tips**. Rebel can suggest fixes based on what went wrong.

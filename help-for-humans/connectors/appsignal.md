@@ -10,16 +10,17 @@ Access your AppSignal monitoring data: track application performance, review err
 
 ## What You Can Do
 
-- **Monitor performance** — check response times, throughput, and queue metrics
-- **Track errors** — review error occurrences, frequency, and affected endpoints
-- **Review incidents** — see open incidents and their status
+- **Monitor performance** — check application metrics and trends
+- **Track errors** — review exception incidents and their details
+- **Review incidents** — see anomaly and exception incidents, and update their status
 
 
 ## Setup
 
 1. Open **Settings → Connectors** in Rebel
 2. Find **AppSignal** and click **Set up**
-3. Follow the authentication flow to connect your AppSignal account
+3. Enter an **AppSignal MCP Token** from [AppSignal's MCP token settings](https://appsignal.com/users/mcp_tokens)
+4. Save the connection
 
 
 ## Tips

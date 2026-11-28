@@ -18,7 +18,7 @@ Rebel isn't built for step-by-step hand-holding. It's designed to be trusted wit
 
 **Work in the background.** With Rebel open, conversations continue processing even while you're reading email, in a meeting, or working in another app. Start a task, switch away, come back when it's done.
 
-**Important limitation:** Rebel runs locally on your computer. If you close the app or your machine sleeps, work pauses. Cloud processing (continuing while your computer is off) isn't available yet.
+**Away from your computer:** With [Cloud continuity](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md) on and your cloud up to date, a running reply can carry on when you quit Rebel, your computer sleeps or its connection drops. If the job needs something only on your computer, or Rebel cannot confirm it has the latest files, it waits and says why. Without Cloud continuity, keep Rebel open and your computer awake.
 
 
 ## Define "Done" Clearly
@@ -128,6 +128,8 @@ See [Using Skills](library://rebel-system/help-for-humans/using-skills.md) for d
 
 ## Monitor Long-Running Work
 
+For a simple question, Rebel may answer directly. Choose **Go deeper** if you want it to plan and investigate. During a longer job, **Just a quick answer** asks for an answer from what Rebel has so far. When offered, its shortcut is **⌘/Ctrl+Shift+J**.
+
 For extended tasks:
 
 - **Progress indicators** — Rebel shows what it's working on in real-time
@@ -136,7 +138,11 @@ For extended tasks:
 
 Long jobs with lots of steps now run to completion instead of stopping early with a false "lost connection" — Rebel keeps going until the work genuinely finishes or hits a real problem.
 
+You can steer a delegated job while it runs. That instruction survives a restart and does not undo a later **Stop**. If a helper is waiting for your answer, it can continue steps that do not need that answer. Rebel can also stop a helper whose work is no longer needed; it tells you why and keeps useful results already found.
+
 If Rebel seems stuck or is going in the wrong direction, stop it, provide course correction, and let it continue.
+
+If Rebel finishes its answer with something still running, such as a preview or a sound, it says so and offers **Stop it**. This control is not available on Windows yet.
 
 
 ## When Rebel stops on its own
@@ -168,10 +174,12 @@ The more context Rebel has, the less you need to explain each time.
 
 ## Context Management
 
+When a long conversation gets stuck, Rebel may offer **Start fresh**. Review and edit the handover, then choose **Start conversation** to send that text as the first message in a new chat. **Original conversation** takes you back. **Keep going** leaves your current conversation, draft, files and running work where they are.
+
 Rebel automatically manages conversation context to keep you within limits:
 
-- **Lazy context escalation** — Conversations start at 200K tokens and automatically escalate to 1M when needed (if available). Watch the usage tooltip to see your current utilization.
-- **Context compaction** — When context gets full, Rebel summarizes the conversation and continues seamlessly
+- **Working memory depends on the model** — Different models and accounts can hold different amounts of a conversation. Check the usage tooltip for your current use and [AI models](rebel://library/rebel-system%2Fhelp-for-humans%2FAI-models.md) for model choices.
+- **Context compaction** — When working memory fills up, Rebel condenses earlier messages so it can keep going. A line in the conversation says **“Rebel condensed earlier messages to make room. You can still read them here.”** Your earlier messages remain readable.
 - **Large documents** — In **Settings → Agent & Voice**, choose a model suited to the amount of material you need it to read. See [AI models](rebel://library/rebel-system%2Fhelp-for-humans%2FAI-models.md) for model choices.
 
 

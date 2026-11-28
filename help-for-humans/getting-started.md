@@ -7,6 +7,8 @@ last_updated: "2026-04-16"
 
 Welcome to Rebel. Let's get you set up and running your first conversation.
 
+On a Mac, Rebel needs **macOS 13 or later**.
+
 When Rebel asks you to sign in, choose **Continue with Google** or **Continue with Microsoft**. Prefer email? Choose **Or continue with email**, enter your address, choose **Send code**, and enter the code Rebel emails you.
 
 ---
@@ -31,7 +33,9 @@ Rebel guides you through setup with a short step-by-step wizard. You'll see Rebe
 3. **Talk to Rebel** — Send a first message so Rebel can confirm everything is working
 4. **Connectors** — Link your email, calendar, chat, and other services so Rebel can work with them. Browse by category or search for specific tools
 
-When you finish, Rebel prepares your workspace and reveals the homepage with a guided tour of the key features.
+When you finish setup, Rebel opens a **Getting started** conversation. It asks what you doubt it can do, helps you choose one useful experiment, and agrees a weekly plan with you for the coming weeks. You can change the experiment or pace before agreeing.
+
+Your agreed plan appears as **My plan** in the top bar. Click it to see the plan or ask Rebel to change it. If you connected a writable calendar, Rebel can also add the sessions and check-in you agreed; it tells you if an entry could not be added.
 
 The wizard appears automatically on first launch. If you want to revisit it later, go to Settings → Advanced → Onboarding & Actions.
 

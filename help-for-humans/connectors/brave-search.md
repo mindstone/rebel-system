@@ -10,7 +10,9 @@ Use Brave's independent search index for web searches. Brave Search replaces Reb
 ## What You Can Do
 
 - **Web search** — search the web using Brave's own independent index
+- **Image, video, and news search** — search Brave's specialised indexes
 - **Local search** — find local businesses, places, and points of interest
+- **AI summaries and context** — get summaries or focused context for research
 - **No shared limits** — your own API key means you're not sharing a usage pool with anyone else
 
 

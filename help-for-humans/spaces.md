@@ -111,6 +111,8 @@ You do not need to build this by hand unless you enjoy that sort of thing. Rebel
 
 Open [Settings → Workspace → Spaces](rebel://settings/spaces) to add, review, rename, or remove spaces.
 
+If a Space has little or no description, choose **Add a description** on its card. A sentence about what belongs there helps Rebel file notes in the right place. It is optional.
+
 ### Add a new space
 You can:
 1. **Create new space** — Rebel makes a fresh folder with the usual structure
@@ -132,6 +134,14 @@ Your saving preferences are lines in your [Safety Rules](rebel://settings/safety
 Rebel normally saves routine notes to private Spaces without asking. A rule that names a Space or destination adds a check, even when the rule permits saving there. Team and shared Spaces are checked against your rules and the Space's description. If the check can't give an answer, a routine save to a team Space still goes ahead while you're chatting. An automation's save also goes ahead and is noted under **Recent activity** in Privacy & Safety. A memory update Rebel makes in the background waits for you. If your rules name that Space, or it's shared outside the company, Rebel asks you first whenever the check can't answer.
 
 If you had set a Space to always ask before saving, that choice is now a line in your Safety Rules, and the safety check follows it. In [Privacy Mode](rebel://library/rebel-system%2Fhelp-for-humans%2Fprivacy-mode.md), saves get the same checks, and Rebel doesn't add anything from that conversation to its memory afterwards.
+
+### When a Space cannot be reached
+
+Edits to a shared Space stay saved on this computer while its connection is unavailable. Rebel sends them to the Space when it can connect again. If an approval or export is kept here first, the notice says so; it does not mean teammates can already see it.
+
+A read-only Space cannot accept edits. Rebel explains why the save was refused rather than repeatedly trying. If a document cannot be saved, it stays open when you try to leave the Library, close it or quit, so you can keep your changes.
+
+Files written in your cloud reach Google Drive-backed Spaces within about a minute in normal conditions. A link to a file still arriving says so. If you need to check a long list, **Sync details** scrolls to show every file and **Apply removals**.
 
 ## Grouping spaces by organisation
 
@@ -159,6 +169,6 @@ If a space is missing its key setup file or something has gone sideways, Rebel w
 
 ### Can't find this folder
 
-If the folder behind a Space has been **permanently deleted** (or the Google Drive / Dropbox / iCloud shortcut is gone for good), Rebel shows the Space as a removable card with a plain **"can't find this folder"** note — distinct from the temporary **Reconnecting** state you see when a cloud mount is briefly offline.
+If the folder behind a Space has been **permanently deleted** (or the Google Drive / Dropbox / iCloud shortcut is gone for good), Rebel shows **Not found**, rather than **Reconnecting**. You can remove it from Library or Settings.
 
 **Remove** unlinks the Rebel shortcut only; your cloud files are untouched. Use Remove to tidy up, or reconnect if you simply moved the folder elsewhere.

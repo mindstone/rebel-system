@@ -10,16 +10,16 @@ When something goes wrong, Rebel can generate a diagnostic bundle to help troubl
 
 ## See also
 
-- [troubleshooting.md](library://rebel-system/help-for-humans/troubleshooting.md) — Common problems and solutions
-- [settings-and-configuration.md](library://rebel-system/help-for-humans/settings-and-configuration.md) — App settings overview
-- [where-rebel-stores-things.md](library://rebel-system/help-for-humans/where-rebel-stores-things.md) — Where logs and app data are stored
+- [troubleshooting.md](rebel://library/rebel-system%2Fhelp-for-humans%2Ftroubleshooting.md) — Common problems and solutions
+- [settings-and-configuration.md](rebel://library/rebel-system%2Fhelp-for-humans%2Fsettings-and-configuration.md) — App settings overview
+- [where-rebel-stores-things.md](rebel://library/rebel-system%2Fhelp-for-humans%2Fwhere-rebel-stores-things.md) — Where logs and app data are stored
 
 
 ## Accessing Diagnostics
 
-1. Open **Settings** (gear icon in the top right, or Cmd+, / Ctrl+,)
+1. Open [Settings](rebel://settings) (or Cmd+, / Ctrl+,)
 2. Go to **Advanced**
-3. Open **Support** and look for the **System Health** section
+3. Open **Support & Diagnostics** and look for **System Health**
 
 You can also access diagnostics directly from the Help menu: **Help → Download Diagnostics...** for a quick export without navigating to Settings.
 
@@ -34,10 +34,12 @@ The health check runs a comprehensive diagnostic of your system configuration. C
 |----------|-----------------|
 | **Workspace** | Library directory accessible, disk space available, write permissions |
 | **API Keys** | Claude API key valid, voice provider keys configured |
-| **MCP Tools** | Configuration valid, Super-MCP server running, tool connections healthy |
+| **Connectors** | Configuration valid, connector service running, tool connections healthy |
 | **Permissions** | Microphone access, workspace path accessible |
-| **System** | Node runtime present, required ports available |
+| **System** | Built-in tools available, required local connections available |
 | **Sync** | rebel-system present and current |
+| **Search and spaces** | Search index, space settings, and conflicting file copies |
+| **Other services** | Cloud connection, calendar cache, Actions, and app updates, where applicable |
 
 ### Understanding results
 
@@ -67,7 +69,7 @@ After running a health check, you can export diagnostic data. Choose the format 
 
 | Format | Contents | Best For |
 |--------|----------|----------|
-| **Standard (.md)** | Health checks, settings (redacted), session IDs, application logs | Sharing with support — safe for external sharing |
+| **Standard (.md)** | Health checks, settings (redacted), session IDs, application logs | A smaller report for support — review before sharing |
 | **Detailed (.zip)** | Everything in Standard, plus: automation history, session excerpts, tool usage stats, API cost data, Chief of Staff config | Complex debugging — review before sharing externally |
 
 ### Standard format
@@ -79,7 +81,7 @@ A single Markdown file you can open in any text editor. Contains:
 - Recent session IDs for correlation
 - Application logs from the last 15 minutes
 
-This format is designed to be safe for external sharing while providing enough context for support to understand what's happening.
+This format leaves out conversation excerpts. Logs and paths can still reveal private context, so review it before sharing.
 
 ### Detailed format
 
@@ -94,14 +96,16 @@ A ZIP archive with structured files for deeper investigation. Includes everythin
 
 The Detailed format may contain business context from your conversations. Review the contents before sharing externally.
 
-Post-incident bundles also include a **structured events ledger** — a chronological timeline of everything that happened during the session. This makes it much easier for support to pinpoint exactly where things went sideways rather than piecing together what happened from raw logs.
+If some sections cannot be collected in time, Rebel can download a **partial** bundle. It marks the unavailable sections; the rest can still help support.
+
+Detailed bundles can also include a **diagnostic event timeline** — the recorded events that help support trace where things went sideways. It is a troubleshooting record, not a complete transcript of everything you did.
 
 
 ## Privacy Considerations
 
 Rebel automatically redacts sensitive information before including it in either bundle format.
 
-### Always redacted
+### What redaction looks for
 
 - API keys (Anthropic, OpenAI, ElevenLabs, etc.)
 - OAuth and authentication tokens
@@ -128,6 +132,10 @@ The automatic redaction handles most sensitive data, but you should still review
 - Tool call logs show which files Rebel accessed (but not file contents)
 - Session excerpts in Detailed format include conversation fragments
 
+## Recent activity and connection checks
+
+**Support & Diagnostics** also shows recent diagnostic activity and AI provider connection checks. These can help distinguish a local problem from a provider outage. You can expand **Show raw event log** when you need more detail.
+
 
 ## Log Files
 
@@ -139,7 +147,9 @@ Application logs are stored locally on your machine, separate from your workspac
 | Windows | `%APPDATA%\mindstone-rebel\logs\` |
 | Linux | `~/.config/mindstone-rebel/logs/` |
 
-Logs rotate daily. Older files are compressed and eventually removed automatically. They're never uploaded without your explicit action.
+Logs rotate as they grow, and older logs are removed automatically.
+
+Sharing depends on your choices in **Settings → Privacy & Safety**. **Share crash & error reports** controls automatic error reporting. **Send my logs to Rebel weekly** is a separate opt-in that shares logs and full conversations on a schedule. You can also share diagnostics through a bug report or a manual export. See [What data can leave Rebel](rebel://library/rebel-system%2Fhelp-for-humans%2Fwhat-data-can-leave-rebel.md).
 
 
 ## When to Use Diagnostics

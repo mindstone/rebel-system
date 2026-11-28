@@ -36,6 +36,12 @@ If you are new to Rebel, this is the easiest way to think about it:
 
 If you only remember one thing: keep `README.md` short and useful. It is the front door, not the garage.
 
+## Change or forget a memory
+
+Ask Rebel to correct a memory, remove a fact or forget it altogether. A forgotten memory stops appearing in search; if you tell Rebel the fact again later, it can remember it again.
+
+You can also edit memory pages yourself in Library. Your edits take priority over older background updates. They do not lock the page: when you ask Rebel to change it, it can use your edited version as its starting point, with the usual save permissions.
+
 ## Memory sensitivity markers
 
 Inside a memory topic file, you can use headings to make sharing boundaries obvious.
@@ -126,6 +132,8 @@ Buttons you may see:
 Review waiting drafts from the approval card or **Memory > Waiting to remember**. Rebel keeps them in a private working folder until you decide. That folder is not shown in **Files**; hiding it deletes nothing.
 
 If a save would overwrite something that changed in the meantime, Rebel shows you the conflict instead of quietly bulldozing it.
+
+If the original file has moved or been deleted, you can save Rebel's waiting version as a new file. If it was only renamed, **Preview** finds it and offers to update it there.
 
 ## Privacy Mode keeps the conversation out of memory
 

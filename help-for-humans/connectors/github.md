@@ -1,19 +1,20 @@
 ---
-description: "Connect GitHub to search repos, manage issues and PRs, and explore code"
+description: "Connect GitHub to read repositories, issues, pull requests, and code"
 ---
 
 # GitHub
 
-Access your repositories: search code, create and manage issues, review pull requests, and run Actions.
+Access the GitHub content your account can see from Rebel: search repositories, inspect code, issues, pull requests, releases, and teams.
 
 
 ## What You Can Do
 
-- **Search** repositories and code
-- **Issues**: Create, update, and comment on issues
-- **Pull Requests**: Review, approve, merge PRs
-- **Actions**: Trigger and monitor workflow runs
-- **Explore** repository structure and contents
+- **Read repositories and code** you can access
+- **Read issues and pull requests**
+- **Inspect commits, tags, and releases**
+- **Browse teams and team members**
+
+> **Read-only**: This connector cannot create or change GitHub content.
 
 
 ## Setup

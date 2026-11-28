@@ -1,16 +1,16 @@
 ---
-description: "Connect ServiceNow to manage incidents, change requests, and search the knowledge base"
+description: "Connect ServiceNow to manage incidents, browse change requests, and search the knowledge base"
 ---
 
 # ServiceNow
 
-Access your ServiceNow ITSM platform: list and create incidents, manage change requests, search knowledge base articles, and view users.
+Access your ServiceNow ITSM platform: list and create incidents, browse change requests, search knowledge base articles, and view users.
 
 
 ## What You Can Do
 
 - **Incidents**: List, create, and update incidents with priority and assignment
-- **Change requests**: Browse and manage change requests
+- **Change requests**: Browse and view change requests
 - **Knowledge base**: Search KB articles for solutions and procedures
 - **Users**: List ServiceNow users
 

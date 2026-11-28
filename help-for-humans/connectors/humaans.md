@@ -20,9 +20,9 @@ Access your Humaans HR platform: list employees, view your org chart, check job 
 
 1. Open **Settings → Connectors**
 2. Find **Humaans** and click **Set up**
-3. Enter your Humaans API key (found in your Humaans account settings)
+3. Enter your Humaans API token (found in your Humaans account settings)
 
-> **API key**: Go to your [Humaans token settings](https://app.humaans.io/settings/home?tokens=1) and click **Generate new token**.
+> **API token**: Go to your [Humaans token settings](https://app.humaans.io/settings/home?tokens=1) and click **Generate new token**.
 
 
 ## Tips

@@ -82,6 +82,10 @@ Some actions are harder to reverse than others:
 For irreversible actions, Rebel's safety checks should have asked for confirmation first. If an action happened without approval that should have required it, that's worth reporting.
 
 
+## Recover a file from Trash
+
+You can ask Rebel to send files or folders to your computer's **Trash** (**Recycle Bin** on Windows) instead of deleting them permanently. Restore them there if you change your mind. Your usual permissions still apply; routine tidying in a private Space can need fewer approvals.
+
 ## Recovering Files from Cloud Storage
 
 If your Space is stored on a cloud drive (Google Drive, Dropbox, OneDrive, iCloud, or Box), you have a backup option: **cloud version history**.

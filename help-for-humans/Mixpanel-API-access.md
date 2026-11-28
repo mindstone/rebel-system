@@ -3,11 +3,9 @@ description: "Legacy guide for querying Mixpanel via direct API. For agent-drive
 last_updated: "2026-05-15"
 ---
 
-> **For agent-driven access, use the Mixpanel connector** in **Settings → Connectors → Mixpanel** (see [connectors/mixpanel.md](./connectors/mixpanel.md)). The connector wraps the same APIs documented here with structured tools, safety checks, response capping, and proper credential handling. This Python-script pattern is retained for scripting / batch / one-off scenarios where the connector isn't a fit.
+> **For everyday access, use the Mixpanel connector** in **Settings → Connectors → Mixpanel** (see [Mixpanel connector](rebel://library/rebel-system%2Fhelp-for-humans%2Fconnectors%2Fmixpanel.md)). It uses Mixpanel's official connection and browser sign-in. Choose your region and follow the setup instructions; a Mixpanel organisation admin must enable the connection first. The connector can read and edit data you have access to. This direct API example is retained for advanced, read-only event exports.
 >
-> **Env var naming differs:** the connector uses `MIXPANEL_USERNAME` (singular); the legacy script below uses `MIXPANEL_USER`. The variables hold the same value (the Service Account username) — they're just named differently.
->
-> Note: PostHog (a separate connector) is Rebel's analytics platform for Rebel's *own* product analytics. Mixpanel is for *internal product* analytics — a distinct concern. Both connectors can coexist.
+> The service-account credentials below are only for the direct API example. They are not required by the standard connector.
 
 [AGENT USE]
 Use this when an LLM needs to retrieve Mixpanel data (events only) in a read-only, region-aware way. Uses direct API calls for reliable EU/US region support. **For agent-driven access, prefer the Mixpanel connector at Settings → Connectors.**
@@ -53,7 +51,7 @@ Fetch Mixpanel events (read-only) reliably, including per-user lookups and last-
    - Choose a tight date range to reduce payload (e.g. last 90–180 days)
    - Filter supports either `properties["$email"]` or `properties["email"]`
 
-   Example (bash + Python) that prints last 10 events with full properties, deduped by timestamp:
+   Example (bash + Python) that prints the last 10 events with full properties:
    ```bash
    #!/usr/bin/env bash
    set -euo pipefail
@@ -74,12 +72,12 @@ Fetch Mixpanel events (read-only) reliably, including per-user lookups and last-
    EMAIL="user@example.com" # target
 
    TMPFILE=$(mktemp)
-   curl -s -u "$MIXPANEL_USER:$MIXPANEL_SECRET" "$HOST/api/2.0/export" \
+   curl -fsS -u "$MIXPANEL_USER:$MIXPANEL_SECRET" "$HOST/api/2.0/export" \
      --get \
      --data-urlencode "project_id=$MIXPANEL_PROJECT_ID" \
      --data-urlencode "from_date=$FROM_DATE" \
      --data-urlencode "to_date=$TO_DATE" \
-     --data-urlencode "where=(properties[\"$email\"] == \"$EMAIL\") or (properties[\"email\"] == \"$EMAIL\")" \
+     --data-urlencode "where=(properties[\"\$email\"] == \"$EMAIL\") or (properties[\"email\"] == \"$EMAIL\")" \
      > "$TMPFILE"
 
    python3 - "$TMPFILE" <<'PY'
@@ -107,17 +105,6 @@ for ln in lines:
 
 events.sort(key=lambda e: e['_time'], reverse=True)
 
-# dedupe by timestamp, then take last 10
-seen = set()
-deduped = []
-for ev in events:
-    if ev['_time'] in seen:
-        continue
-    seen.add(ev['_time'])
-    deduped.append(ev)
-    if len(deduped) == 10:
-        break
-
 def fmt(ev):
     iso = datetime.fromtimestamp(ev['_time'], tz=timezone.utc).isoformat()
     return {
@@ -129,7 +116,7 @@ def fmt(ev):
         'properties': ev.get('properties', {}),
     }
 
-print(json.dumps([fmt(e) for e in deduped], ensure_ascii=False))
+print(json.dumps([fmt(e) for e in events[:10]], ensure_ascii=False))
 PY
    ```
 
@@ -154,5 +141,5 @@ PY
 - Region awareness is mandatory: EU → `data-eu.mixpanel.com`, US → `data.mixpanel.com`.
 
 [SEE ALSO]
-- [secrets-and-passwords.md](secrets-and-passwords.md) for secret handling
+- [Secrets and passwords](rebel://library/rebel-system%2Fhelp-for-humans%2Fsecrets-and-passwords.md) for secret handling
 - Mixpanel Export API docs

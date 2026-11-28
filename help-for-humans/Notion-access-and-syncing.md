@@ -45,6 +45,6 @@ This is a manual export, not a live two-way sync.
 
 ## See also
 
-- [Notion connector](library://rebel-system/help-for-humans/connectors/notion.md) — what the direct connector can do
-- [MCP connectors, tools, and integrations](library://rebel-system/help-for-humans/mcp-connectors-tools-and-integrations.md) — the broader connectors guide
-- [Secrets and passwords](library://rebel-system/help-for-humans/secrets-and-passwords.md) — where sign-ins and access codes are stored
+- [Notion connector](rebel://library/rebel-system%2Fhelp-for-humans%2Fconnectors%2Fnotion.md) — what the direct connector can do
+- [MCP connectors, tools, and integrations](rebel://library/rebel-system%2Fhelp-for-humans%2Fmcp-connectors-tools-and-integrations.md) — the broader connectors guide
+- [Secrets and passwords](rebel://library/rebel-system%2Fhelp-for-humans%2Fsecrets-and-passwords.md) — where sign-ins and access codes are stored

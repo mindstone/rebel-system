@@ -31,8 +31,8 @@ A quick guide to Markdown files for non-technical users. Markdown is a simple wa
 
 ## See also
 
-- [getting-started](library://rebel-system/help-for-humans/getting-started.md) - includes instructions on viewing Markdown in Preview mode
-- [Rebel Interface](library://rebel-system/help-for-humans/Rebel-interface.md) - explains the Library, conversations, and other app basics
+- [getting-started](rebel://library/rebel-system%2Fhelp-for-humans%2Fgetting-started.md) - first steps with Rebel
+- [Rebel Interface](rebel://library/rebel-system%2Fhelp-for-humans%2FRebel-interface.md) - explains the Library, conversations, and other app basics
 - [Markdown Guide](https://www.markdownguide.org/) - comprehensive external resource
 
 
@@ -91,6 +91,7 @@ That's honestly 90% of what you'll need for most documents!
 When viewing `.md` files in Rebel, the document preview drawer renders them with nice formatting automatically. Click any Markdown file in your library to see it rendered.
 
 For editing Markdown files, you can:
+- Edit the document directly in Rebel's built-in editor
 - Ask Rebel to make changes directly ("update the meeting notes to add...")
 - Use any text editor on your computer
 - Use another editor you already like if you prefer working outside Rebel
@@ -113,13 +114,13 @@ For editing Markdown files, you can:
 - **Blank lines matter**: Put a blank line before and after headings, lists, and quotes.
 - **Indentation for sub-lists**: Use 2-4 spaces to indent sub-items.
 - **Link syntax**: Remember the order: `[text you see](url-you-go-to)`
-- **Line breaks**: Single line breaks in your text are preserved—no need to add two spaces at the end of lines.
+- **Line breaks**: Use a blank line to start a new paragraph. For a line break within a paragraph, add two spaces at the end of the line. A single newline can display as a space, depending on the viewer.
 
 ### Images: paste, drop, and remove
 
 You can add images to a Markdown file in a few ways:
 
-- **Paste** — Copy an image to your clipboard, then paste it directly into the editor. Rebel saves the image file next to your document and inserts the Markdown link for you.
+- **Paste** — Copy an image to your clipboard, then paste it directly into the editor. Rebel saves the image in an assets folder next to your document and inserts the Markdown link for you.
 - **Drag and drop** — Drag an image file from your computer and drop it onto the editor. Same result: file saved, link inserted.
 - **Remove** — Delete the Markdown image link (`![alt text](path)`) from the file. The image file stays on disk but is no longer linked.
 
@@ -229,7 +230,7 @@ def hello():
 > Useful tips appear with special styling.
 ```
 
-Rebel supports GitHub-style callout blocks: `[!NOTE]`, `[!TIP]`, `[!WARNING]`, `[!IMPORTANT]`, and `[!CAUTION]`. These render with distinct visual styling to help information stand out.
+These GitHub-style labels name the kind of note. Their appearance depends on the viewer; use a plain quote with a bold label, such as `> **Note**: ...`, when you want the meaning to stay clear everywhere.
 
 ### Tables
 

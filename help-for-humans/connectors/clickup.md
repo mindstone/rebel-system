@@ -1,20 +1,17 @@
 ---
-description: "Connect ClickUp to manage tasks, track time, and work with your project data"
+description: "Connect ClickUp to browse workspaces and manage tasks and comments"
 ---
 
 # ClickUp
 
-Manage your ClickUp workspace from Rebel: create and update tasks, track time, search docs, build reports, and orchestrate workflows.
+Manage ClickUp workspaces from Rebel: browse spaces, folders, and lists, then create, find, and update tasks and comments.
 
 
 ## What You Can Do
 
-- **Tasks**: Create, update, and search tasks with assignees, priorities, and due dates
-- **Time tracking**: Start/stop timers and log time entries
-- **Workspace**: Navigate spaces, folders, and lists
-- **Docs**: Create and edit documents and pages
-- **Chat**: Send messages to ClickUp channels
-- **Reports**: Build status updates and summaries from your project data
+- **Tasks**: Create, search, and update tasks
+- **Comments**: Add comments to tasks
+- **Workspace**: Browse workspaces, spaces, folders, and lists
 
 
 ## Setup
@@ -25,17 +22,16 @@ Manage your ClickUp workspace from Rebel: create and update tasks, track time, s
 4. Select the workspace to connect
 5. Review permissions and click **Allow**
 
-> **Note**: Available on all ClickUp plans. Each workspace requires a separate connection.
+> **Note**: Each workspace requires a separate connection. What Rebel can see and change follows your ClickUp permissions.
 
 
 ## Tips
 
 - **Task management**: "Create a task in the Sprint 4 list assigned to me, due Friday"
 - **Status updates**: "What tasks are in progress in the Engineering space?"
-- **Time tracking**: "Start tracking time on the code review task" or "Log 2 hours on yesterday's research"
-- **Reports**: "Build a summary of completed tasks this week"
-- **No deletion**: ClickUp currently disables deletion via MCP as a safety measure — use the ClickUp app directly for that
-- **Rate limits**: If Rebel slows down during heavy ClickUp work, wait a moment — ClickUp's API rate limits apply
+- **Workspace browsing**: "Show the lists in our Engineering space"
+- **Task search**: "Which tasks are in progress in the Engineering space?"
+- **Comments**: "Add a comment to that task saying we're on track"
 
 
 ## See Also

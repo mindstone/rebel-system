@@ -72,6 +72,10 @@ Go to **Settings → Account & Preferences → Appearance** and uncheck **"Estim
 When disabled, no estimation calls are made after conversations and the header indicator hides. Your existing historical data is preserved -- turning it back on picks up right where you left off.
 
 
+## If your company uses results reporting
+
+When your company has enabled results reporting, **Settings → Privacy & Safety → Privacy & Data** shows **What Rebel sends to Mindstone, and who sees it**. This is separate from your own time-saved display. Read [Your company's report, tips and success stories](rebel://library/rebel-system%2Fhelp-for-humans%2Fwhat-data-can-leave-rebel.md#your-companys-time-saved-report-tips-and-success-stories--only-if-your-company-asked-for-them) for what goes, who sees it, and how to keep a story private.
+
 ## Good to Know
 
 - Estimates are conservative by design. The model is instructed to return zero when uncertain rather than guess high.

@@ -78,16 +78,42 @@ Drag files into the composer or paste from clipboard.
 - **Share apps** — From **Library** → **Apps**, choose an app’s **Share** to make a public link to a dated, read-only snapshot of its views. Drafts, forms, automations and source details aren’t included. Form-only apps cannot be shared by public link; save or share them in a Space instead, using that Space’s existing permissions. Other shared app views, such as charts or tables, may contain information from those answers. Choose **Update link** to replace the saved copy at the same address. Moving, renaming or deleting the app stops the link. Apps that run their own code can’t be shared by link yet.
 - **Notification drawer** — Approvals live in a notification drawer accessible from the badge icon in the top bar. Pending approvals are grouped by conversation, and compact receipt bubbles confirm each action after you approve. When actions need your approval mid-conversation, a bar appears at the bottom of the conversation: "Rebel paused. X action(s) need your OK" — click **View** to open the notification drawer.
 - **Structured questions** — When Rebel needs clarification, it presents multiple-choice options inline in the conversation. Pick an option or type your own answer — no more back-and-forth confusion about what's being asked.
+- **Questions with blanks** — Rebel can also ask a sentence with blanks to fill. Select a blank to choose an answer, use a small grid for two choices together, or type your own. You can change filled blanks before confirming them all. On ordinary question cards, typing in **Something else** selects that answer.
 - **Forms and checklists** — Ask Rebel for a form or checklist and fill it in or correct it in your conversation with familiar controls such as calendars, sliders and validation. The form points out answers that need fixing. Press **Submit** to send the answers to Rebel as one unit; any approval and results stay in the conversation. Pin a form or save it as an app to reuse it. A saved app starts with the answers shown when you save it. If you save it in a Space, anyone with access to the file can see those answers under the Space’s existing permissions. Answers kept from an earlier version of this form appear under **Earlier answers**. They aren’t included when you press **Submit** or save the current form. **Discard earlier answers** below those answers removes them.
 - **Rebel's thinking card** — While Rebel works, you usually see a compact progress bar rather than a wall of logs. Expand it to see the plan, what Rebel is doing right now, and optional technical details if you want them.
 - **Rebel's own notes** — While it works on something long, the notes Rebel keeps for itself appear in the transcript and in the conversation outline, and they stay there when the task is done, so you can see what it was thinking and where it changed course.
+- **Making room in a long conversation** — A quiet note tells you when Rebel has condensed earlier messages to make room. Those messages remain here for you to read.
 - **Tool activity** — Even when Rebel hasn't answered yet, you still get visible progress instead of the app staring at you in silence.
+- **A failed step** — Rebel names the reason when it knows it. Open **Details** to read the error on your computer, phone or browser.
 - **Stop button** — Click the stop button once to immediately halt the agent mid-turn. It works reliably every time.
 - **End-of-turn status** — After each turn, a status indicator shows what happened: "Stopped by you" (you clicked Stop), "Waiting for you" (Rebel is ready for your next message), or an error message if something went wrong. When Rebel stops before finishing a task, a **Continue** button appears so you can resume from where it left off.
 - **Desktop notifications** — When a conversation finishes while you're in another app, Rebel sends a native notification linking back to the completed conversation. Opt in from Settings. A red badge also appears on the dock/taskbar icon so you never miss a completed task.
 - **Full-width conversations** — Toggle from the actions menu to expand conversations edge-to-edge, giving you more room for long documents and detailed responses.
 - **Auto-archive (fire & forget)** — Enable the archive toggle next to Send to automatically archive conversations when complete. Click to toggle the mode (green = enabled); long-press to archive immediately. Rebel evaluates whether a task completed successfully before archiving—unfinished work stays visible. See [Autonomous Work](library://rebel-system/help-for-humans/running-big-jobs-unleashed-auto-archive.md) for the async workflow this enables.
 - **Conversation titles** — Rebel automatically gives each conversation a short, descriptive title (2–3 words) so the sidebar stays scannable. The title refreshes once around turn 5, so a quick greeting won't lock in an unhelpful label. You can rename any conversation manually at any time if you'd rather use your own title.
+
+### Review and send a draft
+
+Emails, messages and invitations can appear as editable draft cards. Check recipients, the subject, text and attachments before sending. **Feedback** lets you describe a change or choose **Warmer**, **More formal** or **Shorter**; Rebel updates the same draft. Links can be opened before sending; while editing, use **Ctrl/Cmd-click**.
+
+Email cards have a **Signature** box. Rebel starts with the last signature you used, or your Gmail signature the first time, and remembers changes when you press **Send** or **Feedback**. When several connected services can send it, **Delivery** lets you choose which.
+
+Press **Send**, or tell Rebel “send it” beneath an email draft to send what the card shows, including your edits. The card records **Sent** or **Sent by Rebel** rather than offering to send that version again. If you changed it after Rebel sent it, the card says only the original went. If Rebel cannot confirm a send, check your Sent folder before trying again. A draft still waiting for you to send has not been sent.
+
+### Views you can work with
+
+Ask Rebel to show a comparison as a chart, figures as a table, or ideas as a mind map. It may offer a view when that makes an answer clearer. Ask for changes and the view updates in place; its **Updated** time reflects a real data change. New and changed items briefly move or glow so you can spot updates.
+
+- **Mind maps and diagrams** — Drag and zoom around ideas, fold branches, or use **Fit** and **Read as text** on diagrams.
+- **Tracked changes** — Ask “tighten this draft and show what changed” to read removed words struck through and new words underlined. This is a comparison to read, with nothing to accept or reject.
+- **Outlines** — Fold, rename and reorder a plan or agenda, then press **Save changes** to update its source with your usual permissions.
+- **Kanban boards** — Move tasks between columns by dragging a card or choosing **Move**. A board linked to a connected service changes that service under your usual permissions. Shared boards remain read-only.
+- **Progress cards** — Show goals or budgets as bars or rings. **Update** changes a linked spreadsheet; **Refresh** reads it again. If an Update cannot be confirmed, Refresh before trying again to avoid changing it twice.
+- **Picture galleries** — Compare Library images, pick a favourite or ask for more like it.
+
+Use **Pin** to keep a view beside or above the conversation. Drag its edge to resize it. On phone and web, open a pinned view from the bar at the top. The full-screen button gives a larger view, with zoom from 25% to 400%; **Esc** closes it on your computer. Choose **Save as app** to keep it in [Library → Apps](rebel://library?filter=apps).
+
+See [Amount flow views](rebel://library/rebel-system%2Fhelp-for-humans%2Famount-views.md) and [Maps and place lists](rebel://library/rebel-system%2Fhelp-for-humans%2Fmaps-and-place-lists.md) for other ways to explore data.
 
 ### Quick Capture
 

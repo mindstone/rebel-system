@@ -59,6 +59,10 @@ It's the same Rebel behind the voice, with everything it normally has — your C
 
 Live mode needs an **OpenAI API key** (Settings → Agent & Voice → OpenAI API key). Without one, Rebel tells you so and points you at the right place.
 
+Live uses **GPT-Live 1** for the spoken conversation. Longer jobs can continue in the background while you keep talking. Say goodbye to end Live; work still running carries on and its results arrive in the conversation.
+
+For faster spoken answers during a meeting, see [Ask aloud](rebel://library/rebel-system%2Fhelp-for-humans%2Fmeetings-and-notetaker.md#ask-aloud). Those answers also need your own OpenAI key.
+
 ### Microphones around Rebel
 
 Microphone buttons appear in several places — the main conversation box, the Home page, question cards Rebel asks mid-task, and Actions/Today cards. They now look and behave the same everywhere.

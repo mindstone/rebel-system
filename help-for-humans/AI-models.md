@@ -122,6 +122,8 @@ Good fit if you want the most direct Claude setup and pay-as-you-go pricing. **C
 
 If you want extra help with Anthropic-specific setup, see [Claude Max setup](rebel://library/rebel-system%2Fhelp-for-humans%2Fclaude-max-setup.md).
 
+**Claude Sonnet 5.5** is also available. It always does some thinking before answering; even its lowest setting cannot turn that fully off. Your current model stays selected until you choose a change.
+
 ## Model jobs: Everyday work, Planning, and Behind the scenes
 
 Rebel splits model choices into three main jobs. Plan first, then do the work, and keep background tasks moving. For long conversations is Everyday work's fallback when a conversation is too long for it.
@@ -248,10 +250,16 @@ Company models carry a **Managed** badge in **Settings → Agent & Voice**, with
 
 ## Your models
 
+You can ask Rebel to set up models for you, for example “use this model for everyday work and that one for planning, with smart picking on”. Rebel shows the proposed changes and applies them with one approval. Ask it to undo if you change your mind.
+
 Open **Customise** in **Settings → Agent & Voice** to find **Your models**, the list of models Rebel can use. The job choices below it assign jobs like Planning and Everyday work; the list controls which models are available.
 
 - **On/Off per model** — each row has a clear On/Off toggle. Switch a model off and Rebel stops using it. It stays in your list so you can turn it back on without deleting and re-adding it.
 - **Add a model** — opens a picker with a live **search** (by name or provider), a **Recommended for most people** shortlist for when you're not sure where to start, and — if you're on a Mindstone plan — an **Included with your Mindstone plan** group surfacing the models your subscription already covers, one click to add.
+
+New models start with **Rebel can pick it** on, even for dearer models; models you already added keep their choices. Untick it to leave a model out of smart picking. Model menus use the same order and names, with any name you gave a model shown after its real name.
+
+When a newer version of a model you chose offers the same thinking level at no higher price, Rebel can offer a switch once. **Switch** updates the jobs that used it; **Keep** or closing the offer leaves them alone and stops that suggestion. You can still change models in Settings. Company-set choices and the Mindstone plan's choices are handled separately.
 
 Models that can't currently run are greyed out in the model pickers, with a reason. If a model you've already chosen can't run because an account is disconnected, a key is missing, the model is switched off or your company doesn't allow it, Rebel keeps your saved choice and explains what needs attention. It won't silently replace that choice. Follow the reason shown to reconnect an account, turn a model you control back on in **Your models**, choose another allowed model or ask your admin.
 
@@ -268,6 +276,12 @@ If you want to go further, Rebel also lets you add:
 These appear in **Settings → Agent & Voice**, with model profiles under **Customise**. They're optional — useful if you like tinkering, unnecessary if you don't.
 
 Connecting your own model or a company gateway? See [Custom models and gateways](rebel://library/rebel-system%2Fhelp-for-humans%2Fcustom-models-and-gateways.md) — it covers setup, what **Test now** checks, and how Rebel handles gateways that can't take certain settings.
+
+## Have each answer reviewed
+
+For a second look at each answer, turn on **Auto review** in the session settings beside the message box and choose a **Reviewer**. Rebel revises the answer or confirms it stands. **Use for new conversations too** keeps that reviewer for future conversations.
+
+It is off by default and adds time and usage. See [Auto review](rebel://library/rebel-system%2Fhelp-for-humans%2Fmulti-model-council-mode.md#auto-review) for setup, costs and the replies it skips.
 
 ## Cost tracking
 

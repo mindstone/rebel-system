@@ -65,6 +65,8 @@ Fly bills you directly. As of April 2026, typical costs are:
 
 > Prices can drift. The Cloud Sync panel in Rebel shows you an up-to-date estimate for your chosen volume size before it provisions anything.
 
+When you increase storage, Rebel's confirmation explains that Fly.io bills the **full volume size each month**, not just the space your files use. Without a payment card on the Fly.io account, storage stops at **20 GB**.
+
 ### What Rebel Creates on Your Fly Account
 
 So you're not wondering what's happening under the hood, here's what Rebel sets up on your behalf:

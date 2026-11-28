@@ -48,6 +48,10 @@ The choices depend on the action and why Rebel paused. Some requests only offer 
 
 ### What the approval card tells you
 
+The card starts with Rebel's explanation and shows the action plainly: an email's recipients, subject and message, for example. File and memory requests also quote what Rebel said before asking. If the item being deleted cannot be identified by name, the card uses its ID rather than guessing.
+
+Repeated identical requests can arrive as one card with a count. Your answer applies to them all; use **More** to answer separately. **Make this a rule**, when offered, proposes a Safety Rule for you to confirm.
+
 Approval cards are built to be readable at a glance, so you're making a real decision rather than rubber-stamping:
 
 - **A plain-language reason** — what Rebel wants to do, where, and to what. For example: "Post the message 'Q3 numbers are in' to **#leadership** in Slack."
@@ -106,7 +110,7 @@ Some actions are considered inherently safe and run without prompting:
 - **Read-only operations** — Searching, listing, and retrieving data from connectors
 - **Web search** — Looking things up online
 - **Writing to temporary files** — Scratch work that doesn't touch your important data
-- **Tools with standing permission** — These can skip the approval card while your other protections allow it. A saved Always stays in place when a tool's safety rating changes; **Everything from [app]** still covers only the level you approved. Checked levels still inspect every request, and standing permission still applies in [Privacy Mode](library://rebel-system/help-for-humans/privacy-mode.md).
+- **Tools with standing permission** — These can skip the approval card while your other protections allow it. A saved Always stays in place when a tool's safety rating changes; **Everything from [app]** covers all of that service's actions, including ones Rebel rates as higher risk later. Blocks still apply, and standing permission still applies in [Privacy Mode](library://rebel-system/help-for-humans/privacy-mode.md).
 - **Built-in safe tools** — Operations that are safe by design
 
 These skip the approval flow so you're not interrupted by routine lookups.
@@ -264,6 +268,8 @@ You can save a permission when Rebel asks about a tool action. Choose **This too
 These choices save permissions under **[Settings → Privacy & Safety](rebel://settings/safety#approvalAuthorityLedger) → What Rebel can do → Allowed without asking**. They do not write sentences into your Safety Rules. You can remove a permission there if you change your mind. **Block this tool** saves a block under **Never allowed**.
 
 An Always you choose on your phone or the web also applies on your computer, for the same connected service, once both are up to date. A Block or your organisation's switched-off tools still win.
+
+For a terminal command, **Always** can cover that command on this computer with different options and files, in automations and Private mode too. Read the confirmation: an older permission may still cover only its exact line. Remove it in **What Rebel can do** if you change your mind. When you approve a command, Rebel honours that approval even if it reads where connected apps keep settings or keys; the command's effects are part of what you are approving.
 
 Some file and memory approval screens still offer **Allow and remember…** to help you choose a written rule. You can also write or edit Safety Rules yourself in **[Settings → Privacy & Safety](rebel://settings/safety)**.
 

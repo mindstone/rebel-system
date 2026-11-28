@@ -38,6 +38,8 @@ You may see things like:
 
 Today refreshes while Homepage is visible, so it stays reasonably current instead of becoming decorative.
 
+The line under your greeting counts Actions that need you today, and Action cards show their due dates. After you've opened Actions, they sit above the quieter **Finish setting up** card.
+
 ## Chat
 
 **Chat** helps you start quickly and resume quickly.
@@ -82,6 +84,14 @@ Each insight links back to the conversation it came from, so it isn't just dispe
 Coach also shows personalised use case cards — suggestions for things Rebel can help with based on your setup and how you work.
 
 If one looks useful, click it to start with that prompt already prepared.
+
+### Improve a skill
+
+Home can suggest a skill you've used but haven't rated yet. Choose **Rate its last result** to open the conversation where you last used it and show Rebel what worked or what needed changing.
+
+If you already trust its results, choose **It works well**, then **Sign off**. That stops Home suggesting it. On the skill's page, **Take back** reverses your sign-off. You can also hide a card from Home without rating the skill.
+
+See [Teaching a skill from its results](rebel://library/rebel-system%2Fhelp-for-humans%2Fusing-skills.md#teach-a-skill-from-its-results) for examples and ratings.
 
 ## Customization
 

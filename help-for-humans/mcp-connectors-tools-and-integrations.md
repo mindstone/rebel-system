@@ -32,6 +32,12 @@ The easiest way to add integrations is through the **Connectors** section in Set
 4. Click **"Set up with Rebel"**
 5. A browser window will open for you to sign in — complete the authentication there
 
+### Good to know
+
+For email accounts you connect with a password, Rebel does not add its old limits of 25 recipients per email or 50 emails an hour. Your mail provider's limits and your usual send approvals still apply. See [Email accounts](rebel://library/rebel-system%2Fhelp-for-humans%2Fconnectors%2Femail.md) for setup.
+
+Some community connector tools are kept off after a tool-by-tool review, particularly ones that could run code or reach files outside Rebel's usual checks. New tools wait for that review. If Rebel reaches for a tool that is off, it is told why and can explain; the connector's other tools can still work.
+
 ### Connector types
 
 The catalog includes 90+ integrations across several categories. To see the full list:
@@ -64,6 +70,7 @@ The catalog includes 90+ integrations across several categories. To see the full
 - [Brave Search](library://rebel-system/help-for-humans/connectors/brave-search.md) – Independent web search engine, useful as a fallback when built-in search hits rate limits
 - [Smartsheet](library://rebel-system/help-for-humans/connectors/smartsheet.md) – Spreadsheet-based work management: sheets, rows, and search
 - **Fathom, Gamma, Kling, Napkin AI** – Meeting transcripts, presentations, video and visual generation
+- [Runway](rebel://library/rebel-system%2Fhelp-for-humans%2Fconnectors%2Frunway.md) – Video, image, speech, sound effects, and voice generation
 
 When you click "Set up with Rebel", your browser opens to authenticate with the service. Rebel stores the token on your device. If Cloud Continuity is on, Rebel also copies the token to the configured cloud machine so cloud tasks can use the connector:
 

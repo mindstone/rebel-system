@@ -81,6 +81,16 @@ If Rebel recognises the skill, it will use it. If not, it will usually still und
 
 Library is best when you want to inspect the skill before using it, compare options, or edit one later.
 
+## Teach a skill from its results
+
+When a skill finishes a file or draft, Rebel can offer **Good as it is** or **Teach [skill name]?** in the conversation. Choose the offer to show it what good work looks like. You can also say “save this as an example” and tell Rebel what it should learn.
+
+For a file you changed, the example can keep Rebel's first draft and your version, so the skill can learn from the difference. Review saved examples on the skill's page before replacing one. Keep an example personal or share it with your team deliberately.
+
+The skill's **How this skill grows** panel shows its examples, rated results and next improvement. Its stages are **Just started**, **Taking shape**, **Strong** and **Exceptional**. Exceptional needs recent results you have rated and your own **Sign off**; Rebel cannot award that last step by itself. **Take back** reverses your sign-off.
+
+On Home, **Improve a skill** cards can take you back to a skill's last result to rate it. In **Library → Skills → Worth your time**, look for skills worth improving.
+
 ## Skill version history
 
 Skills keep version history, which is exactly what it sounds like: a safety net for edits.

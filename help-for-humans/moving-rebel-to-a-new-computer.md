@@ -92,6 +92,8 @@ Both need to come along for a full migration.
 
 Download and install Rebel on your new machine, but **don't go through onboarding yet**. If Rebel launches automatically after install, quit it before continuing.
 
+Install the same version as your old computer or a newer one. If your old computer used the beta, that usually means installing the beta here too. An older Rebel may not be able to save changes to the copied data.
+
 - **macOS:** Cmd+Q
 - **Windows:** Right-click the taskbar icon and close, or check Task Manager
 - **Linux:** Close the window or stop the process

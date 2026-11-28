@@ -4,6 +4,8 @@ description: "Connect Databricks to query SQL warehouses and explore Unity Catal
 
 # Databricks
 
+**Not available to add right now.** Databricks isn't offered in **Settings → Connectors** for new connections. If you already connected it, its existing connection can still appear there.
+
 Query your Databricks SQL warehouses and explore Unity Catalog — list catalogs, schemas, tables, and run SQL.
 
 

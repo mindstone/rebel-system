@@ -1,18 +1,17 @@
 ---
-description: "Connect Gamma to generate AI presentations and slide decks"
+description: "Connect Gamma to generate AI presentations, documents, and websites"
 ---
 
 # Gamma
 
-Generate presentations with AI: create slide decks from prompts, apply themes, and export to PDF or PowerPoint.
+Generate presentations, documents, and websites with AI from a description.
 
 
 ## What You Can Do
 
-- **Generate presentations** from text prompts
-- **Apply themes** to customize the look
-- **Check status** of generation tasks
-- **Export** to PDF or PowerPoint
+- **Generate presentations, documents, and websites** from a description, optionally exporting to PDF or PowerPoint
+- **List themes and folders** available in your Gamma account
+- **Check the status** of generation tasks
 
 
 ## Setup
@@ -22,6 +21,8 @@ Gamma requires an API key:
 1. Open **Settings → Connectors**
 2. Find **Gamma** and click **Set up with Rebel**
 3. Click **Open Gamma** to get your API key, then paste it
+
+Gamma returns a link to the generated content. Editing it happens in Gamma.
 
 
 ## Alternatives

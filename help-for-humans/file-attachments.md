@@ -40,6 +40,8 @@ When you attach a file, Rebel processes it before sending:
 
 The AI receives the extracted content as part of your conversation, so it can answer questions, summarize, analyze, or help you work with the material.
 
+If your everyday model cannot read images, Rebel can use your connected OpenRouter Planning model to look at them, when that model supports images.
+
 When you explicitly ask Rebel to inspect PDF pages visually, it can render selected pages as images, read English text in scanned pages and photos, and create bar, line, or pie chart images. This visual reading is different from automatic attachment text extraction.
 
 **Unsent files stay with their conversation.** On desktop, if you attach files and then switch to another conversation or start a new one before sending, the files wait in the first conversation's message box and are there when you go back. They aren't kept if Rebel quits or restarts, so send them before closing the app.
@@ -101,6 +103,16 @@ The quick extraction above works well for most tasks. But if you need more from 
 - **Word, PowerPoint, Excel, and PDF**: Supported built-in creation, analysis, and document operations without a separate installation. Some advanced operations still need Python; if Rebel mentions it, see [coding-setup-with-Python](rebel://library/rebel-system%2Fhelp-for-humans%2Fcoding-setup-with-Python.md) for setup instructions.
 
 Some local document processing can work offline, but the whole AI conversation still needs the selected AI provider unless you choose an on-device option.
+
+### More you can ask Rebel to do with files
+
+- **Create documents** — Word documents, PowerPoint slides and Excel workbooks, including recalculating supported spreadsheet formulas. Built-in document tools do not need a separate installation.
+- **Lay out a PDF** — Ask for a report, letter or paper with headings, tables, footnotes or maths. Rebel uses Typst, a typesetting tool it downloads the first time it is needed. Afterwards, the layout work can run offline.
+- **Edit pictures** — Resize, crop, rotate or convert images offline. Ask “shrink these photos for an email” or “make a square profile picture”. Your original stays unchanged.
+- **Read saved emails and invites** — Save an .eml email, an Outlook .msg email or an .ics calendar invitation in your Library and ask Rebel to read it, including its attachments or meeting times. This works without Outlook installed.
+- **Analyse very large data files** — Ask about a CSV, Parquet or JSON file with millions of rows. Rebel can query it instead of squeezing the whole file into the conversation. Its data tool downloads once on first use, then the querying can work offline.
+
+Offline file processing still needs the files to be available wherever Rebel is doing the work. Asking an online AI model to use the results needs a connection.
 
 
 ## Troubleshooting

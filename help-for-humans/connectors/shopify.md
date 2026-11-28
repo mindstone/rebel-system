@@ -1,21 +1,17 @@
 ---
-description: "Connect Shopify to manage products, customers, orders, inventory, and more from your store"
+description: "Connect Shopify to manage products, customers, and orders from your store"
 ---
 
 # Shopify
 
-Manage your Shopify store directly: browse and update products, look up customers, track orders, adjust inventory, and handle draft orders — all without leaving your conversation.
+Manage selected Shopify store data directly: browse and update products, look up customers, and review or update orders.
 
 
 ## What You Can Do
 
-- **Products**: Search, view, create, and update products with variants and media
-- **Collections**: Manage smart and custom product collections
-- **Customers**: Look up, create, and update customer records
-- **Orders**: Browse orders, check fulfillment status, and view order details
-- **Draft orders**: Create, edit, complete, or delete draft orders
-- **Inventory**: Check stock levels and adjust inventory across locations
-- **Metafields**: Read and write custom metadata on any store resource
+- **Products**: List, view, create, update, and delete products and variants
+- **Customers**: Look up and update customer records
+- **Orders**: Browse orders and update order details
 
 
 ## Setup
@@ -29,7 +25,7 @@ Manage your Shopify store directly: browse and update products, look up customer
 7. Click **Install app** and copy the **Admin API access token** (shown only once!)
 8. Paste your store domain and access token back in Rebel
 
-> **Requires**: A Shopify store with custom app development enabled. Node.js must be installed on your machine.
+> **Requires**: A Shopify store with custom app development enabled.
 
 
 ## Tips
@@ -37,8 +33,8 @@ Manage your Shopify store directly: browse and update products, look up customer
 - **Browse products**: "Show me the 10 most recent products in my store" — Rebel lists them with prices and inventory
 - **Check orders**: "What are my unfulfilled orders from this week?" — quick order status overview
 - **Customer lookup**: "Find the customer record for sarah@example.com" — pull up full customer details
-- **Draft orders**: "Create a draft order for 2x Premium Widget for John Smith" — Rebel creates it ready for review
-- **Inventory**: "What's the stock level for SKU REBEL-001?" — check inventory across locations
+- **Products**: "Show me the newest products in my store"
+- **Orders**: "Show unfulfilled orders from this week" or "Update that order"
 
 
 ## See Also

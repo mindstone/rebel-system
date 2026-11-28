@@ -27,6 +27,8 @@ When you enable cloud continuity, Rebel keeps a secure cloud copy of the Rebel d
 
 - **Phone and tablet**: Open the Rebel mobile app and continue working away from your desk
 - **Browser**: Open your cloud address in a browser and carry on there too
+- **Work already running**: A reply or job can continue in your cloud when you quit Rebel, your computer sleeps or its connection drops. If it needs your computer or cannot confirm it has your latest files, it waits and says why. Approvals left waiting on the old run cannot fire later after the cloud has taken over.
+- **Meetings**: If your computer drops off during a meeting, your cloud can take over the live work and captions, usually within about a minute. This needs an up-to-date cloud and Cloud continuity; it does not turn a local microphone recording into a cloud recording.
 - **Scheduled automations**: each runs on **This computer** or **My cloud**. With your cloud up to date, it can run This computer automations while your computer sleeps, and My cloud ones run there so your computer does less. During a cloud outage they wait and run when it's back, if there's still time. Chat on web or phone puts new automations in your cloud. See [Automations](library://rebel-system/help-for-humans/automations.md) for the details.
 - **Desktop stays in charge**: Your desktop app is still the main control point, but cloud continuity keeps a synced copy available elsewhere
 
@@ -200,9 +202,13 @@ Tablet setup is the same process. Just with a larger screen and, one hopes, bett
 | Connected tools (Google, Slack, etc.) | Cloud-synced tools | Yes |
 | Voice input | Yes | Yes |
 | Full settings management | No | Yes |
-| Library / file management | No | Yes |
+| Browse and search Library files | Yes | Yes |
 
 **Connected tools on mobile:** Your desktop connections are synced to your cloud instance, so Rebel on mobile can use the same connected services without making you set them up again.
+
+**Finding files:** Open **Files** and search by filename; matches from your Spaces come first. Below search, choose a Space or **Browse all files**. Use Back to return the way you came. Wide document tables scroll sideways.
+
+**Approvals:** Tool, file and memory requests can be answered from your phone or browser. For work still running on your computer, the answer goes back there; if it is asleep, it waits. A phone notification for a waiting save can offer **Save** and **Skip** without opening the app.
 
 **iOS voice widget:** Add the Rebel widget to your iPhone home screen to start voice recordings with a single tap, without opening the app first.
 
@@ -219,7 +225,16 @@ If a conversation seems missing, check the current filter, pull to refresh, and 
 
 Basic meeting recording works on mobile — start a recording from the app, and Rebel captures the audio in chunks and uploads it for transcription. Expect a recording to produce around 250-300 MB of data per two-hour meeting, so prefer Wi-Fi when you can.
 
-Live in-meeting features (coaching, Q&A, interactive avatar responses) are **in progress** and not yet available on mobile. For those, use the desktop notetaker.
+While recording on your phone, tap **Show board** for a large view of decisions, actions and open questions. You can also ask Rebel on your phone or in the browser what has been said so far in a phone or watch recording.
+
+To edit live meeting board notes, open the meeting conversation on phone or web. Choosing a board type, sharing it or showing it in the call also needs Rebel open and connected on your computer. See [Live meeting board](rebel://library/rebel-system%2Fhelp-for-humans%2Fmeetings-and-notetaker.md#live-meeting-board). Use the meeting notetaker for its spoken answers and interactive avatar.
+
+### Record from your watch
+
+Rebel's watch app has two buttons: **Record meeting** and **Talk to Rebel**. Record meeting sends the recording for notes afterwards. Talk to Rebel starts a new conversation from what you say, ready to continue on your phone or computer. The watch does not display replies. If it cannot send yet, it keeps the recording and tries again.
+
+- **Apple Watch** — Sign in to Rebel on your iPhone first. In the iPhone's **Watch** app, find Rebel under **Available Apps** and choose **Install**.
+- **Wear OS** — Sign in to Rebel on your Android phone first, then install Rebel from the **Play Store** on your watch.
 
 ### Voice Input On Mobile
 
@@ -374,7 +389,7 @@ A few honest caveats while cloud continuity and mobile are still in beta:
 - **Not live sharing.** If you're typing on desktop right now, your phone won't see the reply stream in real time. Desktop turns sync when they finish. Mobile-initiated turns run on the cloud and stream live to your phone. One device at a time is the relaxed norm.
 - **Your cloud instance is a single machine.** It's not replicated across a fleet. If the underlying cloud instance is lost, the cloud copy of your synced data goes with it — but your desktop still has everything. For retention and backup specifics, contact Mindstone (`hello@mindstone.com`) for Mindstone Cloud instances, or your cloud provider for self-managed ones.
 - **Sync isn't instantaneous.** Changes typically propagate in under a minute, but there's a short delay. Pull to refresh on mobile if something seems missing.
-- **Mobile is thinner than desktop.** Full settings, library/file browsing, space management, memory management, app editing, connector setup, and the meeting notetaker's admin controls all still live on the desktop.
+- **Mobile is thinner than desktop.** Full settings, Space management, connector setup and the meeting notetaker's admin controls live on the desktop. Files can be browsed and searched on phone and web, and live board notes can be edited there.
 - **Historical conversation detail is trimmed on mobile.** For older conversations pulled from the cloud, very long tool outputs and large images may be truncated to keep mobile snappy. Currently active conversations show full fidelity.
 - **No in-app lock screen.** The app relies on your phone's own unlock (passcode, Face ID, fingerprint).
 

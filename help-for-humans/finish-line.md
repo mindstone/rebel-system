@@ -25,6 +25,8 @@ It's most useful when the default "this feels complete" judgment isn't precise e
 
 The criterion becomes the dominant stop signal in Rebel's decision-making. When Rebel believes the Finish line is met, it stops — without asking for confirmation.
 
+If it has not reached the Finish line, Rebel can keep working for up to three more tries, or ten in Unleashed mode. If it still stops short, it says so and asks whether to carry on.
+
 > **Note:** There's no "Crossed the finish line" message yet. Rebel simply stops when the criterion is met. This is expected to improve in a future release.
 
 ---

@@ -23,9 +23,9 @@ Use iCloud Drive or iCloud Documents when you want:
 - Files in **Desktop** or **Documents** that follow you between Macs
 - A team or personal folder already living in iCloud
 
-To connect a synced iCloud folder as a Space, see [Spaces: shared folders](space-shared-folders.md).
+To connect a synced iCloud folder as a Space, see [Spaces: shared folders](rebel://library/rebel-system%2Fhelp-for-humans%2Fspace-shared-folders.md).
 
-If your team uses Google Drive instead, see [Google Drive Desktop (Local Sync)](google-drive-desktop-local-sync.md).
+If your team uses Google Drive instead, see [Google Drive Desktop (Local Sync)](rebel://library/rebel-system%2Fhelp-for-humans%2Fgoogle-drive-desktop-local-sync.md).
 
 
 ## Finding your files
@@ -64,21 +64,23 @@ Two improvements help here. Rebel now recognises **iCloud Documents** (including
 
 For faster, more reliable access, keep the folders you work in **downloaded** (see [Keep key folders downloaded](#keep-key-folders-downloaded)). Rebel works best with files actually on your machine.
 
+If a file added on another device has not appeared, use **Check for new files** in the Library or **Settings → Workspace → Spaces**. Rebel shows when it last checked and what it found. This checks the folder on this Mac; it cannot make iCloud finish downloading a file.
+
 
 ## Troubleshooting
 
 | Problem | What to try |
 |---------|-------------|
-| Library stuck on "Scanning your files and folders…" | Update Rebel. It now skips problematic cloud-storage shortcuts so indexing can finish. Download key folders if it still feels slow. See [Rebel and your iCloud folder](#rebel-and-your-icloud-folder) and [File Search — Troubleshooting](file-search.md#library-stuck-on-scanning-your-files-and-folders) |
-| Library feels slow or search misses new files | Files may still be online-only. Download the folder in Finder, then wait for indexing to catch up. See [File Search — Performance](file-search.md#performance-issues) |
-| "Workspace health critical" on a healthy folder | Rebel's check could cry wolf when iCloud was slow to respond at startup. If the folder is really there, update Rebel and give iCloud a moment to sync. See [Troubleshooting — Workspace or library problems](troubleshooting.md#workspace-or-library-problems) |
+| Library stuck on "Scanning your files and folders…" | Update Rebel. It now skips problematic cloud-storage shortcuts so indexing can finish. Download key folders if it still feels slow. See [Rebel and your iCloud folder](#rebel-and-your-icloud-folder) and [File Search — Troubleshooting](rebel://library/rebel-system%2Fhelp-for-humans%2Ffile-search.md#library-stuck-on-scanning-your-files-and-folders) |
+| Library feels slow or search misses new files | Files may still be online-only. Download the folder in Finder, then wait for indexing to catch up. See [File Search — Performance](rebel://library/rebel-system%2Fhelp-for-humans%2Ffile-search.md#performance-issues) |
+| "Workspace health critical" on a healthy folder | Rebel's check could cry wolf when iCloud was slow to respond at startup. If the folder is really there, update Rebel and give iCloud a moment to sync. See [Troubleshooting — Workspace or library problems](rebel://library/rebel-system%2Fhelp-for-humans%2Ftroubleshooting.md#workspace-or-library-problems) |
 | Can't find the folder | Confirm you're signed into iCloud and the folder appears in Finder |
 | Files not syncing between Macs | Check iCloud status in **System Settings → Apple Account → iCloud Drive** |
 
 
 ## References
 
-- [Spaces: shared folders](space-shared-folders.md) — Adding a synced iCloud folder as a Space
-- [Google Drive Desktop (Local Sync)](google-drive-desktop-local-sync.md) — Same idea for Google Drive workspaces
-- [File Search](file-search.md) — How Library indexing and search work
-- [Troubleshooting](troubleshooting.md) — Broader workspace and Library fixes
+- [Spaces: shared folders](rebel://library/rebel-system%2Fhelp-for-humans%2Fspace-shared-folders.md) — Adding a synced iCloud folder as a Space
+- [Google Drive Desktop (Local Sync)](rebel://library/rebel-system%2Fhelp-for-humans%2Fgoogle-drive-desktop-local-sync.md) — Same idea for Google Drive workspaces
+- [File Search](rebel://library/rebel-system%2Fhelp-for-humans%2Ffile-search.md) — How Library indexing and search work
+- [Troubleshooting](rebel://library/rebel-system%2Fhelp-for-humans%2Ftroubleshooting.md) — Broader workspace and Library fixes

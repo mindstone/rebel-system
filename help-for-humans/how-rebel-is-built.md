@@ -11,7 +11,7 @@ At the centre is **Rebel Core** — Rebel's built-in, in-process runtime. It tal
 
 ## Your Workspace
 
-When you use Rebel, everything lives in a single folder on your computer called your **workspace**. Think of it as your personal AI headquarters. Inside, you'll find:
+Your documents, spaces, and memory live in a folder on your computer called your **workspace**. Think of it as your personal AI headquarters. Rebel keeps conversation history, app settings, and connector sign-ins separately from these documents. Your workspace gives you access to:
 
 - **Spaces** — Different areas for different parts of your life (work, personal projects, family). Each space has its own memories, skills, and settings.
 - **Chief-of-Staff** — A special space that works across all your other spaces. It's where Rebel keeps track of your preferences and high-level context.
@@ -21,16 +21,16 @@ When you use Rebel, everything lives in a single folder on your computer called 
 
 Rebel uses a three-tier memory system:
 
-1. **Always loaded** — The essentials: your name, current priorities, key contacts. This context is available in every conversation.
+1. **Core context** — Your Chief-of-Staff instructions give Rebel the essentials you have saved there, such as your preferences and priorities.
 2. **On-demand** — Detailed notes about specific topics, loaded only when relevant. This keeps conversations focused without overwhelming Rebel with information.
-3. **Shared knowledge** — Company or team context that everyone on your team can access.
+3. **Shared knowledge** — Company or team context in shared spaces, available to people who have access to those spaces.
 
 ## How Rebel Connects to Your Tools
 
 Rebel can connect to services like Gmail, Slack, your calendar, and dozens more. These connections work through something called **connectors** (you'll see them in Settings → Connectors).
 
 When you connect a service:
-- You sign in through your browser (Rebel never sees your password)
+- For services that support browser sign-in, you sign in with the service there. Other connectors may need an access code (API key) or credentials entered in their setup form.
 - Rebel stores the connection on your device and, if Cloud Continuity is on, relays it to the configured cloud machine
 - With Cloud Continuity off, your workspace stays on this device. With your own provider, Rebel copies it to a machine 100% under your control and Mindstone does not get it. With Mindstone Cloud, Mindstone holds a copy and never looks at it. For a manual connection, Rebel cannot verify who operates the machine.
 
@@ -42,23 +42,23 @@ Skills are just text files with clear instructions. When you ask Rebel to do som
 
 ## AI Models
 
-Rebel is model-agnostic — it works with multiple AI providers, not just one. Most people start with one of three first-class options: **ChatGPT Pro**, **OpenRouter**, or **Anthropic**. You can also add other providers or local models later. Different models can serve different roles — one for planning, another for execution — and you can mention any model by name mid-conversation to route to it.
+Rebel works with multiple AI providers. You can sign in with **ChatGPT** or **OpenRouter**, or use your own access code from **Anthropic** and other providers. You can also add a custom service or local model. Different models can serve different roles, such as planning and execution. Choose models in **Settings → Agent & Voice**, or mention a connected model in a conversation.
 
-**See also:** [AI Models](library://rebel-system/help-for-humans/AI-models.md)
+**See also:** [AI Models](rebel://library/rebel-system%2Fhelp-for-humans%2FAI-models.md)
 
 ## Privacy by Design
 
-- With Cloud Continuity off, your workspace files and credentials stay on your device
+- With Cloud Continuity off, Rebel does not make a Cloud Continuity copy of your workspace or credentials. AI requests, enabled services, and any file-sync service you use can still send data elsewhere.
 - With your own provider, copies go to a machine 100% under your control and Mindstone does not get them; with Mindstone Cloud, Mindstone holds copies and never looks at them; for a manual connection, Rebel cannot verify the operator
 - Rebel sends conversation data to your chosen AI providers, and enabled connectors, voice, meeting, telemetry, support, and Cloud Continuity features have their own stated data routes
-- Connections to external services use industry-standard OAuth — Rebel doesn't store your passwords
+- Many connections use browser sign-in, so you do not give Rebel your password. Other connections use access codes or stored credentials.
 - You control what's shared and what stays private through your space settings
 
 ## Learn More
 
-- [Getting Started](library://rebel-system/help-for-humans/getting-started.md) — First-time setup
-- [Product Overview and Features](library://rebel-system/help-for-humans/product-overview-and-features.md) — Complete feature reference
-- [Understanding Spaces](library://rebel-system/help-for-humans/spaces.md) — How spaces work
-- [Connecting Your Tools](library://rebel-system/help-for-humans/mcp-connectors-tools-and-integrations.md) — Adding integrations
-- [Technical Architecture](library://rebel-system/help-for-humans/architecture-technical-description.md) — Under-the-hood details for the technically curious
-- [Privacy Policy](library://rebel-system/help-for-humans/Rebel-privacy-policy.md) — Full privacy details
+- [Getting Started](rebel://library/rebel-system%2Fhelp-for-humans%2Fgetting-started.md) — First-time setup
+- [Product Overview and Features](rebel://library/rebel-system%2Fhelp-for-humans%2Fproduct-overview-and-features.md) — Complete feature reference
+- [Understanding Spaces](rebel://library/rebel-system%2Fhelp-for-humans%2Fspaces.md) — How spaces work
+- [Connecting Your Tools](rebel://library/rebel-system%2Fhelp-for-humans%2Fmcp-connectors-tools-and-integrations.md) — Adding integrations
+- [Technical Architecture](rebel://library/rebel-system%2Fhelp-for-humans%2Farchitecture-technical-description.md) — Under-the-hood details for the technically curious
+- [Privacy Policy](rebel://library/rebel-system%2Fhelp-for-humans%2FRebel-privacy-policy.md) — Full privacy details

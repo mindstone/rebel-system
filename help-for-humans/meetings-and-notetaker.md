@@ -74,6 +74,14 @@ In the meeting conversation, ask Rebel to share a live board. People with the li
 
 Once the board is shared, choose **Show in meeting** on the meeting card to put it on screen in the call as the notetaker's shared screen, so everyone sees it without opening the link. **Stop showing** takes it off screen. You can also just ask Rebel to show the board in the meeting.
 
+You can add and edit board notes from your phone or browser. Open the meeting conversation and select a card to edit it. With Rebel open and connected on your computer, the phone and browser also offer **Board type**, sharing and **Show in meeting** controls. Changing the board type keeps people's saved notes. Cards can be marked **Open** or **Decided**.
+
+Select a topic on the meeting map to edit it where it sits. The editor shows who added it. Your private meeting map is separate from the board you share with guests.
+
+### If your computer drops off
+
+With [Cloud continuity](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md) on and your cloud up to date, the cloud can take over live meeting work and captions if your computer loses its connection or battery. This usually takes about a minute. Shared boards can carry on drawing there too.
+
 
 ## Active Participation
 
@@ -151,6 +159,8 @@ You can ask follow-up questions in the same meeting; Rebel does not limit how ma
 
 Configure the trigger word and response mode (voice or chat) in **Settings → Meetings**.
 
+With your own OpenAI key added, spoken meeting answers use a faster voice path: simple questions can be answered aloud in about two seconds. They use the meeting and, when you permit it, your wider sources. Without that key, your existing meeting answers keep working as before. Add keys in [Settings → Agent & Voice](rebel://settings/agents).
+
 
 ### Knowledge Q&A Toggle
 
@@ -226,6 +236,18 @@ When the meeting ends:
 1. **Transcript saved** — Open the meeting file in **Library → Chief of Staff** for the transcript link. If you had no prep, Rebel creates the meeting file after a call with the notetaker, Rebel's desktop recording, or a recording from your phone or watch.
 2. **AI summary generated** — Key points, action items, decisions, and participants extracted
 3. **Action item created** — Review the analysis in your Rebel Actions
+
+If you promised an email, the Action can include a prepared draft. Choose **Start**, make your changes and **Send** when it is ready.
+
+### How it went
+
+Each morning, Rebel's **Daily meeting check** looks back at yesterday's saved meetings. It adds a private **How it went** note to each meeting file: the agenda, decisions, owners and one suggestion for next time. It is about the meeting, not a ranking of people. In Calendar, **Week** sums up last week and **Table** has a column for it. You can add the suggestion to the next agenda with one tap.
+
+### Keep the meeting map close
+
+The meeting conversation's **Meeting map** follows topics, decisions and open questions as people talk, usually updating about every two minutes. **Pin** keeps it in sight. If an update fails, the last map stays marked **Paused** until an update succeeds. Your own **My notes** stay as you wrote them. Afterwards, **Open the meeting map** in the meeting file takes you back to the conversation with its map pinned.
+
+The notetaker's video tile can show decisions, actions and open questions to the room. Use the board icon beside **Listen / Coach / Join in** to hide or restore it. With wider context on, you can also ask it to show a saved app, then ask for the board back.
 
 During the meeting, Rebel builds a structured understanding of the conversation — tracking topics, decisions, and questions as they happen. This feeds into richer post-meeting analysis and more useful Q&A answers.
 
