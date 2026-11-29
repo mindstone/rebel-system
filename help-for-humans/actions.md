@@ -47,7 +47,7 @@ Not everything deserves a spot in your Actions list. Rebel evaluates each item f
 
 - **Low-signal items** — Vague reminders, redundant follow-ups, or items with no clear next step
 - **Other people's tasks** — If a meeting generated an action item assigned to someone else, Rebel keeps it out of your list
-- **Stale items** — Items tied to events that have already passed are tidied away automatically (they're listed under **Handled by Rebel** and easy to get back — see **Auto-archived** below)
+- **Stale items** — Items tied to events that have already passed are tidied away automatically (they're listed under **Handled for you** and easy to get back — see **Auto-archived** below)
 
 **Duplicate detection:** Rebel catches near-identical items before they clutter your Actions list — using similarity checks to spot items that say the same thing in slightly different words. If a meeting generates two action items that are essentially the same, only one makes the cut.
 
@@ -76,7 +76,7 @@ A sidebar down the left lets you switch between seven views:
 
 **Dismissed** — Things you've cleared out. A short trail stays here in case you want them back.
 
-**Handled by Rebel** — Things Rebel closed out on its own judgement: stale items it tidied away on your behalf, each with the reason and a one-click **Restore**, alongside items it decided were already done. (See **Auto-archived** below.)
+**Handled for you** — Things Rebel closed out on its own judgement: stale items it tidied away on your behalf, each with the reason and a one-click **Restore**, alongside items it decided were already done. (See **Auto-archived** below.)
 
 Above the list, **Search**, **From** (filter by source), and **Priority** narrow things down. When a filter is on, a **Clear filters** button appears so you're never stuck staring at an empty list wondering where everything went.
 
@@ -119,7 +119,7 @@ Your Active list groups items by **Today**, **This Week**, **Future date**, and 
 
 **Changed your mind?** An **Undo** option appears briefly after scheduling, so you can reverse it before it sticks.
 
-**Auto-archived (what Rebel tidied away).** Rebel quietly clears out stale actions — meeting prep for meetings that already happened, "do this today" items from last week, and the like. It doesn't interrupt you to say so, but nothing disappears without a trace: everything it archived lives in the **Handled by Rebel** view — separate from the things *you* dismissed — each with the reason it was cleared and a one-click **Restore**. Your own manually-added actions are never auto-archived. If Rebel tidied away something it shouldn't have, restore it — and stay tuned: teaching Rebel *why* is coming next.
+**Auto-archived (what Rebel tidied away).** Rebel quietly clears out stale actions — meeting prep for meetings that already happened, "do this today" items from last week, and the like. It doesn't interrupt you to say so, but nothing disappears without a trace: everything it archived lives in the **Handled for you** view — separate from the things *you* dismissed — each with the reason it was cleared and a one-click **Restore**. Your own manually-added actions are never auto-archived. If Rebel tidied away something it shouldn't have, restore it — and stay tuned: teaching Rebel *why* is coming next.
 
 With Cloud continuity, this cleanup can carry on while your computer is off and return to it when it reconnects.
 
@@ -144,7 +144,7 @@ Not every task needs Rebel to run it. Archive items when:
 
 To archive: Click the archive button on any pending item.
 
-Items you archived yourself are under **Dismissed** on desktop. To restore an item Rebel cleared, use **Handled by Rebel** on desktop. On the web, use **Archived**. Restore it there to bring it back into your active list.
+Items you archived yourself are under **Dismissed** on desktop. To restore an item Rebel cleared, use **Handled for you** on desktop. On the web, use **Archived**. Restore it there to bring it back into your active list.
 
 
 ## Sending While Rebel Is Working
