@@ -15,7 +15,7 @@ The best view depends on the question. A Sankey flow is useful when you want to 
 
 ## Inspect the amounts
 
-Hover over, select, or tap an amount to see the original entries included in that view, such as a purchase or time entry. Their details may be empty or incomplete. Rebel does not invent missing details, and inspecting an amount never changes the source data or automatically fetches more information.
+Hover over, select, or tap an amount to see the original entries included in that view, such as a purchase or time entry. Their details may be empty or incomplete. Rebel does not invent missing details, and inspecting an amount never changes the source data or automatically fetches more information. Choose a suggested question to ask Rebel about that amount. In a shared view you can inspect the value, but cannot ask Rebel from it.
 
 To change an original entry, ask Rebel in the conversation. Rebel uses access you have already given and asks for confirmation only when the existing permissions require it. To redraw or update the view, ask Rebel in the conversation for an updated view. Inspecting a view by itself does not refresh it.
 

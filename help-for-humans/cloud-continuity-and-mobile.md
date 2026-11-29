@@ -206,6 +206,8 @@ Tablet setup is the same process. Just with a larger screen and, one hopes, bett
 
 **Connected tools on mobile:** Your desktop connections are synced to your cloud instance, so Rebel on mobile can use the same connected services without making you set them up again.
 
+**Exploring views:** In the browser, click or tap a chart bar, point, slice or table row to see its value, then choose a suggested question to ask Rebel about it. Amount flow views offer the same questions on phone and web. Shared views let you inspect values only.
+
 **Finding files:** Open **Files** and search by filename; matches from your Spaces come first. Below search, choose a Space or **Browse all files**. Use Back to return the way you came. Wide document tables scroll sideways.
 
 **Approvals:** Tool, file and memory requests can be answered from your phone or browser. For work still running on your computer, the answer goes back there; if it is asleep, it waits. A phone notification for a waiting save can offer **Save** and **Skip** without opening the app.

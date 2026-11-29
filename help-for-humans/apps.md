@@ -25,6 +25,10 @@ You can choose **Keep this current** while saving a view as an app, or afterward
 
 If an update needs your OK, review the request in Rebel. If an update fails, the last saved data stays visible with a notice.
 
+## Ask about a value
+
+In a chart or table view, click or tap a bar, point, slice or row to see its value, then choose a suggested question to ask Rebel about it. You can do the same with an amount in a flow view. Rebel opens the answer in a conversation about your choice. Shared views show the value only.
+
 ## Share an app
 
 To show an app to anyone, choose **Share** on its page. You get a read-only link that people can open in any browser, and it updates by itself whenever the app does; see [Share apps](library://rebel-system/help-for-humans/Rebel-interface.md). To let your team use the app, move or copy it into a shared [Space](library://rebel-system/help-for-humans/spaces.md), a folder you share with your team, through the Library's sharing action. Each person uses their own sign-ins for Connectors, the accounts you link to Rebel, such as your calendar or email; sharing an app never shares your accounts. If you've connected more than one account for a connector, say two email accounts, an app can use each of them, or just the one you pick. An app may keep personal data for each viewer or shared data for everyone in that Space.

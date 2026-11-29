@@ -113,6 +113,8 @@ Ask Rebel to show a comparison as a chart, figures as a table, or ideas as a min
 
 Use **Pin** to keep a view beside or above the conversation. Drag its edge to resize it. On phone and web, open a pinned view from the bar at the top. The full-screen button gives a larger view, with zoom from 25% to 400%; **Esc** closes it on your computer. Choose **Save as app** to keep it in [Library → Apps](rebel://library?filter=apps).
 
+Click or tap a chart bar, point, slice or table row to see its value. Choose a suggested question to ask Rebel about that item. Shared views let you inspect the value only.
+
 See [Amount flow views](rebel://library/rebel-system%2Fhelp-for-humans%2Famount-views.md) and [Maps and place lists](rebel://library/rebel-system%2Fhelp-for-humans%2Fmaps-and-place-lists.md) for other ways to explore data.
 
 ### Quick Capture
