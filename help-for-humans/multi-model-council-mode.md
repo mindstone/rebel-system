@@ -1,6 +1,6 @@
 ---
 description: "How to route messages to specific AI models with @-mentions, and use Council Mode to consult multiple models in parallel"
-last_updated: "2026-11-26"
+last_updated: "2026-11-29"
 ---
 
 # Council Mode
@@ -33,8 +33,8 @@ The @-mention approach and Council Mode complement each other:
 When you send a message with Council Mode enabled:
 
 1. Rebel dispatches your request to multiple AI models in parallel (each runs as a subagent)
-2. Each model investigates independently with access to the same tools and context
-3. Rebel synthesizes all responses into a single, cross-checked answer
+2. Each model works on it independently, with the same tools and context. It gives its answer, then says what it agrees with, what it disagrees with and why, and the questions nobody has asked yet
+3. Rebel combines the answers into one: its answer first, then where the models agree, where they split and which view it finds stronger and why, and the questions still open
 4. You can expand each sub-agent's result to see individual model responses
 
 This costs roughly 4x the tokens of a single-model response (depending on how many models you include).
