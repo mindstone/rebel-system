@@ -98,7 +98,7 @@ Emails, messages and invitations can appear as editable draft cards. Check recip
 
 Email cards have a **Signature** box. Rebel starts with the last signature you used, or your Gmail signature the first time, and remembers changes when you press **Send** or **Feedback**. When several connected services can send it, **Delivery** lets you choose which.
 
-Press **Send**, or tell Rebel “send it” beneath an email draft to send what the card shows, including your edits. The card records **Sent** or **Sent by Rebel** rather than offering to send that version again. If you changed it after Rebel sent it, the card says only the original went. If Rebel cannot confirm a send, check your Sent folder before trying again. A draft still waiting for you to send has not been sent.
+Press **Send**, or tell Rebel “send it” beneath an email draft to send what the card shows, including your edits. Once you press **Send**, only that button sends the card; asking in chat won't send it again. The card records **Sent** or **Sent by Rebel** rather than offering to send that version again. If you changed it after Rebel sent it, the card says only the original went. If Rebel cannot confirm a send, check your Sent folder before trying again. A draft still waiting for you to send has not been sent.
 
 ### Views you can work with
 
