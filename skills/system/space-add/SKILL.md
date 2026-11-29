@@ -37,7 +37,6 @@ while keeping symlink usage shallow and safe.
 - **Keep links shallow**: Only create links one level under the Rebel workspace root.
 - **Avoid advanced symlink setups** (e.g. deep inside Google Drive, network paths). Keep links shallow and local, and confirm the user understands Windows Developer Mode/junction caveats and IDE indexing limits.
 - **Do not overwrite existing content**: When initialising a space, only create missing files/folders; never clobber existing ones.
-- **IMPORTANT: Explicit permission required**: Only create a new space folder with explicit permission from the user.
 
 ## Process
 
@@ -60,10 +59,10 @@ If anything is ambiguous (multiple folders with similar names, unclear locations
 
 2. If a folder with that name already exists:
 
+   - Tell the person you're using the existing folder; if it isn't clear that's the one they meant, ask.
    - Treat it as an **existing space** and skip creation; move to “Initialise space structure” below.
-   - Ask the user before making any changes inside it.
 
-3. If it does **not** exist, and the user explicitly approves creation, create:
+3. If it does **not** exist, create:
 
    - The space root folder: `<Space Name>/`
    - Subfolders:
@@ -137,8 +136,8 @@ For the space root at `<Space Name>/` (whether real folder or link):
 2. Ensure `README.md` exists with proper frontmatter:
 
    - If missing, create it from the appropriate template (see step 4 above).
-   - If present but missing `rebel_space_description` frontmatter, offer to add it (don't rewrite content without permission).
-   - If present with frontmatter, leave it in place; you may suggest updates but don't rewrite without explicit user permission.
+   - If present but missing `rebel_space_description` frontmatter, add it, leaving the rest of the file unchanged.
+   - If present with frontmatter, leave it in place; you may suggest updates, but don't rewrite it unasked.
 
 3. If this is intended to be the user's **primary personal space** (Chief-of-Staff):
 

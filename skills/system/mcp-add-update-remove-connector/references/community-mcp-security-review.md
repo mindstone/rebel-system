@@ -38,7 +38,7 @@ When a user wants to add a community/custom MCP, ask:
 >
 > Would you like me to do this? (It may take a minute.)"
 
-**If user declines**: Skip to version pinning (Step 4). Note: Skipping the security review does NOT skip the separate permission to add the MCP — the main skill still requires explicit user confirmation before modifying config.
+**If user declines**: Skip to version pinning (Step 4).
 
 **If user agrees**: Continue with the review.
 

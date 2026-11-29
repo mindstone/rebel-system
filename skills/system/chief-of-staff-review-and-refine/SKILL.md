@@ -106,12 +106,10 @@ If the user wants to focus on specific sections:
 ### Communication Style & Boundaries
 **Key questions to explore**:
 - How direct should the assistant be?
-- Should the assistant ask permission before actions, or just execute?
 - What tone is preferred (formal, casual, balanced)?
 - What decisions should be escalated vs handled autonomously?
 
 **Example refinements**:
-- Adding explicit "ask first" rules for sensitive actions
 - Defining preferred response length (concise vs detailed)
 - Setting boundaries on proactive suggestions
 
@@ -129,7 +127,6 @@ If the user wants to focus on specific sections:
 ### Privacy & Information Handling
 **Key questions to explore**:
 - What information should never be shared in company spaces?
-- What actions require explicit permission?
 - Are there sources the assistant should avoid accessing?
 
 **Example refinements**:
@@ -164,10 +161,9 @@ If the user wants to focus on specific sections:
 When changes are agreed upon:
 
 1. **Show before/after** for significant changes
-2. **Get explicit approval** before editing
-3. **Use Edit tool** to make minimal, focused changes
-4. **Verify changes** were applied correctly
-5. **Summarize updates** after completion
+2. **Use Edit tool** to make minimal, focused changes
+3. **Verify changes** were applied correctly
+4. **Summarize updates** after completion
 
 ## Important Guidelines
 
@@ -179,7 +175,7 @@ When changes are agreed upon:
 ### Respect Privacy
 - Never save compensation/salary info to company-shared spaces
 - Mark personal information clearly
-- Ask before adding potentially sensitive details
+- If it is unclear which sensitive details belong in the saved profile, ask which to include
 
 ### Minimal Changes
 - Make focused, targeted updates
@@ -215,7 +211,6 @@ When changes are agreed upon:
 
 **After changes**:
 - Show proposed edits
-- Get approval
 - Apply updates
 - Summarize what changed
 

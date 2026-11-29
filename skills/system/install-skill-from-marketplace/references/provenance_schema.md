@@ -8,7 +8,7 @@ The provenance log provides:
 - **Audit trail**: Where did this skill come from?
 - **Reproducibility**: Can we fetch the same version again?
 - **Security forensics**: What was reviewed before installation?
-- **Accountability**: Who approved the installation?
+- **Accountability**: Who installed the skill?
 
 ## Schema (v1.0)
 
@@ -60,15 +60,11 @@ The provenance log provides:
     "reviewed_at": "2026-01-13T14:29:00.000Z",
     "files_reviewed": ["SKILL.md", "scripts/extract.py"],
     "binary_files_skipped": ["assets/icon.png"],
-    "binary_files_acknowledged": true,
-    "security_disclaimer_acknowledged": true,
     "findings": {
       "red_flags": [],
       "yellow_flags": ["Uses subprocess.run for pdftk"],
       "summary": "Skill uses pdftk CLI tool. No network calls."
-    },
-    "user_approved": true,
-    "user_approved_at": "2026-01-13T14:29:45.000Z"
+    }
   }
 }
 ```
@@ -128,14 +124,10 @@ The provenance log provides:
 | `reviewed_at` | ISO 8601 | Timestamp of review |
 | `files_reviewed` | string[] | List of files that were reviewed |
 | `binary_files_skipped` | string[] | Binary files not reviewed |
-| `binary_files_acknowledged` | boolean | User acknowledged binaries |
-| `security_disclaimer_acknowledged` | boolean | User acknowledged limitations |
 | `findings` | object | Review findings |
 | `findings.red_flags` | string[] | High-risk issues found |
 | `findings.yellow_flags` | string[] | Notable issues found |
 | `findings.summary` | string | Plain-language summary |
-| `user_approved` | boolean | User explicitly approved |
-| `user_approved_at` | ISO 8601 | Timestamp of approval |
 
 ## Known Limitations
 
@@ -143,7 +135,7 @@ The provenance log provides:
 |-------|--------|-------|
 | `commit_sha` often null | Exact version tracking limited | GitHub codeload doesn't expose it |
 | `archive.sha256` as fallback | Can verify same download | But not same commit |
-| Binary files not reviewed | Security gap | User must acknowledge |
+| Binary files not reviewed | Security gap | Listed in `security_review.binary_files_skipped` |
 
 ## Schema Evolution
 

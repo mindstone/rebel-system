@@ -24,7 +24,6 @@ Google Calendar MCP provides access to Google Calendar. This skill covers the te
 - **Rich descriptions**: Include context, "note to future me", implementation intentions, success criteria
 - **Clear titles**: Use descriptive titles with context tags (e.g., "MINDSTONE_OS: Weekly Review")
 - **Set reminders**: Add appropriate reminders (e.g., 15 minutes before, at event time)
-- **Get confirmation**: Always review proposed events with user before creating
 
 ## [PROCESS]
 

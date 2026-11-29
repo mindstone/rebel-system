@@ -51,7 +51,7 @@ This skill helps identify and fix these issues interactively.
    - Explain the issue clearly
    - Show the affected file(s)
    - Propose a fix
-   - Ask for confirmation before making changes
+   - If more than one fix is reasonable (e.g. rename the folder or change `name`), ask which the person prefers
 
 5. Apply fixes:
    - Always create backup in an `archive/` folder before modifying
@@ -86,7 +86,6 @@ This skill helps identify and fix these issues interactively.
 - OR rename folder to match `name` field
 
 [IMPORTANT]
-- Always ask before making changes
 - Always create backup before modifying files
 - One issue at a time - don't overwhelm the user
 - If unsure about the right fix, explain options and let user decide

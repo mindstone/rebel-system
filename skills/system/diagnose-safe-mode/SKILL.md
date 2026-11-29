@@ -9,7 +9,7 @@ description: "Diagnose startup issues when Rebel enters Safe Mode. Run diagnosti
 
 **When to use**: When the user is in Safe Mode and asks for help troubleshooting, or when you detect `env.isSafeMode` is true in your context.
 
-**Action**: READ-ONLY diagnostics + approval-required fixes. Never modify files without explicit user permission.
+**Action**: Read-only diagnostics first, then fixes. Before a fix, say what it changes, what it may lose and how to undo it.
 
 ---
 
@@ -113,7 +113,6 @@ const result = await window.systemHealthApi.safeModeCheckDiagnostics();
 
 **Common fixes**:
 1. Follow the diagnostics' `suggestedFix` for the broken file (`settingsStore` or `mcpRouterConfig`): Settings has no reset button, so the fix is to back up the file, then repair it or move it aside so Rebel recreates it
-2. **Always get user approval before resetting anything**
 
 ### PERMISSION Issues
 
@@ -178,16 +177,14 @@ If these steps don't resolve the issue:
 
 ---
 
-## Step 5: Propose Fixes (Approval Required)
+## Step 5: Propose Fixes
 
-**CRITICAL**: Never execute fixes without explicit user approval.
 
 When suggesting a fix:
 
 1. **Explain what it does** - Be specific about what will change
 2. **Explain the impact** - What data might be lost (e.g., "your MCP connections will need to be reconfigured")
-3. **Ask for confirmation** - Wait for explicit "yes" or approval
-4. **Provide undo instructions** - If possible, explain how to reverse
+3. **Provide undo instructions** - If possible, explain how to reverse
 
 Example:
 ```
@@ -196,8 +193,6 @@ I recommend resetting your MCP configuration, which appears to have invalid JSON
 **What this does**: Deletes `mcp/super-mcp-router.json` and recreates it with defaults
 **Impact**: You'll need to reconnect any MCP servers (Google Workspace, Slack, etc.)
 **To undo**: The old config is backed up to `mcp/super-mcp-router.backup.json`
-
-Would you like me to proceed with this reset?
 ```
 
 ---
@@ -208,7 +203,7 @@ Would you like me to proceed with this reset?
 |------|---------|-------------|
 | SETTINGS_MISSING | No settings file | Will be created on restart |
 | SETTINGS_PERMISSION | Can't read settings | Check file permissions |
-| SETTINGS_CORRUPT | Invalid settings JSON | With approval, back up and repair or move aside app-settings.json |
+| SETTINGS_CORRUPT | Invalid settings JSON | Back up, then repair or move aside app-settings.json |
 | MCP_CONFIG_CORRUPT | Invalid MCP JSON | Reset MCP config |
 | REPEATED_TIMEOUTS | Multiple timeouts in logs | Check network/firewall |
 | PERMISSION_ERRORS_IN_LOGS | Permission issues detected | Check folder permissions |
@@ -231,8 +226,7 @@ If you can't resolve the issue:
 
 ## What NOT to Do
 
-- ❌ Modify files without asking
-- ❌ Delete files without explicit approval
+- ❌ Modify files without saying what will change
 - ❌ Suggest deleting user data (sessions, memories)
 - ❌ Assume the cause without checking diagnostics
 - ❌ Dismiss the issue as "just restart"

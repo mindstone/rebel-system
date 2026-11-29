@@ -7,7 +7,7 @@ description: Clean up a bloated Chief-of-Staff README by removing duplicates and
 
 **IMPORTANT:** This is the manual, high-caution cleanup path for large or ambiguous Chief-of-Staff README rewrites. Routine automatic-safe hygiene is governed by [memory-cleanup](../memory/beta/memory-cleanup/SKILL.md), which only allows reversible, private, meaning-preserving actions without review.
 
-Only run this manual skill with explicit user approval. A backup will be created at `Chief-of-Staff/backups/YYMMDD_HHMM_pre-cleanup.md` before any changes. Automatic runs must not use this visible backup location; use the non-indexed backup/manifest contract in `memory-cleanup` instead.
+Run this manual skill only when the person asks for it. A backup will be created at `Chief-of-Staff/backups/YYMMDD_HHMM_pre-cleanup.md` before any changes. Automatic runs must not use this visible backup location; use the non-indexed backup/manifest contract in `memory-cleanup` instead.
 
 **SCOPE:** This skill ONLY optimizes your `Chief-of-Staff/README.md` file. It cannot modify the platform-managed system prompt (`rebel-system/AGENTS.md`), which is maintained by the Rebel team.
 

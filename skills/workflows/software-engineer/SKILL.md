@@ -164,9 +164,9 @@ The planner brings fresh context and full intelligence to researching the codeba
 > **Assumptions:**
 > <key assumptions>
 >
-> **Shall I proceed?**"
+> **Does this plan match what you want? Tell me anything to change.**"
 
-If the user approves, proceed to Phase 3.
+If they want changes, update the plan; otherwise proceed to Phase 3.
 
 ### Phase 3: Implement
 
@@ -358,7 +358,7 @@ When building an app, read the [build-app](../../apps/build-app/SKILL.md) skill.
 | Phase | Who | Action |
 |-------|-----|--------|
 | 1 | You | Understand user intent (don't proceed until >= 90% confident) |
-| 2 | Planner subagent | Research and create staged plan; present to user for approval |
+| 2 | Planner subagent | Research and create staged plan; present it so the person can check it matches |
 | 3 | Implementer subagent | Implement stages (fresh instance per stage) |
 | 4 | Reviewer subagent | Cross-family review (mandatory, different model family) |
 | 5 | You | Run tests, verify completeness, deliver to user |
@@ -369,7 +369,7 @@ When building an app, read the [build-app](../../apps/build-app/SKILL.md) skill.
 
 - [ ] Task received and understood (>= 90% confidence)
 - [ ] Models assigned (cross-family reviewer confirmed)
-- [ ] Plan created and approved by user
+- [ ] Plan matches what the user wants
 - [ ] For each stage:
   - [ ] Implemented by implementer subagent
   - [ ] Working document updated with execution notes

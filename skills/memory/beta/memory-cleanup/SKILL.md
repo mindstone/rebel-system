@@ -10,7 +10,7 @@ agent_type: main_agent
 
 Semi-autonomous maintenance skill that tidies up a space's README and memory structure by removing stale content, consolidating duplicates, and relocating misplaced files.
 
-**Execution mode**: Semi-autonomous by default. Executes high-confidence actions automatically, asks for approval on medium/low confidence. Use `--dry-run` to preview all proposed changes before any modifications. In automatic Chief-of-Staff hygiene mode, only the explicitly listed safe actions may run without review.
+**Execution mode**: Semi-autonomous by default. Executes high-confidence actions automatically and asks the person to decide the medium/low-confidence judgement calls. Use `--dry-run` to preview all proposed changes before any modifications. In automatic Chief-of-Staff hygiene mode, only the explicitly listed safe actions may run without review.
 
 **Target**: Any space with a README.md (Chief-of-Staff, General, Exec, or custom spaces).
 
@@ -55,7 +55,7 @@ When this skill is run automatically for `Chief-of-Staff/README.md`, the user sh
 - Losslessly distil long private work-context blocks into compact linked README bullets only when the full original wording is first preserved in `Chief-of-Staff/memory/topics/auto-hygiene/`, the output keeps concrete active-work facts (status, owner/collaborator, next action, key risk/blocker when present), and deterministic validation accepts the result.
 - Fix duplicate signposts or broken internal links when the intended target is unambiguous.
 
-**Must stop and ask before:**
+**Never in an automatic run (skip it and record it in the manifest):**
 - Deleting content permanently.
 - Moving content between Chief-of-Staff/private spaces and shared spaces.
 - Changing stable identity, profile, preferences, goals, or working-style facts.
@@ -139,7 +139,7 @@ Analyze README.md, topic files, and source files for:
 - Remove full file paths, replace with wikilinks
 - Fix broken wikilinks to sources when exactly one unambiguous matching source file exists (typo fix); if multiple similar files could match, treat as medium-confidence
 
-**Medium-confidence (always ask for approval):**
+**Medium-confidence (judgement calls: ask which the person wants):**
 - Whether to keep brief mention of high-value but stale items vs fully remove
 - Which space to move content to when multiple valid destinations
 - Any move between private and shared spaces, even when the destination seems obvious
@@ -149,7 +149,7 @@ Analyze README.md, topic files, and source files for:
 - What to do with broken source wikilinks when the source file doesn't exist (remove citation, find correct source, or note provenance gap)
 - Whether orphaned sources should be cited in relevant topics or left for search-only access
 
-**Low-confidence (always ask for approval):**
+**Low-confidence (judgement calls: propose, and do the ones the person picks):**
 - Deleting topic files entirely
 - Moving sensitive information between spaces
 - Major restructuring of README organization
@@ -160,7 +160,7 @@ Analyze README.md, topic files, and source files for:
 
 **Normal mode (default):**
 - Execute high-confidence actions automatically
-- Present medium/low-confidence actions for approval before executing
+- Present the medium/low-confidence calls and do the ones the person picks
 
 **Dry-run mode (`--dry-run`):**
 Present ALL proposed changes grouped by confidence level. Do not execute any changes yet.
@@ -188,7 +188,7 @@ LOW-CONFIDENCE (risky):
 Reply with numbers to approve (e.g., "1,2,3,5") or "all high" / "all" / "none".
 ```
 
-Wait for explicit user approval before proceeding.
+Dry run: change nothing until the person picks.
 
 ### 5. Execute approved actions
 
@@ -242,7 +242,7 @@ mv "Chief-of-Staff/memory/scratchpad.md" \
 # 1. Read the old source file to extract key facts
 # 2. Update the relevant topic file with those facts, citing the source:
 #    - Budget confirmed at $500k (from [[sources/250615/250615_meeting_budget-planning]])
-# 3. Keep the source file (for provenance) unless user explicitly approves deletion
+# 3. Keep the source file (for provenance) unless the person chooses to delete it
 ```
 
 **Pattern: Handle broken source wikilink (source doesn't exist)**
@@ -262,7 +262,7 @@ mv "Chief-of-Staff/memory/scratchpad.md" \
 # Options:
 # 1. Leave as-is (still valuable for semantic search)
 # 2. Add citations from relevant topics
-# 3. Delete if truly obsolete (low-confidence, requires approval)
+# 3. Delete if truly obsolete (a low-confidence call)
 ```
 
 ### 6. Report results
@@ -298,8 +298,8 @@ Skipped (not approved):
 ## Important
 
 - **Use `--dry-run` for cautious cleanup** - preview all proposed changes before any modifications
-- **Never delete topic files without approval** - archive means remove README reference but keep the topic file
-- **Never delete source files without explicit approval** - sources are provenance; deletion loses traceability
+- **Archive rather than delete topic files** - archive means remove README reference but keep the topic file; deleting one is a low-confidence call
+- **Keep source files** - sources are provenance; deletion loses traceability, so deleting one is a low-confidence call
 - **Preserve information** - when consolidating, ensure no information is lost
 - **Use minimal edits** - make focused changes, don't restructure unless asked
 - **Follow space boundaries** - respect Chief-of-Staff (personal/router), General (company-shareable), Exec (sensitive); never move content between private and shared spaces without explicit approval
@@ -322,5 +322,5 @@ Skipped (not approved):
 - User has clear understanding of what changed
 - No broken wikilinks to sources (either fixed or explicitly handled)
 - Orphaned sources flagged for user awareness (not auto-deleted)
-- Source files preserved unless user explicitly approves deletion
+- Source files preserved unless the person chooses to delete them
 - Topics cite sources properly using `[[sources/yyMMdd/filename]]` format

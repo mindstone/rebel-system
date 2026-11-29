@@ -32,7 +32,6 @@ agent_type: main_agent
    - Overview of what the project/directory contains
    - Structure and organization
    - Links to key resources
-   - CRITICAL: Ask for express permission before updating the main `README.md` as it affects everyone
 
 
 ## Process

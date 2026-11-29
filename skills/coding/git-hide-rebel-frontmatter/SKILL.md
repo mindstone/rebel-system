@@ -56,8 +56,8 @@ Before proceeding, verify ALL of the following:
    If this is a Jekyll, Hugo, or other static-site repo where README.md frontmatter is used by the build system, **do not use this skill**. The filter strips ALL leading frontmatter, not just Rebel fields. Ask the user:
    > "Does this README.md use YAML frontmatter for any other purpose (e.g., Jekyll, Hugo, or another static site generator)? If so, this filter will also strip that frontmatter from commits, which could break your build."
 
-4. **Ask the user for confirmation:**
-   > "This will set up a git filter so that Rebel's YAML frontmatter in README.md is automatically stripped from your git commits. The local file stays unchanged — Rebel will continue to work normally. This only affects this repo. Shall I proceed?"
+4. **Tell the user what this does:**
+   > "This will set up a git filter so that Rebel's YAML frontmatter in README.md is automatically stripped from your git commits. The local file stays unchanged — Rebel will continue to work normally. This only affects this repo."
 
 ## Setup (One-Time Per Repo)
 

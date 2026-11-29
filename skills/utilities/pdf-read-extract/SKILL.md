@@ -85,7 +85,6 @@ print(f"Pages: {len(reader.pages)}")
 
 ## Important Notes
 
-- **CRITICAL**: Always ask for explicit user permission before any write/modify/destructive operations (writing files, modifying PDFs, deleting content)
 - **Mac**: Use `python3` and `pip3`; **Windows**: Use `python` and `pip`
 - Use pdfplumber for most text/table extraction (better layout preservation)
 - For scanned PDFs without a text layer, use `pdf.cjs ocr` in [pdf-edit](../pdf-edit/SKILL.md)

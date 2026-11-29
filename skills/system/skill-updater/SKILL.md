@@ -34,8 +34,8 @@ After completing a task that had issues, you review the entire conversation to i
    - Ask: "Would the agent produce better output with fewer, more powerful instructions?"
 7. Draft minimal surgical updates — err on the side of fewer updates, not more
 8. Verify the update: mentally replay the original failure scenario with the proposed change applied — would it have prevented the mistake? If not, revise
-9. Show the proposed updates to the user for approval
-10. Apply the approved updates to the skill(s)
+9. Show the proposed updates to the user; if the fix depends on a choice about how the skill should behave that the conversation did not settle, ask which they want
+10. With that choice made, apply the updates to the skill(s)
 11. If practical, test the updated skill against the original scenario (or a similar one) in a fresh conversation to confirm the fix works
 
 [IMPORTANT]

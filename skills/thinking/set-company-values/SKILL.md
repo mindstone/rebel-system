@@ -112,7 +112,6 @@ Ask: "Does this capture what's true about how your team operates at its best?"
 **Before writing:**
 1. Read the company space's `README.md`
 2. Show what will be saved
-3. Get explicit confirmation
 
 **Write frontmatter** in this structure:
 ```yaml

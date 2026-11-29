@@ -215,7 +215,7 @@ As the AI assistant, when helping users with Python setup:
 
 1. **Auto-detect platform** from `<user_info>` and provide platform-specific commands
 2. **Check for errors** by examining terminal output
-3. **Do no harm**: default to `--check` first. Only make changes with explicit user confirmation.
+3. **Do no harm**: default to `--check` first.
 4. **Offer to create setup** (no destructive actions; do not remove existing environments unless asked)
 5. **Test the setup** by running a simple import or script
 6. **Create .gitignore** only if creating a new `.venv/`

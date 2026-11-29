@@ -12,7 +12,7 @@ This is a **defense-in-depth** review. It catches obvious issues but **cannot pr
 
 First, list every file in the skill folder:
 - Record text files (reviewable)
-- Record binary files (NOT reviewable - user must acknowledge)
+- Record binary files (NOT reviewable)
 
 Text file extensions to review:
 - `.md`, `.txt`, `.json`, `.yaml`, `.yml`, `.toml`
@@ -107,10 +107,9 @@ This skill contains N binary files that were not analyzed:
 - assets/icon.png
 - assets/logo.svg
 
-Binary files could contain malicious code. Do you acknowledge this risk?
+Binary files could contain malicious code.
 ```
 
-The user MUST explicitly acknowledge before proceeding.
 
 ## Example Review
 

@@ -137,7 +137,7 @@ Show the cascade visually:
 **Before writing:**
 1. Read `Chief-of-Staff/README.md` to understand current structure
 2. Show the user a summary of what will be saved
-3. Get explicit confirmation
+3. Ask: "Does this capture your goals and what matters most right now?" Incorporate any changes before saving.
 
 **Write frontmatter** in this structure:
 ```yaml

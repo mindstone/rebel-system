@@ -102,7 +102,6 @@ teamDirectory:
 5) Team directory maintenance
    - If you encounter a user ID not in the team directory, note it for potential addition
    - After completing the task, suggest updating the directory if new users were found
-   - Never write to the team directory without explicit user approval
 
 
 ## [IMPORTANT]
@@ -153,7 +152,7 @@ fetch:
 ## [OUTPUT]
 - For send actions: `ok`, `channelId`, `ts`, and optionally `permalink`
 - For fetch: array of `{ userId, username, text, ts, permalink }`
-- If unknown users encountered: suggest adding them to the team directory (with user approval)
+- If unknown users encountered: suggest adding them to the team directory
 
 
 ## [TEAM DIRECTORY]
@@ -213,7 +212,7 @@ last_updated: 2025-01-15
 **When to suggest updating the directory**:
 - When encountering a Slack user ID not in the directory
 - When a user's role or status has changed
-- Suggest updates passively with explicit user approval; don't prompt repeatedly
+- Suggest updates passively; don't prompt repeatedly
 
 **Discovering IDs**:
 - List users: Use Slack MCP's `list_users` action

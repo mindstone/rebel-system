@@ -26,7 +26,7 @@ Facilitate a deep coaching conversation that helps the user discover patterns, c
 ## [CONTEXT]
 
 The most powerful coaching doesn't come from advice - it comes from helping people see their own patterns. This skill:
-1. Gathers evidence from the user's digital traces (with permission)
+1. Gathers evidence from the user's digital traces
 2. Identifies patterns, contradictions, time/energy allocation, stated vs. actual priorities
 3. Asks evidence-based coaching questions that create insight
 4. Offers "don't hold back" mode for users ready for maximum directness

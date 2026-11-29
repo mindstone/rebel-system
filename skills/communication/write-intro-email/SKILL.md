@@ -218,7 +218,7 @@ a quick 15-minute call?
 
 ## Agent Instructions
 
-- **IMPORTANT**: Draft the email first, never send without user approval
+- **IMPORTANT**: Draft the email first
 - Look up LinkedIn profiles if URLs are provided to get accurate titles/context
 - Search prior communications (email, Slack, CRM) for relevant context about both parties
 - Make both parties look good in the introduction — balanced treatment

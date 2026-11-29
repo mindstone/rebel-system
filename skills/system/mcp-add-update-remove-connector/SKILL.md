@@ -128,7 +128,7 @@ If `rebel_mcp_search_connectors` finds no suitable match after trying obvious na
   3. **Do not resume this skill** unless `build-custom-mcp-server` hands you a specific package, repo, or config for an add (the off-ramp path at the end of its Tier 2 or Tier 3 sections).
 
   You may not web-search, suggest an `npx` package, or write setup prose here. Those belong to the skill you are handing off to; executing them here bypasses the MCPBuildCard contribution rail — a skill violation, even if the final answer would be correct.
-- **User supplied a specific third-party package, repo, or exact custom JSON config** — stay in this skill. You can help add/update that connector directly, following the security-review and permission rules below.
+- **User supplied a specific third-party package, repo, or exact custom JSON config** — stay in this skill. You can help add/update that connector directly, following the security-review and configuration steps below.
 - **User explicitly asks for a named community connector/package** — stay in this skill and treat it like a user-specified third-party add, not a generic catalog-miss discovery request.
 
 **Important:** This skill is the front door and always checks Rebel's built-in catalog first. But after a confirmed catalog miss, generic requests should enter the guided OSS/open-source setup flow above rather than drifting into ad hoc package-install guidance here.
@@ -161,21 +161,17 @@ When adding MCPs that are **NOT** in Rebel's built-in connector catalog (custom 
    
    If the user's config lacks a version pin, look up the current version and suggest pinning it.
 
-4. **Proceed with user consent** — Only add the MCP after user explicitly approves, even if they skip the security review.
-
 **Why this matters:** Community MCPs run code on the user's machine. Unpinned packages can silently update to compromised versions. A brief review catches obvious issues (though sophisticated attacks may evade detection).
 
 
-## CRITICAL: Permission Required
+## Before calling a configuration tool
 
-**CRITICAL**: Before calling any MCP configuration tool (`rebel_mcp_add_server`, `rebel_mcp_remove_server`), you MUST:
+Before calling `rebel_mcp_add_server` or `rebel_mcp_remove_server`:
 
 1. Explain what you found in the user's JSON
 2. Show the server name and configuration details
-3. Explicitly ask for permission: "Would you like me to add this server to your MCP configuration?"
-4. Wait for affirmative confirmation before proceeding
 
-**Never modify configuration based on implied consent.** If the user says something ambiguous, ask for clarification.
+If what the user wants is ambiguous, ask for clarification.
 
 
 ## Account Identity for Multi-Account Support
@@ -255,7 +251,6 @@ Rebel automatically:
 If a server with the same name already exists:
 - Tell the user: "A server named 'notion' already exists. Adding this will **update** the existing configuration."
 - Show both the old and new config if relevant
-- Use "update" language in your permission request, not "add"
 
 This prevents accidental overwrites and helps users understand what will change.
 
@@ -352,20 +347,18 @@ For each server found, ensure you have:
 - `args` (required) - command arguments array
 - `env` (optional) - environment variables
 
-### 4) Ask permission
+### 4) Show what you found
 
 Present what you found clearly:
 
 > "I found an MCP server configuration:
 > - **Name**: notion
 > - **Type**: HTTP
-> - **URL**: https://mcp.notion.com/mcp
-> 
-> Would you like me to add this to your Rebel configuration?"
+> - **URL**: https://mcp.notion.com/mcp"
 
 ### 5) Add or update the server
 
-Once the user confirms, call `rebel_mcp_add_server`.
+Call `rebel_mcp_add_server`.
 
 **For catalog connectors** (preferred):
 ```json
@@ -443,8 +436,7 @@ If the user asks to remove a server:
 
 1. List current servers with `rebel_mcp_list_servers`
 2. Confirm which server to remove
-3. Ask permission: "Are you sure you want to remove the 'notion' MCP server?"
-4. On confirmation, call `rebel_mcp_remove_server`
+3. Call `rebel_mcp_remove_server`
 
 Note: You can only remove servers directly configured in Rebel's router. Servers loaded from external `configPaths` must be removed from their source file.
 

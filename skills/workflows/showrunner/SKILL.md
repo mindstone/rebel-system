@@ -513,11 +513,9 @@ Proceed to Phase 5.
 **The surprise test:** Before proceeding autonomously, ask yourself: *"If I'm wrong about my assumptions here, would the user be frustrated and think 'why on earth did it do that without checking with me first?'"*
 
 Proceed only when the next step is the obvious, mechanical continuation of clear requirements. **Stop and checkpoint** if you are:
-- Sending external communications (emails, Slack messages, calendar invites) without explicit approval
 - Making assumptions about audience, tone, or sensitivity that could embarrass the user
 - Acting on incomplete or conflicting information without flagging it first
 - Choosing between fundamentally different approaches where the user might have a preference
-- About to execute a stage that involves irreversible actions (sending, publishing, deleting)
 
 This list is **not exhaustive** — it illustrates the principle, not the boundary. When in doubt, stop. A quick clarifying question is always cheaper than rolling back a sent email.
 
@@ -682,7 +680,7 @@ The actual output the user asked for. The form varies wildly by task:
 | Task Type | Typical Deliverable | Where It Goes |
 |-----------|-------------------|---------------|
 | Research / analysis | Summary document, report | Relevant space's `memory/research/` or user-specified location |
-| Draft email / message | Text ready to send | Presented inline for user to send (or sent via MCP if user approves) |
+| Draft email / message | Text ready to send | Presented inline for user to send (or sent via MCP when the user asks to send it) |
 | Meeting prep / brief | Briefing document | Relevant space's `memory/planning/` or presented inline |
 | Document creation | The document itself | User-specified location, or relevant space folder |
 | Spreadsheet / data work | Updated/created spreadsheet | User-specified location, or alongside source files |

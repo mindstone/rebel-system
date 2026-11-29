@@ -170,7 +170,7 @@ rg -i "username"
 
 - **Read-only**: `rg` only reads files; it never modifies content. It’s safe from a data-modification perspective.
 - **Respect IT boundaries**:
-  - Don’t introduce new package managers (Homebrew, Chocolatey) without explicit approval.
+  - If no package manager is available, use the built-in search fallback.
   - For corporate Windows environments, assume that installing `rg` is an **IT task**, not an agent task.
 - **Preferred pattern in enterprises**:
   - Ask IT to deploy `ripgrep` via standard tools.

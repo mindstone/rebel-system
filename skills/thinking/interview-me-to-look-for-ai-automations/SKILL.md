@@ -119,7 +119,6 @@ Focus on the top 1-2 highest-priority items from the ranking:
 - **Check for duplicates** - don't reinvent existing skills
 - **Focus on pain** - automate genuinely annoying tasks, not just possible ones
 - **Verify MCP availability** - confirm the required integrations exist in Settings → Connectors or available MCPs
-- **Respect privacy** - ask permission before searching personal emails/DMs
 
 ## [EXAMPLES]
 

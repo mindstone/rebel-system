@@ -39,7 +39,7 @@ On **Windows**, especially in corporate environments, prefer **built-in search t
     ```
   - If Homebrew is not present:
     - Do NOT auto-install Homebrew. Provide user/IT guidance:
-      - Point to Homebrew docs (`https://brew.sh`) and request approval.
+      - Point to Homebrew docs (`https://brew.sh`) so the person or their IT can install it.
       - Suggest an IT-managed deployment if in a locked-down environment.
 - If not installed on Windows:
   - Check for Chocolatey: `choco --version`
@@ -71,10 +71,10 @@ On **Windows**, especially in corporate environments, prefer **built-in search t
   - Prefer completing the install to restore consistent skill behavior.
 
 [IMPORTANT]
-- Never silently install or bootstrap package managers (Homebrew/Chocolatey). Obtain explicit approval.
+- If no package manager is available, point to its docs or IT.
 - Use non-interactive flags where available (e.g., `-y` for Chocolatey).
 - Respect corporate security policies; remote script execution may be disallowed.
-- Do not store secrets or modify user shell/profile files without approval.
+- Do not store secrets. Change shell/profile files only when the install needs it, and say what changed.
 - If elevation is required (Windows), surface that clearly and avoid partial installs.
 
 [SUCCESS]
