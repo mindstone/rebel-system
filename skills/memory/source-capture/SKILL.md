@@ -112,13 +112,13 @@ Once you've decided to create a source file, determine whether to capture **full
 
 ### 3. Destination: Chief-of-Staff
 
-All source capture writes go to Chief-of-Staff. Place every captured source under `Chief-of-Staff/memory/sources/`, regardless of source type, participants, sensitivity, or content. Do not route sources to any other space — distribution to shared spaces is handled separately by the distribution automation after a source has been captured and reviewed.
+Keep every canonical source under `Chief-of-Staff/memory/sources/`, regardless of source type, participants, sensitivity, or content. The person’s own automation instructions may name additional Spaces for copies, including private sources; use normal Write/Edit and let each destination’s permission band decide the save. Otherwise, leave shared copies to the distribution automation.
 
 > **Reference: Meeting Sensitivity Classification (preserved for the distribution phase)**
 >
-> The guidance below is not used by source capture — source capture always writes to Chief-of-Staff. It is kept here as reference for the separate distribution automation, which decides whether a captured source is eligible to be shared into other spaces.
+> The guidance below gives distribution defaults. Keep the canonical original in Chief-of-Staff. The person’s own automation instructions override these defaults, including private-source exclusions; every save follows its destination’s permission band.
 >
-> - **Always-private meetings (no exceptions):** 1:1 meetings, performance reviews, PIPs, HR meetings, salary/compensation discussions, disciplinary meetings, manager-report/feedback meetings, and any meeting that appears to involve individual performance, employment matters, or personal HR topics based on the title, invite body, or transcript. These are never eligible for distribution.
+> - **Private by default:** 1:1 meetings, performance reviews, PIPs, HR meetings, salary/compensation discussions, disciplinary meetings, manager-report/feedback meetings, and any meeting that appears to involve individual performance, employment matters, or personal HR topics based on the title, invite body, or transcript. Without the person’s own instruction to share them, exclude these from distribution.
 > - **Broadcast-style meetings** — all-hands, town halls, company-wide announcements, large cross-team kickoffs. A high attendee count (e.g., 10+) or broadcast/informational format are signals of company-wide content that may be eligible for distribution. Use judgment — a 6-person board meeting is still company-wide and sensitive.
 > - **Space exclusion policy check:** When evaluating distribution into a shared space, read that space's `README.md` and check for content exclusion policies. Look for phrases like "excludes", "no internal meetings", "personal HR", "private", "confidential", or "restricted". If the content matches any exclusion rule, keep it in Chief-of-Staff.
 
@@ -251,7 +251,7 @@ Files named like `<topic>.archive-YYYY.md` are older lines moved out by weekly h
 
 Create a new topic only for a significant subject that has lasting facts and no existing topic.
 
-Search using `@files` semantic search on the source’s key subjects (people, projects, concepts from Key Takeaways), restricted to `Chief-of-Staff/memory/topics/`. Never write the captured source body to topics: it always goes under `memory/sources/`, never `memory/topics/`. Do not update topic files in shared spaces — citing a Chief-of-Staff source from a shared-space topic would leak information about private content. Shared-space topic updates are handled by the distribution automation after a source has been approved for distribution.
+Search using `@files` semantic search on the source’s key subjects (people, projects, concepts from Key Takeaways), restricted to `Chief-of-Staff/memory/topics/`. Never write the captured source body to topics: it always goes under `memory/sources/`, never `memory/topics/`. By default, leave shared-space topic updates to the distribution automation. If the person’s own automation instructions name an additional Space, follow them through normal Write/Edit and that Space’s permission band. Shared copies must not reveal private Chief-of-Staff paths or filenames.
 
 Do not ask permission — this is automatic maintenance following the source capture.
 
@@ -502,7 +502,7 @@ source_url: workspace://assets/diagrams/architecture-v2.png
 - **Use exact dates** — `occurred_at` is when the source happened, not when you captured it. `stored_at` is today.
 - **Respect 1MB limit** — Truncate and set `truncated: true` if content exceeds 1MB. Always note where to find full content.
 - **Uniqueness via compound key** — `source_system:source_account:source_uid` must be globally unique. Check before creating.
-- **All capture writes go to Chief-of-Staff** — sensitivity does not change routing; every captured source lands in `Chief-of-Staff/memory/sources/`. Distribution to shared spaces is a separate, post-capture decision made by the distribution automation.
+- **Keep the canonical original in Chief-of-Staff** — every captured source lands in `Chief-of-Staff/memory/sources/`. The person’s own automation instructions can name additional Spaces for copies; every save follows its destination’s permission band.
 - **Don't duplicate existing files** — Always check for existing sources with the same identifier before creating.
 - **Summary and Key Takeaways should reflect full content** — Even if truncated, these sections should summarize the complete source.
 - **Optimize for semantic search** — Front-load key topics/keywords in Summary section; these files are indexed and the first ~500 chars heavily influence `@files` retrieval.

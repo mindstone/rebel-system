@@ -97,7 +97,7 @@ Rebel includes system automations out of the box. You can usually enable or disa
 
 Built-ins that run written instructions also have a **Your instructions** box on their card in desktop [Automations](rebel://automations). Use it to choose what Rebel should focus on or skip each time. For example, in Source Capture: “Save emails, but leave topic files alone.” Save applies your text to future runs; Clear returns to the built-in defaults.
 
-Built-in rules still control where files are saved, their format, and what can be shared. You can narrow sharing, but Rebel won't use this box to add destinations or give permission to share. Built-ins that do their work without a written prompt have no instructions box.
+You can also name more Spaces to share to. Rebel’s own notes still go to the usual place, in the usual format. Every save follows that Space’s saving permissions, so Rebel asks you first where they say it should. Built-ins that do their work without a written prompt have no instructions box.
 
 Only you can change a built-in's instructions here. If you ask Rebel in chat, it can suggest text for you to paste. It cannot save that text for you. A small bit of typing; a useful bit of control.
 

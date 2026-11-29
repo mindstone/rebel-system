@@ -30,7 +30,7 @@ Use this skill when users want to:
 
 If the request is about what a built-in automation should focus on or skip, direct the person to desktop [Automations](rebel://automations), open that built-in, and edit **Your instructions**. For Source Capture, for example: “Save emails, but leave topic files alone.” Offer text they can paste; only the person can save it there.
 
-Do not call the automation update tool to set or clear built-in instructions, retry through another field, or create a skill-file override for this request. If an update is refused, relay the refusal and do not claim anything changed. Built-in rules still decide the required file location, format and sharing permissions; instructions may narrow scope or exclude sharing destinations. A built-in with no instructions box has no prompt to customize this way. Continue below for customization of an ordinary skill, rather than built-in automation preferences.
+Do not call the automation update tool to set or clear built-in instructions, retry through another field, or create a skill-file override for this request. If an update is refused, relay the refusal and do not claim anything changed. Required files and their format stay required; the person’s own instructions may narrow or extend the work, including naming additional Spaces. Every save follows its destination’s permission band. A built-in with no instructions box has no prompt to customize this way. Continue below for customization of an ordinary skill, rather than built-in automation preferences.
 
 ## Important Principles
 
