@@ -72,7 +72,7 @@ A sidebar down the left lets you switch between seven views:
 
 **In progress** — Items Rebel is working on right now. When you send an item with **Mark done when finished** turned on, it leaves **Active** straight away and waits here, so the list in front of you only holds work that still needs a decision from you. If an item needs you again — an approval, a question, or work that stopped short — it returns to **Active** with the reason written on the card.
 
-**Done** — Tasks you've completed, including ones Rebel finished for you. An item that finished because *you* asked it to finish on its own is credited to you, not to Rebel.
+**Done** — Tasks you've completed, including ones Rebel finished for you. An item that finished because *you* asked it to finish on its own is credited to you, not to Rebel. Under an Action Rebel worked on, **Did you use this?** asks whether its work was any use: **Used it** (then **Did it get the result you wanted?**: **Yes**, **No** or **Too early to say**), **Didn't use it** (then **What was off?**, with room for an optional note) or **Skip**. You can change an answer later. Answer on desktop, the web or your phone; the answer follows you. Your answers, and the changes you ask for along the way, teach only your own Rebel. When a correction reads like a standing rule for a Space ("board summaries here always…"), Rebel may offer to add it as one line to that Space's instructions, which Rebel follows in all later work in that Space. You see the exact line first: **Allow** adds it, **Deny** leaves the instructions as they were.
 
 **Dismissed** — Things you've cleared out. A short trail stays here in case you want them back.
 
