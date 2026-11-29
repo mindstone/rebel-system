@@ -24,7 +24,8 @@ Use keyboard shortcuts to work more efficiently with Mindstone Rebel.
 | Enter | Stop recording (when mic is active) |
 | Ctrl+Alt+Space | Voice activation with screenshot (customizable) |
 | Press voice hotkey again | Send voice memo with screenshot |
-| Escape Escape | Stop the running task (double-tap quickly), then send again when you're ready |
+| Escape Escape | Stop the running task (double-tap quickly), then send again when you're ready (not while a view is full screen) |
+| Escape | Close a full-screen app or view (only the view: the page behind it stays open) |
 | ⌘/Ctrl+F | Find in page (search within conversations) |
 | ⌘/Ctrl+G | Find next match |
 | ⌘/Ctrl+Shift+G | Find previous match |
