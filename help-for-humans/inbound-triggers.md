@@ -52,6 +52,7 @@ The panel shows the current status: connected and monitoring, number of mentions
 ## Tips
 
 - **Response time is 1–3 minutes** — This is due to how quickly Slack indexes messages for search, plus Rebel's polling interval. It's not instant, but it's hands-free.
+- **A follow-up mid-reply waits its turn** — If you mention Rebel again in a thread it's still answering, the new message waits and starts as soon as the reply finishes. Nothing is dropped, even if Rebel restarts in between.
 - **Works in channels and DMs** — Mention Rebel anywhere you'd normally message.
 - **Conversations appear in the sidebar** — Each triggered conversation shows a clean summary of the Slack message that started it.
 - **Your full toolkit is available** — Rebel responds with access to all your connected tools and files, just like a regular conversation.
