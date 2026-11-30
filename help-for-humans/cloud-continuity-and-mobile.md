@@ -317,7 +317,7 @@ Not today. The app relies on your phone's own lock screen (passcode, Face ID, fi
 
 ## Troubleshooting
 
-### "Connection failed" or "Server unreachable"
+### "Couldn't connect", "Couldn't pair Rebel" or "Server is waking up or unreachable"
 
 - **Check your internet connection** on both desktop and the device you're trying to use
 - **Verify the server URL** is correct (no typos, includes `https://`)
