@@ -112,7 +112,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - **Calendar takes Focus’s place** — Day, Week, Month, List and Table, several calendars, and a notetaker choice for each meeting. On your computer, the web and your phone. Each meeting keeps one file, agenda to actions, and every row says whether its agenda is drafted, sent or changed since. Your week, with fewer loose ends. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261119-calendar-takes-focus-place.mp4)
 
-- **A meeting board with room for everyone** — Let guests add their own notes from the shared link. You decide when the floor is open.
+- **A meeting board with room for everyone** — Let guests add their own notes from the shared link. You decide when the floor is open. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261123-meeting-board-guests.mp4)
 
 - **A Library with room for everything that matters** — The Library, where your files, skills (the tasks Rebel knows how to do), apps and memories (what Rebel remembers for you) live, now gives each its own section with views that suit it: folders or a newest-first list for files, a shortlist of the skills most worth your time, previews of your apps, and memories by date or by Space (the areas of work you set up). The Spark tab is gone; its suggestions now sit in **Library → Skills**, under the heading **Ways to put me to work**. Atlas (the browse-everything view) and the Library's old Everything list have quietly made their exits. Fewer rooms, less wandering. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261119-apps-gallery-and-list.mp4)
 
