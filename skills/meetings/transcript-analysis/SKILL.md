@@ -141,73 +141,11 @@ rebel_inbox_add({
 - Include who decided and any constraints
 - One item per major decision (don't bundle)
 
-#### 3. Your Action Items
+#### 3–5. Your Actions, Delegation Requests & Follow-up Drafts
 
-Tasks the USER specifically committed to or needs to do:
+Read `rebel-system/skills/memory/source-capture/action-finder.md` and apply it to this transcript: your own actions, delegation requests you need to send (execute action plus `clarifyingQuestion`), and follow-up drafts. Sections 1–2 are separate from the finder and do not count toward its cap.
 
-```
-rebel_inbox_add({
-  title: "Send pricing to Sarah by Friday",
-  text: "Promised in Acme sync. Include volume discounts for 3-region deal.",
-  source: "Acme Corp meeting",
-  references: ["{transcript_path}"],
-  urgent: true,
-  important: true,
-  actions: [{type: "execute"}],
-  clarifyingQuestion: "Include enterprise tier?",
-  tags: ["pricing", "acme"]
-})
-```
-
-- **Quadrant**: Based on deadline - `urgent: true` if this week
-- **Add execute action** if Rebel can help prepare/draft
-- **clarifyingQuestion** if you need input before executing
-
-#### 4. Delegation Candidates
-
-Things someone else should handle (Rebel can draft the request):
-
-```
-rebel_inbox_add({
-  title: "Get support capacity analysis from ops",
-  text: "Draft message to ops team asking for support bandwidth analysis for APAC expansion. John raised this concern - need data before finalizing plan.",
-  source: "Acme Corp meeting",
-  references: ["{transcript_path}"],
-  urgent: true,
-  important: false,
-  actions: [{type: "execute"}],
-  clarifyingQuestion: "Send to ops-team Slack or email Sarah directly?",
-  tags: ["ops", "acme", "expansion"]
-})
-```
-
-- **Quadrant**: Delegate - `urgent: true, important: false`
-- Include who should own it
-- **Add execute action** - Rebel will draft the delegation request
-- **clarifyingQuestion** to confirm channel/recipient
-
-#### 5. Follow-up Drafts (actionable)
-
-Emails, messages, or docs that Rebel should draft:
-
-```
-rebel_inbox_add({
-  title: "Draft follow-up email to Acme",
-  text: "Thank them for meeting. Confirm Q2 timeline, attach pricing by Friday. Mention support capacity review underway.",
-  source: "Acme Corp meeting",
-  references: ["{transcript_path}"],
-  urgent: false,
-  important: true,
-  actions: [{type: "execute"}],
-  clarifyingQuestion: "Formal or friendly tone?",
-  tags: ["email", "acme", "follow-up"]
-})
-```
-
-- **Quadrant**: Schedule - `urgent: false, important: true`
-- **Always add execute action** - this is for Rebel to do
-- **text** should be clear instructions for what to draft
-- **clarifyingQuestion** for tone, recipients, or scope
+For these Actions, use `category: 'meeting-action'`, `references: ["{transcript_path}"]`, and `source: { kind: 'automation', automationId: 'system-transcript-analysis', automationName: 'transcript-analysis' }`. Follow-up drafts include an execute action and a `clarifyingQuestion` for any missing tone, recipients or scope.
 
 ### Example: Full Meeting Breakdown
 
@@ -217,9 +155,9 @@ rebel_inbox_add({
 
 1. **Summary** (Consider): "Acme sync: Q2 APAC expansion greenlit"
 2. **Decision** (Schedule): "Decision: $500K budget approved for APAC"  
-3. **Your action** (Do Now): "Send pricing to Sarah by Friday"
-4. **Delegate** (Delegate): "Get support capacity analysis from ops"
-5. **Draft** (Schedule): "Draft follow-up email to Acme team"
+3. **Your action**: "Send pricing to Sarah by Friday"
+4. **Delegate**: "Get support capacity analysis from ops"
+5. **Draft**: "Draft follow-up email to Acme team"
 
 ### What NOT to do
 

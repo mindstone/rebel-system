@@ -17,43 +17,12 @@ Ultrathink.
 - Call `rebel_inbox_list` to get all active action items
 - List recent emails (received since yesterday, or since last run) using available email tools
 - Search Microsoft Teams for mentions and questions (when Teams is connected)
+- Search Slack for threads and direct messages where the user was mentioned or asked something (when Slack is connected)
+- Check document and Notion comments or review requests addressed to the user (when connected)
 
 ### 2. Surface new actionable items from overnight activity
 
-Scan what came in since the last run and create action items for things that need the user's attention:
-
-a. **Emails needing a reply** — received from a real person (not automated/newsletter), no reply sent yet, seems to expect a response:
-   - Create item: "Reply to [person] about [subject]"
-   - Set `category: 'follow-up'`, `dueBy` to 48h from now
-   - Include email reference (threadId, messageId) in `references`
-
-b. **Slack threads needing response** — threads where the user was mentioned or asked a question, no response yet:
-   - Create item: "Respond to [person] in [channel] about [topic]"
-   - Set `category: 'follow-up'`, `dueBy` to 24h from now
-   - Include a URL or workspace reference to the exact thread when available
-
-c. **Teams messages needing response** — threads where the user was mentioned or asked a question, no response yet:
-   - Create item: "Respond to [person] in Teams about [topic]"
-   - Set `category: 'follow-up'`, `dueBy` to 24h from now
-   - Include a URL or workspace reference to the exact chat/thread when available
-
-d. **Document/Notion review items** — documents, pages, specs, criteria, or comments where the user personally needs to review, approve, comment, or decide:
-   - Create item: "Review [document/topic] in [tool]"
-   - Set `category: 'follow-up'`, `dueBy` only when a deadline exists or is inferable
-   - Include a URL or workspace reference to the exact document/page/comment when available
-   - Do NOT create the item if the source already shows the user approved/commented, the owner accepted the review, or someone else clearly handled the review
-
-**Rules for creating items:**
-- Only create items for things the user personally needs to act on
-- Deduplicate against BOTH active and archived items:
-  1. Check `rebel_inbox_list` results for items with similar titles or matching references
-  2. Also call `rebel_inbox_query(archivedOnly: true, search: "<person or topic name>")` to check archived items
-  3. For archived matches, verify it's the **same underlying signal** (same email thread, same meeting, same Slack/Teams thread, same document/page/comment) — not just the same person or topic. Recurring contacts and topics are expected; only skip if the specific actionable signal was already handled.
-  4. Skip if a true duplicate is found in either active or archived items
-- Always set `dueBy` or `relevantDate` so items land in the right temporal bucket
-- Cap at 5 new items per run
-- Always set `text` with 1-3 sentences of actionable context (who, when, what needs attention). Never set `text` to the same value as `title`.
-- Set `source: { kind: 'automation', automationId: 'system-morning-triage', automationName: 'morning-triage' }`
+Read `rebel-system/skills/memory/source-capture/action-finder.md` and apply it to all activity loaded in step 1 since the last run, with `source: { kind: 'automation', automationId: 'system-morning-triage', automationName: 'morning-triage' }`. Source Capture creates meeting prep.
 
 ### 3. Enrich existing items (oldest first, max 15 per run, skip items < 12h old)
 
@@ -97,7 +66,7 @@ For messaging/communication items ("respond to X in [channel/Teams]", "send X to
 - If that evidence shows the sync/call was cancelled or is no longer needed, archive via `rebel_inbox_update` with `archived: true`, `resolution: 'stale'`, and an `evidenceNote` naming the cancellation/no-longer-needed evidence
 - Cap at 2 messaging searches per item to keep cost bounded
 
-**Important:** Items created by this automation in step 2 (e.g., "Respond to [person] in [channel] about [topic]") must be checked here — match "respond to" items that mention a channel or "Teams" as messaging items, not email items.
+**Important:** Messaging follow-ups created in step 2 (Slack or Teams replies) must be checked here — match "respond to" items that mention a channel or "Teams" as messaging items, not email items.
 
 For document/review items ("review X in Notion", "comment on X", "approve X", "check X doc", "review X criteria/proposal/spec"):
 - If the item has a URL/workspace reference, inspect that exact document/page/comment first. Do not crawl unrelated documents.

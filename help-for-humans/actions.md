@@ -36,7 +36,9 @@ Rebel will confirm when it's added.
 
 ### Automatic Items
 
-Rebel also adds items on your behalf. **Morning Triage** runs at 07:30 each day and surfaces actionable emails, so your day starts with a clear picture. Throughout the day, **Source Capture** watches for new actionable content — emails, notifications, updates, and prep for your upcoming meetings — and creates action items as they come in.
+Rebel also adds items on your behalf. **Morning Triage** runs at 07:30 each day and looks through recent email, calendar and messaging activity. **Source Capture** looks for Actions in new sources throughout the day and adds an Action to prepare for each upcoming meeting. When a meeting transcript is saved, **transcript analysis** looks for your own next steps, requests you need to send to hand work to someone else, and follow-up drafts.
+
+All three use the same judgement: does something personally need you to act? A newsletter, an FYI or work that's already handled doesn't need another checkbox.
 
 
 ## Quality Filtering
@@ -51,7 +53,7 @@ Not everything deserves a spot in your Actions list. Rebel evaluates each item f
 
 **Duplicate detection:** Rebel catches near-identical items before they clutter your Actions list — using similarity checks to spot items that say the same thing in slightly different words. If a meeting generates two action items that are essentially the same, only one makes the cut.
 
-**Meeting-sourced filtering:** Items created from meeting transcripts get extra scrutiny. Rebel filters out noise like vague action items assigned to other people or items that duplicated something you've already captured, keeping only the genuinely actionable items from your meetings.
+**Meeting follow-ups:** Rebel checks your meeting tasks against existing and archived Actions too, so a second look at the same transcript doesn't create another copy of the same task.
 
 **Categories:** Each action item is tagged with a category — like *meeting action*, *follow-up*, or *user request* — so you can quickly scan what's what. Categories also feed the **Priority** filter, so you can pull up the items that matter most in a click.
 
@@ -108,6 +110,8 @@ When you execute or archive an item, it moves immediately with a smooth animatio
 ## Scheduling
 
 Your Active list groups items by **Today**, **This Week**, **Future date**, and **Someday** — so when you'll get to something is baked into where it sits.
+
+When Rebel finds an Action that came with no deadline, it suggests one: two days if someone is waiting on you, otherwise a week. Move it if that's wrong.
 
 **Ways to schedule:**
 - **Presets** — Click the schedule control on any item and pick **Today**, **Tomorrow**, **This Week**, or **Later**

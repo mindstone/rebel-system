@@ -235,7 +235,7 @@ When the meeting ends:
 
 1. **Transcript saved** — Open the meeting file in **Library → Chief of Staff** for the transcript link. If you had no prep, Rebel creates the meeting file after a call with the notetaker, Rebel's desktop recording, or a recording from your phone or watch.
 2. **AI summary generated** — Key points, action items, decisions, and participants extracted
-3. **Action item created** — Review the analysis in your Rebel Actions
+3. **Your next steps surfaced** — Rebel adds Actions only for things that need you: your own next steps, requests you need to send to hand work off, and follow-up drafts. Review them in Actions.
 
 If you promised an email, the Action can include a prepared draft. Choose **Start**, make your changes and **Send** when it is ready.
 
