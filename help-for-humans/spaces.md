@@ -88,11 +88,15 @@ So yes: a file can live inside a shared team space *and* also be sent out as a s
 
 ## Ask teammates' Rebels
 
-Asking teammates' Rebels now happens in Slack. In chat, try: “Ask Alice's Rebel in Slack what her biggest launch risk is.” Use the name of her Rebel's Slack app, as it appears in Slack. See [Ask a teammate's Rebel](talking-to-rebel-from-slack.md#ask-a-teammates-rebel) for setup and what each side sees.
+Your Rebel can ask a teammate's Rebel a question through a Space you both share. In chat, try: “Ask Alice's Rebel what her biggest launch risk is.” Rebel looks for Alice among the people in your shared Spaces. If more than one person matches, or her name also matches a Rebel in Slack, Rebel asks which one you mean.
+
+Both of you need [Cloud continuity](cloud-continuity-and-mobile.md) turned on: your clouds send and receive these messages. The question and the answer are kept in a **Rebel messages** folder in that Space. They are locked so that only your teammate's Rebel can read the question, and only yours can read the answer. Other people in the Space can see that the files are there, but not what they say.
+
+Everything else works as it does in Slack. Your question follows your permissions. Your teammate's Rebel shows them the answer before sending it. The answer comes back to the conversation where you asked. See [Ask a teammate's Rebel](talking-to-rebel-from-slack.md#ask-a-teammates-rebel) for what each side sees. To use Slack instead, say so: “Ask Alice's Rebel in Slack…”.
 
 ### Earlier Rebel to Rebel messages
 
-Earlier versions passed these messages through a **Rebel board** folder in a shared Space. Rebel no longer uses it. An earlier request that was still open is closed, with a note in its conversation: ask Rebel again and it can send a new request through Slack.
+Earlier versions passed these messages through a **Rebel board** folder in a shared Space. Rebel no longer uses it. An earlier request that was still open is closed, with a note in its conversation: ask Rebel again and it can send a new request.
 
 Nothing earlier is lost. **Rebel to Rebel history.md** in your Chief of Staff Space stays exactly as it was. Earlier private messages your Rebel can still open are copied to **Earlier private Rebel to Rebel messages.md** in the same Space, which only you can see. For a closed request, the conversation note tells you where to find the copy in Library. Rebel keeps the key for those private messages until that copy is saved and checked.
 

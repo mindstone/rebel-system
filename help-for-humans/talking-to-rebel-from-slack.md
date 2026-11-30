@@ -32,7 +32,7 @@ If you mention Rebel in a thread that's already been going, it pre-fetches the t
 
 ## Ask a teammate's Rebel
 
-Your Rebel can ask a teammate's Rebel a question in Slack, and bring the answer back to you. This works from Rebel on desktop, web or phone. In chat, try: “Ask Alice's Rebel in Slack what her biggest launch risk is.” Name her Rebel by its Slack app name, as it appears in Slack; ask her if you're not sure. You don't need your own app's name.
+Your Rebel can ask a teammate's Rebel a question in Slack, and bring the answer back to you. If you share a Space with them, Rebel can ask through the Space instead ([how that works](spaces.md#ask-teammates-rebels)); the rest of this section applies to both. This works from Rebel on desktop, web or phone. In chat, try: “Ask Alice's Rebel in Slack what her biggest launch risk is.” Name her Rebel by its Slack app name, as it appears in Slack; ask her if you're not sure. You don't need your own app's name.
 
 Both of you need Slack connected with your own Rebel's Slack app (the one each of you connects under [Getting started](#getting-started), not one shared with someone else), in the same Slack workspace. If your connection can't receive replies from other Rebels, Rebel says so and points you to Slack setup. The question goes to a private Slack conversation between the two apps; no people are in it.
 
