@@ -159,6 +159,7 @@ Each Rebel feature unlocks unique use-case categories:
 - **Skills** — custom weekly digests, client onboarding playbooks, competitive intelligence monitors, OKR trackers
 - **Semantic Search** — decision archaeology, cross-project pattern finding, source attribution for claims
 - **Big Jobs** — parallel research sprints, document generation pipelines, bulk content creation, due diligence packages
+- **Operators** — an activated advisor (an investor's eye, a brand critic) stress-tests a decision memo or pitch before it goes out
 - **Spaces** — client-specific spaces, team knowledge spaces, personal learning spaces
 
 > **Full catalog:** [USE_CASE_INSPIRATION_CATALOG.md § 2. Feature-Driven Inspiration](USE_CASE_INSPIRATION_CATALOG.md)
