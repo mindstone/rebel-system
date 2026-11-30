@@ -1,6 +1,6 @@
 ---
-description: "How to connect your own model or a company gateway (a custom OpenAI-compatible endpoint), what the Test button checks, and how to fix common gateway issues like thinking and tool use"
-last_updated: "2026-11-10"
+description: "How to connect your own model, a company gateway or a ready-made service such as OpenCode or codingpass (a custom OpenAI-compatible endpoint), what the Test button checks, and how to fix common gateway issues like thinking and tool use"
+last_updated: "2026-11-29"
 ---
 
 # Custom models and gateways
@@ -12,6 +12,7 @@ Most people only need one of Rebel's built-in providers (ChatGPT Pro, OpenRouter
 - A **company gateway** — many organisations route all AI traffic through their own endpoint (often built on something like litellm in front of Vertex, Bedrock, or Azure) for control and billing.
 - A **model running on your own machine** (e.g. via Ollama or a local server).
 - A **specialised or fine-tuned model** from a provider that isn't in Rebel's model catalogue.
+- A **subscription service** such as OpenCode Go, OpenCode Console or codingpass, which Rebel already knows how to reach.
 
 The common thread: the endpoint speaks the **OpenAI-compatible** API, and you point Rebel at it.
 
@@ -20,10 +21,11 @@ The common thread: the endpoint speaks the **OpenAI-compatible** API, and you po
 To save a service and reuse it for several models:
 
 1. Open [Settings → Agent & Voice](rebel://settings/agents), then choose **Add an account or key** → **Connect your own AI service**.
-2. Enter a **Name**, the service's address in **Base URL**, and an **API Key** if needed. Choose **Save**.
-3. In **Settings → Agent & Voice**, choose **Add model** on that service's row.
-4. Enter a **Name** and the exact **Model ID** your service expects. The address and saved key come from the service you chose.
-5. Choose **Test now**, then **Add**.
+2. Pick it from **Service**. For **OpenCode Go**, **OpenCode Console** and **codingpass**, Rebel fills in the name and address for you; use **Get API key** to make a key on the service's site, paste it into **API Key**, and choose **Save**. For anything else, pick **Other**, then enter a **Name**, the service's address in **Base URL**, and an **API Key** if needed, and choose **Save**.
+3. Rebel asks the service which models it offers and shows **Choose models from** that service. Tick the ones you want (or **Select all**) and choose **Add**. No model codes to copy.
+4. If the service doesn't list its models, choose **Type a model name instead**, enter a **Name** and the exact **Model ID** your service expects, then **Test now** and **Add**.
+
+Later, **Find models** on the service's row in **Settings → Agent & Voice** shows the list again, for models the service has added since. **Add model** on the same row still lets you type a model by hand.
 
 For a service that needs no key, open **Customise** in **Settings → Agent & Voice**, then choose **Add a model** → **Add custom model** → **Other (OpenAI-compatible)**. Enter its **Name**, **Model ID** and **Server URL**. For example, a local server might use `http://localhost:8000/v1`. Choose **Test now**, then **Add**. If your service needs a key, save it first using the steps above.
 
