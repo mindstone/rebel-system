@@ -1,6 +1,6 @@
 ---
 description: "How to use Rebel Actions to save tasks for later and have Rebel execute them on demand."
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 ---
 
 # Rebel Actions
@@ -78,7 +78,9 @@ A sidebar down the left lets you switch between seven views:
 
 **Handled for you** — Things Rebel closed out on its own judgement: stale items it tidied away on your behalf, each with the reason and a one-click **Restore**, alongside items it decided were already done. (See **Auto-archived** below.)
 
-Above the list, **Search**, **From** (filter by source), and **Priority** narrow things down. When a filter is on, a **Clear filters** button appears so you're never stuck staring at an empty list wondering where everything went.
+Use **Search** above the list, and **From** (filter by source), **Priority** and **Label** in the sidebar, to narrow things down. On the web and your phone, use the **Label**, **Priority** and **From** dropdowns. If your filters leave the list empty, a **Clear filters** button appears so you're never stuck staring at nothing wondering where everything went.
+
+When an item is waiting, it says what for and, when known, how long: "Waiting for your answer · 20 min", say.
 
 ### Opening an item
 

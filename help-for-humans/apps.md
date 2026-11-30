@@ -1,6 +1,6 @@
 ---
 description: "Build, open, share and refresh apps: your pages, dashboards and small tools in Rebel"
-last_updated: "2026-11-28"
+last_updated: "2026-11-30"
 ---
 
 # Apps
@@ -14,6 +14,8 @@ Try “Make me a dashboard of this week's meetings” or “Build a checklist th
 For a view in a conversation, choose **Save as app** to keep it. Find your apps in **Library → Apps** (Library is in the sidebar). Pin one to **Your apps**, the list in the sidebar, to keep it close, or add it to Home, the first screen Rebel opens on. **Ask Rebel to change it** starts a conversation about that app; you send the request when you're ready.
 
 To give an app the whole window, choose **Full screen** on the app, or click its card on Home. Zoom in or out with the buttons at the top, and press Esc or **Close full screen** to go back. Anything you typed in the app is still there.
+
+On your computer, an app can also have a window of its own: choose **Open in new window** on the app or from its Library menu. While it's out, Rebel's main window says the app is open in its own window, and **Show window** brings it to the front. Where available, **Add to desktop** puts a shortcut on your desktop that opens just that app.
 
 ## Keep it current
 

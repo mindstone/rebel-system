@@ -1,6 +1,6 @@
 ---
 description: "User-facing guide to where memory belongs, how sensitivity markers work, and what approval buttons mean when Rebel wants to save something"
-last_updated: "2026-11-14"
+last_updated: "2026-11-30"
 ---
 
 # Memory Folders and Approvals
@@ -87,7 +87,7 @@ When Rebel spots something specific, the approval card says **what** it is worri
 
 There is no separate built-in check for passwords and keys: a save that contains one is decided by your Space's settings and your Safety Rules, like any other save.
 
-If a destination already has a save waiting for review, a later change from the same conversation goes into the waiting version, and **Allow** saves the latest one. A save from another conversation keeps asking until you clear the waiting one, so a newer save can't quietly step around an earlier decision.
+If a destination already has a save waiting for review, a later change from the same conversation goes into the waiting version, and **Allow** saves the latest one. A save from another conversation gets its own card, so the two wait side by side. Approve one, and Rebel shows you how the other differs from what just landed before you decide on it.
 
 ## Where approvals appear now
 

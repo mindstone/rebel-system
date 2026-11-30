@@ -1,6 +1,6 @@
 ---
 description: "How to set up cloud continuity so Rebel works on your phone, tablet, or browser — step-by-step setup, pairing, privacy, limitations, and troubleshooting"
-last_updated: "2026-11-26"
+last_updated: "2026-11-30"
 ---
 
 # Cloud Continuity: Use Rebel on Your Phone, Tablet, or Browser
@@ -207,6 +207,8 @@ Tablet setup is the same process. Just with a larger screen and, one hopes, bett
 **Connected tools on mobile:** Your desktop connections are synced to your cloud instance, so Rebel on mobile can use the same connected services without making you set them up again.
 
 **Exploring views:** In the browser, click or tap a chart bar, point, slice or table row to see its value, then choose a suggested question to ask Rebel about it. Amount flow views offer the same questions on phone and web. Shared views let you inspect values only.
+
+**Drafts and pages:** Email drafts and custom pages Rebel makes appear in the conversation on your phone and on the web, as they do on your computer, rather than as a text summary. Review them there, then press **Send** or **Submit** when you're ready.
 
 **Finding files:** Open **Files** and search by filename; matches from your Spaces come first. Below search, choose a Space or **Browse all files**. Use Back to return the way you came. Wide document tables scroll sideways.
 

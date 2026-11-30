@@ -17,7 +17,7 @@ Rebel isn't built for step-by-step hand-holding. It's designed to be trusted wit
 
 **Work in the background.** With Rebel open, conversations continue processing even while you're reading email, in a meeting, or working in another app. Start a task, switch away, come back when it's done.
 
-**Important limitation:** Rebel runs locally on your computer. If you close the app or your machine sleeps, work pauses. Cloud processing (continuing while your computer is off) isn't available yet.
+**Important limitation:** Rebel runs locally on your computer. If you close the app or your machine sleeps, work pauses, unless you have [Cloud Continuity](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md) on: then a reply or job already running can carry on in your cloud.
 
 
 ## Define "Done" Clearly
