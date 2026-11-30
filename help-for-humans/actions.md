@@ -64,9 +64,9 @@ At the top of Actions, choose **Go through my Actions with Rebel**. Rebel propos
 
 A sidebar down the left lets you switch between seven views:
 
-**Needs you** — Work Rebel has handed back for you to check, and Actions it couldn't finish. A finished one offers **Mark done** or **Ask for a change**; a stuck one offers **Try again**, **See what happened** or **Mark done**.
+**Needs you** — Work Rebel has handed back for you to check, and Actions it couldn't finish. A finished one offers **Mark done**, **Ask for a change** or **Open conversation**; a stuck one offers **Try again**, **Open conversation** or **Mark done**.
 
-**Active** — Everything still waiting for you. Items are grouped by when they're due — **Today**, **This Week**, **Future date**, and **Someday** — so the list reads like a plan, not a pile. Each item shows its title and description, when it was added, any referenced files, links, or emails (Linear issues, GitHub PRs, Asana tasks included), and draft content if Rebel prepared something ahead of time.
+**Active** — Everything still waiting for you. Items are grouped by when they're due — **Today**, **This Week**, **Future date**, and **Someday** — so the list reads like a plan, not a pile. Each item shows its title and description, when it was added, any referenced files, links, or emails (Linear issues, GitHub PRs, Asana tasks included), and draft content if Rebel prepared something ahead of time. When Chief of Staff is handling a question for you, **Chief of Staff is handling** lists it at the top. An Action Rebel has worked on shows its conversation, with that conversation's plan when there is one, and **Open conversation**.
 
 **Up Next** — A short focus list: just the items you've flagged as next up, in the order you queued them, capped so the list stays a shortlist rather than a second pile.
 
