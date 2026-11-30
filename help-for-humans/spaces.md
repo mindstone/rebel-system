@@ -125,11 +125,12 @@ You can:
 If the folder lives outside your workspace, Rebel creates a link inside the workspace rather than moving the original.
 
 ### Remove a space
-You can either:
-- **Remove** — disconnect it from Rebel
-- **Move out** — physically move it out of the workspace
+Remove a space when you no longer want Rebel to read it or save to it: an old project, or a folder you added by mistake. Every space except Chief of Staff has one **Remove**, in the Library and in Settings. Rebel asks once, and the question says which of these applies:
+- **A folder inside your Library** (the folder on your computer where Rebel keeps your spaces) moves out of it, to a folder called **Removed from Rebel** right next to it. Nothing is deleted, and other apps can still open the files there; Rebel just stops reading them. **Show in folder** takes you there.
+- **A linked folder** is disconnected. The files stay where they are.
+- **A shared space in Google Drive, Amazon S3 or Google Cloud Storage** is disconnected, so Rebel stops syncing it. Your files there stay where they are, and Rebel's copies of them leave your Library.
 
-If the space points to an external shared folder, removing it does **not** delete the original folder.
+If you change your mind, move the folder back into your Library, or add it again as a space. For a shared space, add it again.
 
 ## Saving to your Spaces
 

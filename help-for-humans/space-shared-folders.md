@@ -88,8 +88,6 @@ On Mac, if your team folder lives in iCloud Drive or in Desktop/Documents synced
 
 ## Removing a linked shared folder
 
-When you remove a shared-folder space from Rebel, you can:
-- **Remove** — disconnect it from Rebel only
-- **Move out** — move it out of the workspace entirely
+**Remove** disconnects a linked shared folder from Rebel. Your files stay where they are.
 
 Removing the space from Rebel does **not** delete the original shared folder in Google Drive, OneDrive, Dropbox, Box, or wherever it actually lives.
