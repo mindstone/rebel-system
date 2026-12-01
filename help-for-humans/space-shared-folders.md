@@ -32,11 +32,14 @@ If Rebel can't confirm a deletion — for example, because your cloud's storage 
 
 ## Start here
 
+For a folder that is synced to your computer (any provider):
+
 1. Make sure the shared folder is synced to your computer
 2. Mark it available offline if your storage app supports that
-3. Open [Settings → Workspace → Spaces](rebel://settings/spaces)
-4. Choose **Add existing folder**
-5. Pick the synced folder
+3. Open [Settings → Workspace → Spaces](rebel://settings/spaces) and add a Space
+4. Choose **A folder on this computer**, then pick the synced folder
+
+For Google Drive, choose **Google Drive** instead: see [Google Drive](#google-drive) below.
 
 If the folder lives outside your Rebel workspace, Rebel creates a link to it instead of moving it.
 
@@ -80,8 +83,16 @@ The general setup is the same for most storage providers:
 5. Add it in [Settings → Workspace → Spaces](rebel://settings/spaces)
 
 ### Google Drive
-If your team uses Google Drive, follow the provider guide:
-- [Google Drive desktop local sync](google-drive-desktop-local-sync.md)
+Add a Space, then choose **Google Drive**. There are two ways to keep it up to date, and the same step lets you choose:
+
+- **Rebel keeps it up to date.** Connect your Google account and choose a shared drive. You don't need the Google Drive app.
+- **The Google Drive app keeps it up to date.** Choose the folder from the app on your computer. Setup guide: [Google Drive desktop local sync](google-drive-desktop-local-sync.md).
+
+The Space's card in [Settings → Workspace → Spaces](rebel://settings/spaces) says which one is doing the work.
+
+**To change it**, choose **Change** on the card, then confirm in the dialog: **Use Rebel instead**, **Use the Google Drive app instead** or **Switch back**. Switching to the Google Drive app needs that app installed, signed in and up to date. Rebel looks for the matching folder itself and asks you to choose it only if it can't find it. When Rebel does the syncing, make your changes in Rebel: edits made outside Rebel in its copy of the folder aren't sent to Drive automatically.
+
+**To see who has access or invite someone**, look at the people on the Space's card. For a Space in a shared drive, choose **Invite**, then enter an email address, pick **Can view** or **Can edit**, and choose **Send invitation**. Google emails the invitation. If the Space is a whole shared drive, the dialog says so: the invitation shares all of it. You need permission in Google Drive to share that folder (for a whole shared drive, you need to be one of its managers), and your organisation may block addresses outside it. For folders in My Drive, manage people in Google Drive.
 
 ### Microsoft OneDrive / SharePoint
 Typical Windows flow:
