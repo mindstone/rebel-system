@@ -1,6 +1,6 @@
 ---
 description: "Plain-English guide to Spaces — separate areas in your Rebel workspace with their own memory, skills, and sharing rules"
-last_updated: "2026-10-31"
+last_updated: "2026-11-30"
 ---
 
 # Spaces (for sharing with different groups)
@@ -150,7 +150,13 @@ A read-only Space cannot accept edits. Rebel explains why the save was refused r
 
 With [Cloud Continuity](cloud-continuity-and-mobile.md) on, a shared Space stored in Google Drive, Amazon S3 or Google Cloud Storage keeps syncing in your cloud while this computer is closed. Teammates' changes reach your phone and the web, and changes you make there reach the Space. A Space that lives only on this computer, or in a folder the Google Drive app syncs, still syncs through this computer.
 
-If a file changed in two places at once, your cloud keeps both copies and pauses that Space. Settings → Workspace → Spaces then shows the choice under **Rebel's kept copies**. Nothing is lost while it waits for you.
+If a file changed in two places at once, your cloud keeps both copies in one review list. You can choose which copy to keep, or keep both, from your laptop or from the [Actions](actions.md) tab on your phone or the web, where Rebel lists things needing your attention. On your laptop, open Settings → Workspace → Spaces and choose **Sync details** to see the same list. Your choice stays saved until Rebel can reach the file to apply it; the list says what it is waiting for. See [File Conflict Resolution](cloud-continuity-and-mobile.md#file-conflict-resolution).
+
+On an older cloud, kept copies still appear under **Rebel's kept copies** in **Sync details**.
+
+With Cloud Continuity on, deleting a file on your phone, on the web or through Rebel in your cloud also removes the unchanged copy on your laptop when it next syncs. Deleting it on your laptop removes the cloud copy too. If the file was also edited elsewhere, Rebel keeps the difference for review instead of silently losing the edit.
+
+If Rebel can't confirm a deletion — for example, because your cloud's storage changed or your cloud hasn't updated yet — it puts the file back rather than risk losing it.
 
 Files written in your cloud reach Google Drive-backed Spaces within about a minute in normal conditions. A link to a file still arriving says so. If you need to check a long list, **Sync details** scrolls to show every file and **Apply removals**.
 

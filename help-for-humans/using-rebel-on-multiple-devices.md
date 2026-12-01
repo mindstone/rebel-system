@@ -1,6 +1,6 @@
 ---
 description: "What syncs — and what does not — when you use Rebel on more than one computer, or with the web and mobile companions"
-last_updated: "2026-11-13"
+last_updated: "2026-11-30"
 ---
 
 # Using Rebel on Multiple Devices
@@ -52,9 +52,13 @@ That syncing is handled by **your storage provider**, not by Rebel itself.
 
 ### If your workspace is in Google Drive
 
-New files Rebel writes in the cloud come straight down to the computer on the next sync. If a file you already have changes on your phone, on the web or in Rebel's cloud, Rebel keeps your copy until you choose **Update to newest**.
+With **Cloud continuity** turned on in **Settings → Workspace → Cloud sync**, new files and edits made on your phone, on the web or by Rebel in your cloud reach your computer automatically when its copy has not also been edited since the last sync. This also works for Dropbox, iCloud, OneDrive and Box folders.
 
-Phone and browser access still works.
+Your computer needs to be running and connected; if your cloud hasn't updated yet, follow any **Update to newest** prompt.
+
+Deleting a file on your phone, on the web or in Rebel's cloud removes the unchanged laptop copy when it next syncs, and deleting it on the laptop removes the cloud copy too. If the copies disagree, Rebel keeps both for review. You can choose from your laptop or from **Actions** on your phone or the web; a saved choice waits for the device that holds the file to apply it. See [File Conflict Resolution](cloud-continuity-and-mobile.md#file-conflict-resolution).
+
+If Rebel can't confirm a deletion — for example, because your cloud's storage changed or your cloud hasn't updated yet — it puts the file back rather than risk losing it.
 
 See [Google Drive Desktop: how files come down from the cloud](library://rebel-system/help-for-humans/google-drive-desktop-local-sync.md#how-files-come-down-from-the-cloud).
 
@@ -81,7 +85,8 @@ Turn it on in **[Settings → Workspace → Cloud sync](rebel://settings/cloud)*
 - Continue existing conversations
 - Start a **new** conversation
 - Use the message composer to **type and send** messages (including voice input and attachments on mobile)
-- Manage **Actions**
+- Manage **Actions** — the tab for requests and files needing your attention
+- Review conflicting file copies in **Actions**, choose either version or keep both, even while your laptop is off
 - Respond to **approval requests** (tool safety, memory writes, "Ask Rebel a question" moments)
 - Use Rebel from a browser as well as the mobile app
 

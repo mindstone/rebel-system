@@ -1,6 +1,6 @@
 ---
 description: "How to connect a shared folder as a Space, and how that differs from sending a public link to one file"
-last_updated: "2026-04-16"
+last_updated: "2026-11-30"
 ---
 
 # Spaces: shared folders (connect company or team storage)
@@ -21,6 +21,14 @@ A shared-folder space is:
 - connected into Rebel as a Space via [Settings → Workspace → Spaces](rebel://settings/spaces)
 
 Once connected, Rebel treats it like any other space: it can have memory, skills, and help docs, and its access follows the underlying folder permissions.
+
+With [Cloud Continuity](cloud-continuity-and-mobile.md) on — Rebel's setting for continuing work on your phone or the web — edits made there reach this folder automatically, as do edits Rebel makes in your cloud. Your laptop's copy must not also have been edited since the last sync.
+
+This works with Google Drive, Dropbox, iCloud, OneDrive and Box folders; if your cloud hasn't updated yet, follow any **Update to newest** prompt. Your laptop needs to be running and able to reach the folder.
+
+File deletions sync too: deleting a file on your phone, on the web or in Rebel's cloud also removes the unchanged laptop copy, and the other way round. If copies disagree, Rebel keeps both for you to review from your laptop, phone or the web. See [File Conflict Resolution](cloud-continuity-and-mobile.md#file-conflict-resolution) for the choices and what happens while your laptop is off.
+
+If Rebel can't confirm a deletion — for example, because your cloud's storage changed or your cloud hasn't updated yet — it puts the file back rather than risk losing it.
 
 ## Start here
 

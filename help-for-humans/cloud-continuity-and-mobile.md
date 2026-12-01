@@ -32,7 +32,9 @@ When you enable cloud continuity, Rebel keeps a secure cloud copy of the Rebel d
 - **Scheduled automations**: each runs on **This computer** or **My cloud**. With your cloud up to date, it can run This computer automations while your computer sleeps, and My cloud ones run there so your computer does less. During a cloud outage they wait and run when it's back, if there's still time. Chat on web or phone puts new automations in your cloud. See [Automations](library://rebel-system/help-for-humans/automations.md) for the details.
 - **Desktop stays in charge**: Your desktop app is still the main control point, but cloud continuity keeps a synced copy available elsewhere
 
-Your local desktop copy stays intact. Cloud continuity adds a cloud copy so your conversations, Actions, files, and related Rebel state can continue across devices. Some credentials also sync so your cloud instance can work on your behalf. See **Privacy and Data** below for the details that matter.
+Your desktop keeps a local copy. Cloud continuity adds a cloud copy so your conversations, Actions, files, and related Rebel state can continue across devices. File edits and deletions sync both ways: a file deleted on your phone, on the web or by Rebel in your cloud stays deleted on your laptop when it next syncs, and the other way round. If that file was also edited elsewhere, Rebel keeps the difference for review. Some credentials also sync so your cloud instance can work on your behalf. See **Privacy and Data** below for the details that matter.
+
+If Rebel can't confirm a deletion — for example, because your cloud's storage changed or your cloud hasn't updated yet — it puts the file back rather than risk losing it.
 
 Rebel can also [check back on a conversation later](rebel://library/rebel-system%2Fhelp-for-humans%2Forganising-conversations.md#when-rebel-checks-back-later), even with your computer closed; that guide explains the hourglass and what happens to check-backs when you forget, remove or switch your cloud.
 
@@ -134,7 +136,7 @@ Once cloud continuity is connected on desktop:
 4. Open that address in any web browser
 5. If the page asks for a token, paste the same token shown on that screen
 
-You should see your synced conversations and Actions. Full library and file management still lives on the desktop app.
+You should see your synced conversations and Actions. You can also [review conflicting file copies](#file-conflict-resolution) from **Actions**. Use the desktop app for workspace setup and Space management.
 
 If the page loads but shows nothing, refresh once and give desktop a moment to finish syncing.
 
@@ -257,13 +259,27 @@ On a **Mindstone-managed plan**, turns you send or record from your phone — in
 
 ## File Conflict Resolution
 
-When both your desktop and cloud edit the same workspace file (for example, if you and a mobile session update the same document), Rebel detects the conflict and offers three options:
+If a file changes in two places before those changes sync, Rebel keeps both copies in your cloud and puts them in one review list. You can answer from your laptop, phone or the web; you do not need to wake your laptop just to choose.
 
-- **Ask Rebel to merge** — Rebel attempts an AI-assisted merge and lets you review the result before it's saved
-- **Keep mine** — Discard the cloud changes and keep your desktop version
-- **Keep cloud version** — Discard the local changes and keep the cloud version
+- **On your phone or the web:** open the **Actions** tab, where Rebel lists things needing your attention, and look for **Files changed in two places**.
+- **On your laptop:** choose **Review conflicts** in the file-conflict notice. For a shared Space, you can also open **Settings → Workspace → Spaces → Sync details**.
 
-The cloud copy is always preserved locally before any resolution, so nothing is lost. If you're unsure, the smart merge is usually a reasonable starting point — it handles most cases well, and you get to see the result before committing.
+Preview the copies, then choose which to keep:
+
+- **Use your laptop's copy** or **Use the copy in your cloud** — use that version for the file. Shared Spaces name the copies instead, such as **Rebel's copy** and **The copy in Google Drive**.
+- **Keep both** — keep both versions as separate files. The choice shows the other file's name when available.
+- **Merge…**, when offered on your laptop — ask Rebel to combine the copies, review or edit the proposal, then choose **Use merged copy**. This option is not offered on phone or web.
+
+Choosing a version saves your answer; it does not always change the file immediately. For a laptop file, the message depends on where you view the list:
+
+- On your phone or the web: **Saved. It applies next time your laptop is on.**
+- On your laptop: **Saved. This laptop applies it within a few minutes.**
+
+For a shared Space, it may say **Saved. It applies when Rebel can reach your Space again.**
+
+The copy you chose stays named in the list while it waits. If approval is needed, it says **Saved, waiting for approval**.
+
+Both copies are kept while you decide. If the file changes again before your answer can be applied, Rebel asks you to choose again rather than overwrite the newer change. If another device has already settled it, the list tells you so.
 
 
 ---

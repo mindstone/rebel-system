@@ -1,6 +1,6 @@
 ---
 description: "Guide to using Google Drive Desktop for local file sync. For direct Google Drive access via AI, use Settings → Connectors → Google Workspace instead."
-last_updated: "2026-07-10"
+last_updated: "2026-11-30"
 ---
 
 # Using Google Drive Desktop (Local Sync)
@@ -76,15 +76,21 @@ By default, Google Drive streams files from the cloud. Some applications need fi
 
 ## How Files Come Down From the Cloud
 
-If a Space lives in Google Drive (or Dropbox, iCloud, OneDrive, or Box), new files Rebel writes in the cloud come straight down on the first completed sync. Files your cloud app has already delivered are left as they are.
+With [Cloud Continuity](cloud-continuity-and-mobile.md) on — Rebel's setting for continuing work on your phone or the web — new files Rebel writes in the cloud come down automatically to Spaces in Google Drive, Dropbox, iCloud, OneDrive or Box. Turn it on in **Settings → Workspace → Cloud sync**. Files your cloud app has already delivered are left as they are. Your laptop needs to be running and able to reach the folder.
 
 Phone and browser continuity continues to work: Rebel sends your local changes up so you can read them on your other devices.
 
-### "Newer version available" — when you edit on your phone or the web
+### When you edit on your phone or the web
 
-There's one case your cloud app can't cover: a file you edited on your **phone or in the web app**, or one Rebel changed for you in the cloud. That edit goes to Rebel's cloud, but it never reaches your Google Drive folder, so your cloud app has nothing to deliver — and your computer keeps showing the older version.
+A file edited on your **phone or in the web app**, or changed by Rebel in your cloud, now reaches your Drive folder automatically when the laptop's copy has not also been edited since the last sync. Rebel first gives your cloud app time to deliver it, then brings the file up to date if needed.
 
-When that happens, Rebel notices and shows a calm note under **"Newer versions ready"**: **"A newer version is available from your synced workspace."** Click **Update to newest** and your computer fast-forwards to the version you made elsewhere. There's nothing to lose and nothing to choose — you're just one click away from up to date.
+With an up-to-date cloud, you do not need to click to update it, and the update does not create extra `(1)` copies. If your cloud hasn't updated yet, you may still see **Newer versions ready**; choose **Update to newest** to bring the file down.
+
+If both copies changed, Rebel keeps both for you to review. Choose either version or keep both, from your laptop or from the **Actions** tab on your phone or the web, where Rebel lists things needing your attention. Your answer stays saved until Rebel can reach the file to apply it. See [File Conflict Resolution](cloud-continuity-and-mobile.md#file-conflict-resolution).
+
+Deleting a file on your phone, on the web or through Rebel in your cloud also removes the unchanged laptop copy when it next syncs. Deleting it on the laptop removes the cloud copy too. If it was also edited elsewhere, Rebel keeps that difference for review.
+
+If Rebel can't confirm a deletion — for example, because your cloud's storage changed or your cloud hasn't updated yet — it puts the file back rather than risk losing it.
 
 See [Using Rebel on Multiple Devices](library://rebel-system/help-for-humans/using-rebel-on-multiple-devices.md#if-your-workspace-is-in-google-drive) for the full multi-device setup picture.
 

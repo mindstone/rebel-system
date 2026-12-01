@@ -1,6 +1,6 @@
 ---
 description: "Why duplicate files and folders like 'note (1).md' or 'Project (1)/' pile up when you run Rebel on two computers via a shared cloud drive, what Rebel now does about it (including whole-folder conflict copies), and how to tidy an existing mess safely."
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 ---
 
 # Cleaning up duplicate files from cloud sync
@@ -29,32 +29,28 @@ amplification is what turned a handful of copies into thousands.
 
 ## What Rebel now does about it
 
-- **It stops fighting your cloud drive.** For workspaces that live in cloud storage (Google
-  Drive, Dropbox, iCloud, OneDrive, Box), Rebel now lets your cloud app handle delivering file
-  changes between your computers, instead of writing the same files itself. Two programs writing
-  the same file at once is what made the duplicates in the first place — so with only one of them
-  doing the writing, the `(1)` copies stop being minted at all. This is the real cure, and it
-  applies automatically once you update.
+- **It stops fighting your cloud drive.** For workspaces in Google Drive, Dropbox, iCloud,
+  OneDrive or Box, Rebel gives your cloud app time to deliver edits first. If an edit made on
+  your phone, on the web or by Rebel in your cloud still needs to reach your laptop, Rebel
+  applies it automatically when the laptop's copy is unchanged, without creating `(1)` copies.
 - **It no longer multiplies them.** As before, Rebel also recognises any conflict copies that do
   exist and refuses to pass them around between your machines, so an old stray copy can't breed
   more. This covers whole **folders** too (like `Project (1)/`), not just individual files.
-- **It checks the easy cases first.** When you open the conflict dialog, Rebel clears copies that match the file exactly, or where some simple formatting of the details at the top of the file differs (same values, same main text). If anything else differs, Rebel leaves the copy where it is for you to choose. Saved permission files only match when their bytes match exactly.
-- **It gives you one place to settle real differences.** When several files changed in more than one place, use **Sort them all at once**: **Keep all mine**, **Keep all cloud versions**, or **Ask Rebel to sort them all**. Bulk choices save each different version they replace in the dated recovery folder before changing the original; an exact duplicate can be removed because the original remains. A merge opens one conversation straight away with the files as context; the full results follow in that same conversation when the work settles. The dialog shows available versions and their ages when known, and you can still make an individual choice for a file. When there are several different cloud versions, Rebel may ask you to choose one rather than picking the newest automatically. Saved permission files are never merged by Rebel.
-- For one file, choose **Keep mine**, **Keep cloud version**, or **Ask Rebel to merge**. A merge may still need your review; if Rebel cannot safely combine the file, it leaves the copies for you to choose.
-- If Rebel cannot confirm an outcome, it keeps the affected files locked so nothing is applied twice. Any copies Rebel saved, if there are any, are in the workspace's `.rebel/conflicts-cleanup` folder, in dated folders (possibly hidden in your file browser), and may not be verified. Check the original files, and any saved copies the results list. To choose again for those files, restart Rebel.
-- **It shows two disagreeing copies where they live, and lets you settle them.** When a file and its copy genuinely differ, the pair now appears next to the file itself rather than in Settings. Open it and Rebel shows the two versions side by side; keep either one, keep both, or ask Rebel to propose a merge. When several pairs need a decision, **Sort them all at once** offers **Keep all originals**, **Keep all copies**, **Keep both of each**, or **Ask Rebel to sort them all**, which starts one conversation that works through every pair and moves each copy it no longer needs to the dated cleanup folder. Every place that lists files needing review agrees, so clearing one clears the others.
+- **It shows existing duplicate files where they live, and lets you settle them.** When a file and its copy genuinely differ, the pair appears next to the file itself rather than in Settings. Open it and Rebel shows the two versions side by side; keep either one, keep both, or ask Rebel to propose a merge. When several pairs need a decision, **Sort them all at once** offers **Keep all originals**, **Keep all copies**, **Keep both of each**, or **Ask Rebel to sort them all**, which starts one conversation that works through every pair and moves each copy it no longer needs to the dated cleanup folder. Every place that lists files needing review agrees, so clearing one clears the others.
 - **It offers to tidy up.** If Rebel notices conflict copies in your folders, it shows a
   one-time note — *"Tidy up duplicate files? Rebel found N duplicate files from a cloud-sync
   issue."* — with a **Move … to cleanup folder** button. If you have none, you'll see
   nothing.
 
-> **A side effect worth knowing about.** Because Rebel now leaves cloud-folder delivery to your
-> cloud app, there's one thing your cloud app can't do: deliver an edit you made on your **phone or
-> in the web app** (that change never lands in your Drive folder). When that happens, Rebel shows a
-> gentle **"A newer version is available from your synced workspace"** note (under **Newer versions
-> ready**); click **Update to newest** to bring your computer current. Nothing to lose, one click. See
-> [Google Drive desktop & local sync](rebel://library/rebel-system%2Fhelp-for-humans%2Fgoogle-drive-desktop-local-sync.md)
-> for more.
+If your cloud hasn't updated yet, you may still see **Newer versions ready**; choose **Update to newest** to bring the file down.
+
+> **When copies disagree across devices.** With [Cloud Continuity](cloud-continuity-and-mobile.md)
+> on — Rebel's setting for continuing work on your phone or the web — Rebel keeps both copies
+> in your cloud, ready to review from your laptop or from the **Actions** tab on your phone or the web,
+> where Rebel lists things needing your attention.
+> Choose either copy or **Keep both**; the list says when your answer is saved and waiting to
+> be applied. This is separate from tidying duplicate files already sitting in your folders.
+> See [File Conflict Resolution](cloud-continuity-and-mobile.md#file-conflict-resolution).
 
 **The tidy-up is deliberately cautious:**
 - It only moves copies that are **exactly identical** to your real file.
@@ -118,13 +114,14 @@ It's safe to run more than once, and on one folder at a time if you'd rather go 
 
 ## Avoiding it going forward
 
-The main fix is already built in — for cloud-storage workspaces, Rebel now leaves file delivery
-to your cloud app, so the two of them no longer write over each other and the duplicates stop
-being created. (Rebel also still refuses to amplify any copies that already exist.) To keep even
-the occasional one from appearing, try not to have **both** computers actively editing the
-**same** shared-drive file at the same moment; let one finish syncing before the other picks it
-up. And keep **every** computer on the latest Rebel — the fix only holds when none of your
-machines is running an old version that still writes the files itself.
+For cloud-storage workspaces, Rebel gives your cloud app time to deliver edits and only applies
+an incoming update automatically when your laptop's copy is unchanged. It also refuses to pass
+existing conflict copies around. You do not need to click to receive an unchanged file's update
+from your phone or the web.
+
+Your storage app can still create copies if **both** computers edit the **same** shared-drive
+file at the same moment. Let one finish syncing before the other picks it up, and keep
+**every** computer on the latest Rebel.
 
 ## Troubleshooting
 
