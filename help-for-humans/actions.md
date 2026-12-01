@@ -88,6 +88,12 @@ When an item is waiting, it says what for and, when known, how long: "Waiting fo
 
 Click any item to open its **detail view** — a focused panel showing the full title, description, any references (files, links, emails), and draft content if Rebel has prepared something. From here you can add context, execute, or dismiss the item without losing your place.
 
+**Activity:** Every opened Action keeps a short history, newest first, with when each thing happened: when it was added, the answers given to Rebel's questions, guidance you added, and whether you reopened or restored something Rebel had closed. On a card it's folded under **Activity**; the detail view and your phone show it already open. If there's more than fits, choose **Show earlier activity**.
+
+**Changing an answer:** Above the Activity, an Action lists the answers you gave to its latest questions. Gave the wrong one, or the plan moved? Choose **Change answer**, type the new one and **Save answer**. If Rebel was already working on the old answer, that work stops, and the card reads **Ready for you · answer changed** until you choose **Continue**, which picks up with the new answer. A draft Rebel wrote on the old answer stays readable under **Earlier draft · before your change**. The change shows in Activity, and it works the same on desktop, the web and your phone, or just tell Rebel in a conversation. An Action that is already done or dismissed keeps its answers as they were.
+
+Changing an Action's priority is recorded there too, whether you change it yourself or ask Rebel to. It also counts: among the Actions queued and waiting for Rebel to start, higher priority goes first, and equal priorities go in the order they were queued. Rebel won't drop an Action it's already working on to start another.
+
 Context fields on both Today and Actions cards **auto-expand** as you type, so longer notes don't get cramped into a single line. Just keep typing — the field grows to fit.
 
 ### Editing an item
