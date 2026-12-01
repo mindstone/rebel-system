@@ -39,6 +39,8 @@ Rebel can package your setup into a single **transfer file** that you carry to t
 
 That's it. Everything else -- conversations, settings, memories, automations, inbox, spaces -- comes across automatically. The transfer only runs on a fresh install; if the new computer already has Rebel set up, Rebel leaves it untouched.
 
+**Moving to Windows?** Windows won't store some file names that Macs and Linux are happy with, such as `aux.json` or `NUL.txt`. If your Library has any, Rebel lists them and offers to **skip these files and continue**; everything else still comes across, and the skipped files stay safe on your old computer. To bring them too, rename them there, make a new transfer file, and choose that one instead. Restoring from your cloud works the same way.
+
 ### Restore from your cloud
 
 If you run Rebel in the cloud -- your own self-managed Fly.io instance or a Mindstone-managed one -- you can pull your whole setup back down from there, no transfer file needed. This works whether the old machine is gone for good, or you're rebuilding a machine that already has Rebel on it.
