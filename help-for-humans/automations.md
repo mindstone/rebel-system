@@ -187,6 +187,10 @@ An automation whose saved schedule is broken — for example a weekly one with n
 - Check the schedule
 - Check **Runs on** and [where automations run](#where-automations-run). Without an updated cloud and Cloud continuity, This computer work needs Rebel open. Built-ins and event-triggered automations have no Runs on control.
 
+### Something keeps posting and you can't find the automation
+
+Ask Rebel, for example “what automations are running in my cloud?” or “where is this message coming from?”. Rebel can read your cloud's own list, including each automation's last few runs and where it came from: the chat it was made in, or the automation whose run made it. If your cloud can't be reached, Rebel says so rather than reporting that nothing is there. With Cloud continuity on, every automation, wherever it was made, appears in the Automations panel on each of your connected computers, so you can pause or delete it there.
+
 ### It says “Blocked by security”
 
 - Review the staged approval
