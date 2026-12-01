@@ -106,7 +106,7 @@ Ask Rebel to show a comparison as a chart, figures as a table, or ideas as a min
 
 - **Mind maps and diagrams** — Drag and zoom around ideas, fold branches, or use **Fit** and **Read as text** on diagrams.
 - **Tracked changes** — Ask “tighten this draft and show what changed” to read removed words struck through and new words underlined. This is a comparison to read, with nothing to accept or reject.
-- **Outlines** — Fold, rename and reorder a plan or agenda, then press **Save changes** to update its source with your usual permissions.
+- **Outlines, timelines and tables** — Click an item and change it. Changes apply as you leave a field; **Undo** puts them back. An outline that mirrors a document or folder sends each change to that source and shows it once accepted.
 - **Kanban boards** — Move tasks between columns by dragging a card or choosing **Move**. A board linked to a connected service changes that service under your usual permissions. Shared boards remain read-only.
 - **Progress cards** — Show goals or budgets as bars or rings. **Update** changes a linked spreadsheet; **Refresh** reads it again. If an Update cannot be confirmed, Refresh before trying again to avoid changing it twice.
 - **Picture galleries** — Compare Library images, pick a favourite or ask for more like it.
