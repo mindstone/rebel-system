@@ -15,6 +15,7 @@ Use their data, not invented figures.
 [WHEN TO USE]
 - A page to print or open in a browser, including a tracker presented as a page, or a report needing a page layout beyond the available blocks, belongs here.
 - Anything a native view covers, including pictures to pick from (gallery), belongs in `rebel_canvas_view`; its tool description lists the available views, asked for or not, whether its data comes from the conversation, files or connectors. When the person wants to keep the view, use `rebel_save_app`. Before creating an app, look for an existing one with the same purpose (Glob **/*.rebelapp). Update an existing app when the person means that app; otherwise save alongside it under a clear name (for example with the period in the name). Offer to save at most once, only for a view the person asked for and will clearly reuse. Never schedule anything unless asked.
+- To change one item in a saved view App, read the app for ids, then use `rebel_edit_view` with `app_path`; new or replaced sections, columns or layout use `rebel_save_app` with the complete `{version, viewId, view}` wrapper.
 - A tool the person will keep using that the blocks can't express (a timer, a tracker, a checklist
   that remembers what was ticked) is a code app: follow [CODE APPS] below. Blocks first: never write
   code for a chart, table or dashboard the blocks can show.

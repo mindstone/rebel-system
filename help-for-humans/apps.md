@@ -1,6 +1,6 @@
 ---
 description: "Build, open, share and refresh apps: your pages, dashboards and small tools in Rebel"
-last_updated: "2026-11-30"
+last_updated: "2026-12-01"
 ---
 
 # Apps
@@ -10,6 +10,8 @@ An app is a page, dashboard or small tool you keep in Rebel. Ask for a weekly re
 ## Make or change an app
 
 Try “Make me a dashboard of this week's meetings” or “Build a checklist that remembers what I've ticked.” Rebel checks for an existing app first, so asking to change your dashboard updates that dashboard.
+
+Ask for a small change to an app you saved from a view, and Rebel changes just that part, leaving the rest as you set it.
 
 For a view in a conversation, choose **Save as app** to keep it. Find your apps in **Library → Apps** (Library is in the sidebar). Pin one to **Your apps**, the list in the sidebar, to keep it close, or add it to Home, the first screen Rebel opens on. **Ask Rebel to change it** starts a conversation about that app; you send the request when you're ready.
 
