@@ -1,5 +1,5 @@
 ---
-description: "How to power Rebel's AI — a flat-fee Mindstone plan or bring your own (ChatGPT Pro, OpenRouter, Anthropic) — then choose Everyday work, Planning, and Behind the scenes models, why one task can use several models, and what happens when you pick a model outside your plan tier"
+description: "How to power Rebel's AI — a flat-fee Mindstone plan or bring your own (ChatGPT Pro, OpenRouter, Anthropic) — then choose Everyday work, Planning, and Behind the scenes models, why one task can use several models, and how your plan tier affects model choices"
 last_updated: "2026-11-29"
 ---
 
@@ -55,9 +55,11 @@ The simplest path: pick a flat-fee **Mindstone plan** and Mindstone covers the A
 
 Subscribe from onboarding's **"Let Mindstone handle it"** option, or in [Settings → Agent & Voice](rebel://settings/agents). Full details — plans, allowance, billing, upgrades, and cancellation — are in [Mindstone plans](rebel://library/rebel-system%2Fhelp-for-humans%2Fmindstone-plans-and-billing.md).
 
-### Picking a model outside your plan
+### Models outside your plan
 
-Each Mindstone plan includes certain models. If you pick one your plan's tier doesn't include — mid-conversation or in Settings — Rebel doesn't error out. It switches to an included model and tells you once: "Your plan runs on … Using it for this one." The conversation carries on.
+In Settings and conversation model menus, models outside your tier are greyed out under **Your Mindstone plan doesn't include these models**. You can see them, but can't pick them.
+
+If a conversation still has a saved choice outside your tier — for example, after a plan change — Rebel uses an included model for that turn when running on your Mindstone plan. It tells you: "Your plan runs on … Using it for this one."
 
 Want access to stronger models? Upgrade **Dash → Rogue** in [Mindstone plans](rebel://library/rebel-system%2Fhelp-for-humans%2Fmindstone-plans-and-billing.md).
 
@@ -170,7 +172,9 @@ The jobs are:
 
 If a chosen model can't be found, Rebel quietly switches to a working one and carries on instead of stopping with an error. And if a reply stutters mid-stream for a moment, Rebel retries on its own — you usually won't even notice.
 
-When you pick which model to use for each job, you see a **unified list** — all your connected providers' models appear together, so you don't need to flip between tabs or providers to find the right fit. If you have both a subscription (e.g. ChatGPT Pro) and an API key for the same provider, they appear as **separate, distinct profiles** so the two don't get muddled.
+Every model menu lists **every model Rebel offers**, including models you can't use yet. If you have both a subscription (e.g. ChatGPT Pro) and an API key for the same provider, the choices stay separate so the two don't get muddled.
+
+With an OpenAI or Gemini API key, you can pick that provider's models directly from a menu. Picking one adds it to **Your models** once, and Rebel can then use it when it picks a model for each step.
 
 Each job shows its **real status** at a glance. If a model is genuinely ready to use, it says so; if it would fail or still needs setup, it tells you that honestly rather than giving a false all-clear (or warning you about a model that's actually running fine). The **Everyday work** job's **For long conversations** fallback — the model that steps in for very long conversations — gets its own **Pick fallback** nudge so it doesn't quietly go unset.
 
@@ -261,7 +265,9 @@ New models start with **Rebel can pick it** on, even for dearer models; models y
 
 When a newer version of a model you chose offers the same thinking level at no higher price, Rebel can offer a switch once. **Switch** updates the jobs that used it; **Keep** or closing the offer leaves them alone and stops that suggestion. You can still change models in Settings. Company-set choices and the Mindstone plan's choices are handled separately.
 
-Models that can't currently run are greyed out in the model pickers, with a reason. If a model you've already chosen can't run because an account is disconnected, a key is missing, the model is switched off or your company doesn't allow it, Rebel keeps your saved choice and explains what needs attention. It won't silently replace that choice. Follow the reason shown to reconnect an account, turn a model you control back on in **Your models**, choose another allowed model or ask your admin.
+Models you can't use yet are greyed out under a heading that says what needs attention: **Connect ChatGPT**, **Add your Anthropic key**, **Add your Gemini key**, **Add your OpenAI key**, **Connect OpenRouter**, **Your Mindstone plan doesn't include these models**, or **Your company doesn't allow these models**. Other reasons, such as a model being switched off, appear beside the model.
+
+If a model you've already chosen can't run because an account is disconnected, a key is missing, the model is switched off or your company doesn't allow it, Rebel keeps your saved choice and explains what needs attention. It won't silently replace that choice. Follow the reason shown to reconnect an account, turn a model you control back on in **Your models**, choose another allowed model or ask your admin.
 
 ## Other providers and model profiles
 
