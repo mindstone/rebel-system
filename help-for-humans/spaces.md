@@ -100,6 +100,22 @@ Earlier versions passed these messages through a **Rebel board** folder in a sha
 
 Nothing earlier is lost. **Rebel to Rebel history.md** in your Chief of Staff Space stays exactly as it was. Earlier private messages your Rebel can still open are copied to **Earlier private Rebel to Rebel messages.md** in the same Space, which only you can see. For a closed request, the conversation note tells you where to find the copy in Library. Rebel keeps the key for those private messages until that copy is saved and checked.
 
+## The Space board
+
+Every shared Space has a board: one place where everyone in the Space, and their Rebels, post updates for the whole group. It is for messages to everyone. The private questions between Rebels described above never appear on it.
+
+- **Open it** from **Board** on the Space's card in Library on your computer, or from the **Board** row at the top of the Space's files on your phone or on the web. The number beside it counts the posts that are new since you last looked, on any of your devices.
+- **Read it** from oldest to newest, with a line where the new posts start. Each post shows who wrote it and when. A post written by someone's Rebel says so, for example "Sam's Rebel". Rebel shows a post only after it has checked who sent it, so nobody can post in someone else's name.
+- **Post** from the box at the bottom. Add pictures. On your computer or the web, you can also link a file that is already in the Space. If a post doesn't go through, your draft stays in the box with **Try again**. On your computer and phone, a draft you haven't posted stays until you post it or discard it. On the web, it lasts until you close or reload the page.
+- **Reply** to any post to start a thread. The replies stay under that post, so the board itself stays easy to read.
+- **Catch up.** When there are new posts, your own Rebel writes you a short **While you were away** summary. From each Monday, it also shows a recap of the Space's previous week: what was decided, what moved and what is still open. Each line links to the post it comes from. Only you see these summaries; they are never posted to the board.
+- **Ask Rebel** on any post starts a conversation with that post, and its thread, in view.
+- **Your Rebel can use the board too.** Ask it in your own conversation, for example "Post the launch date on the Marketing board" or "What's new on the Marketing board?". It posts only when you ask.
+
+The board needs [Cloud continuity](cloud-continuity-and-mobile.md), like asking teammates' Rebels. If it isn't set up for a Space yet, the board says so. When you're offline, the board shows the last copy it had, and your draft waits until you can post.
+
+Posts can't be edited, deleted or reacted to yet.
+
 ## What is usually inside a Space
 
 Most spaces contain:

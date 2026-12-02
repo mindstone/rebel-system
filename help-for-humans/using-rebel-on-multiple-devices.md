@@ -88,6 +88,7 @@ Turn it on in **[Settings → Workspace → Cloud sync](rebel://settings/cloud)*
 - Manage **Actions** — the tab for requests and files needing your attention
 - Review conflicting file copies in **Actions**, choose either version or keep both, even while your laptop is off
 - Read Chief of Staff's weekly review of your Actions under **This week's review**
+- Read and post to a shared Space's **Board**, reply in threads and add pictures ([The Space board](spaces.md#the-space-board))
 - Respond to **approval requests** (tool safety, memory writes, "Ask Rebel a question" moments)
 - Use Rebel from a browser as well as the mobile app
 

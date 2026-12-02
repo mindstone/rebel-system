@@ -205,6 +205,7 @@ Tablet setup is the same process. Just with a larger screen and, one hopes, bett
 | Voice input | Yes | Yes |
 | Full settings management | No | Yes |
 | Browse and search Library files | Yes | Yes |
+| Read and post to a shared Space's board | Yes | Yes |
 
 **Connected tools on mobile:** Your desktop connections are synced to your cloud instance, so Rebel on mobile can use the same connected services without making you set them up again.
 
@@ -215,6 +216,8 @@ Tablet setup is the same process. Just with a larger screen and, one hopes, bett
 **Drafts and pages:** Email drafts and custom pages Rebel makes appear in the conversation on your phone and on the web, as they do on your computer, rather than as a text summary. Review them there, then press **Send** or **Submit** when you're ready.
 
 **Finding files:** Open **Files** and search by filename; matches from your Spaces come first. Below search, choose a Space or **Browse all files**. Use Back to return the way you came. Wide document tables scroll sideways.
+
+**Space boards:** Open **Board** at the top of a shared Space's files to read what everyone has posted, reply in threads, add pictures and see your Rebel's private catch-up. See [The Space board](spaces.md#the-space-board).
 
 **Approvals:** Tool, file and memory requests can be answered from your phone or browser. For work still running on your computer, the answer goes back there; if it is asleep, it waits. A phone notification for a waiting save can offer **Save** and **Skip** without opening the app.
 
