@@ -15,7 +15,7 @@ Take at most 40 Actions. Say what you are doing: “Looking through your Actions
 
 ## 2. Judge once per batch
 
-Gather evidence using [morning triage, step 4](../morning-triage/AUTOMATION.md#4-check-for-completions-bounded-targeted-searches-only), the single home of the evidence rules. Apply those definitions, including in fallback. Evidence must close the exact requested outcome.
+Gather evidence using [morning triage, step 4](../morning-triage/AUTOMATION.md#4-check-for-completions-targeted-searches), the single home of the evidence rules. Apply those definitions, including in fallback. Evidence must close the exact requested outcome.
 
 If an Operator id ending `::desk-clearer` is in `<operators_available>`, prefer the Chief-of-Staff space's copy and consult only it, once per batch. **The batch goes in the `sourceMaterial` argument, never in `focus`** (which is truncated). Keep `focus` to the task: verdict and reason per number, up to four unblocking questions, voice note; preserve the Operator's reply format inside `perspective`. Map numbers 1..N back to Action ids locally. `sourceMaterial` contains only whole rows like `1 | Review proposal | Acme Corp | 2026-11-16 | automation | Approved; review recorded`. No header, database ids or evidence-file paths, including for excluded items. Measure UTF-8 bytes: at most 7.5 KiB and 40 rows, title about 60 characters; never cut a row. Actions that do not fit wait for the next batch. Keep `callerContext` under 1 KiB and name the filter.
 

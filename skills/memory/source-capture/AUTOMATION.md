@@ -50,48 +50,42 @@ Capture citable sources from recent activity into memory, surface actionable ite
 6. **(Mandatory) Actions freshness check** — clean up stale action items:
    - Call rebel_inbox_list to get active items
    - **Connector/user agnostic**: resolve Actions using the systems this user normally uses for that action type. Infer the likely system from exact references first, then source provenance, `Chief-of-Staff/README.md`, connected tool packages, recent source history, and scoped feedback examples. Do not assume Gmail, Slack, Notion, Linear, GitHub, or any single connector is present.
-   - **Evidence route**: exact reference first; same source thread/page/task second; user's normal tool for that person/topic third; at most one targeted cross-system search last. If those are inconclusive, leave active.
-   - **Triage first, search second** — build a priority queue and process up to 10 per run. Prioritise: (1) overdue or due-today items, (2) items with exact email/URL/workspace/ticket references and completion-prone titles ("reply/respond/follow up/check/confirm/review/comment/approve"), (3) oldest remaining items. Skip items less than 24h old unless they have a specific email-thread reference with reply evidence. This keeps cost and time bounded without letting obvious resolved items sit behind old vague backlog.
+   - **Evidence route**: exact reference first; same source thread/page/task second; user's normal tool for that person/topic third; a targeted cross-system search last. If those are inconclusive, leave active.
+   - **Triage first, search second** — build a priority queue and check completion candidates in that order. Prioritise: (1) overdue or due-today items, (2) items with exact email/URL/workspace/ticket references and completion-prone titles ("reply/respond/follow up/check/confirm/review/comment/approve"), (3) oldest remaining items.
    - **Backlog sweep exception**: if the user explicitly asks for a first-time cleanup / backlog sweep / "go through all my Actions", process all active items once in batches using the same priority order and high-confidence rules. First produce a dry-run receipt with counts by outcome (resolved, stale/obsolete, leave active, needs user review) and connector work performed. Only mark items resolved/dismissed after the user authorises the specific cleanup result.
-   - **Hard budget stop**: use the existing automation cadence only. This step's lookups stop at the item cap above or after 30 read-only connector calls made in this step, whichever comes first; calls made in earlier steps don't count. Reaching either limit completes this step's lookups for this run. Actions left active, whether unchecked at a limit or checked without conclusive evidence (a thread that can't be read included), are this step's normal outcome: say in your summary how many were left and why, and don't end with `Incomplete:` for them. That never covers an archive or other write in this step that failed or whose outcome is unknown, or a required read or write that failed elsewhere in the run. Do not start a new background resolver, crawl whole workspaces, fetch large document bodies, or run per-item LLM judging. Backlog sweeps are dry-run receipts in batches and require user authorisation before applying.
+   - **Leaving items active:** Actions left active after being checked without conclusive evidence (a thread that can't be read included) are this step's normal outcome: say in your summary how many were left and why, and don't end with `Incomplete:` for them. That never covers an archive or other write in this step that failed or whose outcome is unknown, or a required read or write that failed elsewhere in the run. Do not start a new background resolver or crawl whole workspaces. Don't schedule extra runs to finish the list. Backlog sweeps are dry-run receipts in batches and require user authorisation before applying.
    - Determine which email tools are available (Gmail: gmail:list_messages / gmail:get_message; Outlook: Microsoft365Mail tools). Use whichever the user has connected.
    - For each triaged item, determine its type from the title:
      a. **Email-action items** (title contains "reply to", "respond to", "follow up" + a person/company name, "email X about"):
-        - Use a **targeted** search: search sent mail for the specific person/company/subject mentioned in the title (e.g., `from:me to:taberna newer_than:5d`). Match the search window to the item age, cap at 14 days. Do NOT fetch all sent mail.
+        - Use a **targeted** search: search sent mail for the specific person/company/subject mentioned in the title (e.g., `from:me to:taberna newer_than:<item age>`). Match the search window to the item's age. Do NOT fetch all sent mail.
         - If the item has an email reference with threadId and messageId, fetch that specific thread (cheapest check — do this first)
         - If the item has an email reference with a provider field, use that provider's tools; otherwise try all available email tools
         - If no threadId, search by person name, company name, or subject keywords
         - A colleague replying in the same thread counts as resolved
         - Do NOT require exact name matching — search for partial names, company names, or email domains
-        - The 24h age guard does NOT apply to email items — if evidence of a reply exists, archive regardless of item age
      b. **Meeting/calendar items** (title contains "prep for", "prepare for", or has a relevantDate):
         - If the meeting/event date has passed by 24h+, archive
      c. **Messaging/communication items** ("respond to X in [channel/Teams]", "send X to Y", "share X with Y", "tell Y about X", "let Y know", "message Y", "ping Y", "forward X to Y", "notify Y", "ask Y about X", "loop in Y", "update Y on X", "check with X", "confirm with X"):
         - Use `list_tool_packages()` to discover connected messaging tools (Slack, Microsoft Teams, etc.)
         - If the item has a URL/workspace reference to a Slack/Teams thread, inspect that specific thread first. Only search more broadly if the reference is missing or inconclusive.
-        - Search the user's connected messaging platforms for recent messages from the user mentioning the person or topic (match search window to item age, cap at 14 days)
+        - Search the user's connected messaging platforms for recent messages from the user mentioning the person or topic (match the search window to the item's age)
         - For "send/share" items: search for messages from the user to or mentioning the named person, containing keywords from the item (e.g., for "Send Jane Doe the bird ID app name", search for messages from the user mentioning "Jane Doe" and "bird" or "Merlin")
         - For communication-derived scheduling/follow-up items ("schedule/sync/call/meet/follow up with X"), use the originating communication system first, then the user's normal communication system for that person/topic. Archive when later same-thread, same-person, or same-topic evidence shows the sync/call happened, was scheduled, was cancelled, or is no longer needed. This applies to Slack, Teams, email, CRM comments, or any connected communication tool — do not hardcode one platform.
         - For "check/confirm with" items: archive when the referenced thread or a targeted recent search shows an explicit answer, decision, confirmation, or "handled/done" update from the named person, the user, or another clearly responsible teammate. A mere mention of the topic is not enough.
         - Use whichever messaging tools are available — do not assume any specific platform
-        - Cap at 2 messaging searches per item to keep cost bounded
         - Only archive when you find HIGH confidence evidence of completion
-        - The 24h minimum age guard applies
      d. **Document/review items** ("review X in Notion", "comment on X", "approve X", "check X doc", "review X criteria/proposal/spec"):
         - If the item has a URL/workspace reference, inspect that exact document/page/comment first. Do not crawl unrelated documents.
         - Archive when you find HIGH confidence evidence that the user approved/commented/edited, the user discussed or used the feedback in a later meeting/call, the requested reviewer has resolved the comment, the document status changed to approved/final/done, or the source thread explicitly says the review was handled by someone else.
         - Do NOT archive merely because the document exists, was updated, or contains the same topic keywords.
-        - Cap at 1 document lookup plus 1 targeted messaging search per item.
-        - The 24h minimum age guard applies.
      e. **Other items** (e.g., "Fix bugs", "Add instructions to Notion"):
-        - Check connected messaging platforms for mentions of the task topic in the last few days
+        - Check connected messaging platforms for mentions of the task topic (match the search window to the item's age)
         - Check calendar for related completed events
         - For "push", "ship", "release", "deploy", "merge", "commit", "document", "fix", or "implement" items, check GitHub/Linear/Git evidence when available. Archive when a matching commit, merged PR, closed issue, or release note clearly covers the requested work. If a teammate owns/completed the work and the user has no remaining decision/action, archive as handled.
         - For meeting-prep items, check calendar status and later availability signals. Archive/dismiss when the user declined, is out of office during the event, or explicitly said they will not attend. Do not ask the user to prep for a meeting they are not attending.
         - For system receipts and automation logs ("memory hygiene completed", "draft saved", "source capture complete", "cleanup receipt"), dismiss/archive once recorded. These are audit trail entries, not Actions.
         - For delegated tasks ("a colleague said they would check", "the manager is working on", "Jane Doe will confirm"), archive/dismiss unless the item clearly asks the user to follow up by a deadline. Other people's owned work should not stay in the user's active Actions.
         - Only archive when you find HIGH confidence evidence of completion
-        - The 24h minimum age guard applies to non-email items
      f. **Items with Linear/GitHub/Asana references** (item has references with kind 'linear', 'github', or 'asana'):
         - Check the relevant tool: Linear `get_issue` for status, GitHub `issues:get` or `pull_requests:get` for state, Asana `search_objects` for completion
         - If the issue/PR/task is closed, merged, or completed → archive

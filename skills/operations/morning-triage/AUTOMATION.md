@@ -24,7 +24,7 @@ Ultrathink.
 
 Read `rebel-system/skills/memory/source-capture/action-finder.md` and apply it to all activity loaded in step 1 since the last run, with `source: { kind: 'automation', automationId: 'system-morning-triage', automationName: 'morning-triage' }`. Source Capture creates meeting prep.
 
-### 3. Enrich existing items (oldest first, max 15 per run, skip items < 12h old)
+### 3. Enrich existing items (oldest first)
 
 For each existing item:
 
@@ -37,34 +37,33 @@ b. **Missing dueBy** — If a follow-up without `dueBy`:
 
 c. **Missing tags** — If no tags but the topic is clear, add 1-3 relevant tags
 
-### 4. Check for completions (bounded, targeted searches only)
+### 4. Check for completions (targeted searches)
 
 When archiving in this step, always pass `resolution` (see Rules) — `'completed'` when there's evidence it's done, `'stale'` when it's no longer relevant.
 
 **Connector/user agnostic:** resolve Actions using the systems this user normally uses for that action type. Infer the likely system from exact references first, then source provenance, `Chief-of-Staff/README.md`, connected tool packages, recent source history, and scoped feedback examples. Do not assume Gmail, Slack, Notion, Linear, GitHub, or any single connector is present.
 
-**Evidence route:** exact reference first; same source thread/page/task second; user's normal tool for that person/topic third; at most one targeted cross-system search last. If those are inconclusive, leave active.
+**Evidence route:** exact reference first; same source thread/page/task second; user's normal tool for that person/topic third; a targeted cross-system search last. If those are inconclusive, leave active.
 
-Build a priority queue and check up to 15 completion candidates per run. Prioritise: (1) overdue or due-today items, (2) items with exact email/URL/workspace/ticket references and completion-prone titles ("reply/respond/follow up/check/confirm/review/comment/approve"), (3) oldest remaining items. Skip items less than 24 hours old unless they have a specific email-thread reference with reply evidence. This keeps connector cost bounded even when the Actions list is large, without letting obvious resolved items sit behind old vague backlog.
+Build a priority queue and check completion candidates in that order. Prioritise: (1) overdue or due-today items, (2) items with exact email/URL/workspace/ticket references and completion-prone titles ("reply/respond/follow up/check/confirm/review/comment/approve"), (3) oldest remaining items.
 
 **Backlog sweep exception:** if the user explicitly asks for a first-time cleanup / backlog sweep / "go through all my Actions", follow the [actions-review skill](../actions-review/SKILL.md). It carries the interactive receipt, approval, questions and drafts; this step remains the home of the evidence rules.
 
-**Hard budget stop:** use the existing automation cadence only. This step's lookups stop at the item cap above or after 30 read-only connector calls made in this step, whichever comes first; calls made in earlier steps don't count. Reaching either limit completes this step's lookups for this run. Actions left active, whether unchecked at a limit or checked without conclusive evidence (a thread that can't be read included), are this step's normal outcome: say in your summary how many were left and why, and don't end with `Incomplete:` for them. That never covers an archive or other write in this step that failed or whose outcome is unknown, or a required read or write that failed elsewhere in the run. Do not start a new background resolver, crawl whole workspaces, fetch large document bodies, or run per-item LLM judging. Backlog sweeps are dry-run receipts in batches and require user authorisation before applying.
+**Leaving items active:** Actions left active after being checked without conclusive evidence (a thread that can't be read included) are this step's normal outcome: say in your summary how many were left and why, and don't end with `Incomplete:` for them. That never covers an archive or other write in this step that failed or whose outcome is unknown, or a required read or write that failed elsewhere in the run. Do not start a new background resolver or crawl whole workspaces. Don't schedule extra runs to finish the list. Backlog sweeps are dry-run receipts in batches and require user authorisation before applying.
 
 For email-action items ("reply to", "follow up with", "email X about"):
 - If the item has an email reference with threadId/messageId, fetch that specific thread first
-- If no thread reference exists, search sent mail for the specific person/company plus subject/topic keywords (last 7 days)
+- If no thread reference exists, search sent mail for the specific person/company plus subject/topic keywords (match the search window to the item's age)
 - If same-thread reply evidence or a high-confidence person+topic match is found, archive via `rebel_inbox_update` with `archived: true`, `resolution: 'completed'`, and an `evidenceNote` naming the reply evidence
 
 For messaging/communication items ("respond to X in [channel/Teams]", "send X to Y", "share X with Y", "tell Y about X", "let Y know", "message Y", "ping Y", "forward X to Y", "notify Y", "ask Y about X", "loop in Y", "update Y on X", "check with X", "confirm with X"):
 - Use `list_tool_packages()` to discover connected messaging tools (Slack, Microsoft Teams, etc.)
 - If the item has a URL/workspace reference to a Slack/Teams thread, inspect that specific thread first
-- Search the user's connected messaging platforms for recent messages (last 7 days) from the user mentioning the person or topic in the item title
+- Search the user's connected messaging platforms for recent messages (match the search window to the item's age) from the user mentioning the person or topic in the item title
 - For communication-derived scheduling/follow-up items ("schedule/sync/call/meet/follow up with X"), use the originating communication system first, then the user's normal communication system for that person/topic. Archive when later same-thread, same-person, or same-topic evidence shows the sync/call happened, was scheduled, was cancelled, or is no longer needed. This applies to Slack, Teams, email, CRM comments, or any connected communication tool — do not hardcode one platform.
 - For "check/confirm with" items, archive when the referenced thread or a targeted recent search shows an explicit answer, decision, confirmation, or "handled/done" update from the named person, the user, or another clearly responsible teammate. A mere topic mention is not enough.
 - If same-thread, same-person, or same-topic evidence shows the sync/call happened or was scheduled, archive via `rebel_inbox_update` with `archived: true`, `resolution: 'completed'`, and an `evidenceNote` naming the completion message
 - If that evidence shows the sync/call was cancelled or is no longer needed, archive via `rebel_inbox_update` with `archived: true`, `resolution: 'stale'`, and an `evidenceNote` naming the cancellation/no-longer-needed evidence
-- Cap at 2 messaging searches per item to keep cost bounded
 
 **Important:** Messaging follow-ups created in step 2 (Slack or Teams replies) must be checked here — match "respond to" items that mention a channel or "Teams" as messaging items, not email items.
 
@@ -72,8 +71,6 @@ For document/review items ("review X in Notion", "comment on X", "approve X", "c
 - If the item has a URL/workspace reference, inspect that exact document/page/comment first. Do not crawl unrelated documents.
 - Archive when there is HIGH confidence evidence that the user approved/commented/edited, the user discussed or used the feedback in a later meeting/call, the requested reviewer resolved the comment, the document status changed to approved/final/done, or the source thread explicitly says the review was handled by someone else.
 - Do NOT archive merely because the document exists, was updated, or contains the same topic keywords.
-- Cap at 1 document lookup plus 1 targeted messaging search per item.
-- The 24h minimum age guard applies.
 
 For implementation/shipping/documentation items ("push X", "ship X", "release X", "deploy X", "merge X", "document X", "fix X", "implement X"):
 - Check GitHub/Linear/Git evidence when available. Archive when a matching commit, merged PR, closed issue, or release note clearly covers the requested work.
@@ -107,9 +104,7 @@ Log: N new items created, M items enriched, K items archived. Be brief.
 - **Use structured data, not the visual app UI.** Actions state must come from `rebel_inbox_list`, `rebel_inbox_query`, and `rebel_inbox_update`. Do not use `rebel_navigate_app`, `rebel_get_app_screenshot`, screenshot-capture skills, or any live UI inspection to understand Actions.
 - **Do NOT archive user-request items** — the user explicitly added them.
 - **Drafts/clarifying questions are a caution flag, not an absolute block.** Do not archive a pending draft just because it exists. However, if exact source/reference evidence or a targeted search shows the underlying open loop was already completed by the user or another responsible teammate, archive it. Example: an item drafted as "ask Alex whether Operators is feature-flagged" can resolve if Alex/product already answered that in the referenced thread.
-- **Do NOT archive items less than 24 hours old.**
 - **Prefer targeted email searches** over broad ones to minimize API usage and cost.
-- **Cap at 15 existing items per enrichment run** to keep cost bounded.
 - **Resolve from evidence, not vibes.** Do not archive because a related topic was mentioned; archive only when the evidence closes the user's open loop.
 - **Backlog sweep receipts should be user-facing.** After an authorised backlog sweep, report: "Rebel found X Actions that were already handled and cleared them." Keep the receipt short; do not create a new Action for the receipt.
 - **Every archive passes `resolution`.** Use `resolution: 'completed'` when there is evidence the task is genuinely done (reply sent, PR merged, issue closed, document finalised) — it lands in Completed, attributed to Rebel. Use `resolution: 'stale'` when the item is no longer relevant rather than done (past meeting, non-attendance, superseded, system receipts, delegated work) — it lands in the Auto-archived log the user reviews. Pass the evidence in `evidenceNote` (preferred) or `archiveReason`.

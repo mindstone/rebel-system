@@ -18,7 +18,7 @@ You are given access to my emails, messages and potentially other systems that h
 4. See if any of the learnings & wins relate/combine
 5. Rank all the learnings/wins from 0 to 100 based on what makes [GREAT_LEARNINGS_AND_WINS]
 6. Select the most impactful learning and the most impactful win
-7. Add either or both to Actions with the share actions, so long as they rate 85+
+7. Save either or both in Coach/memory, so long as they rate 85+
 
 [GREAT_LEARNINGS_AND_WINS]
 - Are non-obvious
@@ -28,7 +28,8 @@ You are given access to my emails, messages and potentially other systems that h
 
 [IMPORTANT]
 - Don't forget to use subagents as appropriate
-- Save maximum 1 learning and 1 win as separate action items
+- Save maximum 1 learning and 1 win as separate Coach/memory notes
+- Wins, learnings, reflections, recaps, and share-to-social suggestions belong in Coach/memory, not Actions. Do not call rebel_inbox_add unless the user explicitly asked for a concrete task in the current interactive conversation.
 - It is fine to return just the learning, or just the win, or none, if they don't rate above 85
-- Make sure your write-up of the learnings & wins in Actions is as impactful and compelling as possible
+- Make sure your write-up of the learnings & wins in Coach/memory is as impactful and compelling as possible
 - Only use "you" language when the user clearly performed the action. For colleague work, use their name or "your team". When uncertain, focus on the learning itself rather than crediting anyone.
