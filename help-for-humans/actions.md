@@ -40,6 +40,16 @@ Rebel also adds items on your behalf. **Morning Triage** runs at 07:30 each day 
 
 All three use the same judgement: does something personally need you to act? A newsletter, an FYI or work that's already handled doesn't need another checkbox.
 
+### Suggested Actions
+
+When Rebel is less sure something needs you, it suggests it instead of adding it. Suggestions sit in a **Suggested** group at the top of your Active list as Action cards. The newest one is open; past four, **Show all** lists the rest.
+
+- **Start a new conversation** — start it right there on the card. Anything you type in **Anything to add?** goes along with the details Rebel already gathered.
+- **Add to Actions** — keep it as an ordinary Action for later.
+- **Dismiss** — Rebel won't suggest it again. **Not useful** or **Not an action** tells it why.
+
+If a suggestion says **May be the same as** another Action, click the name to open that Action. If they aren't the same, choose **Not the same**: Rebel remembers your answer and stops linking the two.
+
 
 ## Quality Filtering
 
