@@ -1,6 +1,6 @@
 ---
 description: "How to schedule recurring or event-triggered work in Rebel, including built-in automations, transcript triggers, meeting and calendar automations, and run status meanings"
-last_updated: "2026-11-26"
+last_updated: "2026-12-02"
 ---
 
 # Automations
@@ -160,6 +160,15 @@ From the Automations area, you can:
 You can also reply in a run's conversation to ask a follow-up. Your reply is treated like any other chat: approvals ask as usual, and it doesn't borrow the automation's "for this automation" permissions.
 
 To see automation runs in the conversation list, open the filter and choose **Show → Automations**. Show starts on **Your conversations** and applies in every tab, including **All**. Choose **Messages** for Slack threads, **Meeting recaps** for recaps, or **All conversations** to see every source together. A count beside a choice shows how many conversations need you. Each run is also available from its history in [Automations](rebel://automations).
+
+## Automations that work for a Role
+
+An automation can belong to a Role: one of your [Operators](library://rebel-system/help-for-humans/operators.md), such as a Customer Success Operator that reviews your accounts every Monday. To give an automation a Role, ask Rebel: "Make the weekly account review work for Customer Success". To take it away again, ask Rebel to remove the Role. [Built-in automations](#built-in-automations), the ones Rebel comes with, can't have a Role.
+
+- In [Automations](rebel://automations), the automation shows **Works for <Role>**. Click it to open that Role on your [Team page](rebel://team), where your Operators live.
+- The **Role** filter shows only one Role's automations.
+- The Role's card on your Team page lists its automations. Open one to go straight to it, with its run history open, including runs from before it had the Role. **Back** returns you to the Role.
+- When a Role's automation suggests Actions (to-dos Rebel puts on your Actions list for you to accept), each one shows the Role and the automation it came from, for example "Customer Success · Weekly account review".
 
 ## Approvals still apply
 
