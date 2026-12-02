@@ -92,7 +92,7 @@ A sidebar down the left lets you switch between seven views:
 
 **Handled for you** — Things Rebel closed out on its own judgement: stale items it tidied away on your behalf, each with the reason and a one-click **Restore**, alongside items it decided were already done. (See **Auto-archived** below.)
 
-Use **Search** above the list, and **From** (filter by source), **Priority** and **Label** in the sidebar, to narrow things down. On desktop, **Search** also offers your labels under **Tags**: the same choice as **Label**, a step closer. In **Up Next**, only tags you pick there narrow the list. On the web and your phone, use the **Label**, **Priority** and **From** dropdowns. If your filters leave the list empty, a **Clear filters** button appears so you're never stuck staring at nothing wondering where everything went.
+Use **Search** above the list, and **From** (filter by source), **Priority**, **Label** and **Space** in the sidebar, to narrow things down. On desktop, **Search** also offers your labels under **Tags**: the same choice as **Label**, a step closer. In **Up Next**, only tags you pick there narrow the list. On the web and your phone, use the **Label**, **Priority**, **From** and **Space** dropdowns (**Space** shows once an Action is filed in a Space). If your filters leave the list empty, a **Clear filters** button appears so you're never stuck staring at nothing wondering where everything went.
 
 When an item is waiting, it says what for and, when known, how long: "Waiting for your answer · 20 min", say.
 
