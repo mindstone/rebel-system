@@ -261,13 +261,14 @@ On a **Mindstone-managed plan**, turns you send or record from your phone — in
 
 If a file changes in two places before those changes sync, Rebel keeps both copies in your cloud and puts them in one review list. You can answer from your laptop, phone or the web; you do not need to wake your laptop just to choose.
 
-- **On your phone or the web:** open the **Actions** tab, where Rebel lists things needing your attention, and look for **Files changed in two places**.
+- **On your phone or the web:** open the **Actions** tab, where Rebel lists things needing your attention, and look for **Files that need your choice**.
 - **On your laptop:** choose **Review conflicts** in the file-conflict notice. For a shared Space, you can also open **Settings → Workspace → Spaces → Sync details**.
 
 Preview the copies, then choose which to keep:
 
 - **Use your laptop's copy** or **Use the copy in your cloud** — use that version for the file. Shared Spaces name the copies instead, such as **Rebel's copy** and **The copy in Google Drive**.
 - **Keep both** — keep both versions as separate files. The choice shows the other file's name when available.
+- **When only one place has the file** — the row says where it is, such as **Only on this computer** or **Only in the Space**, and the choice that would remove it reads **Delete from …**. Rebel asks before deleting the only copy: choose **Delete it** to go ahead, or **Cancel**.
 - **Merge…**, when offered on your laptop — ask Rebel to combine the copies, review or edit the proposal, then choose **Use merged copy**. This option is not offered on phone or web.
 
 Choosing a version saves your answer; it does not always change the file immediately. For a laptop file, the message depends on where you view the list:
