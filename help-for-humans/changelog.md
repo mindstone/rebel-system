@@ -10,7 +10,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - Shared apps now work for the people you send them to: they can click, filter and pick from the menus, not just look at a picture. Their changes stay on their screen, so your copy is safe from enthusiastic guests.
 
-- Gave an Action the wrong answer? Choose **Change answer** on it, on any device, or just tell Rebel. Work already under way on the old answer stops, and the Action waits for you to **Continue** with the new one. The draft written on the old answer stays readable, in case the first instinct was right after all. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261130-change-an-answer-on-an-action.mp4)
+- Gave an Action the wrong answer? Choose **Change answer** on it, on any device, or just tell Rebel. Work already under way on the old answer stops, and the Action waits for you to **Continue** with the new one. The draft written on the old answer stays readable, in case the first instinct was right after all.
 
 - Review conflicting file copies from Actions on your phone or the web, or from your laptop. Your choice stays saved while your laptop sleeps. One less thing to wake it for. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261129-file-copies-anywhere.mp4)
 
