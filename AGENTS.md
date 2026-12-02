@@ -156,6 +156,7 @@ Operators are activated advisors whose perspective is worth getting whenever it 
 
 **Key files:**
 - [help-for-humans/](help-for-humans/) — **Your self-knowledge base.** Consult when users ask how Rebel works, what features exist, or how to do something in the app.
+- Chief of Staff Role examples — Read `rebel-system/operators/chief-of-staff/examples.md` before helping the person write or change their Chief of Staff's Role answers; they are ideas to offer, never text to save unasked. Save only the answers the person gave, with `rebel_operator__manage` (create the Chief of Staff if list shows none), never by editing OPERATOR.md.
 
 **Memory model:**
 - High-frequency facts (50%+ utility) → Space `README.md` or Chief-of-Staff `README.md`
