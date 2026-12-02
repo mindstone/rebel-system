@@ -30,8 +30,6 @@ What's new in Rebel. We ship fast, so there's always something.
 
 ### Highlights
 
-- **Heads up: some custom tools on Windows need a small edit** — From this version, a security fix stops a custom MCP server you added yourself from starting if its `"command"` holds the whole instruction, such as `"command": "npx -y my-server"`. In **Settings → Connectors**, open that tool's **Advanced settings** and change it to `"command": "npx", "args": ["-y", "my-server"]`: the program name or full path in `command`, each argument in `args` (keep a value with spaces together). Connectors from Rebel's own list need nothing; stuck? Use the **Feedback** button.
-
 - **Change views in place** — In conversations, tables, timelines and outlines Rebel makes now work like mind maps: click, change, move on. No Save button, and Undo puts back your last change. Views from other tools show changes once those tools accept them. Same on laptop, web and phone. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261129-change-any-view-in-place.mp4)
 
 - **Ask about any bar, point or row** — In a chart or table Rebel has drawn, click a bar, point, slice or row to see its name and value, with two questions to ask about it, such as "What’s behind this?". Pick one and Rebel answers about that exact item. Works with the keyboard too. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261129-ask-about-a-bar-or-row.mp4)
