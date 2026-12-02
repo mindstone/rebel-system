@@ -30,7 +30,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 ### Highlights
 
-- **Change views in place** — In conversations, tables, timelines and outlines Rebel makes now work like mind maps: click, change, move on. No Save button, and Undo puts back your last change. Views from other tools show changes once those tools accept them. Same on laptop, web and phone. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261129-change-any-view-in-place.mp4)
+- **Change views in place** — In conversations, tables, timelines and outlines Rebel makes now work like mind maps: click, change, move on. No Save button, and Undo puts back your last change. Views from other tools show changes once those tools accept them. Same on laptop, web and phone.
 
 - **Ask about any bar, point or row** — In a chart or table Rebel has drawn, click a bar, point, slice or row to see its name and value, with two questions to ask about it, such as "What’s behind this?". Pick one and Rebel answers about that exact item. Works with the keyboard too. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261129-ask-about-a-bar-or-row.mp4)
 
