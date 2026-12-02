@@ -90,7 +90,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - **Drafts and pages, buttons included** — On phone and web, email drafts and custom pages Rebel makes now appear in the conversation instead of a text summary. Review them there, then press Send or Submit when you're ready. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261129-answers-from-your-web-conversation.mp4)
 
-- Council Mode, where several AI models answer your question side by side, now tells you where they agree, where they part ways and why, and the questions nobody thought to ask.
+- Council Mode, where several AI models answer your question side by side, now tells you where they agree, where they part ways and why, and the questions nobody thought to ask. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261129-council-says-where-it-splits.mp4)
 
 - Key figures, tables and tracked changes now draw properly on your phone, in conversations, pinned views and saved Apps. Tables sort, filter and scroll sideways; Copy details still gets every row.
 
