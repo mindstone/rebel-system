@@ -54,7 +54,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - Ask for a small change to an app you saved from a view and Rebel now changes just that part, keeping the rest as you left it. One status update, no furniture rearranged.
 
-- Every model menu now lists every model Rebel offers. The ones you can't use yet are greyed out under a heading that says what to connect first, such as "Add your OpenAI key". Added your own OpenAI key? You can now pick OpenAI's models directly, and once you've picked one, Rebel can use it when it picks the best model for each step. If you've connected ChatGPT, you'll also find GPT-5.6 Sol in the list. Fewer disappearing acts. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261130-every-model-in-the-menu.mp4)
+- Every model menu now lists every model Rebel offers. The ones you can't use yet are greyed out under a heading that says what to connect first, such as "Add your OpenAI key". Added your own OpenAI key? You can now pick OpenAI's models directly, and once you've picked one, Rebel can use it when it picks the best model for each step. If you've connected ChatGPT, you'll also find GPT-5.6 Sol in the list. Fewer disappearing acts.
 
 - When a button on an Action takes you back to the conversation the Action came from, it now says **Open original conversation**, so you know where you are going before you click. Board results say **Open result conversation**, to match.
 
