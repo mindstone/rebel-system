@@ -1,6 +1,6 @@
 ---
 description: "How company-provided AI keys reach each person's Rebel: where admins set them in the Transformation Engine, what each key status means (Not set, Set, Claimed by the app, Waiting for them to sign in), what to do when a key looks stuck (usually: update Rebel), replacing and removing keys, Fireworks and OpenRouter keys made in bulk, Fireworks key rotation, former members, and what the Rebel backend does and doesn't keep."
-last_updated: 2026-11-12
+last_updated: 2026-12-02
 ---
 
 # Company-provided keys
@@ -155,7 +155,7 @@ No. See [What data can leave Rebel](rebel://library/rebel-system%2Fhelp-for-huma
 They're the same three, in the same order: the Transformation Engine's Thinking, Working and Background are Planning, Everyday work and Behind the scenes in Rebel's Settings, and Planner, Main work and Behind the Scenes in some of Rebel's messages.
 
 **I see "Rebel couldn't verify which account owns this organization setting."**
-Sign out of Rebel and back in. If it continues, tell your admin.
+It means Rebel couldn't yet confirm your company's AI settings for your account, so it paused chats that use your company's chosen model until it can. Nothing is wrong with your account. Update Rebel to the latest version: it now clears this by itself the next time it checks in with your company's settings (every few minutes, or when you open Settings), even when an older company key (the private code your company gave Rebel to use its AI account, kept on your computer) can no longer be read. There's nothing for you to delete or move. If it still appears, sign out and back in. If Rebel then tells you to ask your admin, the company key isn't usable on this computer: your admin sends you a new one with **Replace**, which changes only your key (see ["Your company's AI key isn't on this computer yet"](#your-companys-ai-key-isnt-on-this-computer-yet)).
 
 ## Related
 
