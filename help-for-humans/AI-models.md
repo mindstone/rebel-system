@@ -285,7 +285,7 @@ Connecting your own model or a company gateway? See [Custom models and gateways]
 
 ## Have each answer reviewed
 
-For a second look at each answer, turn on **Auto review** in the session settings beside the message box and choose a **Reviewer**. Rebel revises the answer or confirms it stands. **Use for new conversations too** keeps that reviewer for future conversations.
+For a second look at each answer, turn on **Auto review** in the session settings beside the message box and choose a **Reviewer**. Rebel revises the answer or confirms it stands. It keeps the first answer back until the review ends; if the review fails or is stopped, you get that first answer in full. **Use for new conversations too** keeps that reviewer for future conversations.
 
 It is off by default and adds time and usage. See [Auto review](rebel://library/rebel-system%2Fhelp-for-humans%2Fmulti-model-council-mode.md#auto-review) for setup, costs and the replies it skips.
 
