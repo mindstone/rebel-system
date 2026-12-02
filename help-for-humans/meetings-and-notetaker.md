@@ -76,7 +76,7 @@ On a board people can edit, everyone can vote on a card with its up and down arr
 
 Once the board is shared, choose **Show in meeting** on the meeting card to put it on screen in the call as the notetaker's shared screen, so everyone sees it without opening the link. **Stop showing** takes it off screen. You can also just ask Rebel to show the board in the meeting.
 
-You can add and edit board notes from your phone or browser. Open the meeting conversation and select a card to edit it. With Rebel open and connected on your computer, the phone and browser also offer **Board type**, sharing and **Show in meeting** controls. Changing the board type keeps people's saved notes. Cards can be marked **Open** or **Decided**.
+You can add and edit board notes from your phone or browser. Open the meeting conversation and select a card to edit it. While the guest link is open, **Guests can edit** is also available on phone and browser, even when Rebel on your computer is closed or disconnected. **Board type**, sharing and **Show in meeting** still need Rebel open and connected on your computer. Changing the board type keeps people's saved notes. Cards can be marked **Open** or **Decided**.
 
 You can also ask Rebel in the meeting conversation to add, change, move or remove a card, for example "put the points from this link on the board". Rebel changes just that card, and its cards stay on the board as the board keeps up with the meeting, the same as yours.
 

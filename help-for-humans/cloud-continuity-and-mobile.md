@@ -233,9 +233,9 @@ If a conversation seems missing, check the current filter, pull to refresh, and 
 
 Basic meeting recording works on mobile — start a recording from the app, and Rebel captures the audio in chunks and uploads it for transcription. Expect a recording to produce around 250-300 MB of data per two-hour meeting, so prefer Wi-Fi when you can.
 
-While recording on your phone, tap **Show board** for a large view of decisions, actions and open questions. You can also ask Rebel on your phone or in the browser what has been said so far in a phone or watch recording.
+While recording on your phone, tap **Show board** to see the live board first, with every non-empty column and every card in full, including people's edits. **From the notes** follows with every decision, action and question from the meeting notes that isn't already on the board. If there's no board or it's empty, you'll see just those items from the notes. You can also ask Rebel on your phone or in the browser what has been said so far in a phone or watch recording.
 
-To edit live meeting board notes, open the meeting conversation on phone or web. Choosing a board type, sharing it or showing it in the call also needs Rebel open and connected on your computer. See [Live meeting board](rebel://library/rebel-system%2Fhelp-for-humans%2Fmeetings-and-notetaker.md#live-meeting-board). Use the meeting notetaker for its spoken answers and interactive avatar.
+To edit live meeting board notes, open the meeting conversation on phone or web. While the guest link is open, **Guests can edit** also works from phone or web, even when Rebel on your computer is closed or disconnected. Choosing a board type, sharing it or showing it in the call still needs Rebel open and connected on your computer. See [Live meeting board](rebel://library/rebel-system%2Fhelp-for-humans%2Fmeetings-and-notetaker.md#live-meeting-board). Use the meeting notetaker for its spoken answers and interactive avatar.
 
 ### Record from your watch
 
