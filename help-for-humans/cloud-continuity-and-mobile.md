@@ -1,6 +1,6 @@
 ---
 description: "How to set up cloud continuity so Rebel works on your phone, tablet, or browser — step-by-step setup, pairing, privacy, limitations, and troubleshooting"
-last_updated: "2026-11-30"
+last_updated: "2026-12-02"
 ---
 
 # Cloud Continuity: Use Rebel on Your Phone, Tablet, or Browser
@@ -208,6 +208,8 @@ Tablet setup is the same process. Just with a larger screen and, one hopes, bett
 | Read and post to a shared Space's board | Yes | Yes |
 
 **Connected tools on mobile:** Your desktop connections are synced to your cloud instance, so Rebel on mobile can use the same connected services without making you set them up again.
+
+**Summary of the work:** After an answer involving research or actions, a summary card shows what Rebel did and delivered, just as on your computer. Tap **See the work** to inspect the recorded steps. Stopped work says **Work stopped** and keeps the steps so far; plain replies have no card.
 
 **Exploring views:** In the browser, click or tap a chart bar, point, slice or table row to see its value, then choose a suggested question to ask Rebel about it. Amount flow views offer the same questions on phone and web. In a table you can change, clicking a row opens it for editing instead; use its **Ask Rebel** button to ask about it. Shared views let you inspect values only.
 

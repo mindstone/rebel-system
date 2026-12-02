@@ -1,6 +1,6 @@
 ---
 description: "What syncs — and what does not — when you use Rebel on more than one computer, or with the web and mobile companions"
-last_updated: "2026-11-30"
+last_updated: "2026-12-02"
 ---
 
 # Using Rebel on Multiple Devices
@@ -83,6 +83,7 @@ Turn it on in **[Settings → Workspace → Cloud sync](rebel://settings/cloud)*
 
 - Open the **Conversations** tab on mobile
 - Continue existing conversations
+- See the same [summary of the work](rebel://library/rebel-system%2Fhelp-for-humans%2FRebel-interface.md#conversations) after research or actions, with **See the work** to open the recorded steps
 - Start a **new** conversation
 - Use the message composer to **type and send** messages (including voice input and attachments on mobile)
 - Manage **Actions** — the tab for requests and files needing your attention
