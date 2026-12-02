@@ -27,6 +27,8 @@ Ask Rebel to set up updates when you want them: on a schedule or when you open t
 
 You can choose **Keep this current** while saving a view as an app, or afterwards. **When I open it** refreshes on opening, at most once every 15 minutes. The app shows its linked update schedules and last runs; open an automation there to change it, or run it now. The last snapshot stays visible while an update runs.
 
+An app saved in a Space (one of your Library's top-level folders) has a thin frame in that Space's colour, so you can tell where it lives at a glance.
+
 If an update needs your OK, review the request in Rebel. If an update fails, the last saved data stays visible with a notice.
 
 ## Ask about a value

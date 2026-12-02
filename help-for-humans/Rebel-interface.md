@@ -103,7 +103,7 @@ Press **Send**, or tell Rebel “send it” beneath an email draft to send what 
 
 ### Views you can work with
 
-Ask Rebel to show a comparison as a chart, figures as a table, or ideas as a mind map. It may offer a view when that makes an answer clearer. Ask for changes and the view updates in place; its **Updated** time reflects a real data change. New and changed items briefly move or glow so you can spot updates.
+Ask Rebel to show a comparison as a chart, figures as a table, or ideas as a mind map. It may offer a view when that makes an answer clearer. Ask for changes and the view updates in place; its **Updated** time reflects a real data change. New and changed items, or a whole changed section, briefly glow, and a small note by the title says how many things changed ("3 changed"). This works the same on laptop, web and phone; with reduce motion turned on, nothing glows but the note still appears.
 
 - **Mind maps and diagrams** — Drag and zoom around ideas, fold branches, or use **Fit** and **Read as text** on diagrams.
 - **Tracked changes** — Ask “tighten this draft and show what changed” to read removed words struck through and new words underlined. This is a comparison to read, with nothing to accept or reject.
