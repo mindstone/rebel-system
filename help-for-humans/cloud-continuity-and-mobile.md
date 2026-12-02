@@ -136,7 +136,7 @@ Once cloud continuity is connected on desktop:
 4. Open that address in any web browser
 5. If the page asks for a token, paste the same token shown on that screen
 
-You should see your synced conversations and Actions. You can also [review conflicting file copies](#file-conflict-resolution) from **Actions**. Use the desktop app for workspace setup and Space management.
+You should see your synced conversations and Actions. You can also [review conflicting file copies](#file-conflict-resolution) from **Actions**. Chief of Staff's weekly review of your Actions appears there too, under **This week's review**. Use the desktop app for workspace setup and Space management.
 
 If the page loads but shows nothing, refresh once and give desktop a moment to finish syncing.
 
