@@ -76,7 +76,7 @@ At the top of Actions, choose **Go through my Actions with Rebel**. Rebel propos
 
 A sidebar down the left lets you switch between seven views:
 
-**Needs you** — Work Rebel has handed back for you to check, and Actions it couldn't finish. A finished one offers **Mark done**, **Ask for a change** or **Open conversation**; a stuck one offers **Try again**, **Open conversation** or **Mark done**.
+**Needs you** — Actions whose conversation is waiting on you: a question to answer or something to OK. **Answer** opens the conversation right at that point.
 
 **Active** — Everything still waiting for you. Items are grouped by when they're due — **Today**, **This Week**, **Future date**, and **Someday** — so the list reads like a plan, not a pile. Each item shows its title and description, when it was added, any referenced files, links, or emails (Linear issues, GitHub PRs, Asana tasks included), and draft content if Rebel prepared something ahead of time. When Chief of Staff is handling a question for you, **Chief of Staff is handling** lists it at the top. An Action Rebel has worked on shows its conversation, with that conversation's plan when there is one, and **Open conversation**. An Action that came from an automation or another conversation offers **Open original conversation**, which takes you back to where it came from.
 
@@ -84,7 +84,7 @@ A sidebar down the left lets you switch between seven views:
 
 **Up Next** — A short focus list: just the items you've flagged as next up, in the order you queued them, capped so the list stays a shortlist rather than a second pile.
 
-**In progress** — Items Rebel is working on right now. When you send an item with **Mark done when finished** turned on, it leaves **Active** straight away and waits here, so the list in front of you only holds work that still needs a decision from you. If an item needs you again — an approval, a question, or work that stopped short — it returns to **Active** with the reason written on the card.
+**In progress** — Actions whose conversation Rebel is working in right now. **Open** takes you to the conversation. If Rebel needs you along the way, the Action moves to **Needs you**.
 
 **Done** — Tasks you've completed, including ones Rebel finished for you. An item that finished because *you* asked it to finish on its own is credited to you, not to Rebel. Under an Action Rebel worked on, **Did you use this?** asks whether its work was any use: **Used it** (then **Did it get the result you wanted?**: **Yes**, **No** or **Too early to say**), **Didn't use it** (then **What was off?**, with room for an optional note) or **Skip**. You can change an answer later. Answer on desktop, the web or your phone; the answer follows you. Your answers, and the changes you ask for along the way, teach only your own Rebel. When a correction reads like a standing rule for a Space ("board summaries here always…"), Rebel may offer to add it as one line to that Space's instructions, which Rebel follows in all later work in that Space. You see the exact line first: **Allow** adds it, **Deny** leaves the instructions as they were.
 
@@ -102,9 +102,9 @@ Click any item to open its **detail view** — a focused panel showing the full 
 
 **Activity:** Every opened Action keeps a short history, newest first, with when each thing happened: when it was added, the answers given to Rebel's questions, guidance you added, when you stopped Rebel's work or marked an Action done without a check, and whether you reopened or restored something Rebel had closed. On a card it's folded under **Activity**; the detail view and your phone show it already open. If there's more than fits, choose **Show earlier activity**.
 
-**Changing an answer:** Above the Activity, an Action lists the answers you gave to its latest questions. Gave the wrong one, or the plan moved? Choose **Change answer**, type the new one and **Save answer**. If Rebel was already working on the old answer, that work stops, and the card reads **Ready for you · answer changed** until you choose **Continue**, which picks up with the new answer. A draft Rebel wrote on the old answer stays readable under **Earlier draft · before your change**. The change shows in Activity, and it works the same on desktop, the web and your phone, or just tell Rebel in a conversation. An Action that is already done or dismissed keeps its answers as they were.
+**Changing an answer:** Above the Activity, an Action lists the answers you gave to its latest questions. Gave the wrong one, or the plan moved? Choose **Change answer**, type the new one and **Save answer**. A draft Rebel wrote on the old answer stays readable under **Earlier draft · before your change**. The change shows in Activity, and it works the same on desktop, the web and your phone, or just tell Rebel in a conversation. An Action that is already done or dismissed keeps its answers as they were.
 
-Changing an Action's priority is recorded there too, whether you change it yourself or ask Rebel to. It also counts: among the Actions queued and waiting for Rebel to start, higher priority goes first, and equal priorities go in the order they were queued. Rebel won't drop an Action it's already working on to start another.
+Changing an Action's priority is recorded there too, whether you change it yourself or ask Rebel to.
 
 Context fields on both Today and Actions cards **auto-expand** as you type, so longer notes don't get cramped into a single line. Just keep typing — the field grows to fit.
 
@@ -114,11 +114,11 @@ Got the title slightly wrong, or want to tweak a draft before sending? Click int
 
 ### To execute a task:
 
-1. Choose **Start**, add any extra context in its box and send it to Rebel. You can stay in Actions while Rebel works. The card shows **Waiting to start**, then **Working**. If a referenced file cannot be opened, the box names it before you send.
+1. Choose **Start**, add any extra context in its box and send it. Rebel opens an ordinary conversation on the device you're using, with the Action's details at the top, and works on it there like any other conversation. If a referenced file cannot be opened, the box names it before you send.
 2. Prefer to talk? Use the **mic button** for voice input.
-3. While executing, the task shows a progress indicator.
+3. The Action stays linked to that conversation: it shows **Running** while Rebel works, **Needs you** when Rebel asks you something (**Answer** takes you there), and **Open** otherwise. Choosing it again opens the same conversation rather than starting a second one.
 
-**Mark done when finished:** Set this in **Start**'s box. It stays with the job through questions, approvals and retries. Rebel marks the Action done only once it has finished. Drafts to review and work it couldn't finish wait in **Needs you**, with **Mark done**, **Ask for a change** or **Try again** as appropriate. A draft you've edited while Rebel works stays yours.
+**Mark done when finished:** Set this in **Start**'s box. When it's on, Rebel marks the Action done once the work is fully finished, never while it is still waiting on your answer or has a check-back scheduled. When it's off, the Action stays open for you to mark done yourself. A draft you've edited while Rebel works stays yours.
 
 **Voice input:** Click the mic button to dictate your context instead of typing it.
 
@@ -156,7 +156,7 @@ Items that surface on the **Today** section of your homepage have inline actions
 - **Archive** — Put it away for later
 - **Dismiss** — Clear it from your list (it keeps a short trail in the Dismissed view, and Undo brings it straight back)
 
-**Mark done when finished:** Toggle this on for items you want Rebel to close out itself. The item leaves **Active** when you send it, waits in **In progress**, and is marked done for you once the task actually completes — or comes back with a reason if it needs you. (This was previously called *Auto-done*.)
+**Mark done when finished:** Toggle this on for items you want Rebel to close out itself once the work is fully finished. (This was previously called *Auto-done*.)
 
 
 ## Archiving
