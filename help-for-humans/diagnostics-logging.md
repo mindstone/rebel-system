@@ -149,7 +149,7 @@ Application logs are stored locally on your machine, separate from your workspac
 
 Logs rotate as they grow, and older logs are removed automatically.
 
-Sharing depends on your choices in **Settings → Privacy & Safety**. **Share crash & error reports** controls automatic error reporting. **Send my logs to Rebel weekly** is a separate opt-in that shares logs and full conversations on a schedule. You can also share diagnostics through a bug report or a manual export. See [What data can leave Rebel](rebel://library/rebel-system%2Fhelp-for-humans%2Fwhat-data-can-leave-rebel.md).
+Sharing depends on your choices in **Settings → Privacy & Safety**. **Share crash & error reports** controls automatic error reporting. **Send my logs to Rebel weekly** is a separate opt-in that shares logs and full conversations once a week, leaving out Private Mode chats. You can also share diagnostics through a bug report or a manual export. See [What data can leave Rebel](rebel://library/rebel-system%2Fhelp-for-humans%2Fwhat-data-can-leave-rebel.md).
 
 
 ## When to Use Diagnostics
