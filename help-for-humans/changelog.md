@@ -6,7 +6,45 @@ What's new in Rebel. We ship fast, so there's always something.
 
 ## Unreleased
 
+### Highlights
+
+- **Answers with their workings** — After research or work with files, Rebel ends its answer with a summary card; choose “See the work” to inspect the files read and actions taken. The same on your computer, web and phone—one less mystery. Stop an answer and it now says “Interrupted” instead of “Done”. Credit where it's due.
+
+- **A board for every shared Space** — Post updates, pictures and files where everyone and their Rebels can read them. Keep replies in a thread, catch up with your Rebel's summaries, or take a post into a new conversation. The meeting about the update can remain cancelled.
+
 ### Improvements
+
+- Scheduled automations now read the links in their instructions before they start, the way a chat does, so a "summarise this doc every Monday" automation opens with the doc already in hand. Each read follows your permission settings exactly as it would in a chat.
+
+- When Rebel draws you a chart, table or dashboard, it now takes a quick look at the result first, on your laptop or in the cloud, and tidies overlapping labels, empty charts or unreadable text in place. Less squinting all round.
+
+- Automations now show which Role they work for. Filter by Role, or open one from its Role to see every run it has done, including the ones from before it had a Role.
+
+- Charts, tables and dashboards Rebel draws for you now quietly mark what changed when they update: a short glow and a small "3 changed" note, on laptop, web and phone alike. Apps you've saved into a Space (one of your Library's top-level folders) also take on that Space's colour, so you can tell where one lives at a glance. If your computer or phone is set to reduce motion, nothing glows; the note still tells you.
+
+- Start a draft on your laptop, finish it on your phone. Unsent changes to drafts and boards now follow the conversation. Copy and paste can have the day off.
+
+- On a shared retro, sprint or parking board, everyone can now vote cards up or down and drag related ones into a group. Counts are shown, voters are not, so nobody has to defend their downvote.
+
+- The meeting board now looks the same on your phone and in the browser as on your laptop: the same board names, a Guests can edit switch beside Copy link (on, and people with the link can add their own notes; off, and they can only watch), and a phone recap of the meeting that lists every decision, action and question instead of the first three. Consistency, at last, from the one who keeps the notes.
+
+- Weekly and monthly Focus reviews now read your whole brief, not just its opening lines. Morning Triage and Source Capture check every item instead of stopping at a fixed number, and scheduled automations draw on your relevant files and past conversations, as a chat does. Fewer arbitrary cutoffs; more useful mornings.
+
+- Chief of Staff now gives your Actions a weekly tidy: spot stale work, stuck questions and possible duplicates, with a review you can read on any device. It also says when it's still catching up. Existing Actions may take about three weeks to start showing as stale—no invented history. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261201-chief-of-staff-weekly-tidy.mp4)
+
+- With Auto review or a second opinion on, Rebel keeps the first answer back while it writes and checks it. You get the answer once, without the disappearing draft. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261201-one-reviewed-answer.mp4)
+
+- Suggestions now sit in their own Suggested group in Actions. Start one straight from its card, or tell Rebel “Not the same” when it mistakes it for another Action. Even Rebel needs correcting occasionally. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261201-suggestions-in-actions.mp4)
+
+- Invite someone to a Google Drive Space from its card. Google handles the email; you get the company.
+
+- Drive Spaces now show their folder and first-download progress, with Open folder and Edit Space buttons. Less guesswork, same files.
+
+- A Google Drive Space can now switch between the Google Drive app and Rebel's own syncing, in either direction, from Change on its card. Rebel finds the matching folder itself, and you choose which Google account to use.
+
+- Your Chief of Staff can now follow a Role: saved instructions for how it works and advises you. Ask Rebel to set one up or update it. Rebel uses your answers in later conversations and advice, and can restore a recent saved version. A change of mind needn't mean starting over.
+
+- Open your Space's Board from Files on your phone. Read posts and replies, see the pictures, or ask your Rebel about a post. Your unfinished words stay on your phone until you post them.
 
 - Shared apps now work for the people you send them to: they can click, filter and pick from the menus, not just look at a picture. Their changes stay on their screen, so your copy is safe from enthusiastic guests.
 
@@ -14,7 +52,61 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - Review conflicting file copies from Actions on your phone or the web, or from your laptop. Your choice stays saved while your laptop sleeps. One less thing to wake it for. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261129-file-copies-anywhere.mp4)
 
+- The Actions list on the web and your phone has its Space filter back, alongside Label, Priority and From, so every device offers the same filters.
+
+- Typing part of a label in the Actions search offers matching labels again, next to Spaces. Pick one and the list narrows to it.
+
 ### Fixes
+
+- If you share logs with us each week, Private Mode chats now stay out of them: no messages, titles or tool output, and the log lines Rebel can tie to them are removed too. If a private chat is still working when the logs are due, Rebel waits and tries again later.
+
+- When a connector's service hiccups for a moment, Rebel now waits and tries again instead of asking you to sign in to it again. Your sign-in was fine all along; it was the service that needed a minute.
+
+- Your own connectors started with uvx, npx or Python, such as Browser Use, now run in your cloud too, even when your computer names that program by its full path. Your cloud had been taking the address too literally.
+
+- If a few saved conversations get damaged on disk, Rebel no longer freezes for half a minute every time it lists your conversations. It reads them once, keeps the rest, and moves on. Grudges are for people.
+
+- Change your answer while Rebel is working on an Action, then tell it to carry on in the conversation, and it now works from your new answer instead of the one you just replaced. It takes a hint.
+
+- Sync now answers straight away, even while a big Library sync is already under way. Your Library sync joins the queue instead of holding the button hostage, and if it later stumbles, the Library status says so.
+
+- When Rebel helps you recover from Safe Mode (the limited start it uses after a problem), or suggests what to delete to free up disk space, it now follows the choices in [Settings › Safety](rebel://settings/safety) instead of always asking again in chat. Before a fix it still says what will change and how to undo it.
+
+- Pressing Send on a meeting invite or message card works again, even after Rebel asks you a quick question first.
+
+- On a phone-sized browser, Actions show their titles again. Snooze had been elbowing them off the row.
+
+- Bringing an Action back from Done on the web now brings it back on your computer too, instead of quietly leaving it finished there.
+
+- When your cloud updates itself, a big Library sync no longer starts over from the beginning. Your cloud now waits for Library work to finish before it restarts, and treats a brief restart as a pause rather than a crisis.
+
+- One file your cloud can't read no longer stops your whole Library syncing. Everything else carries on, and nothing gets deleted on a hunch.
+
+- A colleague's ordinary tidy-up now just applies; a large share of the Space going still asks first. New files and edits keep arriving while you decide, and removed files go to your computer's trash when available. One question needn't hold up the whole office.
+
+- A Google Drive folder you add as an existing Space now remembers it lives in Drive, so its card shows its status and lets you change how it syncs. And if Rebel can't remove a Space, it now says so where you're looking.
+
+- When a reply is missing something because a connector needs you to sign in again, the note above the Reconnect button no longer tells you to open Rebel on your computer. You're already there. Press Reconnect.
+
+- Conversations keep saving after the computer or cloud restarts, instead of quietly giving up.
+
+- Rebel asks before a sync choice deletes the only copy of a file. Fewer unpleasant surprises.
+
+- Custom tools you added yourself in Settings on Windows, written as one line such as `npx -y my-server`, start again. Rebel now sorts out that line itself, so there's nothing for you to edit.
+
+- If you take back Rebel's access to your Google account, a shared Space now tells you to reconnect Google, instead of offering a Try again button that was never going to work. Reconnect, and it picks up where it left off.
+
+- When your company picks the AI model, Rebel's messages now call it by its name instead of a code only a developer could love, and a company key your computer can no longer read no longer leaves you stuck at sign-in: Rebel refreshes your company settings and tells you plainly to ask your admin.
+
+- A shared Space added from a Windows computer inside a company folder now lands in that folder on your cloud, phone and web, instead of turning up as one folder with a very long, very backslashed name.
+
+- When several automations are due at once, the ones waiting for the others to finish now start once a slot frees, instead of giving up after 15 minutes with "Rebel couldn't start this task". Patience, finally.
+
+- Sync now, sharing and moving your Library no longer give up because a sync is already running. They wait their turn, then carry on.
+
+- A link to a file on a cloud drive that has stopped answering no longer freezes Rebel. It says the drive is reconnecting and lets you get on with your day. Links starting with ~/ open their file, jobs read the note their search actually found, and pages Rebel made on your computer now open on your phone and the web too.
+
+- If you remove your Google sign-in from Rebel on another computer, shared Drive Spaces here notice at their next check, and Reconnect takes you to Google sign-in, rather than nodding politely and doing nothing.
 
 - When your Mac quietly blocks Rebel from setting itself up in Word, Excel and PowerPoint, the Office card now says which switches to flip, and opens Files & Folders for you, instead of waiting for a question that never comes.
 
@@ -25,6 +117,38 @@ What's new in Rebel. We ship fast, so there's always something.
 - Sharing a file or app no longer waits for your whole Library to sync. It sends just the thing you're sharing, which is usually small.
 
 - Library imports keep showing their progress while files are coming in, and finishing “Start fresh” no longer waits for unrelated file conflicts.
+
+- When the host leaves the notetaker in the waiting room or turns it away, the title bar now says so in red, with Plan B, Try Again and Dismiss, instead of the notetaker quietly vanishing. It still steps aside for your next meeting's notetaker.
+
+- Rebel had lost track of the tools in some connected apps, such as Slack or HubSpot, so asking it to use them could come up empty. It now re-reads every connected app and repairs the gap by itself.
+
+- Opening or switching conversations no longer re-saves the whole conversation each time, so long ones open without the pause.
+
+- A busy conversation saving at the same time as an automation no longer runs Rebel out of memory and makes it quit.
+
+- If the connection drops while Rebel is sending something through a connected app, such as an email, it no longer resends it automatically. It checks first, and if it can't tell whether it went, it doesn't send it twice.
+
+- The scheduled use-case refresh no longer stops to ask a question nobody is there to answer, and no longer turns the unfinished reply into made-up suggestions.
+
+- Starting an Action from the web or your phone now uses the answers you changed, and brings back its question and draft as it does on your laptop. Marking an Action done with your cloud connected is no longer refused.
+
+- Needs you no longer says "All caught up" while a filter carried over from Active hides waiting Actions; it says so and offers Clear filters. Changing an Action's priority now adds one line to its Activity, not two.
+
+- Choosing Sort them out for duplicate file versions in your Library now actually sorts them, instead of producing a storage report and a tip about disk space.
+
+- Typing "send it" for an email draft card now sends it, even just after a connector resync, instead of asking you to press Send yourself.
+
+- A busy cloud no longer shuts out your own laptop, and catching up after a reconnect no longer freezes it.
+
+- When your computer becomes the main computer again, your cloud gets all your sign-ins straight away, instead of going without your ChatGPT sign-in for a few minutes.
+
+- A shared Space whose Drive folder never arrived on this laptop now sets itself up and syncs, instead of waiting for a folder that was never coming. Any differing files already there are kept for you to choose.
+
+- In a long Folders search, pressing End now stays on the last match, with focus on it, instead of loading on into the next Spaces.
+
+- Asking Rebel to check or fix your cloud while it's slow or unreachable now gets a plain answer and a pointer to Settings, instead of a cryptic failure.
+
+- A folder you've blocked now stays blocked for saves even when Rebel can't yet read your saved choices, or the folder also fails another check. When in doubt, Rebel asks as usual.
 
 ## v0.4.108 — Dec 1, 2026
 
