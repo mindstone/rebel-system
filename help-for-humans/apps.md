@@ -43,7 +43,7 @@ The first time an app reads your accounts or acts for you, Rebel may ask you to 
 
 When you open a colleague's app that keeps itself current, Rebel sets up your own updates using your data and connections. Your results do not go back into their shared app. If a needed connector is missing, connect your own account when prompted.
 
-When saving or moving an app, choose any Space you can write to. Your Private Space is the default. If you move a shared app yourself and its link can no longer find it, **Shared links** in **Settings** says so. Give Rebel the old link in a conversation about the app, and it points that link at the app's new place, with the same address.
+When saving or moving an app, choose any Space you can write to. Your Private Space is the default. If you move or rename a shared app, its link follows it and keeps the same address; deleting the app or choosing **Stop sharing** ends the link. An older link may need **Update link** once before it can follow. If a link still can't find its app (say, you've kept two copies of it), **Shared links** in **Settings** says so. Give Rebel the old link in a conversation about the app, and it points that link at the app, with the same address.
 
 ## Your earlier apps
 
