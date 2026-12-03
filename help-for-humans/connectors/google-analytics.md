@@ -14,7 +14,7 @@ Ask Rebel about your Google Analytics 4 properties: traffic, conversions, custom
 - **Property setup** — list custom dimensions/metrics, key events, data streams, BigQuery / Firebase / Google Ads links, retention settings
 - **Change history** — recent created/updated/deleted events on a property
 
-Everything is read-only — Rebel cannot edit your GA4 configuration.
+Rebel can also change property setup, such as creating a custom dimension or key event, when you ask it to. Your permission settings decide when it checks with you first.
 
 ## Setup
 
@@ -24,14 +24,14 @@ Google Analytics uses Application Default Credentials (ADC), which is the standa
 2. In a terminal, run:
    ```bash
    gcloud auth application-default login \
-     --scopes=https://www.googleapis.com/auth/analytics.readonly,https://www.googleapis.com/auth/cloud-platform
+     --scopes=https://www.googleapis.com/auth/analytics.readonly,https://www.googleapis.com/auth/analytics.edit,https://www.googleapis.com/auth/cloud-platform
    ```
 3. The CLI prints the path it wrote credentials to — typically `~/.config/gcloud/application_default_credentials.json` on macOS / Linux, or `%APPDATA%\gcloud\application_default_credentials.json` on Windows.
 4. In Rebel, open [Settings → Connectors](rebel://settings/tools), find **Google Analytics**, and click **Set up with Rebel**.
 5. Paste the **absolute path** to the credentials file (Rebel does not expand `~` or `%APPDATA%` — provide the fully-resolved path).
 6. Optionally enter a **default GA4 property ID** (digits only, e.g. `123456789`) so you don't have to repeat it on every question.
 
-The Google account behind your credentials must have access to the GA4 property, and the **Google Analytics Admin API** and **Google Analytics Data API** must be enabled in the Cloud project attached to the credentials.
+The Google account behind your credentials must have access to the GA4 property, and the **Google Analytics Admin API** and **Google Analytics Data API** must be enabled in the Cloud project attached to the credentials. To let Rebel change property setup, the account also needs the **Editor** role on the property; with only the Viewer role, reports and lookups still work.
 
 ## Asking Rebel
 
