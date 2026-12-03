@@ -528,7 +528,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - The cloud light no longer says 'Cloud synced' while a file is still waiting its turn to reach the cloud. It now admits it's still working on it.
 
-- When a shared Space is offline during an approval, Rebel now says it isn't connected on this device. Your draft stays put. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261123-shared-space-offline-approval-reporting.mp4)
+- When a shared Space is offline during an approval, Rebel now says it isn't connected on this device. Your draft stays put.
 
 - Saying "uh-huh" while Rebel is talking in Live no longer cuts it off mid-sentence. Encouragement is now treated as encouragement.
 
