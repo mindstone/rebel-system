@@ -1,13 +1,15 @@
 ---
 description: "Choose Your Browser, Rebel's Browser or Cloud Browser for the web task you need."
-last_updated: "2026-11-09"
+last_updated: "2026-12-03"
 ---
 
 # Browser tools
 
 Control web browsers directly from Rebel for tasks like data collection, form filling, research, and workflow automation.
 
-> **Safety note**: Browser tools require explicit user or skill instruction to enable. They won't activate accidentally during normal conversations.
+Rebel uses a browser when a task needs a web page, including when its web search is blocked; then it goes straight to the sites that matter rather than a search engine, which tends to greet browsers with a captcha. Your [Safety Rules](rebel://settings/safety#safetyRules) decide what it may do on each site.
+
+If a browser can't do a step, Rebel tells you what failed and which browser it would try next. If you named the browser, it asks before switching.
 
 ## See also
 
@@ -39,7 +41,7 @@ Rebel's built-in browser automation uses its own browser on this computer. It ke
 3. Leave **Show the browser window** off to let Rebel work without showing a window. Turn it on if you want to watch Rebel work.
 4. Click **Set up with Rebel**.
 
-Requires Google Chrome or Brave to be installed.
+Needs Google Chrome, Chromium or Brave on this computer. If Rebel can't find any of them, it says so rather than pretending all is well.
 
 ### Show the browser window
 
@@ -52,8 +54,8 @@ You can change this any time in **Settings → Connectors → Rebel's Browser**.
 The first time you need Rebel to access a logged-in service:
 
 1. Ask Rebel: "Log me into LinkedIn" (or whichever service)
-2. A browser window opens for you to log in manually
-3. Close the browser when done — your session is saved automatically
+2. A browser window opens at the sign-in page, and Rebel asks you in the conversation
+3. Sign in in that window, then choose **Done**
 4. Next time, Rebel is still signed in (you'll see it if you've ticked **Show the browser window**)
 
 ### Example Uses

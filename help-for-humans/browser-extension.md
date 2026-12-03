@@ -1,6 +1,6 @@
 ---
 description: "What Your Browser is, how to install it, what it can see, and what to try when the pairing flow gets temperamental."
-last_updated: "2026-10-31"
+last_updated: "2026-12-03"
 ---
 
 # Your Browser
@@ -9,7 +9,7 @@ Your Browser uses the Rebel extension that lets Rebel see the page you're lookin
 
 ## What it can do
 
-Rebel works in tabs it opens inside your browser, grouped under **Rebel** at the top, in the background. It doesn't switch you to them or bring your browser forward, and it leaves your own tabs alone. You can watch at any time by clicking one of its tabs.
+Rebel works in tabs it opens inside your browser, grouped under **Rebel** at the top, in the background. It doesn't switch you to them or bring your browser forward. It works only in those tabs, or in your own tab when you started the conversation from it. You can watch at any time by clicking one of its tabs.
 
 - Open pages, and list, use and close the tabs it opens in your browser.
 - Read the page you're looking at, or one of the tabs it opened, and quote what you've selected.

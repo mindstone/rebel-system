@@ -83,6 +83,8 @@ export interface MainPromptCoreContext {
   dateTime: string;
   /** The workspace-path and task-working-file rules ([IMPORTANT]). */
   workspaceFiles: string;
+  /** How to use a browser ([IMPORTANT]). */
+  browsers: string;
   /** Absolute `<root>/<Chief of Staff>/temp/<task-slug>/` folder, or null. */
   taskWorkingFolder: string | null;
 }
@@ -281,7 +283,7 @@ export async function renderMainPromptCoreContext(rootPath: string, env: EnvCont
   const fragment = parseFrontmatter(raw).content;
   const workspaceRoot = env.workspacePath && env.workspacePath !== 'none' ? env.workspacePath : null;
   const taskWorkingFolder = resolveTaskWorkingFolder(workspaceRoot, selectChiefOfStaffPath(env.spaces));
-  const render = async (part: 'dateTime' | 'workspaceFiles'): Promise<string> =>
+  const render = async (part: 'dateTime' | 'workspaceFiles' | 'browsers'): Promise<string> =>
     (
       await renderFragment(fragment, {
         part,
@@ -296,6 +298,7 @@ export async function renderMainPromptCoreContext(rootPath: string, env: EnvCont
   return {
     dateTime: await render('dateTime'),
     workspaceFiles: await render('workspaceFiles'),
+    browsers: await render('browsers'),
     taskWorkingFolder,
   };
 }
