@@ -1,6 +1,6 @@
 ---
 description: "Build, open, share and refresh apps: your pages, dashboards and small tools in Rebel"
-last_updated: "2026-12-01"
+last_updated: "2026-12-03"
 ---
 
 # Apps
@@ -37,7 +37,7 @@ In a chart or table view, click or tap a bar, point, slice or row to see its val
 
 ## Share an app
 
-To show an app to anyone, choose **Share** on its page. You get a link that people can open in any browser. For most apps it's read-only and updates by itself whenever the app does. An app that runs its own code is shared as a copy, with the data it has saved: guests can use it, their changes stay on their screen and never reach you, and the copy doesn't update by itself (use **Update link** in **Settings** → **Workspace** → **Shared links** to replace it). You can also ask Rebel in a conversation to share an app, and it gives you the same link; see [Share apps](library://rebel-system/help-for-humans/Rebel-interface.md). To let your team use the app, move or copy it into a shared [Space](library://rebel-system/help-for-humans/spaces.md), a folder you share with your team, through the Library's sharing action. Each person uses their own sign-ins for Connectors, the accounts you link to Rebel, such as your calendar or email; sharing an app never shares your accounts. If you've connected more than one account for a connector, say two email accounts, an app can use each of them, or just the one you pick. An app may keep personal data for each viewer or shared data for everyone in that Space.
+To show an app to anyone, choose **Share** on its page. You get a link that people can open in any browser. For most apps it's read-only and updates by itself whenever the app does. An app that runs its own code is shared as a copy, with the data it has saved: guests can use it, their changes stay on their screen and never reach you, and the copy doesn't update by itself (choose **Share** on the app again, then **Update link**, to replace it at the same address). You can also ask Rebel in a conversation to share an app, and it gives you the same link; see [Share apps](library://rebel-system/help-for-humans/Rebel-interface.md). To let your team use the app, move or copy it into a shared [Space](library://rebel-system/help-for-humans/spaces.md), a folder you share with your team, through the Library's sharing action. Each person uses their own sign-ins for Connectors, the accounts you link to Rebel, such as your calendar or email; sharing an app never shares your accounts. If you've connected more than one account for a connector, say two email accounts, an app can use each of them, or just the one you pick. An app may keep personal data for each viewer or shared data for everyone in that Space.
 
 The first time an app reads your accounts or acts for you, Rebel may ask you to allow it, saying what it wants to do; you can say no. Your Safety Rules, the limits you set on what Rebel may do without asking, still apply to its actions. See [Connectors and trust](library://rebel-system/help-for-humans/connectors-and-trust.md).
 
