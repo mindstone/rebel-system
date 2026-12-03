@@ -166,7 +166,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - If your computer goes back to sleep while Rebel is waiting for a reply, that reply is less likely to be cut short.
 
-- Pressing End in a long Folders search goes to the last match in that Space again, rather than stopping at the last result shown so far. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261122-library-search.mp4)
+- Pressing End in a long Folders search goes to the last match in that Space again, rather than stopping at the last result shown so far.
 
 - When Rebel holds a change to a file it already saved, the card now says it will update the saved version, and Rebel tells you the saved version is still there if you discard. Discard only ever dropped the change; now nobody pretends otherwise.
 
