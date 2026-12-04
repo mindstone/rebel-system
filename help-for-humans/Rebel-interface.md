@@ -135,9 +135,10 @@ At the bottom, find quick links to "What's New", the community, and help. See [H
 
 ### Calendar
 
-**Calendar** shows your meetings across all your calendars by **Day**, **Week**, **Month**, **List** or **Table** on your computer and the web. On your phone it shows **Day**, **Week** and **Month**; editing events and hiding calendars are done on your computer or the web.
+**Calendar** shows your meetings across all your calendars by **Day**, **Week**, **Month**, **List** or **Table** on your computer and the web. On your phone it shows **Day**, **Week** and **Month**; adding, moving and resizing events, and hiding calendars, are done on your computer or the web.
 
-- **Your own events** — add, move, resize, rename or delete them right on the Calendar; other people's meetings stay theirs
+- **Open a meeting** — one click (or tap) anywhere on a meeting opens its meeting file
+- **Your own events** — add, move or resize them right on the Calendar; rename or delete one in its meeting file's header, with Undo for a moment after deleting. Other people's meetings stay theirs
 - **Notetaker** — choose whether the notetaker joins each meeting
 - **Hide a calendar** — press the eye beside it in the list; bring it back from **Hidden calendars** at the end of the list
 - **Briefings and goals** — in Week, a weekly and monthly briefing sit next to your goals, so you can see how your time lines up with what you said mattered
