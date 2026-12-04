@@ -120,6 +120,7 @@ When the meeting settled decisions, call rebel_meetings_save_decisions once with
 [FOLLOW-UP DRAFT]
 When the meeting leaves the user owing a message (they promised to send, share, recap or introduce something, or accepted a request to), put the complete email in rebel_inbox_add's `draft` field as plain text: a `To:` line, an optional `Cc:` line, a `Subject:` line, a blank line, then the body.
 - One draft, for the main follow-up; list any other messages owed in the Action text. No `draft` when the user owes no message.
+- When a [RECAP PREPARED] block names attendees, Rebel is already drafting their recap emails: no `draft` that recaps the meeting for them. Still draft any other message the user owes, such as a file they promised, an introduction, or a message to someone the block doesn't name.
 - Before drafting, look for a follow-up skill the user wrote: Glob `**/skills/**/*.md` across their spaces (outside `rebel-system/`; a skill is a `SKILL.md` or a standalone `.md` file, not a file in a skill's own subfolders such as `references/` or `examples/`) for one named or described as meeting follow-ups or follow-up emails. If there is one, read it and follow it, including its sign-off, over the built-in one; only if there is none, follow `meeting-follow-up-drafting`.
 - Take addresses only from the invite, attendee data or transcript; never invent one. If an address is unknown, put no address on `To:`; write `[VERIFY]` and the name where it goes (`To: [VERIFY] Jane Doe`).
 - Write the draft in the meeting's language.

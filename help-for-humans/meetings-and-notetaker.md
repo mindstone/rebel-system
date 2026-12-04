@@ -243,6 +243,10 @@ When the meeting ends:
 
 If you promised an email, the Action can include a prepared draft. Choose **Start**, make your changes and **Send** when it is ready.
 
+### Recaps for everyone who came
+
+After a meeting the notetaker joined, Rebel drafts a recap email for each person it saw there: the outcome, what is theirs, what is still open and what changed since last time, under a picture of the meeting map that links to the full map. Nobody who only appeared on the invite gets one. The drafts wait together as one Action in **Needs you**. Choose **Start** to open the conversation that holds them, change anything you like, and send each one from your own mailbox. Nothing is sent without you.
+
 ### How it went
 
 Each morning, Rebel's **Daily meeting check** looks back at yesterday's saved meetings. It adds a private **How it went** note to each meeting file: the agenda, decisions, owners and one suggestion for next time. It is about the meeting, not a ranking of people. In Calendar, **Week** sums up last week and **Table** has a column for it. You can add the suggestion to the next agenda with one tap.
