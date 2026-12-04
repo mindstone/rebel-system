@@ -1,6 +1,6 @@
 ---
 description: "How to set up cloud continuity so Rebel works on your phone, tablet, or browser — step-by-step setup, pairing, privacy, limitations, and troubleshooting"
-last_updated: "2026-12-02"
+last_updated: "2026-12-03"
 ---
 
 # Cloud Continuity: Use Rebel on Your Phone, Tablet, or Browser
@@ -220,11 +220,14 @@ Tablet setup is the same process. Just with a larger screen and, one hopes, bett
 | Start a new conversation | Yes | Yes |
 | Type and send messages | Yes | Yes |
 | Actions | Yes | Yes |
+| Actions Board | Yes | Yes |
 | Connected tools (Google, Slack, etc.) | Cloud-synced tools | Yes |
 | Voice input | Yes | Yes |
 | Full settings management | No | Yes |
 | Browse and search Library files | Yes | Yes |
 | Read and post to a shared Space's board | Yes | Yes |
+
+**Actions:** Desktop, web and phone offer a **List / Board** switch, remembered on each device. Board shows **Needs you**, **Up Next**, **In progress** and the newest **Done** Actions, with their **Activity** kept. Choose **See all in List** for the full Done list. See [Actions](rebel://library/rebel-system%2Fhelp-for-humans%2Factions.md#viewing-and-executing).
 
 **Connected tools on mobile:** Your desktop connections are synced to your cloud instance, so Rebel on mobile can use the same connected services without making you set them up again.
 

@@ -1,6 +1,6 @@
 ---
 description: "What syncs — and what does not — when you use Rebel on more than one computer, or with the web and mobile companions"
-last_updated: "2026-12-02"
+last_updated: "2026-12-03"
 ---
 
 # Using Rebel on Multiple Devices
@@ -92,6 +92,8 @@ Turn it on in **[Settings → Workspace → Cloud sync](rebel://settings/cloud)*
 - Read and post to a shared Space's **Board**, reply in threads and add pictures ([The Space board](spaces.md#the-space-board))
 - Respond to **approval requests** (tool safety, memory writes, "Ask Rebel a question" moments)
 - Use Rebel from a browser as well as the mobile app
+
+On desktop, web and phone, **Actions** has a **List / Board** switch. Your choice is remembered per device, so choosing Board in your browser leaves your computer's choice alone. Board has **Needs you**, **Up Next**, **In progress** and **Done** columns; Done shows the newest finished Actions with their **Activity**, and **See all in List** opens the full Done list. See [Actions](rebel://library/rebel-system%2Fhelp-for-humans%2Factions.md#viewing-and-executing).
 
 ### What still requires desktop
 

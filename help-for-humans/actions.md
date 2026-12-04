@@ -1,6 +1,6 @@
 ---
 description: "How to use Rebel Actions to save tasks for later and have Rebel execute them on demand."
-last_updated: "2026-12-01"
+last_updated: "2026-12-03"
 ---
 
 # Rebel Actions
@@ -74,7 +74,11 @@ This filtering works both for new items and retroactively: when Rebel's filterin
 
 At the top of Actions, choose **Go through my Actions with Rebel**. Rebel proposes items that look done or stale, applies the selection only after you decide, and may prepare replies for you to review and **Send**. This review is separate from automatic stale-item cleanup.
 
-A sidebar down the left lets you switch between seven views:
+On desktop, the web and your phone, use the **List / Board** switch to choose how Actions are laid out. Rebel remembers your choice on each device.
+
+**Board** has four columns: **Needs you**, **Up Next**, **In progress** and **Done**. The first three keep the same Action controls as List. **Done** shows the newest finished Actions with their **Activity**; choose **See all in List** to open the full Done list with your filters kept. A shortlist, with somewhere for the long list to live.
+
+On desktop, **List** has a sidebar down the left that lets you switch between seven views:
 
 **Needs you** — Actions whose conversation is waiting on you: a question to answer or something to OK. **Answer** opens the conversation right at that point.
 
@@ -100,7 +104,7 @@ When an item is waiting, it says what for and, when known, how long: "Waiting fo
 
 Click any item to open its **detail view** — a focused panel showing the full title, description, any references (files, links, emails), and draft content if Rebel has prepared something. From here you can add context, execute, or dismiss the item without losing your place.
 
-**Activity:** Every opened Action keeps a short history, newest first, with when each thing happened: when it was added, the answers given to Rebel's questions, guidance you added, when you stopped Rebel's work or marked an Action done without a check, and whether you reopened or restored something Rebel had closed. On a card it's folded under **Activity**; the detail view and your phone show it already open. If there's more than fits, choose **Show earlier activity**.
+**Activity:** Every opened Action keeps a short history, newest first, with when each thing happened: when it was added, the answers given to Rebel's questions, guidance you added, when you stopped Rebel's work or marked an Action done without a check, and whether you reopened or restored something Rebel had closed. On a card it's folded under **Activity**; the detail view and your phone show it already open. Finished Actions keep their Activity too, in List and Board on desktop, the web and your phone. On desktop and the web, **Details** keeps their dates, priority, Space, source and referenced material within reach, and **Open conversation** returns to the work. On your phone, finished Actions offer **Activity** and a conversation link when there is one. If there's more than fits, choose **Show earlier activity**.
 
 **Changing an answer:** Above the Activity, an Action lists the answers you gave to its latest questions. Gave the wrong one, or the plan moved? Choose **Change answer**, type the new one and **Save answer**. A draft Rebel wrote on the old answer stays readable under **Earlier draft · before your change**. The change shows in Activity, and it works the same on desktop, the web and your phone, or just tell Rebel in a conversation. An Action that is already done or dismissed keeps its answers as they were.
 
