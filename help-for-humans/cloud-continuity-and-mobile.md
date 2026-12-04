@@ -424,6 +424,10 @@ You should not need to set up SSH or tunnelling yourself unless your IT team has
 - Open the missing conversation on desktop and let it sync again
 - Try pulling down to refresh on mobile
 
+### The browser or phone says "Your files haven't arrived yet"
+
+Your new cloud is still waiting for its first copy of your Library from your computer. Rebel on your computer sends it by itself, and if a try fails it tries again, waiting a little longer each time. Keep Rebel open on your computer; the files show up on their own, with no need to refresh. If your computer's Cloud settings say **Needs attention**, open them there to see what it needs from you.
+
 ### The cloud icon says some Library files aren't syncing
 
 Your cloud copy couldn't read some files in your Library, or couldn't open a shortcut there, so those files aren't syncing with this computer. Click the cloud icon to see which ones (up to 20, and how many more). Nothing was deleted: your computer keeps its copies, and Rebel tries again by itself at its next sync.
