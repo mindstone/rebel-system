@@ -44,6 +44,8 @@ The time filter narrows the actual search, not just the handful of results shown
 
 Search follows the conversation filter's **Show** choice. It starts on **Your conversations**; choose **Messages** for Slack threads, **Automations** for automation runs, **Meeting recaps** for recaps, or **All conversations** to search them together. A count beside a choice shows how many conversations need you.
 
+With Squadron on, the desktop filter menu also lets you choose a Role and whether a conversation has a finish line; the active filters appear above search, where **Clear** resets them.
+
 ### Direct Navigation
 
 If you have a conversation ID or a `rebel://` URL (from a shared link, notification, or diagnostic log), paste it directly into the search bar. Rebel recognizes the ID format and navigates straight to that conversation.
