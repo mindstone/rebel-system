@@ -85,7 +85,7 @@ When Rebel can't get the key by itself (the 30 days are up, three computers alre
 
 **If you're the admin:** on the Transformation Engine (Mindstone's company admin site), open that person's Fireworks AI key and use **Replace** to send a new one (that is how a key is issued again). Their Rebel picks it up within about a minute, as long as it's open on the computer that showed the message. Replace doesn't switch the old key off, so their other computers keep working with the key they already have; revoke it with Fireworks AI only if you want it to stop (see [Replacing and removing keys](#replacing-and-removing-keys)).
 
-**If you're the member:** keep Rebel open; the key arrives by itself. Opening **Settings** (or switching back to the Rebel window) makes it check straight away.
+**If you're the member:** keep Rebel open; the key arrives by itself. Opening **Settings** (or switching back to the Rebel window) makes it check straight away. If it isn't there after a few minutes and the message doesn't say Rebel has already asked, ask your company admin to issue the key again for this computer.
 
 ### Which Rebel versions handle this
 
