@@ -45,6 +45,10 @@ When you open a colleague's app that keeps itself current, Rebel sets up your ow
 
 When saving or moving an app, choose any Space you can write to. Your Private Space is the default. If you move or rename a shared app, its link follows it and keeps the same address; deleting the app or choosing **Stop sharing** ends the link. An older link may need **Update link** once before it can follow. If a link still can't find its app (say, you've kept two copies of it), **Shared links** in **Settings** says so. Give Rebel the old link in a conversation about the app, and it points that link at the app, with the same address.
 
+## Change an app's saved access
+
+Open [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger) and find the app under **Apps**. Choose **Ask again** to remove its saved answer, whether you previously allowed or declined access. Rebel will ask when you next open the app.
+
 ## Your earlier apps
 
 If you made plugins (small tools built in earlier versions of Rebel), they are apps now, with their data. If you never made one, nothing here changes for you. Open them from Library or Your apps as before. If something works differently, for example a button that needs your OK again, the app says what changed. If it cannot open, its earlier code is still in your Library and **Ask Rebel to rebuild it** lets you request a replacement. Rebel does not rebuild it unless you ask.

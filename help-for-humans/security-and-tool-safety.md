@@ -1,6 +1,6 @@
 ---
 description: "How Rebel protects you from risky actions and what requires your explicit permission"
-last_updated: "2026-11-11"
+last_updated: "2026-12-01"
 ---
 
 # Security and Tool Safety
@@ -38,7 +38,7 @@ When a tool action needs your OK, the approval card shows what Rebel wants to do
 | **This tool** | Saves permission to use this tool on future tasks. Review the permission before confirming. |
 | **Everything from [app]** | When available, saves permission for every action from that app, now or later. Blocks you've set still apply. |
 | **Don't allow** | Declines this action. |
-| **Block this tool** | Saves a block for the tool. Review or remove it in **What Rebel can do → Never allowed** in Settings. |
+| **Block this tool** | Saves a block for the tool. Review or remove it in the service's details in [What Rebel can do](rebel://settings/safety#approvalAuthorityLedger). |
 
 The reason and option descriptions use plain language — no technical jargon. You'll see clear explanations of what Rebel wants to do and why it's asking.
 
@@ -142,13 +142,17 @@ When Rebel is about to use a tool, a fast AI model checks the action against you
 
 **Automations cannot borrow permission from an earlier chat.** When Rebel is working unattended, your messages are useful context but not standing permission. The tool's safety rating, any permission you saved, and your Safety Rules decide what happens instead. Tools at the first two levels can run without separate review; higher levels keep the checks described below. (See [Automations](library://rebel-system/help-for-humans/automations.md).)
 
-**Consequences raise the safety level.** Routine, reversible, read-only work stays at the low end so lookups do not interrupt you. Sending, posting, deleting, paying, or changing something out in the world pushes a tool higher. At **Rebel can act for you**, Rebel checks every request and may ask first; at **Rebel asks unless your Safety Rules or a saved choice allow it**, it asks unless your Safety Rules allow the action or you already said yes: for the current conversation (which lasts only until it ends), or with an Always. When Rebel is working unattended, it pauses the action for your approval instead of asking. Changing a rating doesn't remove an Always you already saved; to be asked again, remove it in Settings.
+**Consequences raise the safety level.** Routine, reversible, read-only work stays at the low end so lookups do not interrupt you. Sending, posting, deleting, paying, or changing something out in the world pushes a tool higher. At **Acts for you**, Rebel checks every request and may ask first; at **Needs extra care**, it asks unless your Safety Rules allow the action or you already said yes: for the current conversation (which lasts only until it ends), or with an Always. When Rebel is working unattended, it pauses the action for your approval instead of asking. Changing a rating doesn't remove an Always you already saved; to be asked again, remove it in Settings.
+
+## Reviewing what Rebel can do
+
+[Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger) brings your choices into one table, with a status for each service. Open a service's details to see its saved choices and each action's level. You can change a whole service's status or an individual action's level there. Levels describe what an action could do; they are not permission to do it. Folder choices, automation choices and app access are in the same table.
 
 ## Calendar Safety
 
 **A calendar tool's safety rating decides when Rebel asks.** Calendar and scheduling tools follow the same four levels as other tools. At either of the first two levels, Rebel can be allowed to change an event without a separate approval; that includes when an automation uses the tool on your behalf.
 
-At **Rebel can act for you**, Rebel checks every request and may ask first; if you choose **Any time**, it still checks every request for obvious mistakes. At **Rebel asks unless your Safety Rules or a saved choice allow it**, Rebel asks unless your Safety Rules or a saved choice cover the change. You can review or change a tool's rating in [Settings → Privacy & Safety → How Rebel judges actions](rebel://settings/safety), and your Safety Rules can add narrower limits — for example, requiring approval for invitations with external attendees.
+At **Acts for you**, Rebel checks every request and may ask first; if you choose **Any time**, it still checks every request for obvious mistakes. At **Needs extra care**, Rebel asks unless your Safety Rules or a saved choice cover the change. You can review or change an action's level in a service's details in [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger), and your Safety Rules can add narrower limits — for example, requiring approval for invitations with external attendees.
 
 
 ## App Settings and Configuration
@@ -194,19 +198,19 @@ For the actions your rules cover (see below), a fast AI model checks the action 
 
 ### When your Safety Rules are checked
 
-Each tool has one of four safety levels: **Only looks things up**, **Makes changes only you see**, **Rebel can act for you** and **Rebel always asks about this one** (see [How Rebel Decides Whether to Ask](#how-rebel-decides-whether-to-ask)). You can see and change a tool's level in [Settings → Privacy & Safety](rebel://settings/safety). Your Safety Rules are checked for the higher levels: actions that send, post, delete, overwrite, pay for something or otherwise change things out in the world. Saves to a shared Space (a folder of notes you share with others) and updates to what Rebel remembers are checked too.
+Each tool has one of four safety levels: **Only looks things up**, **Changes only you see**, **Acts for you** and **Needs extra care** (see [How Rebel Decides Whether to Ask](#how-rebel-decides-whether-to-ask)). You can see and change an action's level in a service's details in [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger). Your Safety Rules are checked for the higher levels: actions that send, post, delete, overwrite, pay for something or otherwise change things out in the world. Saves to a shared Space (a folder of notes you share with others) and updates to what Rebel remembers are checked too.
 
 Everyday low-risk actions run **without** a Safety Rules check, so they never wait on one:
 
 - **Reading, listing and searching files**, anywhere on your computer
 - **Low-risk terminal commands**, such as listing a folder, printing a file or running a script. Rebel rates a command by its command line, so running a script usually counts as low-risk whatever the script does inside, and your rules won't see what it does. Riskier commands, such as ones that delete, move, overwrite, download or send something, are checked.
-- **Connector tools** (from apps you've connected, such as your email or calendar) **at the two lowest levels**, **Only looks things up** and **Makes changes only you see**
+- **Connector tools** (from apps you've connected, such as your email or calendar) **at the two lowest levels**, **Only looks things up** and **Changes only you see**
 
 A few low-risk tools still get a quick check, such as web searches and a connector tool Rebel hasn't given a level yet.
 
 So a rule like "ask before reading my Finance folder" won't stop Rebel reading it: reading is a low-risk action, and your rules aren't consulted. Write rules about actions with consequences instead, such as "Never email anything from the Finance folder to people outside the company."
 
-**A folder Block is different from a rule.** A Block doesn't ask: Rebel simply refuses to read a Blocked folder, without an approval card, in every conversation and automation, even if you allowed it earlier. That includes terminal commands that name the folder. Your Blocks are listed in **[Settings → Privacy & Safety](rebel://settings/safety#approvalAuthorityLedger) → What Rebel can do → Never allowed**, where you can remove them. You can't add a new folder Block in Settings yet. Your computer's own file permissions always apply, so a folder your computer doesn't let Rebel open stays closed to it. See [Reading Beyond Your Workspace](library://rebel-system/help-for-humans/permissions.md#reading-beyond-your-workspace) for what a Block covers.
+**A folder Block is different from a rule.** A Block doesn't ask: Rebel simply refuses to read a Blocked folder, without an approval card, in every conversation and automation, even if you allowed it earlier. That includes terminal commands that name the folder. Your Blocks are listed in the **Folders** rows in [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger), where you can remove them. Choose **Block a folder** there to add one. Your computer's own file permissions always apply, so a folder your computer doesn't let Rebel open stays closed to it. See [Reading Beyond Your Workspace](library://rebel-system/help-for-humans/permissions.md#reading-beyond-your-workspace) for what a Block covers.
 
 ### What Makes a Good Rule
 
@@ -236,7 +240,7 @@ Rules work best when they're specific and actionable. Think about the situations
 - **Version history** — Every edit is saved. You can revert to any previous version if a change doesn't work out.
 - **Reset to defaults** — Start fresh with Rebel's default safety rules if you've strayed too far.
 - **Chat with Rebel about your rules** — Not sure what to write? Click the chat button to discuss your safety needs with Rebel and refine your rules together.
-- **Permanent blocks** — When you choose **Block this tool** from an approval prompt, the block lands in **[Settings → Privacy & Safety](rebel://settings/safety#approvalAuthorityLedger) → What Rebel can do → Never allowed**. Rebel enforces it quietly across all conversations — it simply won't do that thing, without asking again. You can remove a block there any time. Each quiet block is noted under **Recent activity** in the same section.
+- **Permanent blocks** — When you choose **Block this tool** from an approval prompt, the block appears in the service's details in [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger). Rebel enforces it quietly across all conversations — it simply won't do that thing, without asking again. You can remove a block there any time. Each quiet block is noted under **Recent activity** in the same section.
 
 ### Tips
 
@@ -265,7 +269,7 @@ Your Safety Rules are **yours** — they live on your device and aren't shared w
 
 You can save a permission when Rebel asks about a tool action. Choose **This tool**, when offered, to allow that tool on future tasks, or **Everything from [app]** for the broader permission described on the card. Read the scope before confirming: allowing a tool is broader than allowing just one message, recipient, or channel.
 
-These choices save permissions under **[Settings → Privacy & Safety](rebel://settings/safety#approvalAuthorityLedger) → What Rebel can do → Allowed without asking**. They do not write sentences into your Safety Rules. You can remove a permission there if you change your mind. **Block this tool** saves a block under **Never allowed**.
+These choices appear in the service's details in [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger). They do not write sentences into your Safety Rules. You can remove a permission there if you change your mind. **Block this tool** saves a block in the same details.
 
 An Always you choose on your phone or the web also applies on your computer, for the same connected service, once both are up to date. A Block or your organisation's switched-off tools still win.
 

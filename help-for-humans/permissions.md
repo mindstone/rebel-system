@@ -1,6 +1,6 @@
 ---
 description: "What Rebel can and can't do without asking you first"
-last_updated: "2026-11-11"
+last_updated: "2026-12-01"
 ---
 
 # Permissions — What Rebel Can Do
@@ -11,7 +11,7 @@ For the full version, see [Security and Tool Safety](library://rebel-system/help
 
 For the five-paragraph version of what saying yes or no actually does, see [The Approval Contract](rebel://library/rebel-system%2Fhelp-for-humans%2Fapproval-contract.md).
 
-**Also in Security and Tool Safety:** permanent blocks (**What Rebel can do → Never allowed** in Settings), and how to remember a tool approval with **This tool**, when offered on the approval card. Saying "always allow this" in chat can approve the current action, subject to your safety rules and other checks; it doesn't save a rule.
+**Also in Security and Tool Safety:** permanent blocks (open the service's details in [What Rebel can do](rebel://settings/safety#approvalAuthorityLedger)), and how to remember a tool approval with **This tool**, when offered on the approval card. Saying "always allow this" in chat can approve the current action, subject to your safety rules and other checks; it doesn't save a rule.
 
 ## The Short Version
 
@@ -39,7 +39,7 @@ The separate **Connector permissions** panel has retired. See [Connectors and tr
 Go to **Settings → Privacy & Safety** to manage all three:
 
 - **Your Safety Rules** — the rules that decide when Rebel should ask
-- **[What Rebel can do](rebel://settings/safety#approvalAuthorityLedger)** — saved permissions, including tools you've allowed to run without asking
+- **[What Rebel can do](rebel://settings/safety#approvalAuthorityLedger)** — one table with a status per service; open its details for saved permissions, blocks and each action's level
 - **[Saving to your Spaces](rebel://settings/safety#safetyRules)** — read and edit your saving preferences in Safety Rules.
 
 If you want the deeper explanation of how approvals, trusted tools, and memory staging work together, read [Security and Tool Safety](library://rebel-system/help-for-humans/security-and-tool-safety.md).
