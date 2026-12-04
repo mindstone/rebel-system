@@ -1,6 +1,6 @@
 ---
 description: "How to find past conversations in Rebel by topic, date, or content"
-last_updated: "2026-06-18"
+last_updated: "2026-12-04"
 ---
 
 # Searching Conversations
@@ -18,19 +18,21 @@ Just type what you're looking for:
 - "meeting with Sarah"
 - "that email about the proposal"
 
-Rebel combines keyword matching and semantic search — it finds exact words *and* understands meaning. So "Q3 projections" finds conversations containing those words, but also ones where you discussed "third quarter forecasts." You get the precision of keywords with the intelligence of meaning-based search.
+Search looks for the words you type, in conversation titles and in what was said. Every word has to be there, though not side by side or in the same order.
 
-Exact title and keyword matches are no longer filtered out just because their meaning-match score looks low — once search is ready and within your active filters, the word you remember should surface the conversation. Short names and acronyms return matches instantly, and if you rename a conversation, it's findable by its new name straight away.
+You don't need the exact form of a word. "proposals" also finds "proposal", "company" also finds "companies", and "cafe" also finds "café". A different word with the same meaning won't match, so "forecasts" won't find a conversation that only says "projections".
 
-### Deep Search
+If you rename a conversation, you can find it by its new name straight away.
 
-Search now covers all your messages in each conversation (not just the first one), plus the first assistant response — so mid-conversation insights are just as findable as the opening question. Results scan up to 200 matches, ranked by relevance, and are deduplicated so you won't see the same conversation listed more than once.
+### What search looks through
+
+As you type, search looks through each conversation's title, your messages and Rebel's first reply. On desktop, it normally lists up to 200 matches from inside your conversations, plus title matches. Title matches come first, and each conversation appears only once. A time filter can list more.
 
 On your phone and in the web app, conversation search also looks through the words inside conversations, not only their titles.
 
-### Understanding Search Sections
+### Search all messages
 
-You may notice **"Also relevant"** and **"Search all messages"** sections in your results. Hover over each heading to see a tooltip explaining what it shows — "Also relevant" surfaces conversations that are topically related, while "Search all messages" does a broader scan across all message content.
+If the conversation you want isn't listed, click **Search all messages**. It reads every message, including Rebel's later replies, and looks for exactly what you typed: the same words, in the same order. A short phrase you remember works best.
 
 ### Search by Time
 
@@ -40,7 +42,7 @@ Use the **recency filters** to narrow the search itself:
 - **30d** — Past 30 days
 - **All time** — Everything
 
-The time filter narrows the actual search, not just the handful of results shown — so a time-boxed search surfaces far more of what's genuinely in that window. Need a broader pass? **Search all messages** scans deeper across the whole window (up to the result cap). Recent conversations are boosted in results too, so your latest work appears first even when searching broadly.
+The time filter narrows the actual search, not just the handful of results shown — so a time-boxed search surfaces far more of what's genuinely in that window. **Search all messages** keeps to the same time filter. Search also gives a small preference to recent conversations.
 
 Search follows the conversation filter's **Show** choice. It starts on **Your conversations**; choose **Messages** for Slack threads, **Automations** for automation runs, **Meeting recaps** for recaps, or **All conversations** to search them together. A count beside a choice shows how many conversations need you.
 
@@ -48,7 +50,7 @@ With Squadron on, the desktop filter menu also lets you choose a Role and whethe
 
 ### Direct Navigation
 
-If you have a conversation ID or a `rebel://` URL (from a shared link, notification, or diagnostic log), paste it directly into the search bar. Rebel recognizes the ID format and navigates straight to that conversation.
+If you have a link to a conversation (it starts with `rebel://`), paste it into the search bar and that conversation is listed. To get one, right-click a conversation and choose **Copy personal Rebel link**. A conversation ID, the long code inside that link, works too.
 
 ## When search can't run
 
@@ -61,9 +63,9 @@ If you see a normal empty result with no warning, Rebel searched and genuinely f
 
 ## Tips for Finding Conversations
 
-- **Be specific** — "marketing budget review" works better than just "budget"
+- **Start with one or two words you remember** — each extra word narrows the list
 - **Use names** — "conversation with Jamie" helps narrow things down
-- **Try different phrases** — If one search doesn't find it, try describing it differently
+- **Try different phrases** — If one search doesn't find it, try another word you may have used
 
 ## Find Similar
 
