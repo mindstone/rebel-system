@@ -402,6 +402,10 @@ You should not need to set up SSH or tunnelling yourself unless your IT team has
 - Open the missing conversation on desktop and let it sync again
 - Try pulling down to refresh on mobile
 
+### The cloud icon says some Library files aren't syncing
+
+Your cloud copy couldn't read some files in your Library, or couldn't open a shortcut there, so those files aren't syncing with this computer. Click the cloud icon to see which ones (up to 20, and how many more). Nothing was deleted: your computer keeps its copies, and Rebel tries again by itself at its next sync.
+
 ### Blank screen after sync
 
 A rare re-sync freeze that left the window blank has been fixed — Rebel now reloads automatically instead of leaving you stuck on an empty screen.
