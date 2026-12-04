@@ -1,6 +1,6 @@
 ---
 description: "Guide to Rebel's Settings destinations: Agent & Voice, Connectors, Meetings, Workspace, Privacy & Safety (Safety Rules and Privacy Mode), Account & Preferences, Usage, and Advanced"
-last_updated: "2026-11-10"
+last_updated: "2026-12-01"
 ---
 
 # Settings and Configuration
@@ -121,7 +121,7 @@ Use **Settings → Workspace** for:
 - **Core Directory** — your library root, where your files, spaces, and the `rebel-system/` folder live
 - **Scratchpad** — choose folders to hide from recent scratchpad suggestions
 - **Spaces** — view, add, and organise your current spaces
-- **Cloud Sync** — desktop/cloud continuity and cross-device access settings
+- **Cloud Sync** — desktop/cloud continuity and cross-device access settings. **Private network** lets your Rebel cloud join your Tailscale network to reach your own devices and services. See [Connect your cloud to your private network (Tailscale)](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md#connect-your-cloud-to-your-private-network-tailscale).
 
 See [spaces](library://rebel-system/help-for-humans/spaces.md), [scratchpad](library://rebel-system/help-for-humans/scratchpad.md), and [cloud-continuity-and-mobile](library://rebel-system/help-for-humans/cloud-continuity-and-mobile.md) for deeper guides.
 

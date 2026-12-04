@@ -126,6 +126,25 @@ Once connected, you should see:
 
 ---
 
+## Connect your cloud to your private network (Tailscale)
+
+If you use Tailscale to connect your own devices and services, your Rebel cloud can join that network as its own device. The AI can then reach those devices and services by name when it runs commands or uses your connectors from your cloud, even if they aren't on the public internet. Your network's access rules still apply; you or your network administrator manage those in Tailscale.
+
+You need a Rebel cloud set up first, and a Tailscale account for the network you want it to join. If you don't see **Private network** in Settings, your cloud hasn't updated to a version that has it yet; it appears once your cloud updates.
+
+1. In the desktop app, go to **Settings → Workspace → Private network**.
+2. Turn on the **Tailscale** switch.
+3. If Rebel asks you to sign in, click **Sign in to Tailscale** and finish signing in in your browser, using the account for your network. Rebel updates the status by itself.
+4. If Rebel says it's waiting for your network administrator, your network needs each new device approved. If you manage the network, click **Open Tailscale** and approve the device there; otherwise ask your network administrator. Rebel connects as soon as it's approved.
+
+When connected, the section says **Connected to** followed by your network's name, or **Connected to Tailscale.** The cloud stays joined across restarts and updates; if Tailscale needs you to sign in again, Rebel says so here.
+
+To disconnect, turn the switch off. This keeps your Tailscale sign-in for next time. To unlink the cloud from your network for good, remove its device in Tailscale's admin page.
+
+If you connected Rebel to a cloud running on your own server, the section may say **Private network isn't available for this Rebel setup yet.** That server doesn't support the connection yet; nothing else about your cloud is affected.
+
+---
+
 ## Using Rebel in a Browser
 
 Once cloud continuity is connected on desktop:
