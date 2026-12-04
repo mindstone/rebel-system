@@ -110,3 +110,5 @@ On Mac, if your team folder lives in iCloud Drive or in Desktop/Documents synced
 **Remove** disconnects a linked shared folder from Rebel. Your files stay where they are.
 
 Removing the space from Rebel does **not** delete the original shared folder in Google Drive, OneDrive, Dropbox, Box, or wherever it actually lives.
+
+Add the existing folder again in Settings to reconnect it. Removing an item **inside** a shared Space is different: it affects everyone, and Rebel asks first. See [Remove and restore Library items](rebel://library/rebel-system%2Fhelp-for-humans%2Fremove-and-restore-library-items.md).

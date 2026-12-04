@@ -54,6 +54,7 @@ Terminology has also evolved:
 - **[getting-started.md](help-for-humans/getting-started.md)** - first-time setup guide
 - **[251023b_rebel_getting_started.html](help-for-humans/tutorials/251023b_rebel_getting_started.html)** - friendly getting started tutorial
 - **[Rebel-interface.md](help-for-humans/Rebel-interface.md)** - Rebel as the primary interface and setup links
+- **[Remove and restore Library items](help-for-humans/remove-and-restore-library-items.md)** - tidy the desktop Library and bring removed work back
 - **[where-rebel-stores-things.md](help-for-humans/where-rebel-stores-things.md)** - where the core lives and where the app stores per-user data
 - **[External IDE](help-for-humans/external-IDE-OBSOLETE/)** - Cursor and Claude Code setup (for developers)
 - **[space-shared-folders.md](help-for-humans/space-shared-folders.md)** - connect shared folders as Spaces (Google Drive, OneDrive, Dropbox, Box)

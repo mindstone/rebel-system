@@ -141,12 +141,14 @@ You can:
 If the folder lives outside your workspace, Rebel creates a link inside the workspace rather than moving the original.
 
 ### Remove a space
-Remove a space when you no longer want Rebel to read it or save to it: an old project, or a folder you added by mistake. Every space except Chief of Staff has one **Remove**, in the Library and in Settings. Rebel asks once, and the question says which of these applies:
-- **A folder inside your Library** (the folder on your computer where Rebel keeps your spaces) moves out of it, to a folder called **Removed from Rebel** right next to it. Nothing is deleted, and other apps can still open the files there; Rebel just stops reading them. **Show in folder** takes you there.
-- **A linked folder** is disconnected. The files stay where they are.
-- **A shared space in Google Drive, Amazon S3 or Google Cloud Storage** is disconnected, so Rebel stops syncing it. Your files there stay where they are, and Rebel's copies of them leave your Library.
 
-If you change your mind, move the folder back into your Library, or add it again as a space. For a shared space, add it again.
+On your computer, choose **Remove** beside the Space's heading in **Library → Files → Folders**, or in Settings. Every Space except Chief of Staff can be removed. Rebel asks first: a plain folder inside your Library moves to the **Removed from Rebel** folder beside your Library folder. A linked folder disconnects, leaving the original folder and its files where they are. A Space connected directly to a service such as Google Drive, Amazon S3 or Google Cloud Storage disconnects and stops syncing: Rebel's copies on this computer leave the Library, while the service's own files stay where they are.
+
+For a moved Space, use **Undo** immediately or **Library → Removed from Rebel → Restore** later. To reconnect a linked or synced Space, add it again in Settings. See [Remove and restore Library items](rebel://library/rebel-system%2Fhelp-for-humans%2Fremove-and-restore-library-items.md) for recovery, shared items and removal limits.
+
+### Rename a Space
+
+Choose **Rename** beside its heading in **Library → Files → Folders**, or on its card in Settings. Chief of Staff cannot be renamed; a read-only Space or one whose folder cannot be found shows a reason instead.
 
 ## Saving to your Spaces
 

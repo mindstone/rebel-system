@@ -37,6 +37,8 @@ Stars are personal — they only affect how *you* see your conversation list.
 
 ## Trash
 
+Trash is for conversations. On your computer, Library apps, files, folders, skills, memory notes and plain-folder Spaces use **Removed from Rebel** instead. See [Remove and restore Library items](rebel://library/rebel-system%2Fhelp-for-humans%2Fremove-and-restore-library-items.md).
+
 When you delete a conversation, it moves to Trash instead of vanishing immediately. Think of it as a safety net.
 
 ### Deleting conversations

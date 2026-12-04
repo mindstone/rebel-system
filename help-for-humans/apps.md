@@ -45,6 +45,12 @@ When you open a colleague's app that keeps itself current, Rebel sets up your ow
 
 When saving or moving an app, choose any Space you can write to. Your Private Space is the default. If you move or rename a shared app, its link follows it and keeps the same address; deleting the app or choosing **Stop sharing** ends the link. An older link may need **Update link** once before it can follow. If a link still can't find its app (say, you've kept two copies of it), **Shared links** in **Settings** says so. Give Rebel the old link in a conversation about the app, and it points that link at the app, with the same address.
 
+## Remove an app and bring it back
+
+On your computer, choose **Remove** on an app's Library card or row, or in its open header. **Undo** brings it straight back; later, open **Library → Removed from Rebel** and choose **Restore**. Its saved data and its place on Home or in **Your apps** in the sidebar return too.
+
+See [Remove and restore Library items](rebel://library/rebel-system%2Fhelp-for-humans%2Fremove-and-restore-library-items.md) for shared Spaces and items that cannot be removed.
+
 ## Change an app's saved access
 
 Open [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger) and find the app under **Apps**. Choose **Ask again** to remove its saved answer, whether you previously allowed or declined access. Rebel will ask when you next open the app.
