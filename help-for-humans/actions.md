@@ -124,6 +124,8 @@ Got the title slightly wrong, or want to tweak a draft before sending? Click int
 
 **Mark done when finished:** Set this in **Start**'s box. When it's on, Rebel marks the Action done once the work is fully finished, never while it is still waiting on your answer or has a check-back scheduled. When it's off, the Action stays open for you to mark done yourself. A draft you've edited while Rebel works stays yours.
 
+**Who does this:** With Squadron on, **Start**'s box also asks who does the work. Pick one of your Roles, or leave it on Chief of Staff (or **New conversation** if you haven't set one up). The Role you pick gets the Action and the details Rebel already gathered, works in that Role's conversation, and shows on the card as the Action's owner.
+
 **Voice input:** Click the mic button to dictate your context instead of typing it.
 
 When you execute or archive an item, it moves immediately with a smooth animation — no waiting around. Changed your mind? An **Undo** option appears briefly so you can reverse the action before it's final.
