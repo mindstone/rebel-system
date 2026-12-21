@@ -439,7 +439,7 @@ For a conversation in the room, you can import a Plaud transcript or record dire
 
 Connect Plaud under **Settings → Meetings → Voice recorder**, record as usual, then sync through the Plaud app. Plaud transcribes the recording; Rebel imports that finished transcript and files it with your other meetings. Your Voice provider in Rebel is not used for Plaud.
 
-If a transcript is missing, let Plaud finish it in the Plaud app. Rebel checks again automatically. See [Voice Recorders](rebel://library/rebel-system%2Fhelp-for-humans%2Fvoice-recorders.md) for help with recording sync.
+If a transcript is missing, let Plaud finish it in the Plaud app. Rebel checks again automatically, and recordings made while Plaud couldn't be reached import once it is back. See [Voice Recorders](rebel://library/rebel-system%2Fhelp-for-humans%2Fvoice-recorders.md) for help with recording sync.
 
 ### Quick Capture
 

@@ -19,7 +19,7 @@ Use the transcript and its context to find follow-ups.
 
 ## When This Runs
 
-Automatic analysis uses the meeting conversation for each canonical transcript. **When Transcript Arrives** controls analysis for imports, desktop recordings and Quick Capture. Notetaker and phone recordings still get automatic notes when the setting is off. For Source Capture originals, read the raw transcript in `## Appendix`. You can also run the skill manually.
+Automatic analysis uses the meeting conversation for each canonical transcript. Every saved meeting gets automatic notes, whatever recorded it: the notetaker, the phone, a desktop recording, Quick Capture or an import such as Plaud or Fireflies. **When Transcript Arrives** does not turn them off. For Source Capture originals, read the raw transcript in `## Appendix`. You can also run the skill manually.
 
 ## User Customization
 
