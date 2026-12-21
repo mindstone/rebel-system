@@ -46,11 +46,11 @@ The time filter narrows the actual search, not just the handful of results shown
 
 Search follows the conversation filter's **Show** choice. It starts on **Your conversations**; choose **Messages** for Slack threads, **Automations** for automation runs, **Meeting recaps** for recaps, or **All conversations** to search them together. A count beside a choice shows how many conversations need you.
 
-With Squadron on, the desktop filter menu also lets you choose a Role and whether a conversation has a finish line; the active filters appear above search, where **Clear** resets them.
+With Squadron on, the filter menu on desktop, the web and your phone also lets you choose a Role and whether a conversation has a finish line. The active filters appear above the list, where **Clear** resets them.
 
 ### Direct Navigation
 
-If you have a link to a conversation (it starts with `rebel://`), paste it into the search bar and that conversation is listed. To get one, right-click a conversation and choose **Copy personal Rebel link**. A conversation ID, the long code inside that link, works too.
+If you have a link to a conversation (it starts with `rebel://`), paste it into the search bar and that conversation is listed. To get one, right-click a conversation and choose **Organise → Copy personal Rebel link**. A conversation ID, the long code inside that link, works too.
 
 ## When search can't run
 
@@ -69,7 +69,7 @@ If you see a normal empty result with no warning, Rebel searched and genuinely f
 
 ## Find Similar
 
-Right-click any conversation in the sidebar and select **Find Similar** to discover related conversations. Rebel searches across all your past conversations for ones that cover similar topics — useful when you remember working on something related but can't recall the details.
+Right-click any conversation in the sidebar and choose **Organise → Find similar** to discover related conversations. Rebel searches across all your past conversations for ones that cover similar topics — useful when you remember working on something related but can't recall the details.
 
 
 ## Starred conversations

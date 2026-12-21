@@ -10,6 +10,23 @@ generated_by: skills/meetings/meeting-prep/SKILL.md
 
 ---
 
+## The decision
+
+- Decide whether to advance the integration partnership to scoping.
+- Compare distribution value with the cost to the existing roadmap.
+
+## Worth knowing
+
+- The estimated build takes three to four months.
+- Commercial model and technical constraints still need agreement.
+
+## Leave with
+
+- Owners and a date for technical scoping.
+- An agreed business-case deadline and explicit deal-breakers.
+
+---
+
 ## Executive Summary
 
 Strategic partnership discussion with DataFlow (leading data integration platform, 50K+ customers, $400M ARR) about building a native two-way integration. Their VP Partnerships (Rachel Kim) reached out after seeing mutual customers request the integration, and both companies could benefit: we get access to their distribution channel (potential 5K qualified leads), they get differentiated analytics capability for their platform. Key considerations are technical complexity (estimated 3-4 month build), go-to-market alignment (co-selling vs. reseller model), and whether this displaces other integration priorities on our Q1 roadmap.

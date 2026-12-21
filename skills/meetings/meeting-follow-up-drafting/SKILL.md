@@ -18,5 +18,5 @@ Write the one follow-up email the user owes after a meeting, ready to send after
 - Never invent a signature block.
 - Write in the language most of the meeting was in.
 - Addresses come only from the invite, attendee data or transcript; never invent one.
-- Mark anything you could not confirm with `[VERIFY]` instead of guessing.
+- Leave out anything you could not confirm instead of guessing.
 - Only draft: never send the email. Don't stop to ask questions: the user reviews and adjusts the draft, then sends it.

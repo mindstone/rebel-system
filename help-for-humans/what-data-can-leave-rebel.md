@@ -1,5 +1,5 @@
 ---
-description: "Every point where data can leave Rebel — usage analytics, crash reports, AI providers, connectors, meetings, updates, sign-in, cloud sync and, if your company asked for it, its time-saved report, tips and success stories — which of them you can switch off, and exactly what the two Privacy & Data toggles do and don't cover"
+description: "Every point where data can leave Rebel — usage analytics, crash reports, AI providers, connectors, meetings, updates, sign-in, cloud sync and, if your company asked for it, its time-saved report, tips and success stories — which of them you can switch off, and exactly what the Privacy & Data toggles do and don't cover"
 last_updated: "2026-11-26"
 ---
 
@@ -7,14 +7,15 @@ last_updated: "2026-11-26"
 
 Rebel runs on your machine, but it is not sealed off from the internet — no useful assistant is. This page is the complete list of the places data can go, in plain language, so you (or the person on your team who asks these questions for a living) can see the whole picture in one sitting.
 
-Two of these you can switch off right now, in **[Settings → Privacy & Safety](rebel://settings/safety)** → Privacy & Data. The rest either can't be switched off (updates, signing in), are your company's decision (its time-saved report, tips and success stories, if it asked for them), or are switched off by simply not using the feature (connectors, meetings, cloud). All of them are listed below either way.
+Three of these you can switch off right now, in **[Settings → Privacy & Safety](rebel://settings/safety)** → Privacy & Data. The rest either can't be switched off (updates, signing in), are your company's decision (its time-saved report, tips and success stories, if it asked for them), or are switched off by simply not using the feature (connectors, meetings, cloud). All of them are listed below either way.
 
 ## The whole list, at a glance
 
 | What can leave | Where it goes | Can you stop it? |
 |---|---|---|
-| **Usage analytics** — which features you use, and when | Mindstone | **Yes** — the *Share usage analytics* toggle |
+| **Usage analytics** — which features you use and when, plus daily counts of connected app use | Mindstone. If your company uses Mindstone’s reporting dashboard, approved viewers can see the connected app counts. | **Yes** — the *Share usage analytics* toggle |
 | **Crash & error reports** — automatic reports when something breaks | Mindstone | **Yes** — the *Share crash & error reports* toggle |
+| **Smart picking scores** — a weekly summary of how each model did on your kinds of task | Mindstone | **Yes** — off unless you turn on *Share Smart picking scores* |
 | **Bug reports you send** — ones you file, and ones Rebel offers after an error (one click, or automatically if you chose Always send) | Mindstone | Yes — decline the offer, choose *Don't ask again*, choose *Ask me first next time* after Always send, or turn weekly log sharing off |
 | **Your messages, and the files you ask about** | The AI provider you chose | Only by not using the AI |
 | **Anything a connector reaches for** | The service you connected | Yes — disconnect it |
@@ -27,7 +28,7 @@ Two of these you can switch off right now, in **[Settings → Privacy & Safety](
 | **Your complete workspace, conversations, settings and saved service keys** | The cloud machine you choose: your own, Mindstone-run, or a manually configured host | Yes — choose Only this computer in Settings. It is on by itself only on a computer that never chose, when your account already has a Mindstone Cloud |
 | **Update checks** | Mindstone's update service | No — always on |
 | **Signing in and account checks** | Mindstone | No — required to sign in |
-| **Your company's time-saved report, tips and success stories** — only if your company asked for them: daily time saved and conversation counts as numbers, which tips fit you, and short success stories written by Rebel | Mindstone, for your company's dashboard | Not from Rebel — your company decides, and may let you choose to be asked before each story is shared. You can edit a story or keep it private. Private Mode chats are never used |
+| **Your company's time-saved report, tips and success stories** — only if your company asked for them: daily time saved and conversation counts as numbers, which tips fit you, and short success stories written by Rebel | Mindstone, for your company's dashboard | Not from Rebel — your company decides, and may let you choose to be asked before each story is shared. You can keep a story private, which deletes it, or withdraw it after it's shared, which hides it. Private Mode chats are never used |
 
 The rest of this page explains each one.
 
@@ -35,7 +36,7 @@ If your organisation uses a separate **Transformation Collector**, its data flow
 
 ## What you can turn off
 
-Both toggles live in **[Settings → Privacy & Safety](rebel://settings/safety)** → Privacy & Data. Both are on by default, including for people who have been using Rebel for a while — nothing changed under you when these controls arrived. Turning either off takes effect on this device immediately. Your other devices pick it up too — but only if you use Cloud Continuity, which is what carries the choice between them. Without it, each device keeps whatever you set on it. The fine print at the end spells this out.
+The toggles live in **[Settings → Privacy & Safety](rebel://settings/safety)** → Privacy & Data. The first two are on by default, including for people who have been using Rebel for a while — nothing changed under you when these controls arrived. Turning either off takes effect on this device immediately. Your other devices pick it up too — but only if you use Cloud Continuity, which is what carries the choice between them. Without it, each device keeps whatever you set on it. The fine print at the end spells this out.
 
 ### Share usage analytics
 
@@ -43,9 +44,13 @@ Both toggles live in **[Settings → Privacy & Safety](rebel://settings/safety)*
 
 **Who you are in it.** Be clear on this one: in the Mindstone-managed app, these events are **linked to your Rebel account**, including your email address and IP address. They are not anonymous. What they don't contain is your work — no conversation text, no file contents, no memory, no names of the things you're working on.
 
+**Connected app use.** When **Share usage analytics** is on, the Mindstone-managed app sends daily counts of how often Rebel used apps you connected, such as Slack. These counts help your company see which tools its people use with Rebel. They cover work in the desktop app, browser, phone and automations, outside Private Mode (the setting for sensitive conversations). Apps you added by hand are grouped as **custom**. The report links to your Rebel account and contains only the app names or the label **custom**, and the daily counts.
+
+If your company uses Mindstone’s reporting dashboard, its leaders see your daily counts by name. Team champions see the counts for the teams they support. Transformation Partners are outside coaches or consultancies with view-only access, and they see what leaders see. The person who looks after Rebel at your company can tell you who has access. To stop sharing these counts, turn off **Share usage analytics** under **Settings → Privacy & Safety → Privacy & Data**.
+
 **Why it exists.** To find out which parts of Rebel people actually use, and which parts quietly waste everyone's time.
 
-**What happens when you turn it off.** Rebel stops sending immediately, discards anything it was holding to send, and forgets the identifier it was attaching. If Rebel starts up with this already off, it never even loads the analytics machinery — the app makes no analytics request of any kind for the whole session.
+**What happens when you turn it off.** Rebel stops sending immediately, discards anything it was holding to send, and forgets the identifier it was attaching. If Rebel starts with the switch already off, it clears any unsent counts and makes no usage analytics requests while the switch stays off.
 
 ### Share crash & error reports
 
@@ -55,11 +60,21 @@ Rebel filters these reports before they leave: only technical detail is meant to
 
 **Why it exists.** Most crashes are never reported by anybody. Without automatic reports, a bug that hits one in fifty people is invisible until it hits enough of them to generate complaints.
 
-**What happens when you turn it off.** Rebel asks you to confirm, then stops. It shuts the reporting client down without letting it deliver whatever was queued, throws away crash files already sitting on disk waiting to be sent, and clears your identity from it. Nothing further is captured automatically.
+**What happens when you turn it off.** Rebel stops straight away. It shuts the reporting client down without letting it deliver whatever was queued, throws away crash files already sitting on disk waiting to be sent, and clears your identity from it. Nothing further is captured automatically.
 
-**One thing it doesn't stop, on purpose:** bug reports you send, or chose to have sent automatically — through **Feedback & bugs** in the Help menu, or the **Send report** offer after an error. The offer sends this conversation, recent app logs and app checks privately to Mindstone, with no screenshots; its **i** panel lets you review first or choose **Don't ask again** to stop offers. If you share logs weekly, that panel also offers **Always send without asking**. Once you choose it, and on each automatic report, the **i** panel has an **Ask me first next time** link to turn that choice off; turning weekly log sharing off also stops automatic bug reports. Private conversations still ask first. These reports are separate from the crash-report toggle. When crash reporting is on, the report carries your account email so we can reply.
+**One thing it doesn't stop, on purpose:** bug reports you send, or chose to have sent automatically — from the report card in a conversation, or the **Send report** offer after an error. The offer sends this conversation, recent app logs and app checks privately to Mindstone, with no screenshots; its **i** panel lets you check the report first with **Tell us more**, or choose **Don't ask again** to stop offers. If you share logs weekly, that panel also offers **Always send without asking**. Once you choose it, and on each automatic report, the **i** panel has an **Ask me first next time** link to turn that choice off; turning weekly log sharing off also stops automatic bug reports. Private conversations still ask first. These reports are separate from the crash-report toggle. When crash reporting is on, the report carries your account email so we can reply.
 
-**One thing it changes quietly:** rating a conversation with thumbs-up/thumbs-down uses the same delivery channel. With crash sharing off, your rating is stored with the conversation but doesn't reach us, and Rebel says so plainly — the confirmation reads *"Rating saved, not sent"* rather than pretending it arrived.
+**One thing it changes quietly:** when you rate an answer, the stars are saved with the conversation and Smart picking learns from them on your device; on their own they aren't sent to us. If you send a rating from the rating form, where you can add a comment, it goes through the same delivery channel as crash reports. With crash sharing off, it's saved but doesn't reach us, and Rebel says so plainly — the confirmation reads *"Rating saved, not sent"* rather than pretending it arrived.
+
+### Share Smart picking scores
+
+**What it is.** Once a week, a summary of how each model did on each kind of task you gave it: your star ratings, cost, time, and how often you asked again, edited, stopped or carried on. A kind of task with fewer than five answers that week isn't sent. Models you added yourself are sent only as "custom", never by name. It contains no conversation text, files or memory, and nothing from Private Mode conversations.
+
+**Who you are in it.** It goes through the usage analytics channel, so it is linked to your Rebel account in the same way.
+
+**Why it exists.** Before Smart picking has learned anything about you, it starts from a general guess about which model suits each kind of task. Shared scores help us make that first guess better for everyone. Turning this on or off changes nothing for you: Smart picking learns from you on your own device either way.
+
+**How it works.** It is **off** until you turn it on, and it only works while *Share usage analytics* is on too. Turning it off drops anything waiting to be sent. Like the other two, it follows to your other devices only if you use Cloud Continuity.
 
 ### How to turn them off
 
@@ -67,7 +82,7 @@ Rebel filters these reports before they leave: only technical detail is meant to
 2. Scroll to **Privacy & Data**.
 3. Switch off **Share usage analytics**, **Share crash & error reports**, or both.
 
-Turning crash reports off asks you to confirm. Turning them back on is the same switch, and takes effect straight away.
+Each switch takes effect straight away, whether you turn it off or back on.
 
 ## What the toggles don't cover
 
@@ -104,16 +119,16 @@ That's the lot: numbers, dates and those fixed category names. No conversation t
 - Automations and the notetaker's meeting work.
 - With **Estimate time saved after conversations** turned off, Rebel makes no new estimates but still counts your conversations. Estimates it made before you turned it off can still be sent with their day.
 
-**Weekly tips.** Once a week, Rebel sends the messages you typed that week, never Private Mode ones, to the AI model it uses in the background, which picks a few tips on using AI better. Mindstone gets only which tips fit you, how often each came up and how well it fits: codes and numbers, never your words. If your company has tips switched on, they show on your **My Progress** page and in your weekly tips email from your company's Mindstone dashboard. Only you see your tips.
+**Weekly tips.** Once a week, Rebel sends the messages you typed that week, never Private Mode ones, to the AI model it uses in the background, which picks a few tips on using AI better. Mindstone gets only which tips fit you, how often each came up and how well it fits: codes and numbers, never your words. Tips are scored for one model, Claude Sonnet 5.5 through Anthropic. If Rebel's background model is a different one, or no model is connected, Rebel sends your messages nowhere that week and tells Mindstone only that it couldn't prepare your tips. If your company has tips switched on, they show on your **My Progress** page and in your weekly tips email from your company's Mindstone dashboard. Only you see your tips.
 
-**Success stories.** If your company has success stories switched on, Rebel may write up to **two short stories a week** about work it helped you finish, with the AI model it uses in the background. It writes them only from conversations it has already estimated, so never from Private Mode ones. A story can name you, your team, and things like clients' names, products or tools.
+**Success stories.** If your company has success stories switched on, Rebel may write up to **three short stories for each week**, about work it helped you finish, with the AI model it uses in the background. It writes them only from conversations it has already estimated, so never from Private Mode ones. A story can name you, your team, and things like clients' names, products or tools. Your company's Mindstone dashboard keeps at most three a week about each person, counting stories from any other tools your company connects, so it may turn away one of Rebel's.
 
 - Before a story leaves this computer, a privacy check removes any story that seems to name a colleague or to contain a password, another secret or contact details. For this check, Rebel gets your company's list of people's names from Mindstone and keeps it only in memory, never on disk.
-- **Mindstone gets the story before you've seen it** and emails it to you. Only you can see it until it's shared.
-- From that email, you can edit it, choose who sees it, or keep it private, which deletes it. Read it as your leaders would: if it says anything you'd rather they didn't see, edit it or keep it private.
+- **Mindstone gets the story before you've seen it.** If your company's dashboard keeps it, Mindstone emails it to you, and only you can see it until it's shared.
+- That email links to your **My success stories** page, where you can keep it private, which deletes it from Mindstone straight away, before your leaders see it. You can't edit a story or choose who sees it. Read it as your leaders would: if it says anything you'd rather they didn't see, keep it private.
 - Usually, if you do nothing, **3 working days** after that email your company's leaders and admins, and your team champion if you have one, see it with your name. Your company can instead keep each story private until you share it: then it waits on your **My success stories** page with **Share** and **Keep private**, and nothing is shared unless you choose **Share**. Either way, you can still withdraw a story after it's shared.
 
-**Can you stop it?** Not from Rebel: your company decides, which is why the note in Settings has no switch. If your company lets people choose, your **My success stories** page on your company's Mindstone dashboard has **Share my stories automatically on their share date**: turn it off and you're asked before each story is shared. You can still edit any story, or keep it private, before it's shared. **Share usage analytics** doesn't affect it — that switch covers Mindstone's product analytics only. Anything you send with Private Mode on stays out of it entirely.
+**Can you stop it?** Not from Rebel: your company decides, which is why the note in Settings has no switch. If your company lets people choose, your **My success stories** page on your company's Mindstone dashboard has **Share my stories automatically on their share date**: turn it off and you're asked before each story is shared. You can still keep any story private, which deletes it, before it's shared. **Share usage analytics** controls product analytics and connected app counts. Your company's settings control this separate time-saved report, tips and success stories. Anything you send with Private Mode on stays out of it entirely.
 
 **Who sees it.** Everything goes to Mindstone, linked to your Rebel account, so none of it is anonymous. Your company's leaders, and your team champion if you have one, see your daily figures by name, the same way they already see your other Rebel usage; so does any outside coach or consultancy Mindstone has given view-only access to your company's dashboard. Colleagues without those roles don't. Only you see your tips. A success story is seen by its readers only once it's shared, as above. Apart from a shared story, nobody there sees what you or Rebel wrote. If you have questions about how your company uses them, ask whoever looks after Rebel there; for questions about the data itself, contact Mindstone (see the [privacy policy](rebel://library/rebel-system%2Fhelp-for-humans%2FRebel-privacy-policy.md)).
 
@@ -169,7 +184,7 @@ Rebel also relays the saved service keys in **Keys Rebel can use**, plus support
 
 That is a much bigger change to where your data lives than any telemetry toggle, and it's entirely opt-in. See [cloud continuity and mobile](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md).
 
-Cloud Continuity is also the road the two toggles above travel: your choice is stored on the configured cloud machine alongside the rest of your settings, and each of your devices reads it from there. That's why devices not connected to Cloud Continuity keep their own answer — there's nothing carrying the choice between them.
+Cloud Continuity is also the road the toggles above travel: your choice is stored on the configured cloud machine alongside the rest of your settings, and each of your devices reads it from there. That's why devices not connected to Cloud Continuity keep their own answer — there's nothing carrying the choice between them.
 
 ### Mindstone's monitoring of its own cloud service
 

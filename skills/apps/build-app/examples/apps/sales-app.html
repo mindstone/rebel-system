@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="rebel-app-runtime" content="chart-v1">
+  <title>Sales overview · Acme Corp</title>
+  <link rel="stylesheet" href="rebel-html://kit/rebel.css">
+  <style>.fill { height: 100vh; padding: 8px; box-sizing: border-box; }</style>
+</head>
+<body>
+<main id="app" class="page"></main>
+<script>
+const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'];
+const revenue = [168000, 184000, 196000, 207000, 226000, 259000];
+const target = [180000, 185000, 195000, 205000, 215000, 225000];
+const rows = months.map((month, i) => [month, revenue[i], target[i]]);
+const trend = {
+  type: 'chart', title: 'Revenue against target', format: { style: 'currency', currency: 'USD', decimals: 0 },
+  columns: ['Month', 'Revenue', 'Target'], rows,
+  series: [{ mark: 'bar', x: 'Month', y: 'Revenue' }, { mark: 'line', x: 'Month', y: 'Target' }],
+};
+const regions = {
+  type: 'chart', title: 'Revenue by region', format: { style: 'currency', currency: 'USD', decimals: 0 },
+  columns: ['Region', 'Revenue'],
+  rows: [['North', 412000], ['South', 298000], ['East', 336000], ['West', 194000]],
+  series: [{ mark: 'pie', x: 'Region', y: 'Revenue' }],
+};
+const app = document.getElementById('app');
+const { form, widgetSize } = globalThis.__MCP_HOST_CONTEXT__ ?? {};
+if (form === 'widget') {
+  // A tile: a chart needs the height of a 2x2 tile; the short sizes show figures.
+  app.className = 'fill';
+  if (widgetSize !== '2x2') {
+    app.innerHTML = '<div class="kpi"><span class="kpi-label">Revenue, Jun</span><span class="kpi-value">$259k</span><span class="delta up">↑ 15%</span></div>';
+  } else {
+    Rebel.chart(app, { ...trend, title: 'Revenue' }, { fit: 'container' });
+  }
+} else {
+  app.innerHTML = `
+    <header class="section-header"><div><div class="eyebrow">Acme Corp · Sales</div><h1>Sales overview</h1></div>
+      <span class="badge">Jan–Jun 2026 · USD</span></header>
+    <section class="grid" aria-label="Key performance indicators">
+      <article class="card kpi"><h2 class="kpi-label">Revenue</h2><span class="kpi-value">$1.24m</span><span class="delta up">↑ 18.5%</span></article>
+      <article class="card kpi"><h2 class="kpi-label">Deals won</h2><span class="kpi-value">48</span><span class="delta up">↑ 8 deals</span></article>
+    </section>
+    <section class="grid" style="--grid-min: 380px">
+      <article class="card" id="trend"></article>
+      <article class="card" id="regions"></article>
+    </section>`;
+  Rebel.chart(document.getElementById('trend'), trend);
+  Rebel.chart(document.getElementById('regions'), regions);
+}
+</script>
+</body>
+</html>

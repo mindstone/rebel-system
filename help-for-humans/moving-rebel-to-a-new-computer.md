@@ -35,7 +35,7 @@ Rebel can package your setup into a single **transfer file** that you carry to t
 
 1. **On your old computer:** open **Settings → Workspace → Move to a new computer**, and choose **Create transfer file**. Save it somewhere you can get to from the new machine (a USB stick, a shared drive, AirDrop). Keep it safe -- it contains your readable conversation history, so treat it like a private document and delete it once the move is done.
 2. **On your new computer:** install and open Rebel. On the welcome screen, choose **"Already using Rebel? Bring it over"**, pick your transfer file, and confirm. Rebel restarts once to finish.
-3. **Sign in again.** For your security, sign-ins don't travel: you'll re-add your AI provider keys, reconnect your connectors (Google, Slack, Salesforce, HubSpot, and so on), and pair cloud continuity again. Rebel shows a **"Finish settling in"** checklist after the move so nothing gets missed. Cloud-synced folders (Google Drive, OneDrive, etc.) re-sync through their own apps -- install those and sign in, and your files reappear.
+3. **Sign in again.** For your security, sign-ins don't travel: you'll re-add any AI provider keys of your own (if your company provides the AI and Rebel offers **Use company AI**, choose that instead), reconnect your connectors (Google, Slack, Salesforce, HubSpot, and so on), and pair cloud continuity again. Rebel shows a **"Finish settling in"** checklist after the move so nothing gets missed. Cloud-synced folders (Google Drive, OneDrive, etc.) re-sync through their own apps -- install those and sign in, and your files reappear.
 
 That's it. Everything else -- conversations, settings, memories, automations, inbox, spaces -- comes across automatically. The transfer only runs on a fresh install; if the new computer already has Rebel set up, Rebel leaves it untouched.
 
@@ -47,7 +47,7 @@ If you run Rebel in the cloud -- your own self-managed Fly.io instance or a Mind
 
 **Before you start:**
 
-- **Update Rebel to the latest version** on this computer first. Restore won't run if your cloud was saved by a *newer* Rebel than the one installed here -- time travel remains badly supported.
+- **Update Rebel to the latest version** on this computer first. Some clouds saved by a newer Rebel need an update before you can restore them.
 - **This replaces what's on this computer.** Rebel keeps an automatic backup of the current data, but if there's anything you can't lose -- a document you dragged in, say -- copy it out somewhere safe first (dragging it onto your desktop is fine; you can add it back afterwards).
 
 **Steps:**
@@ -85,7 +85,7 @@ Rebel keeps two separate areas on your computer:
 | What | Contains | Where to find it |
 |------|----------|------------------|
 | **App data** | Settings, conversations, Actions, automations, connector configs, logs | macOS: `~/Library/Application Support/mindstone-rebel/` · Windows: `%APPDATA%\mindstone-rebel\` · Linux: `~/.config/mindstone-rebel/` |
-| **Workspace** | Your spaces, Chief of Staff instructions, memories, files | Wherever you chose during setup (check **Settings → Workspace → Core Directory** if you're not sure) |
+| **Workspace** | Your spaces, Chief of Staff instructions, memories, files | Wherever you chose during setup (check **Settings → Workspace → Library folder** if you're not sure) |
 
 Both need to come along for a full migration.
 

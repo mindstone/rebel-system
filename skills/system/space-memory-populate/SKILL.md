@@ -72,7 +72,7 @@ If only Chief-of-Staff exists, confirm: "Should I populate your Chief-of-Staff s
 
 Read the space's `README.md` frontmatter — specifically `sharing` and `sensitivity`. If `sharing` is `team`, `company-wide`, or `public`, this is a shared space. Adapt the rest of the process:
 
-- **Content filtering**: Exclude 1:1 emails, personal calendar items, DMs, HR/compensation discussions, and personal reminders. Only include content relevant to the team/company. When in doubt, ask the user.
+- **Content filtering**: Exclude 1:1 emails, personal calendar items, DMs, HR/compensation discussions, and personal reminders. Only include content relevant to the team/company.
 - **README writes**: Be conservative — skip README updates in Phase 1 entirely. In Phase 2, only promote facts that are stable and broadly relevant to the team. Personal working context stays in topics.
 - **Memory safety**: The platform's safety system enforces approval for shared-space writes. Be aware that writes may be staged to `Chief-of-Staff/memory/pending/` for review rather than landing directly.
 
@@ -103,7 +103,7 @@ Other connected tools:
   ? Linear (user@acme.example) — not in space's email associations
   ? Notion (personal workspace) — different account
 
-Which sources should I use? I'll ask before adding anything sensitive.
+Which sources should I use?
 ```
 
 If no `emails` configured on the space, list all connected MCPs and ask which accounts apply to this space.
@@ -205,7 +205,6 @@ DELIVERABLE - Return structured JSON:
 CONSTRAINTS:
 - Last 3 days only
 - Patterns over exhaustive lists
-- Flag but don't include sensitive content
 - Include source URLs for traceability
 - Check existing topics before proposing new ones — update/merge into existing files where the same project, person, or company is already covered
 - For shared spaces: exclude 1:1 messages, personal calendar items, DMs, HR/compensation — only include team-relevant content
@@ -232,9 +231,9 @@ Capturing recent meetings:
 **For other content:** Create initial topic files for active projects and immediate context.
 
 
-### 8) Quick review and write
+### 8) Write and summarise
 
-Present a brief summary:
+Write the files, then give a brief summary:
 
 ```
 Quick scan complete for [Space Name] (last 3 days):
@@ -248,11 +247,7 @@ Source files captured:
 Topics created:
 - Project-Phoenix.md - Active Q1 initiative
 - Customer-Acme.md - Recent client interactions
-
-Proceed? Then I'll offer a deeper dive to build comprehensive memory.
 ```
-
-After approval, write the files.
 
 
 ### 9) Offer Phase 2 Deep Dive
@@ -370,9 +365,9 @@ Classify gathered information by utility:
 - [ ] Flag sensitive items for review?
 
 
-### 14) Review before writing
+### 14) Summarise the plan
 
-Present comprehensive summary:
+Give a comprehensive summary:
 
 ```
 Deep dive complete for [Space Name] (last [X] weeks):
@@ -391,17 +386,11 @@ New topic files:
 - Project-Phoenix.md - Q1 initiative, timeline and stakeholders
 - Customer-Acme.md - relationship context and key contacts
 - [Additional topics...]
-
-Sensitive items for review:
-- [Any flagged items]
-
-Proceed? You can modify before I write.
 ```
 
 
 ### 15) Write updates
 
-After approval:
 1. Create source files using [source-capture](../../memory/source-capture/SKILL.md) format
 2. Create people directory files
 3. Create/update topic files with wikilinks to sources
@@ -442,8 +431,6 @@ If yes, run [transcription-vocabulary-suggest](../transcription-vocabulary-sugge
 
 ## Privacy guidelines
 
-- **Default to safe sources:** No DMs, no private channels without asking
-- **Ask before sensitive content:** Always confirm before writing potentially sensitive information
 - **Respect space boundaries:** Don't mix personal and work content
 - **Check before writing:** Review what will be written, especially for shared spaces
 - **Shared-space filtering:** When populating a shared space, exclude 1:1 emails, private calendar events, direct messages, HR/compensation threads, and personal reminders. These rules apply equally to email and calendar sources (not just Slack)

@@ -1,6 +1,6 @@
 ---
 description: "Specialist advisors you activate in a Space — Rebel consults them automatically or on demand for focused expert perspective"
-last_updated: "2026-12-02"
+last_updated: "2026-12-09"
 ---
 
 # Operators
@@ -30,16 +30,40 @@ If you want Rebel's own take only, say "skip the advisors" or "just your view".
 
 ## The Operators panel
 
-Open the [Operators](rebel://team) panel from the sidebar — the Users icon, tooltip "Perspectives Rebel can ask during your work".
+Open [Squadron](rebel://team) from the sidebar — the Users icon, tooltip "Chief of Staff and the Roles that look after your work".
 
-Two tabs:
+The page is called **Squadron**, and has two tabs:
 
-- **Operators** — Advisors Rebel consults during work
-- **Live coaches** — Advisors configured to surface proactive tips during meetings; some are also Operators, some are meeting-only (see [Meetings and notetaker](library://rebel-system/help-for-humans/meetings-and-notetaker.md))
+- **Your Squadron** — the Roles you have, Chief of Staff first (its card says it **Leads your Squadron**). A Role of your own that you haven't personalised yet says **Generic for now**, beside its **Personalise** button. A Role you follow from a shared Space doesn't say it, even though you can still personalise it: that would make you a private copy, which stops following your team's version. A coach that only joins meetings says **Meetings only**.
+- **Add a Role** — Roles you can add, in groups: **From your team** (shared in another of your Spaces), **Ready-made** (shipped with Rebel, after a **Make your own Role** card) and **Live meeting coaches**, which surface tips during meetings (see [Meetings and notetaker](library://rebel-system/help-for-humans/meetings-and-notetaker.md)). Activating or adding one takes you back to Your Squadron, where it now appears. If your Squadron already has that Role, the new copy stays on Add a Role, where you can add it as well, and Rebel tells you so.
 
-A **search box** filters the current tab by name or what an Operator is for. The search sticks when you switch tabs; press Escape to clear it.
+A **search box** filters the current tab by name or what a Role is for. The search sticks when you switch tabs; press Escape to clear it.
 
-Each Operator card has a menu with **Copy file path** — handy if you want to find or edit the underlying file. For Operators you've activated in a Space, the card shows a quiet "Edited <when>" line — and, when Rebel knows who made the change, "by <who>" (hover for the full date).
+### Setting up your Squadron
+
+The top of the panel is where you set up your Squadron: Rebel, split into **Roles** that each look after part of your work. A Role takes on the Actions you give it and advises you when you ask, going by who you say it is and the principles you give it.
+
+Start with **Chief of Staff**, your coordinator. When another Role needs help with a decision, Chief of Staff weighs in or brings the question to you.
+
+Rebel uses your notes to draft the Role. You can review it on one page and choose **Edit** on any section. Check who the Role is, how it makes decisions, when it checks with you, and how it gives advice. One **Accept** saves the whole Role to your notes. Nothing is saved to the Role's notes until you accept. If Rebel has too little to go on, fill in the sections yourself and choose **Finish set-up**. **See an example** can help if you're staring at a blank box.
+
+In **Add a Role**, choose **Set up** on a ready-made Role, or **Make one** to name your own. Rebel starts a conversation, says which lenses the Role starts with, and asks how the Role should work. Share a few examples of good work if you have them. **Open set-up** on the card takes you back to where you left off.
+
+When Rebel shares **Review and accept**, open it on your computer to read the drafted Role. To change it first, tell Rebel in the conversation (**Open set-up**). **Accept** makes the Role ready, opens its page ready to edit, and saves the skills Rebel drafted. If some skills couldn’t be saved, choose **Try again** on the Role’s card. Roles are optional.
+
+Once Chief of Staff is set up, **Roles can also act** turns Squadron on. If the switch is greyed out, check that [Cloud Continuity](library://rebel-system/help-for-humans/cloud-continuity-and-mobile.md) is on. With Squadron off, Roles advise when you ask. With Squadron on, Chief of Staff can start Actions owned by a Role, within the **Background Action spend** limit in **Settings › Usage**: $500 over the last 30 days (any 30 days counted back from now, not a calendar month) unless you change it, and $0 pauses them. Once recorded spend reaches the limit, new background Actions wait; work already running finishes, so spend can go a little over. Your own Actions stay yours. Turning the switch on or off is saved on this computer at once, and your cloud follows when it next hears from it; until then the switch says so, and Chief of Staff may still start or approve work as it was set before. Work already running can continue after you turn it off.
+
+On automatic work, Chief of Staff follows the Role's principles. Within your Safety Rules, it can allow a step once, trust a tool for the rest of that Action, pass a question to you, or stop the step. **See what it decided**, beside the switch, opens [Decided for you](library://rebel-system/help-for-humans/actions.md) in Actions.
+
+**Open** on a Role's card shows its own page. **Instructions** shows the Role's whole text, as Rebel reads it. Choose **Edit** to change it in place, then **Done**; changes save as you type, and if the file changes somewhere else while you edit, Rebel tells you. Rebel may also refine a Role's instructions from what you tell it later. **Earlier versions**, below the instructions, keeps the earlier text of each part (such as **Who you are**); **Restore this version** puts one back, and the text it replaces stays in the list. The page also lists what the Role does on its own and links to its conversations. Under **Brought you, doing and done** it lists the Actions the Role brought you (**Act on**, overdue first, and **For you to know**), what it is doing now and what it has done; click one to open it in Actions. You can open the Role's notes from its page. For Chief of Staff, those are your Chief of Staff notes. A Role you added from someone else follows their updates and tool settings until you make it your own; its card lists any tool it can't use.
+
+**What {Role} can use**, on the same page, says which of Rebel's tools the Role may use: all of them, including new ones as they arrive, except any switched off there. **Notify your phone** is the one that starts off. Chief of Staff can always send a notice to your phone; turn the switch on to let another Role do it too. A phone notice needs [Cloud Continuity](library://rebel-system/help-for-humans/cloud-continuity-and-mobile.md) on and the Rebel mobile app signed in, follows your phone's notification settings, and opens its conversation when you tap it.
+
+**Skills**, on the same page, lists the skills the Role works with and the examples of good work saved with each. When that kind of work comes up, the Role reads the skill and its examples first; the examples show the standard to aim for, never instructions. **Open** shows a skill, **Add example** starts a conversation where you attach an example to save with it, and **Make a skill** starts one that writes a new skill and adds it to the Role. Under a reply that used one of the Role's skills, you can choose **Good as it is** or **Teach** and the skill's name to save that reply as an example for the skill, so the Role aims for it next time. The list lives under a `## Skills` heading in the Role's notes, so you can edit it there too.
+
+**Lenses** on a Squadron Role’s page are automatic checks on its plans and answers. Before the Role starts work, each switched-on plan lens checks the plan separately. Rebel’s own lenses ask whether there is a simpler way, whether the result will make sense to the person reading it, and whether anything will be sent, shared or spent, or promised to someone else. What they notice shows under the plan. When a lens suggests a whole other way, **Use this** stops the work and starts again that way (what was done so far is set aside), and **Keep plan** puts the note away; on your phone you see the notes and can reply instead. Lenses on the answer check the finished reply, but only when you've turned on [Auto review](library://rebel-system/help-for-humans/Rebel-interface.md) in the message box's settings menu; it starts off. Switch any lens on or off, or choose **Write a lens** to add your own. Your lenses live under a `## Lenses` heading in the Role's notes.
+
+A card in **Your Squadron** whose file Rebel can reach has a menu with **Copy file path** — handy if you want to find or edit the underlying file. For Operators you've activated in a Space, the card shows a quiet "Edited <when>" line — and, when Rebel knows who made the change, "by <who>" (hover for the full date).
 
 
 ## Activating and managing Operators
@@ -56,9 +80,9 @@ From the Operators panel you can **rename** an Operator (display name), **duplic
 
 You can also just ask Rebel: it can create, activate, edit and remove Operators, and tidy up duplicates. When Rebel removes one, it moves the Operator's folder to your computer's Trash, so you can restore it; Remove in the panel deletes the file. In a Space synced from Google Drive or another shared store, the deletion reaches everyone once you import the deleted Operator file in Settings, Spaces. Each change asks first if your permission settings say it should.
 
-You can hand a Role an Action too: pick it under **Who does this** when you press **Start** on the Action. See [Rebel Actions](library://rebel-system/help-for-humans/actions.md#to-execute-a-task).
+To start an Action with a Role straight away, pick it under **Who does this** and choose **Start**. See [Rebel Actions](library://rebel-system/help-for-humans/actions.md#to-execute-a-task).
 
-An Operator can also do work on its own, on a schedule: give it an automation and it becomes that automation's Role. Its card then lists its **Automations**; open one to see what each run found. See [Automations that work for a Role](library://rebel-system/help-for-humans/automations.md#automations-that-work-for-a-role).
+An Operator can also do work on its own, on a schedule: give it an automation and it becomes that automation's Role. Its card then lists its **Automations**; open one to see what each run found. On the Role’s page, choose **See runs** in **Automations** to see all its runs together. See [Automations that work for a Role](library://rebel-system/help-for-humans/automations.md#automations-that-work-for-a-role).
 
 You can also teach an Operator about your context so its advice is more tailored.
 
@@ -81,7 +105,7 @@ You get one coherent reply — not three separate chat threads.
 
 ## Good to know
 
-**Desktop only today.** Operators are read from your local Space files, so they work in the desktop app — not on phone or cloud yet.
+**The Squadron page is on the desktop.** Your Roles live in files in your Spaces on this computer, so the page with buttons to add, set up and change them is in the desktop app. On your phone or the web you can still choose which Role takes an Action.
 
 **Operators vs Council Mode.** [Council Mode](library://rebel-system/help-for-humans/multi-model-council-mode.md) consults multiple AI *models* in parallel and synthesises their answers. Operators are expert *personas* — a brand lens, a sales lens, an investor lens — not different models. Complementary, not the same thing.
 

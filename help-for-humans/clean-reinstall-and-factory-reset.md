@@ -42,7 +42,7 @@ You can manually copy the important folders before deleting anything.
    - **Windows:** `Documents\Mindstone Rebel\`
    - **Linux:** `~/Documents/Mindstone Rebel/`
 
-   If you chose a different folder during setup, check **Settings → Workspace → Core Directory** to confirm the location.
+   If you chose a different folder during setup, check **Settings → Workspace → Library folder** to confirm the location.
 
 3. **Check for shared folders.** If you keep the backup, you can restore it later by copying the folders back to the same paths before launching Rebel.
 

@@ -65,7 +65,7 @@ is the single most common cause of broken contributed connectors.
    injection, never the raw value again. If the key is absent and the user
    has not supplied it, explain which key is needed and point to
    Settings → Privacy & Safety → "Keys Rebel can use". Share the provider's key page as a plain
-   Markdown link. Never ask the user to paste the key into chat or a question card.
+   Markdown link.
    If the user has not yet obtained one, help them through the auth section
    below and continue research that does not need the key. Call
    `list_credentials` again when it has been added. Do not proceed with "I'll implement
@@ -249,7 +249,6 @@ Guide user to obtain credentials:
 4. **Store securely**
    - Add to `.env` file
    - Never commit to git
-   - Never share in chat
 
 
 ## Rate Limiting

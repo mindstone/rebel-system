@@ -17,9 +17,11 @@ Filter chips at the top of the sidebar switch what you're looking at:
 
 ## Marking a conversation done
 
-When you've finished with a conversation, right-click it in the sidebar (or use its row actions) and choose **Mark as done**. It leaves the **Active** tab and moves to **Done** — no deleting, no losing it.
+When you've finished with a conversation, right-click it in the sidebar (or use its row actions) and choose **Organise → Mark as done**. It leaves the **Active** tab and moves to **Done** — no deleting, no losing it.
 
 Changed your mind? Open the **Done** tab, find it, and choose **Reopen**. It comes straight back to Active. Done conversations stay completely usable in the meantime: open, rename, star, or delete them like any other.
+
+You can also ask Rebel: "mark this conversation done", "mark my finished conversations about the offsite done", or "reopen the budget conversation". Rebel only does this when you ask, never on its own. Each conversation it moves shows up in the conversation, among the steps Rebel took, and anything it marks done waits under **Done**, the same as if you'd marked it yourself.
 
 ## When Rebel checks back later
 
@@ -37,8 +39,8 @@ Turning Cloud Continuity on in Settings cancels check-backs waiting on this comp
 
 Folders group related conversations — a project, a client, a recurring topic.
 
-- **Add a conversation to a folder** — right-click it and choose **Move to folder…**, then either pick an existing folder or type a name to create a new one. You can also **drag** a conversation onto a folder.
-- **Take one out** — **Remove from folder** puts it back in the ungrouped list.
+- **Add a conversation to a folder** — right-click it and choose **Organise → Move to folder…**, then either pick an existing folder or type a name to create a new one. You can also **drag** a conversation onto a folder.
+- **Take one out** — **Organise → Remove from folder** puts it back in the ungrouped list.
 - **Rename or delete a folder** — use the actions on the folder's header row. Deleting a folder doesn't delete its conversations; they return to the ungrouped list.
 - **Let Rebel do the filing** — ask Rebel to tidy your conversations and it makes folders and moves conversations into them. It works from your phone or the web too, while Rebel is open and connected on your computer. Don't like its filing? Drag things back.
 

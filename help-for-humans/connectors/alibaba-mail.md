@@ -83,7 +83,7 @@ Email only, for now. Rebel doesn't connect to Alibaba Mail calendars or contacts
 
 ## Multiple Accounts
 
-**One account per Alibaba tile.** Setting up the same tile again with a different address replaces the one already there — it doesn't add a second connection.
+**One account per Alibaba tile.** Setting up the same tile again with a different address is turned away, and the address already there stays connected. To swap addresses, remove the tile's account first.
 
 To connect a second Alibaba Mail address, use the **Custom Email (IMAP/SMTP)** tile and type in the servers by hand. They have to match the region that address lives in — every pair below uses port 993 for IMAP and port 465 for SMTP, both with SSL.
 

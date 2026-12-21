@@ -38,6 +38,15 @@ Conversations that contain only an unsent draft appear with **Draft:** and a sho
 Pin conversations you want to return to. Press **Ctrl+Tab** to cycle forward through pinned conversations, or **Ctrl+Shift+Tab** to go back. These shortcuts use Control on Mac too. They include pinned conversations with drafts, but do not filter for drafts.
 
 
+## Drafts From a Link
+
+Some links, for example in an email, open Rebel on your computer or phone in a new conversation with a message already typed in. Rebel never sends it for you: read it, change it if you like, and press **Send** when you are ready. A line above the message says "This text came from a link. Read it before you send." until you send it or clear the box.
+
+- Whatever you were writing elsewhere stays where it was.
+- If you are signing in, finishing setup or editing a sent message, the link waits and opens when you are done.
+- If Rebel isn't installed, the link's web page offers a way to get it.
+
+
 ## Automatic Cleanup
 
 Empty drafts don't stick around forever. If you delete all the text in a draft and navigate away, Rebel cleans it up automatically. Only drafts with actual content are preserved.

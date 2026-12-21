@@ -1,17 +1,23 @@
 ---
-description: "How the Library handles huge workspaces, how cloud spaces stay searchable (and show Reconnecting when a mount is flaky), and how to tell search-unavailable from no matches"
-last_updated: "2026-11-26"
+description: "Open people and company pages, browse large workspaces, and understand when cloud files or search are unavailable"
+last_updated: "2026-12-16"
 ---
 
 # Library and Very Large Workspaces
 
 Some workspaces are enormous. Rebel copes with that — and won't get stuck on cloud folders forever either.
 
+## People and companies
+
+Open a file from the Library, where Rebel shows the files in your Spaces. Select a person's or company's name if it appears as a link at the top. On their page, **Mentioned in** lists related files. Select one to open it. If a file is missing from this list, try looking it up by name in [File Search](file-search.md).
+
+Under **Actions**, you’ll see tasks from your Actions list. Select a task’s title to open its details, or select its checkmark to mark it done.
+
 ## Big workspaces
 
-The Library, Quick Open and file-name search reach every file and folder, however big your workspace — including a huge Google Drive, iCloud or OneDrive folder. Searching inside notes shows the best-matching files first rather than every possible hit. Rebel fetches folders as you open them, so a long folder fills in as you go rather than all at once, and the app stays responsive.
+The Library, Find (formerly Quick Open) and file-name search reach every file and folder, however big your workspace — including a huge Google Drive, iCloud or OneDrive folder. Searching inside notes shows the best-matching files first rather than every possible hit. Rebel fetches folders as you open them, so a long folder fills in as you go rather than all at once, and the app stays responsive.
 
-If Rebel can't read a folder, it says so and offers **Try again**. Your files on disk are fine either way.
+If Rebel can't read a folder, it says so, naming the folder (click the name to jump to it), and tries again by itself, waiting a little longer each time, so there's nothing to press. Your files on disk are fine either way.
 
 ## Cloud spaces: searchable when healthy, honest when not
 
@@ -19,7 +25,7 @@ Spaces that live on Google Drive, iCloud, OneDrive, Dropbox, or Box are indexed 
 
 If one of those cloud mounts goes slow or unreachable (Drive logged out, network dropped, mid-reconnect), Rebel doesn't freeze and doesn't pretend the files vanished. It does three calm things:
 
-- **Shows "Reconnecting"** on that space, so you know it isn't fully in sync right now.
+- **Shows "Reconnecting"** on that space, so you know it isn't fully in sync right now. Rebel only says this when the cloud app really is out of reach; a folder it simply couldn't finish checking says so when you open it in the Library on your computer.
 - **Keeps serving your last-known files** for it — search still finds the documents Rebel indexed before, tagged so you know they may not be the very latest.
 - **Recovers on its own** — once the mount responds again, Rebel quietly re-syncs and the "Reconnecting" note disappears. There's a **Re-check** button if you'd rather not wait.
 
@@ -36,5 +42,6 @@ Rebel distinguishes two situations that used to look the same:
 
 ## See also
 
+- [Projects](projects.md) — start, save and reopen a project, kept as one file in a Space's Projects folder
 - [File Search — Troubleshooting](file-search.md#troubleshooting) — indexing pauses, performance, and more on both search messages
 - [Troubleshooting](troubleshooting.md) — workspace problems, conversation history, and the quick-restart tip

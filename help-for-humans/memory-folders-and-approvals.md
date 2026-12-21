@@ -87,7 +87,9 @@ When Rebel spots something specific, the approval card says **what** it is worri
 
 There is no separate built-in check for passwords and keys: a save that contains one is decided by your Space's settings and your Safety Rules, like any other save.
 
-If a destination already has a save waiting for review, a later change from the same conversation goes into the waiting version, and **Allow** saves the latest one. A save from another conversation gets its own card, so the two wait side by side. Approve one, and Rebel shows you how the other differs from what just landed before you decide on it.
+A later change to the same file from the same conversation replaces the draft waiting for review. If you press **Save** and see “Rebel updated this draft after you opened it,” your answer wasn't used. Open the latest draft from the list of files waiting for approval in your Inbox and review it before saving.
+
+A save from another conversation gets its own card, so the two wait side by side. This includes drafts from conversations on your phone or the web. Approve one, and Rebel shows you how the other differs from what just landed before you decide on it.
 
 ## Where approvals appear now
 
@@ -112,6 +114,8 @@ Buttons you may see:
 
 In **Memory > Waiting to remember**, the same choices appear as **Allow once**, which saves the waiting draft like **Save**, and **Discard**, which removes it. When several are waiting, you may see **Allow all** and **Discard all**, which act on every draft in that list.
 
+In some shared Spaces, a Space manager has to approve a change before it's shared. If Rebel has already sent your change to a manager, **Discard** and **Keep private** first take that request back. If Rebel can't take it back, it keeps your draft and tells you why. The copy it sent may still be shared, or may have been shared already, and removing your draft doesn't undo that.
+
 ### 2) Direct memory approvals
 Sometimes Rebel needs an immediate yes/no decision instead of the staged-file route.
 
@@ -124,16 +128,19 @@ Buttons you may see:
 ## Getting too many approval cards?
 
 - **Edit your saving preferences.** Open [Safety Rules](rebel://settings/safety#safetyRules) and change the line for the Space. Settings → Workspace → Spaces also links there.
-- **Review each waiting save.** The “Ask less” shortcut has gone. For now, in-Library save cards let you allow the save once or decline it; saved Space permissions arrive in a later update.
+- **Allow saves to a Space for this conversation.** If the save card offers **Allow saves to [space] for this conversation…**, choosing it lets Rebel create and edit files anywhere in that Space without asking until the conversation ends. It can’t delete files, and another conversation or another Space still asks.
+- **Always allow saves here.** The same menu can allow saves to this file, this folder or all of the Space from now on. The choice works the same on your laptop, your phone and the web, and covers your automations as well as your conversations. It never lets Rebel delete files. You can remove it any time on your computer, in **Settings → Privacy & Safety → What Rebel can do**.
 - **Check what happened without a card.** **Recent activity** under **[What Rebel can do](rebel://settings/safety#approvalAuthorityLedger)** shows what Rebel saved without asking and why.
 
 ## Where staged files live before you decide
 
 Review waiting drafts from the approval card or **Memory > Waiting to remember**. Rebel keeps them in a private working folder until you decide. That folder is not shown in **Files**; hiding it deletes nothing.
 
-If a save would overwrite something that changed in the meantime, Rebel shows you the conflict instead of quietly bulldozing it.
+If the file changed after Rebel drafted its edit, Rebel first tries to combine the two. It only does this when your changes and its draft don't overlap, for example when only a "last checked" date moved. It still asks before saving when your settings say to. If it can't combine them, it shows you the conflict instead of quietly bulldozing it.
 
-If the original file has moved or been deleted, you can save Rebel's waiting version as a new file. If it was only renamed, **Preview** finds it and offers to update it there.
+If the saved file is gone, **Preview** says so and usually still shows Rebel's draft. If the original file has moved or been deleted, you can usually save the draft as a new file. If it was only renamed, **Preview** finds it and offers to update it there.
+
+If two drafts are waiting for the same file, each has its own card. You can decide on one while the other waits.
 
 ## Privacy Mode keeps the conversation out of memory
 

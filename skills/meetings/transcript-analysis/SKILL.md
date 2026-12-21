@@ -15,14 +15,11 @@ output_shape:
 
 # Transcript Analysis
 
-Process a meeting transcript to extract context, identify action items, and create follow-up proposals.
+Use the transcript and its context to find follow-ups.
 
 ## When This Runs
 
-This skill is triggered automatically when a meeting transcript is saved from ANY source:
-- **Recall/Desktop SDK** - Rebel Notetaker (video calls)
-- **Plaud** - Physical voice recorder (in-person meetings)
-- **Fireflies/Fathom** - External transcription services
+Automatic analysis uses the meeting conversation for each canonical transcript. **When Transcript Arrives** controls analysis for imports, desktop recordings and Quick Capture. Notetaker and phone recordings still get automatic notes when the setting is off. For Source Capture originals, read the raw transcript in `## Appendix`. You can also run the skill manually.
 
 ## User Customization
 
@@ -73,91 +70,31 @@ Plaud recordings upload later without calendar context. You must search for cont
    - Note that context search was attempted
    - Proceed with transcript-only analysis
 
-### For Recall/Desktop SDK (has calendar link)
+### When calendar context is available
 
-Calendar context is already attached via `meetingUrl` and `calendarEventId`:
-
-1. Focus on extracting action items and decisions
-2. Identify follow-up opportunities
-3. Connect to existing projects/topics in memory
+When the recording carries a verified invite, use it to identify follow-ups and connect them to existing projects. If calendar context is missing or uncertain, use the transcript and corroborate any invite before relying on it.
 
 ### For Fireflies/Fathom (external providers)
 
-Basic metadata is available. Focus on:
+Use the transcript and available metadata to identify follow-ups.
 
-1. Extracting action items and decisions
-2. Creating actionable follow-up proposals
-3. Summarizing key discussion points
+## Filing Actions and updates
 
-## Output - Chief of Staff Briefing Style
+If the Actions guidance is not above, read it first with `rebel_actions_guidance_get`.
 
-Think like a Chief of Staff briefing a CEO. Don't dump everything into one item - break it down into **separate, actionable items** by category. Each item should be scannable in 5 seconds.
-
-**IMPORTANT**: The `text` field is REQUIRED for every item. It appears as the subtitle in the Actions UI — items without it look empty. Write 1-3 sentences of actionable context: what happened, who's involved, and what needs to happen next. Never set `text` to the same value as `title`.
-
-Use `rebel_inbox_add` from the RebelInbox MCP (not `rebel_inbox_add_item`) for each item.
-
-### Categories to Extract
-
-**Only create items for categories that apply.** Skip empty categories.
-
-#### 1. Meeting Summary (optional - only if notable)
-
-For meetings with significant strategic content worth remembering later:
-
-```
-rebel_inbox_add({
-  title: "Acme sync: Q2 expansion greenlit",
-  text: "Agreed to expand to 3 regions. Sarah owns pricing, John flagged support capacity risk.",
-  source: "Acme Corp meeting",
-  references: ["{transcript_path}"],
-  urgent: false,
-  important: false,
-  tags: ["expansion", "acme"]
-})
-```
-
-- **Quadrant**: Consider (FYI) - `urgent: false, important: false`
-- **No execute action** - purely informational
-- **Skip for**: routine standups, quick syncs, status updates
-
-#### 2. Decisions & Commitments
-
-For each significant decision made or commitment given:
-
-```
-rebel_inbox_add({
-  title: "Decision: Expand to APAC by Q2",
-  text: "Approved in Acme sync. Budget: $500K. Sarah to draft implementation plan.",
-  source: "Acme Corp meeting",
-  references: ["{transcript_path}"],
-  urgent: false,
-  important: true,
-  tags: ["expansion", "acme", "budget"]
-})
-```
-
-- **Quadrant**: Schedule - `urgent: false, important: true`
-- Include who decided and any constraints
-- One item per major decision (don't bundle)
-
-#### 3–5. Your Actions, Delegation Requests & Follow-up Drafts
-
-Read `rebel-system/skills/memory/source-capture/action-finder.md` and apply it to this transcript: your own actions, delegation requests you need to send (execute action plus `clarifyingQuestion`), and follow-up drafts. Sections 1–2 are separate from the finder and do not count toward its cap.
+File Actions for the person's next steps, delegation requests they need to send, and follow-up drafts. File an update only when the Actions guidance allows one, for example for a meeting they missed.
 
 For these Actions, use `category: 'meeting-action'`, `references: ["{transcript_path}"]`, and `source: { kind: 'automation', automationId: 'system-transcript-analysis', automationName: 'transcript-analysis' }`. Follow-up drafts include an execute action and a `clarifyingQuestion` for any missing tone, recipients or scope.
 
-### Example: Full Meeting Breakdown
+### Example: Actions from a meeting
 
 **Meeting**: Customer sync with Acme Corp about Q2 expansion
 
-**Items created** (5 separate `rebel_inbox_add` calls):
+**Items created** (3 separate `rebel_inbox_add` calls):
 
-1. **Summary** (Consider): "Acme sync: Q2 APAC expansion greenlit"
-2. **Decision** (Schedule): "Decision: $500K budget approved for APAC"  
-3. **Your action**: "Send pricing to Sarah by Friday"
-4. **Delegate**: "Get support capacity analysis from ops"
-5. **Draft**: "Draft follow-up email to Acme team"
+1. **Your action**: "Send pricing to Sarah by Friday"
+2. **Delegate**: "Get support capacity analysis from ops"
+3. **Draft**: "Draft follow-up email to Acme team"
 
 ### What NOT to do
 

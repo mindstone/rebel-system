@@ -10,6 +10,23 @@ generated_by: skills/meetings/meeting-prep/SKILL.md
 
 ---
 
+## The decision
+
+- Choose which Q1 investment to fund: sales, enterprise product or marketing.
+- Weigh near-term pipeline against product gaps and demand.
+
+## Worth knowing
+
+- The options cost $320K–450K.
+- Approval is needed before the February 1 start date.
+
+## Leave with
+
+- An agreed allocation and hiring decision.
+- Success measures, owners and review dates.
+
+---
+
 ## Executive Summary
 
 This meeting determines Q1 budget allocation across three competing priorities: expanding the sales team (+3 AEs, $450K), accelerating product development on the enterprise tier ($380K), or increasing marketing spend to capture demand from recent press coverage ($320K). CFO Maya strongly favors sales expansion based on pipeline velocity, while CTO Raj argues product gaps are causing late-stage deal losses. CEO needs to decide today to hit budget approval deadlines for February 1st start date.

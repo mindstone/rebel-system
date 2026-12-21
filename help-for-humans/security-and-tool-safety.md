@@ -1,6 +1,6 @@
 ---
 description: "How Rebel protects you from risky actions and what requires your explicit permission"
-last_updated: "2026-12-01"
+last_updated: "2026-12-15"
 ---
 
 # Security and Tool Safety
@@ -42,7 +42,7 @@ When a tool action needs your OK, the approval card shows what Rebel wants to do
 
 The reason and option descriptions use plain language — no technical jargon. You'll see clear explanations of what Rebel wants to do and why it's asking.
 
-Saves have their own buttons, covered in the two tables below. A save to one of your Spaces that needs your approval waits as a staged file. A save outside your Library asks on a card, which can also offer **Allow writes here** for the rest of the conversation. A staged file that was paused by your Safety Rules can also show **Allow and remember…** in its preview.
+Saves have their own buttons, covered in the two tables below. A save to one of your Spaces that needs your approval waits as a staged file. A save outside your Library asks on a card. Either kind of card can also offer **Allow writes here** for the rest of the conversation. A staged file that was paused by your Safety Rules can also show **Allow and remember…** in its preview.
 
 The choices depend on the action and why Rebel paused. Some requests only offer a one-time decision. Saved tool permissions do not add written Safety Rules, and other safety checks can still stop an action.
 
@@ -67,11 +67,13 @@ When a save to one of your Spaces needs your approval, it waits in the notificat
 | Option | What it means |
 |--------|--------------|
 | **Allow** | Publish to the target space. When your Safety Rules paused the save, the drawer says **Just this once** and the preview says **Allow once**. If a safety check couldn't finish, the drawer says **Do it once** and the preview says **Save it once**. |
-| **Cancel this** or **Deny** | Redirect to your private memory — the content isn't lost, just kept private. When your Safety Rules paused the save, this can read **Don't allow**. |
+| **Cancel this** or **Deny** | Throw the draft away. To save a private copy instead, choose **Keep private** where it's offered. When your Safety Rules paused the save, this can read **Don't allow**. |
 | **Allow and remember…** | In the preview, when your Safety Rules paused the save: publish, and adjust the rule that flagged it. |
 | The file name | Click it to preview the content or changes before deciding. |
 
 ### Saves outside your Library
+
+A folder in your Library can be a link to a folder kept somewhere else on your computer. Saving through a link like that counts as saving to the folder it leads to. Your Safety Rules and any Allow or Block you saved for that folder apply, and if Rebel asks, the approval card names that folder. If the link leads to one of your Spaces, that Space's rules apply instead.
 
 When Rebel asks before saving a file outside your Library:
 
@@ -80,9 +82,9 @@ When Rebel asks before saving a file outside your Library:
 | **Allow** | Save the note where the card says. When your Safety Rules paused the save, this reads **Just this once**. If a safety check couldn't finish, it reads **Do it once**. |
 | **Cancel this** | Decline the save. The note is discarded, not kept privately. When your Safety Rules paused the save, this reads **Don't allow**. |
 | **Preview saved note** | See the content before deciding. The preview has its own **Allow** and **Discard** (the same as declining), plus **Cancel** to close it without deciding. |
-| **Allow writes here** | When offered, lets Rebel create and edit files in an eligible folder and its subfolders, for this conversation, until Rebel restarts. It does not allow deleting files. Other safety checks still apply. |
+| **Allow writes here** | When offered, lets Rebel create and edit files in that folder and its subfolders without asking again, for this conversation, until Rebel restarts. It does not allow deleting files, and a Block you set still wins. |
 
-**Allow writes here** is offered only for eligible folders outside your Library, when the card does not flag something specific in the content (a password, say). Those saves are still checked one at a time.
+**Allow writes here** is offered on save cards, inside or outside your Library, when the card does not flag something specific in the content (a password, say). A folder you allow does not reach into a Space inside it: that Space keeps its own rules.
 
 If a note got stuck on its way to a space, you may see a recovery card instead. Depending on what can be recovered, its choices include saving the note (**Save**, or **Save to** the space), keeping it (**Keep private** or **Keep note**), or **Discard**.
 
@@ -192,6 +194,8 @@ If something seems off — like Rebel suddenly wanting to do something you didn'
 
 Safety Rules are the heart of Rebel's safety system. They're natural language rules you write to tell Rebel what's OK and what needs your approval. Find them at the top of **[Settings → Privacy & Safety](rebel://settings/safety)**.
 
+In the same settings, **[What goes in your Actions](rebel://settings/safety#actionsRules)** lets you guide which Actions and updates Rebel files. See [What goes in your Actions](library://rebel-system/help-for-humans/actions.md#what-goes-in-your-actions).
+
 ### How It Works
 
 For the actions your rules cover (see below), a fast AI model checks the action against your Safety Rules in the background — you won't even notice the check. If the action passes your rules, Rebel proceeds. If not, you get an approval prompt. The check is best effort: it's an AI reading your words, not a lock, so treat a rule as a strong instruction rather than a guarantee.
@@ -203,7 +207,7 @@ Each tool has one of four safety levels: **Only looks things up**, **Changes onl
 Everyday low-risk actions run **without** a Safety Rules check, so they never wait on one:
 
 - **Reading, listing and searching files**, anywhere on your computer
-- **Low-risk terminal commands**, such as listing a folder, printing a file or running a script. Rebel rates a command by its command line, so running a script usually counts as low-risk whatever the script does inside, and your rules won't see what it does. Riskier commands, such as ones that delete, move, overwrite, download or send something, are checked.
+- **Low-risk terminal commands**, such as listing a folder or printing a file. Commands that run a script, or that delete, move, download or send something, are checked. A simple command that only writes to a file can be treated like a save to that file's folder: in a private Space it can then run without a check, while in a shared Space or a folder outside your Library your rules are checked first. Some simple saves are still checked even in a private Space, for example on Windows, in Rebel's own folders, or when Rebel can't confirm where the file will land.
 - **Connector tools** (from apps you've connected, such as your email or calendar) **at the two lowest levels**, **Only looks things up** and **Changes only you see**
 
 A few low-risk tools still get a quick check, such as web searches and a connector tool Rebel hasn't given a level yet.
@@ -240,6 +244,7 @@ Rules work best when they're specific and actionable. Think about the situations
 - **Version history** — Every edit is saved. You can revert to any previous version if a change doesn't work out.
 - **Reset to defaults** — Start fresh with Rebel's default safety rules if you've strayed too far.
 - **Chat with Rebel about your rules** — Not sure what to write? Click the chat button to discuss your safety needs with Rebel and refine your rules together.
+- **Saving while your cloud is offline** — In the desktop app, chat and Settings edit the same Safety Rules. With [Cloud continuity](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md) on, your computer uses the edit as soon as you save. Your cloud keeps using its last saved rules until it receives the change. Rebel can finish sending an offline save even after you reopen the app if it can confirm the cloud's rules haven't changed since both last used the same version. In [Settings → Privacy & Safety → Your rules](rebel://settings/safety#safetyRules), look for “Your cloud may still use its own rules.” If that notice stays after you reconnect and you want to use your desktop rules on both, add any phone or web rules you want to keep before saving again on your computer.
 - **Permanent blocks** — When you choose **Block this tool** from an approval prompt, the block appears in the service's details in [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger). Rebel enforces it quietly across all conversations — it simply won't do that thing, without asking again. You can remove a block there any time. Each quiet block is noted under **Recent activity** in the same section.
 
 ### Tips
@@ -261,7 +266,7 @@ Rules are the right tool when you want nuance; turning a tool off is the right t
 
 ### What's personal, and what your team shares
 
-Your Safety Rules are **yours** — they live on your device and aren't shared with or inherited from teammates. Two people on the same team can have completely different rules, and that's fine. If your organisation needs a control that applies to *everyone*, that's done a different way — an administrator can centrally switch specific tools off for the whole company (see [Admin-Disabled Tools](#admin-disabled-tools) above). For the full picture of what's shared versus personal when several people use Rebel together, see [Teams and admin controls](library://rebel-system/help-for-humans/teams-and-admin-controls.md).
+Your Safety Rules are **yours** — your teammates never inherit them. With Cloud continuity on, Rebel also copies them to your own cloud. Two people on the same team can have completely different rules, and that's fine. If your organisation needs a control that applies to *everyone*, that's done a different way — an administrator can centrally switch specific tools off for the whole company (see [Admin-Disabled Tools](#admin-disabled-tools) above). For the full picture of what's shared versus personal when several people use Rebel together, see [Teams and admin controls](library://rebel-system/help-for-humans/teams-and-admin-controls.md).
 
 <a id="rule-learning"></a>
 

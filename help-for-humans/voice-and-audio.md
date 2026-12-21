@@ -53,13 +53,15 @@ The difference from tapping is worth knowing:
 
 It's the same Rebel behind the voice, with everything it normally has — your Connectors, your files, your Spaces — so you can ask it to actually go and do things, not just chat. "Look at my calendar and tell me what I'm walking into" works out loud.
 
-**When Rebel isn't sure yet.** Talking is faster than working, so Rebel will sometimes answer while it's still checking. It'll say so, and if what it finds changes the answer, it comes back and corrects itself rather than letting the earlier version stand.
+**Longer jobs.** Rebel can keep working while you talk about something else. When the job finishes, Rebel tells you the result when you pause, and the full answer is in the conversation. Cut in while it's telling you, and Rebel answers you first, then gives you the whole result again. Changed your mind halfway? Say so and Rebel stops that job and starts again with your correction.
+
+To hear the result later, say “Hold the results until I ask.” When you're ready, say “Tell me the results” during the call. Ask about something else in the meantime and Rebel still tells you that answer as soon as it has it. If the call drops and reconnects, Rebel greets you again and can speak any results it still owes you. You can ask it to hold them again.
 
 **One voice at a time.** If a meeting coach is already speaking, Live waits its turn — they won't talk over each other.
 
 Live mode needs an **OpenAI API key** (Settings → Agent & Voice → OpenAI API key). Without one, Rebel tells you so and points you at the right place.
 
-Live uses **GPT-Live 1** for the spoken conversation. Longer jobs can continue in the background while you keep talking. Say goodbye to end Live; work still running carries on and its results arrive in the conversation.
+Live uses **GPT Realtime 2.1** for the spoken conversation. Say goodbye to end Live. When Rebel ends the call, it finishes speaking first. If you ask for something as you say goodbye ("confirm what went out, then we're done") and Rebel has the answer, it tries to tell you before it says goodbye. If you're still missing an answer after the call, ask again in the conversation. Work still running carries on and its results arrive in the conversation. Anything a job left waiting for your approval, such as an email reply, is said to be waiting, never called sent.
 
 For faster spoken answers during a meeting, see [Ask aloud](rebel://library/rebel-system%2Fhelp-for-humans%2Fmeetings-and-notetaker.md#ask-aloud). Those answers also need your own OpenAI key.
 
@@ -135,10 +137,7 @@ The audio stays inside Rebel the whole time. You can pause or stop it at any poi
 
 Rebel integrates with Plaud voice recorders (NotePin, Note, NotePro) for meeting and conversation transcripts:
 
-- **Plaud owns transcription**: Rebel imports the transcript Plaud has already produced; your Rebel Voice provider is not involved
-- **Visible waiting**: If Plaud has not transcribed a recording yet, Rebel keeps checking and shows that it is waiting
-- **Clear remedy**: Finish the transcript in the Plaud app, then choose **Sync** in Rebel
-- **One transcript**: Rebel no longer offers Retranscribe or runs a second Whisper pass over Plaud audio
+Set up automatic import in **Settings → Meetings → Voice recorder**. Plaud makes the transcript, then Rebel imports it. If you already use Plaud in chat, choose **Enable recording sync**. See [Voice Recorders](rebel://library/rebel-system%2Fhelp-for-humans%2Fvoice-recorders.md) for setup and troubleshooting.
 
 See [Voice Recorders](rebel://library/rebel-system%2Fhelp-for-humans%2Fvoice-recorders.md) for full setup and troubleshooting.
 

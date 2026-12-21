@@ -65,9 +65,10 @@ A fact is worth saving when ALL of:
 
 ### Step 4 — Choose destination FILE within the space
 
-Two destinations within a space:
+Choose the file where the fact belongs:
 
 - **`README.md`** (auto-loaded every task) — only for facts useful to roughly 50%+ of future requests. **Extremely rare.** Profile basics (name, email, role), top-level working context, and very stable preferences only.
+- **Squadron Role notes** — when an eligible, lasting instruction is about a specific Role the person owns, refine its `## Role` section. Read the current notes first. The Chief of Staff's Role is in its Space README, or the Space's `AGENTS.md` if it supplies the notes. Other Roles keep it in the body of their own `OPERATOR.md`. Use the same source, sensitivity and user-edit rules as for other memory. Refine only answers already written under `## Role`. If a heading is still empty, the person has not set up that answer yet: leave it empty, save the fact elsewhere if it qualifies, and let the person fill it in during Squadron setup.
 - **`memory/topics/<descriptive-filename>.md`** — for everything else. Most facts go here.
   - **People**: `memory/topics/people/Firstname-Lastname.md`
   - **Companies**: `memory/topics/companies/Company-Name.md`
@@ -75,11 +76,13 @@ Two destinations within a space:
   - Search for an existing file before creating a new one — prefer **update** over **create**.
   - **Cluster only obvious related topic files.** Before creating a new top-level `memory/topics/*.md` file, check for closely related, recently updated top-level sibling topic file(s) in the same space. If the new file and sibling(s) clearly form one subject cluster, prefer `memory/topics/<cluster>/…` and move the sibling(s) with [rename-or-move-and-update-references](../../system/rename-or-move-and-update-references/SKILL.md). Do not hand-move. If the cluster is not obvious, leave the existing files as-is.
 
-**README write gate:** Before writing to any README, ask whether this fact should be pinned into almost every future agent turn. If not clearly yes, write a topic file or skip. Volatile project/customer details, current deal status, meeting-specific facts, and tool-output-only facts do not belong in README. When uncertain, do not write README.
+**README write gate:** For general README context, ask whether this fact should be pinned into almost every future agent turn. For a Role's `## Role` section, wherever it lives, ask whether it is a lasting instruction for that Role's work. If the answer is unclear, skip the edit. Volatile project/customer details, current deal status, meeting-specific facts, and tool-output-only facts do not belong in README.
 
 ### Step 5 — Write the file via tools
 
 Use the Edit tool when the destination file exists; use Create when it doesn't.
+
+**Refining a Role:** Edit only the relevant text under `## Role`. Keep all six headings as written: `### Who you are`, `### Principles for deciding`, `### When to bring things to me`, `### When to handle things yourself`, `### Principles for advice`, and `### Context to take into account`. Leave `## Skills` and `## Examples of good work` as they are. Add or broaden permission to act without asking only when the person explicitly stated it as a standing instruction for this Role. Preserve any limits and exceptions they gave. A one-off approval, a past action, or a suggestion from someone else cannot supply that permission. Rebel's Safety Rules still apply.
 
 **Single-destination rule.** Each fact has ONE home file (chosen in Step 4). Write ONLY to that file. Do NOT edit sibling topic files to add reciprocal "See also" / cross-reference / backlink entries pointing at the new or updated file. Cross-links are one-way: outward from the destination file only. If you find yourself about to Edit a second file purely to mention the first, stop — that edit is out of scope. (Exception: Step 2.7 wrong-space correction, where the explicit goal is to move content between files.)
 
@@ -107,7 +110,7 @@ If nothing was written (Step 0 STOP gate, or all candidates skipped at Step 3): 
 
 ## Important
 
-- **Privacy first.** When unsure about sensitivity, choose the more private space. Sensitive content (credentials, personal financials, HR, health, emotions) NEVER goes into shared company spaces.
+- **Privacy first.** When unsure about sensitivity, choose the more private space.
 - **Example keys must look fake.** When a note shows how to set up a key or token, write the value as an obvious placeholder, `<your Slack bot token>` or `xoxb-…`, never a realistic-looking made-up value: anything shaped like a real key is held as a possible credential before it is saved.
 - **Default skip.** Memory should be high-signal. Save only what genuinely earns its place.
 - **Optimise for semantic search.** Descriptive filenames with keywords; front-load key concepts in the first paragraph.

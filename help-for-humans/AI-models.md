@@ -1,6 +1,6 @@
 ---
 description: "How to power Rebel's AI — a flat-fee Mindstone plan or bring your own (ChatGPT Pro, OpenRouter, Anthropic) — then choose Everyday work, Planning, and Behind the scenes models, why one task can use several models, and how your plan tier affects model choices"
-last_updated: "2026-11-29"
+last_updated: "2026-12-11"
 ---
 
 # AI models
@@ -14,7 +14,7 @@ You only need **one** of these to get started.
 
 In onboarding and in [Settings → Agent & Voice](rebel://settings/agents), you pick how you want to power Rebel, then choose which models Rebel should use for **Everyday work**, **Planning**, and **Behind the scenes**. Everyday work also has a **For long conversations** fallback for conversations that are too long for it. In Settings, model choices are under **Customise**.
 
-**You're not locked to one model or one provider.** Connect more than one and switch whenever you like — and through OpenRouter alone you can reach Claude, GPT, Gemini, DeepSeek, Grok, and others on a single account. You can also run models on your own machine (e.g. via Ollama or LM Studio) or point Rebel at a company gateway — see [Custom models and gateways](rebel://library/rebel-system%2Fhelp-for-humans%2Fcustom-models-and-gateways.md). And with [Council Mode](rebel://library/rebel-system%2Fhelp-for-humans%2Fmulti-model-council-mode.md) you can put a question to several models at once.
+**You're not locked to one model or one provider.** Connect more than one and switch whenever you like — and through OpenRouter alone you can reach Claude, GPT, Gemini, DeepSeek, Grok, and others on a single account. You can also run a model on this computer, free and working offline — see [The model on this computer](rebel://library/rebel-system%2Fhelp-for-humans%2Fmodel-on-this-computer.md) — or point Rebel at a company gateway — see [Custom models and gateways](rebel://library/rebel-system%2Fhelp-for-humans%2Fcustom-models-and-gateways.md). And with [Council Mode](rebel://library/rebel-system%2Fhelp-for-humans%2Fmulti-model-council-mode.md) you can put a question to several models at once.
 
 In **Settings → Agent & Voice**, **AI for everyday work** shows sign-ins, plans and your Anthropic key for everyday work. The Anthropic row is labelled **API key**. Other keys appear in **Keys for more models**, where **Add model** lets you add models from a key. That card becomes **Keys and connections for more models** when it includes TrustedRouter or your own AI service. Use **Add an account or key** below the cards for either kind. Each row explains what it does and who pays.
 
@@ -31,9 +31,10 @@ In **Settings → Agent & Voice**, **AI for everyday work** shows sign-ins, plan
   - [Fireworks AI](rebel://library/rebel-system%2Fhelp-for-humans%2Fproviders%2Ffireworks-ai.md) — pay-per-use Qwen and DeepSeek models
   - [Doubleword](rebel://library/rebel-system%2Fhelp-for-humans%2Fproviders%2Fdoubleword.md) — cheap models for background work
 - **Let Mindstone handle it:** [Mindstone plans](rebel://library/rebel-system%2Fhelp-for-humans%2Fmindstone-plans-and-billing.md) — flat-fee subscription, no keys
-- **Your own or company-hosted models:** [Custom models and gateways](rebel://library/rebel-system%2Fhelp-for-humans%2Fcustom-models-and-gateways.md) — Ollama, LM Studio, company gateways, and subscription services such as OpenCode and codingpass
+- **A model on this computer:** [The model on this computer](rebel://library/rebel-system%2Fhelp-for-humans%2Fmodel-on-this-computer.md) — free, private, works offline
+- **Your own or company-hosted models:** [Custom models and gateways](rebel://library/rebel-system%2Fhelp-for-humans%2Fcustom-models-and-gateways.md) — Ollama, LM Studio, company gateways, and subscription services such as OpenCode Go and codingpass
 
-A Mindstone plan is **in use** when its row in **Settings → Agent & Voice** says **In use**; having a subscription alone is not enough. While it is in use, paid models from your other accounts and API keys use your plan's allowance first, then their own paid connection when the allowance runs out. Models supplied by the plan use its allowance. Local services stay on your computer, ChatGPT subscription models use your ChatGPT plan, and company-managed models stay company-paid. An organisation's OpenRouter connection isn't used while the plan is in use.
+A Mindstone plan is **in use** when its row in **Settings → Agent & Voice** says **In use**; having a subscription alone is not enough. While it is in use, Rebel can cover paid models from your other accounts and API keys with your plan's allowance, then use their own paid connection when the allowance runs out. Models supplied by the plan use its allowance. Local services stay on your computer, work that runs through your ChatGPT subscription uses your ChatGPT allowance, and company-managed models stay company-paid. An organisation's OpenRouter connection isn't used while the plan is in use.
 
 ## Backup connections
 
@@ -57,9 +58,13 @@ Subscribe from onboarding's **"Let Mindstone handle it"** option, or in [Setting
 
 ### Models outside your plan
 
-In Settings and conversation model menus, models outside your tier are greyed out under **Your Mindstone plan doesn't include these models**. You can see them, but can't pick them.
+You can keep Mindstone as your main connection and still choose your **Everyday work** model in **Settings → Agent & Voice → Customise**, or for a single conversation. When you pick the model and let Rebel choose the connection, Mindstone covers it first if your plan includes that exact model. If your plan doesn't include it, an eligible connected subscription can cover the same model on its own allowance.
 
-If a conversation still has a saved choice outside your tier — for example, after a plan change — Rebel uses an included model for that turn when running on your Mindstone plan. It tells you: "Your plan runs on … Using it for this one."
+If you pick a named subscription setup directly, such as **OpenCode Go** or **codingpass**, that connection's allowance covers the work.
+
+When you pick the model in **Settings → Agent & Voice → Customise → Everyday work** and Rebel itself selects your ChatGPT subscription, Rebel checks that the model works with your subscription before saving. If this check fails, Rebel explains the problem and keeps your earlier choice.
+
+Models outside your tier that have no eligible connection remain greyed out under **Your Mindstone plan doesn't include these models**. If you've let Rebel choose the connection and a conversation still has a saved model outside your tier without an eligible subscription — for example, after a plan change — Rebel uses an included model for that turn when running on your Mindstone plan. It tells you: "Your plan runs on … Using it for this one."
 
 Want access to stronger models? Upgrade **Dash → Rogue** in [Mindstone plans](rebel://library/rebel-system%2Fhelp-for-humans%2Fmindstone-plans-and-billing.md).
 
@@ -97,7 +102,7 @@ If you already have ChatGPT Pro, this is the quickest route.
 3. Sign in with your OpenAI account
 4. On the ChatGPT row in **Settings → Agent & Voice**, choose **Use for everyday work** if you want it as your main connection
 
-Good fit if you want a simple setup and already live in ChatGPT anyway. New ChatGPT setups start on **GPT-6.2 Sol**; if Rebel set up your ChatGPT model and it was GPT-6 Sol or GPT-6.1 Sol, Rebel moves it to GPT-6.2 Sol once and tells you. A model you picked yourself stays as it is.
+Good fit if you want a simple setup and already live in ChatGPT anyway. By default, **GPT-6.3 Astra** plans, **GPT-6.2 Sol** handles everyday work, and **GPT-6 Luna** handles background tasks. If your account can't use Astra, Sol plans too. If Rebel updates a model it set up for you, it tells you once. A model you picked yourself stays as it is.
 
 ### OpenRouter
 
@@ -109,7 +114,9 @@ OpenRouter is a first-class option in Rebel, not a workaround.
 4. Add credits to your OpenRouter account
 5. On the OpenRouter row in **Settings → Agent & Voice**, choose **Use for everyday work** if needed
 
-Good fit if you want one billing account for multiple model families. You can also enter any OpenRouter model ID directly — not just the defaults in Rebel's curated list. Kimi K3.1 Pro is an AI model now available as an OpenRouter choice; add or choose it in **Settings → Agent & Voice**. If your company or organisation uses Fireworks for its AI, ask your admin whether Kimi K3.1 Pro is available to you. If you work with very large documents, MiniMax M3 is now available here as a long-context option. OpenAI's newest models are here too: GPT-6.2 Astra, GPT-6.2 Sol and GPT-6.1 Terra (each with a Pro mode for harder problems), and GPT-6 Luna; the earlier GPT-6 Astra and GPT-6.1 Sol stay available. In Rebel these GPT-6 models read up to about 272,000 tokens of context, because above that OpenAI charges more for the whole message.
+Good fit if you want one billing account for multiple model families. On your own OpenRouter connection, **Gemini 4 Neon** plans, **Gemini 4 Hydrogen** handles everyday work, and **DeepSeek V4.1 Flash** handles background tasks by default.
+
+You can also enter any OpenRouter model ID directly. Kimi K3.1 Pro is an AI model now available as an OpenRouter choice; add or choose it in **Settings → Agent & Voice**. If your company or organisation uses Fireworks for its AI, ask your admin whether Kimi K3.1 Pro is available to you. If you work with very large documents, MiniMax M3 is now available here as a long-context option. OpenAI's newest models are here too: GPT-6.3 Astra, GPT-6.2 Sol and GPT-6.1 Terra (Sol and Terra each with a Pro mode for harder problems), and GPT-6 Luna; the earlier GPT-6.2 Astra (with its Pro mode), GPT-6 Astra and GPT-6.1 Sol stay available. In Rebel these GPT-6 models read up to about 272,000 tokens of context, because above that OpenAI charges more for the whole message.
 
 ### Anthropic
 
@@ -120,11 +127,11 @@ Use Anthropic if you want direct Claude access.
 3. Choose **Anthropic** and paste your API key; Rebel checks it when you leave the field
 4. On the Anthropic row in **Settings → Agent & Voice**, choose **Use for everyday work** if needed
 
-Good fit if you want the most direct Claude setup and pay-as-you-go pricing. **Claude Haiku 5.5**, Anthropic's newest small model, is in the picker (and on OpenRouter): very cheap and quick, and it thinks before it answers unless you turn thinking off. Rebel gives it up to 100,000 tokens of context, because above that Anthropic charges five times as much.
+Good fit if you want the most direct Claude setup and pay-as-you-go pricing. By default, **Claude Opus 5.5** plans, **Claude Sonnet 5.5** handles everyday work, and **Claude Haiku 5.5** handles background tasks. Unless you pick another background model, Rebel uses Claude Haiku 5.5 for its safety checks and Claude Sonnet 4.6, a steadier judge for this one job, to check whether a task is done. A model you picked yourself stays as it is.
 
 If you want extra help with Anthropic-specific setup, see [Claude Max setup](rebel://library/rebel-system%2Fhelp-for-humans%2Fclaude-max-setup.md).
 
-**Claude Sonnet 5.5** is also available. It always does some thinking before answering; even its lowest setting cannot turn that fully off. Your current model stays selected until you choose a change.
+Sonnet 5.5 always does some thinking before answering, even at its lowest setting. Haiku 5.5 is also available on OpenRouter. It's quick and inexpensive, and it thinks before answering unless you turn thinking off. On Anthropic, Haiku 5.5 costs five times as much per token for a request over 100,000 input tokens.
 
 ## Model jobs: Everyday work, Planning, and Behind the scenes
 
@@ -150,6 +157,8 @@ It handles the actual conversation work:
 - producing the answer you see
 
 If you're only going to change one thing, change this.
+
+You can pick the model and let Rebel choose the connection. See [Models outside your plan](#models-outside-your-plan) for how Mindstone and connected subscriptions cover your choice.
 
 ### Behind the scenes
 
@@ -198,19 +207,24 @@ If you'd rather keep things to fewer moving parts, you can:
 - set the **same model** for Everyday work and Behind the scenes
 - or ignore the individual jobs entirely and just use the **Quality Tier** slider inside a conversation
 
-Note that the choice which adds *more* model variety — **Rebel picks the best model for each step**, described next — is **on for new people**; if you had it off before, Rebel asks you once on Home. If you choose **Always use the models I choose**, the models you see come purely from the jobs above, not from Rebel picking a different model for each step.
+**Smart picking is now the default.** When Rebel plans a task, it matches the AI model to each step. You can still have Rebel stick to the models you've assigned to the jobs above.
 
 ### Smart picking
 
 With **Rebel picks the best model for each step**, Rebel chooses which of your models runs each step of a job, rather than using one model for everything — a fast, cheap model for routine steps, a stronger one for the hard thinking, without you having to decide. Choose **Always use the models I choose** when you want to keep using the models assigned to each job.
 
-This choice is **on for new people**. If you had it off before, Rebel asks you once on Home whether to turn it on. To set it yourself, in **Settings → Agent & Voice**, choose **Rebel picks the best model for each step**, then open **Customise**. In **Your models**, turn on **Rebel can pick it** for each extra model you want Rebel to choose from. You need at least two eligible models before it does anything.
+To switch back, open **Settings → Agent & Voice** in the Rebel desktop app, find **Which models does the work use** and choose **Always use the models I choose**.
+
+To change which models Rebel can pick, choose **Rebel picks the best model for each step** in the same setting, then open **Customise**. In **Your models**, turn on **Rebel can pick it** for each extra model you'd like to include. Rebel needs at least two eligible models to make a choice.
 
 A few things worth knowing:
 
 - It only kicks in when Rebel **plans** a job first, as it does for bigger jobs. For an ordinary one-shot reply, your Everyday work model handles it.
 - If you've **explicitly picked a model** for the conversation, Rebel honours that and steps aside — Smart picking won't override your choice.
-- It only ever picks from the models *you* marked eligible; it won't reach for something you haven't enabled.
+- It picks from the models *you* marked eligible and, while a Mindstone plan is in use, the models your plan includes; it won't reach for anything else.
+- It only hands part of a job to a model it can actually use right now. If a part it handed off still can't run on that model (say the connection dropped since), Rebel won't quietly swap in another one and carry on in its name. A note in the conversation says why: the model isn't on the list Rebel can pick from, its connection is off, or it just wasn't available. It names the model too, when Rebel knows which one it was. Where the fix is a setting, the note points you to [Settings → Agent & Voice](rebel://settings/agents), or to your admin if your organisation looks after it.
+- The model choices can affect how good the answer is. A planned task can take more or less time and use more or less of your plan allowance or API credit.
+- It **learns from you**. For each kind of task, Rebel notices which models' answers you keep and which you redo, edit, stop or rate low, and it weighs cost and speed too. Pressing **Go deeper** or **Just a quick answer** teaches it how much depth you like. Now and then it tries a different model so it keeps learning. Rating an answer is one tap on the stars under it, and the comment is optional. All of this stays in your own Rebel, and Private Mode conversations are never used.
 
 If you'd rather just dial overall quality up or down without thinking about individual models, use the **Quality Tier** slider below — that's the simpler control for most people.
 
@@ -238,7 +252,7 @@ For most people, the honest answer is: **you don't need to manage models at all.
 
 - Use your preferred provider card
 - Pick a strong **Everyday work** model
-- Use the **Quality Tier** slider to set how much quality vs. speed you want per conversation — it's the simplest way to get good results without managing individual models (per-step routing, **Rebel picks the best model for each step**, is on for new people; if you had it off before, Rebel asks you once on Home)
+- Use the **Quality Tier** slider to balance quality and speed for each conversation. For tasks Rebel plans, Smart picking chooses the models for each step by default.
 - Leave **Planning** on **Same as everyday work** unless you do lots of complex work — picking a separate model here gives planning a model of its own
 - Leave **Behind the scenes** on the default unless you have a reason to change it
 

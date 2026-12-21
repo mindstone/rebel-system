@@ -9,7 +9,7 @@ Safe Mode is Rebel's recovery state. You can restart in Safe Mode to troubleshoo
 
 Think of it as the "let's talk this through" mode.
 
-When Safe Mode starts because of a tool failure or timeout, Rebel opens a troubleshooting conversation. You can also click **Get troubleshooting tips** in the Safe Mode banner.
+After restarting in Safe Mode, select **Troubleshoot with Rebel** in the banner at the top of the window to start a chat about the startup problem.
 
 
 ## See also
@@ -47,18 +47,16 @@ Recovery needs your choice on this screen. It cannot guarantee that every startu
 ## What's Different in Safe Mode
 
 **Available:**
-- Conversations with Rebel (just like normal)
+- Conversations with Rebel and built-in file tools when your AI connection is working
 - All settings and preferences
 - Diagnostics in **Settings → Advanced**
-- **Support & Diagnostics → System Health** checks
+- **Support → System Health** checks
 - The **Safe Mode** controls on the same page
 - Exporting logs for support
 
 **Temporarily disabled:**
-- All MCP tools (file access, web search, integrations)
-- Background MCP operations and health checks
-
-Rebel can still help you think through problems, draft text, and discuss what might be wrong—it just can't take actions that require tools until you exit Safe Mode.
+- Connected apps and their tools
+- Background connector operations and health checks
 
 
 ## The Safe Mode Banner
@@ -68,9 +66,9 @@ When you're in Safe Mode, a banner appears at the top of the window showing:
 - Why Safe Mode activated
 - When it happened, an error category, and a support reference ID, when available, in the banner's tooltip
 
-The banner includes an **Exit & Restart** button to restart Rebel normally once you've addressed the issue (see "Exiting Safe Mode" below). The same controls also appear in the **Safe Mode** section of **Settings → Advanced**.
+The banner includes **Exit & Restart** to restart Rebel normally once you've addressed the issue. You can also exit from the **Safe Mode** section of **Settings → Advanced**.
 
-If you need to start troubleshooting, click **Get troubleshooting tips** in the banner.
+Select **Troubleshoot with Rebel** in the banner for help. For some startup problems, the banner also shows steps you can try yourself.
 
 
 ## Common Causes and Fixes
@@ -109,7 +107,7 @@ If you need to start troubleshooting, click **Get troubleshooting tips** in the 
 
 **How to fix:**
 1. Open **Settings → Advanced**
-2. In **Support & Diagnostics**, use **System Health → Run System Check** to look for permission warnings
+2. In [Settings → Advanced → Support](rebel://settings/support), use **System Health → Run System Check** to look for permission warnings
 3. Grant Rebel access to required directories in your system settings
 4. Restart Rebel
 
@@ -129,7 +127,7 @@ If the underlying issue wasn't fixed, Rebel may enter Safe Mode again. That's ok
 If you're stuck in a loop of entering Safe Mode, or the cause isn't clear:
 
 1. Open **Settings → Advanced**
-2. In **Support & Diagnostics**, use **System Health → Run System Check** to see what Rebel can detect
+2. In [Settings → Advanced → Support](rebel://settings/support), use **System Health → Run System Check** to see what Rebel can detect
 3. Under **Download Diagnostic Logs**, choose **Standard (.md)** or **Detailed (.zip)** to create a report or bundle
 4. Share this with support or someone helping you troubleshoot
 
@@ -138,10 +136,4 @@ The diagnostic bundle includes redacted logs and system state that help identify
 
 ## Rebel Knows It's in Safe Mode
 
-In a Safe Mode troubleshooting conversation, Rebel already knows:
-
-- That tools are unavailable
-- Why Safe Mode was triggered
-- What you might try to fix the problem
-
-This conversation starts automatically for tool failures and timeouts. For other entries into Safe Mode, use **Get troubleshooting tips**. Rebel can suggest fixes based on what went wrong.
+When you select **Troubleshoot with Rebel**, the chat starts with the startup details Rebel already has, such as why Safe Mode was triggered and when. If you can’t start a chat or need more help, open [Settings → Advanced → Support](rebel://settings/support).

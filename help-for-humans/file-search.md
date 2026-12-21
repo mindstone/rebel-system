@@ -1,6 +1,6 @@
 ---
 description: "How to use file search in Rebel to find files by meaning, not just keywords"
-last_updated: "2026-11-26"
+last_updated: "2026-12-14"
 ---
 
 # File Search
@@ -40,7 +40,7 @@ Rebel will search your workspace and suggest relevant files to include in the co
 
 Rebel automatically chunks and indexes your files locally when you open a workspace. Each chunk is enriched with document metadata (title and file path) to improve search accuracy — this happens entirely on your machine at no cost.
 
-**Tip:** You can access the GPU acceleration toggle and a quick link to the Library's indexing panel from **Settings → Agent & Voice → File Indexing**.
+**Tip:** You can access the graphics card switch and an **Open search controls** button for the Library from **Settings → Agent & Voice → File search**.
 
 
 ## What Gets Indexed
@@ -79,14 +79,14 @@ Tip: If you’re right-clicking a file, look for **Open in Document Preview** (h
 
 ## Automatic File Watching
 
-Rebel monitors your workspace for changes in the background. When you add, edit, or delete files, Rebel automatically updates its search index — no manual action required.
+While file search is running, Rebel monitors your workspace for changes in the background. When it notices that you've added, edited, or deleted files, it updates its search index — no manual action required.
 
 This means:
-- **New files** are indexed shortly after you save them
+- **New files** are indexed once Rebel notices them
 - **Edited files** are re-indexed to reflect updated content
 - **Deleted files** are removed from search results
 
-If you've been working outside of Rebel (in Finder, VS Code, or another app), your changes are picked up automatically when Rebel is running. You can also trigger a full reindex from the Library panel if needed.
+While file search is running, Rebel watches for changes you make in other apps. If search is missing files, choose **Rebuild** in the Library panel. That prepares search again from scratch and removes any AI descriptions (short notes Rebel can add that make files easier to find by meaning). Rebel may then add them again by itself. That sends text it stored for search, including anything confidential, to the AI model it uses for background work, and may use paid credits.
 
 
 ## Pausing Indexing
@@ -94,10 +94,17 @@ If you've been working outside of Rebel (in Finder, VS Code, or another app), yo
 If you need maximum performance for other tasks, or if you're experiencing slowdowns, you can pause indexing:
 
 1. Open the **Library panel** (folder icon in the sidebar)
-2. Click the **info icon** next to the file count to expand indexing settings
-3. Use the pause/resume controls to stop background indexing
+2. Choose the **Show Library info** button (the **i** icon) to show the search controls. If they're already showing, skip this step.
+3. Choose the **Pause** for the work you want to stop
 
-When paused, Rebel stops all background indexing work. Your existing index remains available for searches — you just won't get new files indexed until you turn it back on.
+There can be two **Pause** buttons, and each stops only its own work:
+
+- **Pause** beside **Rebuild** stops Rebel updating search as files change. You can keep searching, but new and changed files may be missing or out of date. If your Library has a linked cloud folder, Rebel may still check the whole Library now and then and read what's changed. It doesn't stop AI descriptions that are being added.
+- **Pause** after **Clear** stops Rebel adding AI descriptions. You only see it while they are being added. It doesn't stop Rebel updating search as files change.
+
+To stop both, choose both.
+
+**Before you choose Resume:** either **Resume** button may start adding AI descriptions again. That sends text Rebel stored for search, including anything confidential, to the AI model it uses for background work, and may use paid credits. It can include text from files you've since changed or deleted. AI descriptions are optional: search works without them. If you see a **Pause** button after **Clear**, choose it to stop. Rebel may finish the piece of text it's working on first. Some accounts don't show this button, even while Rebel is adding descriptions.
 
 **When to pause:**
 - Running intensive applications alongside Rebel
@@ -130,7 +137,7 @@ When paused, Rebel stops all background indexing work. Your existing index remai
 
 ### Library stuck on "Scanning your files and folders…"
 
-On workspaces backed by **Google Drive, iCloud, or OneDrive**, the Library used to sit on "Scanning your files and folders…" indefinitely — it would try to follow shortcuts and links that pointed deep into cloud storage and never come back. Rebel now skips those problematic cloud-storage links while still indexing your actual files, so scanning can finish. Your files on disk were never at risk.
+On workspaces backed by **Google Drive, iCloud, or OneDrive**, the Library used to sit on "Scanning your files and folders…" indefinitely — it would try to follow shortcuts and links that pointed deep into cloud storage and never come back. Rebel now checks that the drive is answering before it opens one of those links, so scanning can finish. On a Mac, a link to another folder in the same drive opens like any other folder: its files show in your Library and you can find them by name. If the drive isn't answering, Rebel leaves the folder closed rather than getting stuck on it. Your files on disk were never at risk.
 
 ### Cloud folder briefly unreachable
 
@@ -141,6 +148,7 @@ When a cloud-backed Space is reconnecting, Library may show your **last-known re
 - Wait for indexing to complete (can take a few minutes for large workspaces)
 - Ensure the file type is supported (text-based files)
 - If Rebel says search is **temporarily unavailable**, search itself can't run right now — the index may still be warming up or briefly unavailable. Your files aren't gone, and this is **not** the same as having no matches; try again shortly.
+- If Library search says **some folders couldn't be read yet**, a folder it should search wasn't there just now, for example a cloud Space whose storage app signed out. Rebel keeps checking and adds those matches once it can read the folder again, so there's nothing to press, and the Space stays in your settings meanwhile.
 - If Rebel reports **no matching files** with no such notice, it searched and genuinely found nothing for that query — try rephrasing or check the file isn't excluded
 
 ### Results seem off
@@ -152,6 +160,6 @@ When a cloud-backed Space is reconnecting, Library may show your **last-known re
 ### Performance issues
 
 If Rebel feels slow:
-- Try pausing indexing temporarily (Library panel > info icon > pause)
+- Pause the background work for a while (see [Pausing Indexing](#pausing-indexing) for what each **Pause** stops)
 - Check if indexing is actively processing a large number of files
-- Enable GPU acceleration in **Settings → Agent & Voice → File Indexing** for faster processing
+- Turn on **Use your graphics card to prepare search faster** in **Settings → Agent & Voice → File search**

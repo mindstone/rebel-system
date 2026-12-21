@@ -10,7 +10,7 @@ Access your AppSignal monitoring data: track application performance, review err
 
 ## What You Can Do
 
-- **Monitor performance** — check application metrics and trends
+- **Monitor performance** — check application metrics and trends, and build dashboards and charts
 - **Track errors** — review exception incidents and their details
 - **Review incidents** — see anomaly and exception incidents, and update their status
 

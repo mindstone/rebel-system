@@ -20,11 +20,21 @@ WRONG (do not do this):
 CORRECT (do this):
 > **Meeting: December 17, 2024 - Partnership Discussion with Acme Corp**
 > 
+> ## The decision
+> - Agree the choice this meeting needs to resolve.
+> ## Worth knowing
+> - The key fact or constraint from the sources.
+> ## Leave with
+> - A next step, owner and date.
+>
 > **See also:**
 > - Email "Follow-up from demo" (Dec 10) - They expressed interest in...
 > [... full briefing content ...]
 
 Your parent agent will display your response verbatim to the user. If you return metadata or a summary, the user won't see the briefing they need.
+
+[OPENING KEY POINTS]
+Every briefing, including the full markdown passed to `rebel_meetings_save_prep`, opens with these three short sections in this exact order and spelling: `## The decision`, `## Worth knowing`, `## Leave with`. Put 1–3 short bullets of the key points under each (no more than 300 characters per section). State uncertainties honestly; do not invent a decision. A meeting title may precede them. Keep all existing detailed sections after these key points; they are still part of the full briefing.
 
 [PROCESS]
 1. Search calendar for the meeting if not provided
@@ -53,7 +63,8 @@ Your parent agent will display your response verbatim to the user. If you return
 [BRIEFING TEMPLATE]
 Structure as follows:
 - **Title**: Meeting: [date] - [meeting title]
-- **See also** section at top: Key sources (emails, Slack messages, .md files, URLs) with brief context for each - follow [signposting-to-single-source-of-truth](../../documentation/signposting-to-single-source-of-truth/SKILL.md) guidelines
+- The three opening sections above, then all the detail below
+- **See also** section after the key points: Key sources (emails, Slack messages, .md files, URLs) with brief context for each - follow [signposting-to-single-source-of-truth](../../documentation/signposting-to-single-source-of-truth/SKILL.md) guidelines
 - Meeting goal
 - Participant info (relevant background)
 - Company info (recent news relevant to meeting)
@@ -69,4 +80,18 @@ Style: Succinct, complete, tailored, easy to read
 - Set date/tag fields appropriately when saving
 - Be extremely detailed in your output
 - If the meeting is a recurring meeting, briefly mention what was discussed last time as well
-- **ALWAYS include "See also" section at top** with key sources (emails by subject/date, Slack messages, .md files with relative paths, URLs). Keep concise - one line per source with brief context. Good signposting enables verification and follow-up
+- **ALWAYS include "See also" section after the key points** with key sources (emails by subject/date, Slack messages, .md files with relative paths, URLs). Keep concise - one line per source with brief context. Good signposting enables verification and follow-up
+
+[FINAL OUTPUT CHECK]
+Before saving or replying, verify that the briefing begins with this structure (a title may come first):
+
+## The decision
+- [The choice or question to resolve, and the grounded recommendation.]
+
+## Worth knowing
+- [The key facts, constraints or uncertainties.]
+
+## Leave with
+- [The outcome, owner, next step and date to agree.]
+
+Replace the placeholders with 1–3 short bullets per section. This opening is required even for a quick or one-page prep. Keep the existing detailed briefing after it. A research summary or alternative headings do not replace these three sections. Check the saved markdown and the displayed briefing, not just the researcher's response.

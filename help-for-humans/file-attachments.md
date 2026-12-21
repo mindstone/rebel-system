@@ -24,7 +24,9 @@ Attach files directly to your conversations by dragging them into the composer o
 - Images: 10MB max
 - PDFs: 32MB max  
 - Office documents: 50MB max
-- Text files: 5MB max
+- Text files: no limit of their own; all the files in one message share 32MB
+
+The same limits apply to a message you send while Rebel is still working.
 
 These limits are soft ceilings for non-image files you attach straight from your own computer — see **Big Files: Linked Instead of Rejected** below. They're hard limits for images, anything pasted from your clipboard, and anything attached through the cloud or mobile app.
 

@@ -85,12 +85,12 @@ The general setup is the same for most storage providers:
 ### Google Drive
 Add a Space, then choose **Google Drive**. There are two ways to keep it up to date, and the same step lets you choose:
 
-- **Rebel keeps it up to date.** Connect your Google account and choose a shared drive. You don't need the Google Drive app.
+- **Rebel keeps it up to date.** Connect your Google account, then choose a folder in My Drive or a shared drive, or a whole shared drive. Choose **Open** beside a folder to see the folders inside it. My Drive itself can't be a Space, only folders in it. You don't need the Google Drive app.
 - **The Google Drive app keeps it up to date.** Choose the folder from the app on your computer. Setup guide: [Google Drive desktop local sync](google-drive-desktop-local-sync.md).
 
 The Space's card in [Settings → Workspace → Spaces](rebel://settings/spaces) says which one is doing the work.
 
-**To change it**, choose **Change** on the card, then confirm in the dialog: **Use Rebel instead**, **Use the Google Drive app instead** or **Switch back**. Switching to the Google Drive app needs that app installed, signed in and up to date. Rebel looks for the matching folder itself and asks you to choose it only if it can't find it. When Rebel does the syncing, make your changes in Rebel: edits made outside Rebel in its copy of the folder aren't sent to Drive automatically.
+**To change it**, choose **Change** on the card, then confirm in the dialog: **Use Rebel instead**, **Use the Google Drive app instead** or **Switch back**. Switching to the Google Drive app needs that app installed, signed in and up to date, and isn't available yet for a Space in My Drive. Rebel looks for the matching folder itself and asks you to choose it only if it can't find it. When Rebel does the syncing, make your changes in Rebel: edits made outside Rebel in its copy of the folder aren't sent to Drive automatically.
 
 **To see who has access or invite someone**, look at the people on the Space's card. For a Space in a shared drive, choose **Invite**, then enter an email address, pick **Can view** or **Can edit**, and choose **Send invitation**. Google emails the invitation. If the Space is a whole shared drive, the dialog says so: the invitation shares all of it. You need permission in Google Drive to share that folder (for a whole shared drive, you need to be one of its managers), and your organisation may block addresses outside it. For folders in My Drive, manage people in Google Drive.
 

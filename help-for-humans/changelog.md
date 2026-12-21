@@ -8,17 +8,928 @@ What's new in Rebel. We ship fast, so there's always something.
 
 ### Highlights
 
-- **Answers with their workings** — After research or work with files, Rebel ends its answer with a summary card; choose “See the work” to inspect the files read and actions taken. The same on your computer, web and phone—one less mystery. Stop an answer and it now says “Interrupted” instead of “Done”. Credit where it's due.
-
-- **A board for every shared Space** — Post updates, pictures and files where everyone and their Rebels can read them. Keep replies in a thread, catch up with your Rebel's summaries, or take a post into a new conversation. The meeting about the update can remain cancelled.
+- **Send it from the Action** — When Rebel has drafted a message for an Action, **Send** sends it straight from the card, exactly as you left it, edits included. No conversation, no rewrite, and no second copy if you tap twice. Your safety rules still get their say.
 
 ### Improvements
+
+- Ask Rebel to draft an email to yourself and its Action card now offers **Send** too, with no need to look your own address up first. And if Rebel couldn't attach Send to a draft, it now says so instead of claiming it did.
+
+- Connectors now stop where the service itself stops, not at a number we picked. OneDrive uploads take files over 10 MB, Workday searches everyone rather than the first thousand people, Salesforce hands back up to 2,000 records at a time and fetches the rest on request, and long exports keep going past ten minutes.
+
+- Rebel can now write a big file in one go. A size limit of ours cut long documents off partway; now only the AI's own reply length decides, and if it runs out mid-file Rebel tells it, and it gets one more go in smaller pieces.
+
+- Rebel now reads web pages bigger than 5 MB instead of turning them away: it reads the start and saves the whole page so it can go through the rest. It can also list and search for as many files as a job needs, look at as many images in one reply as it needs, and keep its research helper going after one slow lookup.
+
+- What you allow or block in a conversation now stays allowed or blocked for as long as you keep that conversation, however many others you have; and when Rebel asks you to compare two versions of a memory, you can take your time choosing instead of having it time out after five minutes.
+
+- Read aloud now reads long text all the way through, however long it is, instead of asking for a shorter selection.
+
+- Meeting prep Actions now suggest a specific step you can take before the meeting.
+
+- Add to Home now shows which Space each App lives in, and searching for a Space finds its Apps. Three Apps called Pipeline are now merely confusing, not baffling.
+
+- A long message sent while Rebel is still working now arrives whole, as an ordinary message does. The 32,000-character cap on it was ours, not anyone else's.
+
+- Long text files, files sent while Rebel is still working, long requests from the browser extension, and every unsent draft now get through. The limits they hit were ours, not the AI's, so they've gone.
+
+- Rebel's screens now say what they mean. Library search, held files, Space warnings and cloud deletion have swapped words like "reindex", "YAML frontmatter" and "destroy instance" for plain ones. You can still find renamed settings by their old names.
+
+- **Ask Rebel to fix this** now appears on the warnings Rebel shows when something in the app or your cloud isn't working, and on chat errors it can look into. One press starts a chat where Rebel works out what went wrong. Safe Mode gets its own version: if Rebel can't start normally and you restart in Safe Mode, which leaves out the tools that might be causing the trouble, select **Troubleshoot with Rebel** on the banner at the top to find out what tripped it up.
+
+- In Automations, each automation's Edit menu is now one **Edit with Rebel** button. Tell Rebel what you'd like to change and it'll help you make the edit. **Ask Rebel**, on a failed run or on a notice about a missing skill or connector, starts a new chat with the details already written in, ready for you to send. No detective work required.
+
+- When Rebel's safety check can't reach an answer, everyday actions just carry on, in apps, meetings and background work as well as chat, and automations show you what ran. Only the riskiest actions wait for your OK. Fewer things sit around waiting for a reply that was never coming.
+
+- Every file-save card now offers to allow saves to that file or folder for this conversation or always, even when Rebel had a quibble about what was in it. The quibble still shows; it just no longer decides for you.
+
+<!-- detail: In a shared Space, your Chief of Staff shares what it is working on with the Space. Starting an Action that a teammate's Rebel is already doing shows who is on it, with Do it anyway, and your Rebel asks theirs once. -->
+- In a shared Space, Rebel now spots when a teammate's Rebel is already doing the Action you're about to start. It tells you before you start, asks their Rebel about it, and "Do it anyway" is still one click away.
+
+- An open file now has its own **Share** button, which reads **Update link** once the file is shared, so refreshing a public copy no longer means a trip to Settings. You can also just ask Rebel to share a file or update its link, and the address stays the same.
+
+<!-- detail: A held command in an automation now offers Allow for this automation, and an app's approval card offers This conversation. Saving an Always no longer fails if you take more than five minutes to confirm it. -->
+- Approval cards now offer every choice: a held automation command can be allowed for that automation, and an app's request can be allowed for the conversation. And Always still saves if you wander off for a coffee before confirming it.
+
+- "Allow writes here" now shows up on every file save that asks, including saves outside your Spaces, and once you pick it, the next save there just goes ahead. Asking twice about a question you already answered was never charming. A folder you allow still leaves any Space inside it to its own rules.
+
+- Go through my Actions with Rebel now offers deadlines and snoozes for undated Actions when there’s evidence, and saves only what you accept. Morning Triage no longer guesses a two-day deadline for meeting follow-ups it can’t match to your calendar.
+
+<!-- detail: Held actions no longer expire after 24 hours; one ends unrun only if its work moved on. An app update that changes how a built-in command's saved choice is read now asks again through your settings instead of refusing an approved action. -->
+- An action waiting for your OK now waits as long as you do, instead of quietly expiring after a day. Approve it next week and it still runs, provided it's the same action you were shown.
+
+- Rebel asks fewer "are you sure?" questions of its own: your approval settings and Safety Rules decide when it checks with you. It still asks when there's a choice only you can make.
+
+- Open an App full screen from Home to see every section, share it, pin it or ask Rebel about it. Close it and your draft is still there.
+
+- Your year in Rebel takes up one line on Home. Watch it, or remove it and give yourself a moment to change your mind.
+
+- Home Apps have smaller titles and one corner menu. Find Add and Arrange there, and undo a removal from the toast.
+
+### Fixes
+
+- On your phone and the web, Home now says “Open” for Actions that already have a conversation.
+
+- On your computer, expand an Action in Home’s **Act on** card at its default size (**Large**). You can now reach **Mark done** without scrolling sideways.
+
+- When Rebel drafts a Role from your notes, “book a room” keeps its “only if it’s free” even when you wrote it on the next line. Lists of things Rebel should never do without asking you now appear under “When to bring things to me”. Rebel also saves longer Role descriptions without cutting them short at the old 200-character limit.
+
+- On your phone and on the web, older saved results now open from the Library even after Rebel compresses the files to save space.
+
+- If the AI doesn’t respond when Rebel looks for weekly success stories in your conversations, Rebel now tries again automatically.
+
+- The number beside Actions now counts open tasks and drafts waiting to be sent on desktop, phone and web. Approvals and file conflicts no longer add to it. On your phone, look inside Actions under “Needs your OK” and “Files that need your choice”.
+
+- App previews now sit below your message, with room for the title and the Full screen button.
+
+- Automatic fixes for App previews no longer show up as messages from you in the chat or conversation list.
+
+- If the AI stops responding for several minutes while writing an answer, Rebel can now pick up automatically from where it last saved your progress. No need to ask the same question twice.
+
+- On your phone and on the web, an App on Home that can't open now says what to do about it, not just what went wrong. Usually that's "open Rebel on your computer", which is where Apps come from anyway.
+
+- When the model on your computer isn't running or is still loading, Rebel now says so instead of blaming your internet, and a message sent while it loads gets answered once it's ready.
+
+- Chief of Staff's weekly review now explains itself properly: why it skipped changes, when ChatGPT needs connecting, and the full name of the Action a duplicate was merged with. It can also count to one without saying "1 Actions".
+
+- The Board hides the Post box when your access changes to read-only. Your draft stays put.
+
+- The Board shows full names, even for teammates who work from a local copy of the Space. Fewer posts by “Someone”.
+
+- The Board opens at the first unread post, keeps your place when you load older posts or return from a thread, and stops calling your own post new once you’ve seen it.
+
+- Your board keeps the last weekly recap you loaded when you reopen it offline, even if a refresh timed out.
+
+- Recent activity in Settings shows fewer false freeze warnings when your computer pauses Rebel.
+
+- Adding a second account in Settings to a connector that holds only one, such as Fathom or iCloud Mail, no longer quietly swaps out the first account's key. Rebel now says so and leaves the first account alone.
+
+- Success stories, if your company uses them: Rebel now saves them for work that made a real difference, and writes up to three a week about you.
+
+- Connecting your cloud no longer locks you out of a Space board. You can read and post as usual while the cloud sets up, even across a restart, and it takes over quietly once it is ready.
+
+- A model that spends all its room thinking and writes nothing now gets asked once more for a short answer, instead of telling you the answer stopped before it finished. A plan cut off halfway gets one go at finishing too, when the model's replies have room for more than a short note; with a small reply limit you still see the old message.
+
+- Rebel now uses your saved automation instructions when checking permissions. It can still read a meeting invite without assuming you asked it to email everyone on it. If you edit the instructions, Rebel checks again the next time the automation saves a memory.
+
+- When several steps need your approval, each one now shows every choice it has, including **Always allow** where Rebel can save it, and the card gives the real reason for asking. At lower risk levels, automations no longer stop over a doubt that doesn't point to one of your Safety Rules or your own instructions, including when they save to your spaces. Riskier work, blocked folders and your other protections still apply.
+
+- Cloud notices now say what to do if you run the server, and what to ask if someone else does.
+
+- Try it offline can now pick up a failed message on your computer. Switch models before pressing Continue and the one you picked usually carries on.
+
+- When a cloud connector needs a fresh sign-in, Rebel tells you if it has to happen on your main computer and gives you a shortcut to Cloud settings.
+
+- An instruction you type while Rebel is mid-reply now follows the reply when your cloud takes it over, instead of quietly going nowhere. If Rebel can't be sure it was used, it says so rather than pretending.
+
+- Asking Rebel to reply to a particular message in a one-to-one or group Teams chat used to fail. It now writes a new message in that chat instead, without quoting the original, and tells you that's what it's doing.
+
+- If your computer goes to sleep a second time mid-reply, Rebel now asks for the reply again instead of giving up. It used to forgive only the first nap.
+
+- Long replies from models that think quietly for a while are no longer cut off after two minutes of silence. Rebel now waits about five minutes before calling it a timeout you can retry.
+
+- When one of Rebel's helpers fails partway through a task, the progress card on desktop now names which one, whether the card is folded or open.
+
+- Rebel's privacy note and help no longer say you can edit a success story before it's shared. You can keep it private or withdraw it later, and the help now says admins see shared stories too.
+
+- Letting Rebel save to "this folder" inside one of your custom connector projects now covers exactly that folder, as the card said, rather than quietly stretching to the whole project.
+
+- **Always** on a script now sticks: the next identical run goes ahead instead of asking again, even when Rebel couldn't get an answer from its safety check. And if saving an Always is retried after it already went through, you're told it's saved rather than that it expired.
+
+- Automations no longer stop to ask about a harmless step just because the safety check felt uneasy without pointing to any of your rules. It runs, with a note. And a script asking for approval no longer introduces itself as a Slack message.
+
+- When Rebel switches to the model on your computer because you’re offline, you can now click Undo in the conversation.
+
+- “Use it” now selects the model Rebel found on your computer. No need to pick it twice.
+
+- Give Rebel a connector's API key in chat and it sets the connector up exactly as the Settings form would, Zendesk, Freshdesk and Discourse included, instead of sending you off to Settings to type it again. A new key for a connector you already have replaces the old one; it never quietly overwrites a different account.
+
+- Automations stop clocking off early. One that ends with work "left for the next run" is now checked, and if it could have done that work itself, Rebel sends it back to finish the job; it still stops when something genuinely needs you.
+
+- Opening a saved result now checks for a newer cloud copy. If the cloud doesn’t answer, your local copy still opens. Reading it won’t trigger an upload.
+
+- On your phone, reopening Calendar after the app restarts now shows the meetings it last showed straight away, instead of a brief "Loading your calendar…".
+
+- Ask for "a project update for your manager" and Rebel now follows your own skill for project updates, file and all, instead of assuming anyone you name must want an email. Ask to check an email before it goes and you still get the draft.
+
+- "Remember this command" now remembers exactly the command the card showed, and only while that card is still waiting. And if you take back an Allow while an action waits for you, clicking Allow on its card now runs it, rather than refusing the very thing you just said yes to. A Block still wins.
+
+- Home opens even when Rebel can’t identify your device’s time zone.
+
+- Rebel no longer bogs down for a couple of minutes when you open it or switch back to it with a long conversation history. Home's suggestions now stop reading old conversations once they have enough.
+
+- Renamed a note on your computer while it was open in Rebel? If Rebel can’t find it when saving, your unsaved edits now stay on screen. Copy them, open the renamed note and paste them in.
+
+- If Rebel can’t read one file while counting the files in your Library, it retries that file without starting the count over. An open folder can now finish loading even while another folder is reconnecting to its cloud app.
+
+- If you move or delete an image outside Rebel, its open preview now tells you the file is gone.
+
+- Clearing a Library search leaves closed folders alone. In Memory, you can sort search results by **Most relevant** and go straight back to browsing alphabetically if that’s how you had it.
+
+- Rebuilding Library search after clearing it or restarting Rebel no longer leaves search empty while saying it worked.
+
+- When you return to a skill’s details in the Library, the sections you opened stay open, so you can pick up where you left off.
+
+- Marking a meeting conversation done from the list, or reopening it, now sticks the first time, rather than quietly springing back once you'd visited it. And if Rebel ever can't save a Done, it says so instead of pretending you never clicked.
+
+- Automations stop pausing to ask about things their own instructions already said to do. A step like "check the time slot first" used to be mistaken for an approval you hadn't given; now an automation is held to exactly the same rules as a request you type in chat, and still waits whenever it needs someone's sign-off.
+
+- A command card now offers "Always" in a Private conversation, and when the safety check could not answer. It was always your call; the card just stopped pretending otherwise.
+
+- Connectors that need the computer where you set them up now say so in Rebel, so you know where to open the conversation.
+
+- Cloud settings clears the connector setup warning when syncing finishes a copy that timed out. You can still retry any parts that need attention.
+
+- Leave the Library and come back, and it's as you left it: a Space you closed stays closed, and a skill reopens just as you had it, scrolled to where you were.
+
+- When this computer and the cloud both changed your saved permissions, Rebel now keeps both sets instead of asking you to pick one and forget the other. If they disagree about an action, the block wins, and anything you removed stays removed.
+
+- Cloud settings clears the saved service key warning once the cloud confirms the copy or there are no keys left to copy. If a connector still needs attention, its warning stays visible.
+
+- A conversation's menu is now the same whether you open it from the list or from inside the conversation. The list gains Open in new window, the open conversation gains Keep in cloud, and Rename and friends live under Organise in both.
+
+- Fixed a bug that could interrupt Library sync when you switched back to Rebel, even when there was nothing new to pick up.
+
+- A pile of sync conflicts no longer holds up the rest of your Library: other files keep syncing while conflicts wait for you. Comparing two versions is also easier to read, in light and dark themes alike.
+
+- While a sync question about a Library file is still open, Rebel now keeps the earlier cloud copy you might need, instead of tidying it away after 30 days.
+
+- When Rebel merges two versions of a file and something changed in the meantime, it now leaves your draft for you to review instead of applying an out-of-date merge. On your phone, you're told why a merge couldn't go through.
+
+- The cloud icon explains why this computer can’t copy saved service keys and opens the right Cloud settings. You can still retry conversations and key removals that can go through.
+
+- Saved service keys can copy as soon as you reconnect or choose **Sync now**, even if the last attempt failed while you were offline.
+
+- On a Live call, you now hear a quick reply before Rebel starts longer work, like research.
+
+- On a Live call, limits you set earlier, like "don't change any files" or "don't ask me", now carry into follow-up work. And acting on a decision a finished task left you continues that task rather than starting a new one.
+
+- Rebel on the web no longer leaves you staring at a blank page when something goes wrong while loading. You get a message with a Reload button instead, and a slow load tells you to reload if nothing appears.
+
+- Sharing an App from your phone or the web now explains why when it can't go through, and an App too large to share says so plainly.
+
+- In What I learned about you, choosing what to do next now gets a one-line answer and doesn't start anything until you ask.
+
+## v0.4.113 — Dec 13, 2026
+
+### Improvements
+
+<!-- detail: The US/EU-only host list for China-origin models on OpenRouter is gone. An admin host pin is sent as written; with no pin OpenRouter picks the host. -->
+- Qwen, DeepSeek, GLM and other China-origin models on OpenRouter are no longer held to US or EU hosts. OpenRouter now picks the host, which can be in China or Singapore, unless your admin chose one. Fewer dead ends, same models.
+
+- GPT-6.3 Astra, OpenAI's newest top model, is now in Rebel for OpenAI keys, ChatGPT plans and OpenRouter, at the same price as 6.2. ChatGPT setups where Rebel picked the planner move to it on their own; if you picked 6.2 Astra yourself, Rebel offers the upgrade rather than assuming.
+
+- Fixing a stalled move to your own server now follows your usual approvals: saved choices and "This conversation" count, any chat works, and an Always lasts exactly as long as the repair window. Ten cards for one fix was a lot, even for us.
+
+- When you approve something, it now runs. Rebel no longer turns down your own yes because a setting it was quietly cross-checking had shifted in the meantime; if the action itself changed, it still asks again.
+
+- Commands too tangled for Rebel to check against your blocked folders no longer get a flat no: they follow your permission level like everything else, and anything plainly aimed at a blocked folder is still turned away. The same goes for commands on your cloud when the cloud can't say which files they touch.
+
+- On your Rebel cloud, Rebel's commands can now read your own conversations, logs and settings, as they already could on your computer. Your keys and Safety Rules stay out of reach, as they should.
+
+- When background Actions stop starting because of the spending limit, your Actions now say so, on every device: how much was spent, over which period, and which Actions are waiting their turn. On your computer, **Change limit** goes straight to the setting; on web and phone, the notice points you there. Or wait — they start again once there is room. Better than wondering why nothing is happening.
+
+- Coming back to Apps is quicker: Rebel remembers which of your web pages are apps and only rereads the ones you've changed, rather than re-reading them all every time.
+
+- The notetaker's live transcript now follows meetings in 25 European languages, not only English. Greek, German, Polish and friends no longer come out as confident English nonsense.
+
+- A meeting's card in a conversation now folds to one line with a single arrow, and stays how you left it on your laptop, phone and the web until the recording starts or ends. The Prepare · Meet · Reflect strip has retired; the card now simply says whether the meeting is coming up, recording or over.
+
+<!-- An unset Background Action spend limit now resolves to $500 over the last 30 days; $0 pauses; saved limits are kept. -->
+- Background Actions now come with a spending limit already filled in: $500 over the last 30 days. With Squadron on, eligible Actions you give to a Role can start automatically when there's room under the limit, one at a time. Change the limit in Settings › Usage, or set it to $0 to pause background Actions. If you already saved a limit, it stays as it is. An older desktop may still say "No threshold saved" until it updates too.
+
+- Squadron Roles give plans a second look before starting. Each switched-on lens checks the plan separately, and you can choose a better way when one turns up.
+
+- Choose whether your Notetaker drafts attendee recap emails and whether it automatically shares highlights on its video tile. Turn off Share live notes to clear those highlights. Any app you’re showing stays visible, and your private notes can still update in Rebel.
+
+- Before a Squadron Role starts work, its lenses give the plan a once-over. Each checks for something different, like a simpler way to do the task or a step that shares something outside your computer. What they found shows with the plan, and if one finds a better route, **Use this** under that note stops and starts again that way. Switch each lens on or off on a Role's page in Squadron. Second opinions, built in. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261212-plan-once-over.mp4)
+
+### Fixes
+
+- Library warnings now name the folders whose files aren't showing yet, and Rebel no longer calls a perfectly healthy cloud folder "reconnecting". It just reads it again.
+
+- If Rebel can't read the Background Action spend limit you saved, it now uses the $500 default instead of pausing everything until you notice. Settings › Usage says so, and saving a new limit puts yours back.
+
+- On your phone, the Actions count stays accurate even when your inbox is very full — no more number stuck from a refresh that never finished.
+
+- A saved App's list buttons work on the web, Draft shows drafts in the conversation, and the web Calendar shows your weekly check-in headline.
+
+- With a file open beside the Library, jumping to a file or folder now opens its folder list with the row in view, instead of moving the breadcrumb and leaving you to guess. Folders search shows its matches there too, no detour through **Browse folders**.
+
+- When the storage behind a shared Space is briefly too busy to hand something over, Rebel waits a beat and asks again, so syncing carries on. It used to stop and start over.
+
+- Library sync no longer stops every round because of one item whose folder name it can't carry, such as one ending in a space. That item waits, and everything else carries on syncing.
+
+- After you settle a Library file conflict on your computer, an edit made straight afterwards no longer raises a fresh, needless conflict.
+
+- **Open in Library** now actually takes you to the file in Files › Folders, instead of politely staying on whichever section you last left open.
+
+- Pressing Tab on the sign-in screen goes to the next button again, instead of disappearing into the long-gone loading screen.
+
+- An App Rebel just made no longer says "This app couldn't be displayed" because one setting in its own code was left blank. It opens, as you'd reasonably expect from a thing you asked for a minute ago.
+
+- The Library now remembers how you sort each section and view, even after you close and reopen it. It had been taking “fresh start” a bit literally.
+
+- Folders that were open when you last left the Library now load their contents when it reopens, instead of sitting on "Not loaded yet" until you close and open them again.
+
+- A draft, chart or other view Rebel made while doing something else in the same step now shows up in the conversation, instead of only being mentioned in it.
+
+- Trial confirmations on phone and web now show where to find the run in Conversations. Choose Automations from the filter beside search, then check Active and Done.
+
+- Renamed files now take their tab with them. If a file vanishes behind Rebel's back, the tab says so plainly and keeps your unsaved changes on screen.
+
+- When you talk to Rebel on a Live voice call and mention you're just thinking aloud, it could take that as a request to keep quiet, and never tell you the answer it had gone off to find. It's now much less likely to.
+
+- A save request could say Rebel was still checking who a file was for while it waited for your answer. The card now asks you to review who might see the file.
+
+- If a post or reply on a Space board says “Someone”, Rebel now fills in the author’s name as soon as it’s available, without making you reopen the board.
+
+- Ask one of your Roles for advice and it now goes by all of its answers, including what you told it to bring to you. A Role told to bring you anything about a supplier will say so, instead of cheerfully offering to handle it.
+
+- Asking Rebel to share one board now says up front, on the approval, that the link shares the whole conversation, messages included. No more finding out after you've sent it to the team.
+
+- Shared conversations opened on a phone keep their words whole. A wide table now scrolls sideways in its own box instead of stacking "Transit" one syllable a line, and a decision's On and Off stay on one line rather than "O" over "n".
+
+- Questions Rebel means to ask you now always reach you, instead of quietly vanishing with some AI models.
+
+- Sharing an App after a failed try now sends the App as it is now, and updates any link the failed try made instead of making a second one. Rebel also stops warning that a share "may not have gone through" when it knows nothing changed, and tells you when a link asks for a password it doesn't know.
+
+- When a cloud Space can't be reached, say because its storage app signed out, the Library now says some items aren't showing yet instead of quietly counting and searching without them. Rebel keeps checking and adds them back once the folder returns, and the Space stays in your settings meanwhile.
+
+- Suggested Action titles stay readable when the Inbox gets cramped.
+
+- Ask Rebel to send an emailed recap again and it tells you the recap already went, then offers a fresh card to send. Before, a bare plain-text copy could slip out instead.
+
+- Ask Live for a plan and it now tells you the plan, not just that one exists. It also stops mistaking "hold the research" for "hold your tongue".
+
+- Full screen now gives Apps the whole conversation viewport on your phone.
+
+- On your phone, a notice that waits for a tap now steps aside while the keyboard is open, so it no longer sits on top of the message box and its Send button.
+
+- When you ask to use an App you’ve mentioned, Rebel points you to its widget in the conversation.
+
+- Your Apps now show a small picture of themselves in the Library, instead of the same generic tile for every one. It turns out they had a preview all along and just weren't showing it.
+
+- If you ask Rebel to save an ordinary chat reply as an example, it now explains what you can do instead.
+
+- When you share an app that guests can use, the share box now previews it working, with everything it has saved, exactly as guests will get it. No more guessing from a photo.
+
+- On your phone and in the browser, **Act on** shows what’s waiting for approval and when the oldest request arrived. If the tile can’t show the summary, you can still review requests from Home.
+
+- On your computer, Act on shows how many approvals are waiting and how long the oldest has waited, even when your Actions list is empty. Choose **Review** to open Notifications.
+
+- Adding a detail in Live lets a running step finish, so a timer you asked for can keep ticking.
+
+- **For you to know** no longer repeats meetings you were in. It still catches you up on meetings you missed. Want recaps anyway? Ask for them under **Your guidance** in **Settings → Privacy & Safety**.
+
+- The model menus in Settings no longer list a model twice when a model you added yourself is switched off or only half set up, but the same model already works another way. The Auto review menu in a conversation follows suit. If the one you added is your current pick, its name stays on the menu button, and Rebel says underneath that it can't be used. You can switch it back on or finish setting it up in Settings, under Your models.
+
+- Messages you send from the web or your phone now survive a dropped connection: Rebel still delivers them, says plainly when it can't yet confirm delivery, and doesn't resend while it's unsure. Your cloud's health and storage figures now agree between chat and Settings, and a cloud linked to an account that signed out can be repaired once you sign in with that account.
+
+- Moving your cloud onto a newly rented server no longer fails at the first step when the provider asks for a new password at first sign-in. Rebel handles the change itself, as it already did during first-time setup.
+
+- When you ask in chat to move your cloud onto your own server and Rebel can't, it now says why and what to do next, with a link to Settings → Workspace → Cloud continuity, instead of a generic refusal.
+
+## v0.4.112 — Dec 12, 2026
+
+### Highlights
+
+- **Carry on, then send it back** — Someone you share a conversation with can press **Carry on in my Rebel** and keep going in a private copy of their own. When they have an answer worth having, **Send back** shows them exactly what goes, and it lands in your conversation under their name, where your Rebel can read it too. Feedback, minus the email chain.
+
+- **Home, made of Apps** — Home is now a board of Apps. It starts with Act on, Good to know, Your day, Pick up where you left off and Ideas from Rebel, and holds any App you add, so what you check every morning sits in one place. Choose Arrange to move, remove or resize them (Small, Wide, Large or Across) and the board packs itself around your choice: put your Weekly numbers App beside Your day, or stretch Act on across the top. Your phone and the web show the same board. An App without a layout for its size shows its full view across the card at full size: scroll the card or open it full screen for the rest — no squinting required. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261211-home-made-of-apps.mp4)
+
+- **A list you can clear** — Ask Rebel for a list of things to tackle, or let it offer one. Use the buttons beside each item to draft a reminder, put something off until later or archive an email. Drafts appear in the chat for you to review, and items are marked done once Rebel checks the result. A to-do list that does some of the doing. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261211-a-list-you-can-clear.mp4)
+
+### Improvements
+
+- **Charts that mix** — One chart can now stack bars and draw the total as a line on top, put a second measure on its own axis, or group and stack at once. Ask for the combination you want and Rebel draws it, no picking a chart type first.
+
+- Ask Rebel about an app from Home. Once you send, its live widget stays with the conversation on your computer, phone and web.
+
+- When Rebel plans a task, it now picks the best model for each step by default. One fewer decision before coffee. You can switch back in Settings.
+
+- Try a repeating automation right from its save confirmation. Your usual Safety Rules apply.
+
+- A conversation started from an Action now shows that Action under your first message. Tap it to see the whole Action again, even once it's done, so you're never left guessing where a chat came from.
+
+- Add to Home now shows each App once, with a preview, a search box and its size picked before it lands. Duplicate copies of the same App stop queuing up like they all have appointments.
+
+- If a move to your own server stops during setup, Rebel can check and fix the new server from the same chat. Choose Try again when it’s ready.
+
+- Give an Action to a Role and it starts on its own, in priority order, even with your laptop shut. Turn on Squadron and save a Background Action spend threshold in Settings → Usage to get started. Role suggestions now show up in Actions too.
+
+- Live can look up several things at once, and longer jobs bring their results back when you pause. A quick “uh-huh” lets Rebel carry on. Live now has ten voices, and you can preview each one in Settings → Agent & Voice → Voice & Audio; if yours is no longer one of them, Rebel speaks as Marin.
+
+- Ask Rebel to mark a conversation done, tidy up several at once, or reopen one, and it will. It only does this when you ask, and anything it marks done waits under Done, ready to reopen.
+
+- Tell Rebel what belongs in Act on and For you to know. Teach it as you clear your list, or edit the guidance in Settings → Safety. Routine newsletters have had a good innings.
+
+- **Ask Rebel to fix your cloud** — When your cloud acts up, start a check from the warning itself. Rebel looks through the logs and fixes what it can, so reading logs is no longer your hobby.
+
+- Shared Spaces can now move from Google Drive to your company's own storage, and back, while everyone keeps working. Nobody's edits go missing on the way; nobody has to do anything, either.
+
+- On your phone, tap Ask Rebel to fix this to start a chat about a connection problem.
+
+- Before it starts on a plan, Rebel now gives it a once-over through a few lenses (quick checks): is there a simpler way, will it make sense to the person reading it, does anything leave your computer. What they found shows with the plan, and if one finds a better route, **Use this** under that note stops and starts again that way. Switch each lens on or off on a Role's page in Squadron. Second opinions, built in. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261212-plan-once-over.mp4)
+
+- A Role's page now lists the skills it works with and the examples of good work saved with each, so it knows what "good" looks like before it starts. Add an example or make a new skill from right there. Setting standards, delegated.
+
+- Ask Rebel to make a view for any Home card size. The card keeps its spot while Rebel works.
+
+- When your cloud needs attention, ask Rebel to check it and fix what it can right from the warning.
+
+- Once they've checked in with your cloud, HubSpot, Salesforce, Zendesk, QuickBooks, Workday and Xero keep working on your computer while the cloud is unreachable, instead of sulking until it's back.
+
+- One less switch: "Let Rebel check for evidence" is gone. Rebel now checks an Action's Done means for you whenever it can, including Actions where you had turned checking off; one it can't check stays open until you mark it done. If Rebel marks one done too soon, Restore puts it back on your list, now on your phone too.
+
+- When a Squadron Role works through a plan, Rebel now quietly checks the answer against what the plan said "done" looks like, and has another go at anything it can still fix. If something really can't be finished, the reply says so in a plain sentence, not in a checklist. Marking its own homework, without making you read the marks.
+
+- **Chief of Staff answers Safety questions on Roles' work** — With Squadron on, when your Rules raise a Safety question on a Role's Action, Chief of Staff now answers it within your bands: it allows it, trusts the tool for that one Action, or passes it to you. Your own Actions stay yours. See every call it made, and take back any trust, under Actions → Decided for you.
+
+- Automations that look things up on the web or fetch a page now offer **Allow for this automation** on their approval card, on your computer, phone and the web, so a weekly news roundup stops asking on every run.
+
+- Apps Rebel builds now draw their charts the way your views do: same colours, light and dark, and no trip to the internet to fetch a chart library first.
+
+- Rebel drafts your Squadron Roles from your notes. Edit any section, then choose Accept to save it all. The blank page has been relieved of duty.
+
+- When you agree your plan in Getting started, Rebel opens a second conversation, What I learned about you. It shows what it thinks it knows about you and where each item came from; correct or forget anything in your own words, then pick one of three things worth doing next.
+
+- Rebel now starts with newer models on your own Anthropic, OpenRouter or ChatGPT account. Any model you picked yourself stays exactly where you put it: your choice beats ours.
+
+- When cloud auto-update is enabled, Rebel starts a troubleshooting chat if a cloud problem lasts. It explains what it found and follows your usual safety settings.
+
+- Tell Rebel your cloud is broken, slow or stuck and it now goes straight to its cloud check, rather than guessing what you meant.
+
+- If your cloud runs on your own Fly account, Rebel can now move it to a Linux server you rent: give it the address and password once, and it secures the server, copies everything, checks it all arrived, then switches off the old one. Start from Settings → Cloud or just ask in chat; the password is used once and never stored.
+
+- **Home, inside your apps** — An app can now hold your Act on list, today's meetings or Rebel's ideas, kept current by itself and handled just as on Home. Everyone who opens it sees their own, never yours.
+
+- Open an App and choose **Ask Rebel about this** to start a conversation about it, on desktop, web and phone. You can also @-mention an App from the new Apps tab, and Rebel sees what it last showed you, and when.
+
+- Good to know now opens with a short briefing: one to three plain lines on what your newest updates add up to, the same on your computer, phone and the web.
+
+- If your company provides Rebel's AI and smart picking is on, Rebel now chooses from every model your company allows, not just its three defaults.
+
+- A blocked Action now wears one small amber "Blocked" label instead of a vague yellow glow, and says in plain words what it needs (say, "Open this Action on the computer where Beeper runs") rather than reciting network addresses at you.
+
+- Your year in review now copies any card as a picture, ready to paste into LinkedIn, X or a chat, and the last card lets you pick up to four cards to share as one picture. Modesty optional.
+
+- Settings → Cloud now has one Move your cloud button. It lists every place your cloud can go, your own server included (a Hetzner box works nicely), and greys out the ones it can't reach yet with the reason. No more hunting.
+
+- While Rebel records a meeting, its conversation shows one slim bar instead of a card the size of a small billboard. Your prep folds under the arrow, so the conversation gets the room back. Before and after the meeting, you still get the full card.
+
+- **Ready to send** — Drafts Rebel wrote for you no longer hide in old conversations. They wait at the top of your Inbox, on desktop, web and phone: edit one, press **Send**, done. Written with Rebel, sent by you. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261211-drafts-ready-to-send.mp4)
+
+- **Walk in with the context** — Your calendar meeting opens on its prep: the decision, what matters and what to leave with. No prep yet? For meetings your notetaker is set to join, Rebel starts preparing within the 15 minutes before your meeting, unless you skipped it. The meeting gets one conversation. Your tabs can stand down.
+
+- **Rebel, on this computer** — Settings → Agent & Voice now sets up an AI model that runs on your own computer, picked to suit its memory. One switch runs everything on it: works offline, costs nothing, and the AI answers right there on your computer, not online. It is slower and less clever than the online models, and says so. Lose the internet and Rebel offers it, or let it switch by itself after a few minutes offline and back again once you're online.
+
+- **One Inbox** — Actions is now the Inbox. It opens with what to act on beside what’s worth knowing; click **All** on either side for the full list. Read an update? **Archive** it, and it waits in Done behind **Include For you to know**. Your to-do list no longer has to share a room with the news. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261211-one-inbox.mp4)
+
+- **Your cloud, your server** — Rebel can now run your cloud on a Linux server you rent or own. Give it the address and password once and it sets the server up and locks it to this computer. Moving to a new server of your own copies everything across, checks it all arrived, then switches the old one off. Ask in chat, or pick it in Settings → Cloud.
+
+- **Your part, privately** — Below How it went, the meeting card shows one strength and one next step for your own contribution, with six checks and their evidence a tap away. No personal score, no colleague league table. If Rebel cannot tell which words were yours, it says Not enough data. This feedback stays out of shared meetings and agendas.
+
+- **A timely nudge** — With your cloud on, Rebel and Chief of Staff can send a short notice to your phone when something can’t wait. Tap it to open the conversation. Each Role’s page now shows what it can use; phone notices are off for Roles unless you turn them on. Your pocket needn’t hear from everyone. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261205-choose-who-can-buzz-your-phone.mp4)
+
+- **A presentation from your conversation** — Ask Rebel to turn several charts, tables or other views into slides or a walk-through, then page through them full screen or show them in your meeting. Slide software can take the afternoon off.
+
+- **Your Squadron** — The Squadron tab now walks you through setting up Chief of Staff, your coordinator, then adding a Role for each part of your work. Six answers in your own words, and they get on with it. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261212-your-squadron.mp4)
+
+- An Action whose work was cut short (Rebel closed, restarted or hit a problem) now says "Stopped" on its card, with how long ago, rather than looking suspiciously finished. Open it to try again.
+
+- A Role's page in your Squadron now shows what that Role brought you, what it's doing and what it has done. Click any of them to open it in Actions, where it already lives. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261207-role-page-shows-its-work.mp4)
+
+- **Archive updates from Coach** — When you’ve read an Inbox update on Home, click **Archive** to put it away. Your to-do list already has enough to do.
+
+- **A tidier Squadron** — Your Roles now sit on one tab and new ones on another, as small cards with fewer badges. Chief of Staff's card says it leads, a new Role says when it's still generic, and **Make your own Role** waits first in line. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261206-roles-on-one-tab-new-ones-on-another.mp4)
+
+- On desktop and web, the Details and Done means on your Actions are easier to scan: bold labels, short lists, line breaks and links you can click. When you edit, you get the same plain words you always did, and the wall of text has been retired. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261206-action-details-easy-to-scan.mp4)
+
+- **Choose where each automation runs** — The automations you schedule now have three Runs on choices. Computer only never runs in your cloud: if your computer was off, it can catch up when you're back, if there's still time. With Cloud continuity on, Computer first runs on your computer and your cloud steps in while it sleeps, and Cloud only runs in your cloud.
+
+- When a request needs several lookups, Rebel now gathers them in one go: one activity row to inspect and, if anything needs your OK, one card for the lot. Same answer, less paperwork.
+
+- **Remove on your phone and the web** — Files there now has the same **Remove**, with **Undo** straight after and **Restore** later from **Removed from Rebel**. What you remove on one device leaves the others too.
+
+- Squadron has one switch for whether your Roles can also act. Turn it on and Chief of Staff starts the Actions your Roles own; leave it off and they only advise. It needs cloud continuity, and says so when it is missing.
+
+- Sign back in to an app from its card and Rebel now finishes the question it was working on, no need to ask twice. You'll also only be offered one way to sign in at a time, which is the correct number.
+
+- Edit a draft right on its card, then send it from there: one click, a clear result, and no extra Rebel turn.
+
+- **Checklists for the work in front of you** — Outlines can now be checklists, with round tick boxes, a tidy progress ring and a gentler fade for finished rows. Ask Rebel for a checklist you can tick off here as you go. A checklist from a file or connected source shows the progress recorded there. Edit the source or ask Rebel to tick things off. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261203-outline-checklists.mp4)
+
+- Views have one header for Undo, Share and Full screen on laptop, web and phone. Open ⋯ for Copy as picture, Save as PDF or Download the data (CSV), where offered. Your meeting deck can retire the screenshot ritual. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261202-one-header-for-your-view.mp4)
+
+- A shared App's link now has Update link, for when you'd rather not wait for it to catch up on its own.
+
+- Ask Rebel to message a few people at once in Slack and it now starts one group DM with all of them, instead of a polite queue of separate messages.
+
+- Photos you attach and pictures tools return can now appear together in a Gallery instead of being described in text. On desktop, web and phone, pick one, compare them or ask for more like them. Save the Gallery as an App and its pictures stay in your Library. Less describing pictures. More looking at them.
+
+- Turned down a suggested Action and then thought better of it? Recent ones now wait under **Earlier suggestions** in Actions, newest first. Pick **Use this suggestion** and it goes back to Suggested, ready to add or start like any other.
+
+- Your year with Rebel, reviewed. Find your year in review on Home in December and January. Any card without private details can be saved as a picture. I kept notes. You get the highlights.
+
+- You can now share a weekly summary of how each AI model did on your kinds of task (your star ratings, cost, speed and how often you asked again) with Mindstone, to help us improve how Rebel picks models. It's off until you turn on "Share Smart picking scores" in **Settings → Privacy & Safety** → Privacy & Data, and it never includes your conversations or files.
+
+- Rebel now learns which models suit each kind of task you give it, so answers land at the right mix of speed and depth for you. Now and then it tries a different one to keep learning. Asking it to go deeper or keep it quick teaches it what you like.
+
+- Rate an answer with one tap. Rebel saves your stars straight away; the comment is optional. No essay required.
+
+- An empty Apps list now offers six starter Apps, from Weekly numbers to Decision. Pick one and Rebel drafts a request to build it from your own tools, ready to edit and send. Better than staring at an empty list.
+
+### Fixes
+
+- New-feature tips no longer wrap their key words in stray asterisks.
+
+- The Library no longer warns that a cloud folder is reconnecting when it was fine all along, and when a folder really is slow, Rebel tries again by itself instead of showing a Try again button on the warning. "Check for new files" now sits on the same line as the other Library controls.
+
+- Apps Rebel builds for you now keep what you type in them. A planner's notes are still there when you reopen it, and they travel with it when you share it, instead of quietly vanishing.
+
+- The model menus in Settings no longer list a model twice when a model you added yourself is switched off but the same model already works another way. The menu shows the one that works, unless the switched-off one is your current pick, which stays so you can see it. The one you added stays in Settings, under Your models, until you switch it back on.
+
+- The recap emails Rebel drafts after a meeting now have a proper Send button, as long as Rebel can confirm it can send from your mailbox. One press starts the send, and Rebel still asks for your approval when it needs to. If it can't confirm the mailbox, the button still says "Ask Rebel to send". And when Rebel first shows a batch of recap drafts, it skips exact copies. One copy was always the plan.
+
+- The Action that started a conversation stays readable beneath the first message in wide windows. Open it to see what counted as done.
+
+- A saved App's list buttons now work on the web, show Asked until Rebel answers, and keep long labels readable; the web Calendar also shows your weekly check-in headline again.
+
+- In a Live voice call, when Rebel needs you to pick an option, it now just names the choices instead of reading you the whole menu, setup notes and all. The fine print stays on screen.
+
+- When your company limits which models you can use, every model it doesn't allow now says so, by name, instead of asking you to add a key or connect an account you couldn't use anyway.
+
+- Actions started from the web with a Role chosen now use that Role from the first reply.
+
+- On the Actions Board, Snooze no longer sits on top of where an Action came from and when, and a window too narrow for four columns now shows two rows of two instead of quietly hiding Recently done off the edge.
+
+- Calendar now remembers the weeks you’ve looked at across restarts, so opening it after a launch shows them at once instead of an empty grid and “Getting your calendars”, then checks for changes behind the scenes.
+
+- Good to know keeps its last briefing if the cloud takes a moment, says so when a refresh fails, and keeps the newest update first even if it runs long. When you clear Home, it stays clear on your phone and the web. If Rebel can't read any of your saved Home cards, it tells you.
+
+- When a note is waiting for approval, Rebel now points you to the approval card instead of asking you to request a retry.
+
+- Space boards reconnect without losing your draft, so you can post when the connection returns. The desktop can reopen a verified saved board after an offline restart and show the date of the board data it displays.
+
+- On your phone, tap a Home card's title to open that App full screen, so the rows past the edge of the tile are one tap away.
+
+- Opening your cloud's address in a browser now opens Rebel on the web, instead of a blank page that was waiting for you to add /app yourself.
+
+- When an automation running in your cloud stops to ask about a command, choosing "Always allow this command for this automation" from your phone or the web now saves the rule and lets the run carry on, instead of failing.
+
+- For you to know items now show their details as formatted text you can select and copy, links and all, instead of flipping into an edit box the moment you click. On Act on items, selecting words or clicking a link no longer opens the editor; a plain click or the pencil still does.
+
+- A custom AI provider address now works with or without its /v1 on the end. Rebel stopped adding a second one, which providers found less charming than we did.
+
+- Home on your phone and on the web draws Rebel's own Apps again when their files haven't reached your cloud yet, and an App that truly can't open now says why instead of sending you off to check your Library.
+
+- Live stays quiet while background work runs. Ask for an update whenever you like.
+
+- Rebel no longer stops to ask before saving notes on what each AI model is good at; you can read and change those in Settings anyway, where "Research this model" now starts its research. When Rebel does need your permission, the request names its details in plain words ("Profile ID", not "PROFILE_ID") and says which conversation or automation is asking.
+
+- After a run is cut off, Continue now picks up from the work Rebel already did instead of starting over.
+
+- A helper's step no longer shows up as a string of gibberish like "Used Call 32eee5…": when Rebel can't tell which tool ran, it just says it worked on a step.
+
+- Sync now no longer gives up on your conversations because of Rebel's own "Getting started" greeting. Rebel had introduced itself, then refused to file the paperwork.
+
+- Asking Rebel to look at your cloud while a warning is showing now gets the full check, not the abridged edition, once your cloud has updated. The cloud had been turning that look away for arriving within a minute of its own health check.
+
+- If you have thousands of conversations, your cloud keeps up with your saves again instead of falling behind until your connectors pause. It had been rewriting its whole list of conversations for every single save, which it now does once for a batch.
+
+- In Add a model, the names and descriptions of models you’ve added stay readable when Rebel shows a setup message.
+
+- When you change a background task during a Live voice call and tell Rebel to ask you something first, it asks before waiting or researching.
+
+- Live now answers the question you just asked, even if earlier research finishes mid-call.
+
+- Apps on Home now fill their whole card at every size, instead of shrinking into the top corner like they'd been told off. Anything that doesn't fit scrolls, or opens full screen.
+
+- Answers checked by Auto review start at the beginning again, rather than halfway through the reviewer's remark.
+
+- A List of thousands of Actions now opens in a blink instead of a long, awkward pause. The cards arrive as you scroll.
+
+- Rebel offers Mindstone Cloud setup once it can confirm access. A temporary account check failure leaves your existing cloud available.
+
+- A model running on your own computer, such as one served by llama.cpp, now shows as "On your computer" in your models list instead of claiming you pay per use. It was always free; the label just hadn't heard.
+
+- Once Rebel learns your AI provider’s limit, your replies go to the front of the queue.
+
+- When Rebel rewrites an Action's draft you'd already edited, your version now waits under Earlier draft instead of quietly vanishing.
+
+- In Excel, when Rebel adds a formula or a comment to a range of cells, it now goes on the range's top-left cell instead of the whole edit failing.
+
+- Rebel’s Live voice chat now gives you up-to-date status for research that finishes while you’re talking. It reads the result aloud after answering your current question.
+
+- Sending an Action's draft from its card, as written, now marks the Action done when that message was the whole job, as long as Mark done was on when you started it. If the Action still needs more, it stays put, waiting with the patience of a to-do list.
+
+- When a reply is cut off mid-step, that step now says Interrupted instead of claiming it finished. Rebel would rather admit it doesn't know than tell you an email went out.
+
+- Question replies stay readable when a send is interrupted. I keep my notes to myself.
+
+- Meeting recaps now reach guests who joined without answering the invite, an edited recap sends from its own button on the first press, and a sent recap says so instead of looking like it's still waiting.
+
+- An Action that's meant to send its draft now sends the draft as you left it, edits included, instead of quietly reverting to the Action's original plan and asking you all over again. Drafts meant for review still wait for you, and your permission settings still decide whether Rebel checks with you before sending.
+
+- Fixed a problem that could stop you saving a Role in Squadron (Rebel split into Roles, led by your Chief of Staff).
+
+- Safety checks for actions you’re waiting on now get the next available slot ahead of background checks. When your AI provider is handling too many requests at once, Rebel retries without pausing other work.
+
+- Automation setup now reports a successful save after Rebel switches from its setup instructions to a runnable task file.
+
+- If your company has set up an AI for you and your saved model is Claude without its own key, Rebel now offers to switch to your company's AI in one click, rather than asking for an Anthropic key you don't need.
+
+- In a Live voice call, Rebel no longer forgets a note it just read for you when a web search gets blocked: add to your request mid-call and it still answers from the note.
+
+- When an automation that runs in your cloud waits for your OK on a command, its card on your computer now offers Allow for this automation, and choosing it lets the run carry on.
+
+- Rebel no longer treats an email address it came across as your own account. People in your documents are just people in your documents.
+
+- A model running on your own computer now says "On your computer" in Settings, instead of claiming you pay per use. It was always free; the label just hadn't heard.
+
+- In a very large Library, the Apps list and the Add to Home picker now show your Apps in a second or two instead of keeping you waiting while every other file gets read.
+
+- A Home card layout Rebel made for a size now stays full size and scrolls inside the card, instead of shrinking into an unreadable strip along its edge.
+
+- Library sync does less work when listing large folders, helping Rebel stay responsive.
+
+- Signing out and back in no longer leaves cloud sync stuck behind a key-removal warning when there was nothing of yours to remove.
+
+- When an Office edit goes wrong, Rebel now asks you to close and reopen the Rebel panel if it is an older copy, and checks what actually changed instead of repeating the edit if Office reports an error partway through. In Word, each line and heading Rebel inserts lands on its own line and Rebel says plainly when it can't insert text that is only blank lines; in Excel, Rebel can tell you where a new sheet sits in the sheet tabs.
+
+- In Word, Rebel can now tell when only part of a paragraph is bold or italic, so it no longer bolds the same word twice and leaves Undo with an invisible extra step.
+
+- In Word, asking Rebel to write at the cursor while you have text selected now adds after your selection instead of replacing it.
+
+- When you pair an Android phone, Rebel asks whether you want notifications for reminders and requests that need your approval.
+
+- Ask for a plan now and research later in Live. Rebel gives you the steps, what it would compare and how it would check the facts, then picks up the same job when you give it the go-ahead.
+
+- Long replies no longer get cut off by a guess that they had gone quiet. Rebel now works for up to two hours of real working time per reply, then pauses with a Carry on button instead of stopping mid-thought; a model call that truly hangs still ends with Retry.
+
+- When you ask Rebel on a Live call to wait before researching, it carries that pause into the background job.
+
+- After you press Continue, a reply no longer insists it was interrupted while it's busy finishing. And when a reply is linked to what you originally asked, Start again resends that request rather than Rebel's own note to itself.
+
+- A reviewed answer shows up whole again, even when Rebel runs the reviewer's verdict straight into it.
+
+- Your year in review got its facts straight: messages your Actions send on your behalf no longer count as yours, custom connector names stay out of pictures you share, and your longest conversation is actually the longest one.
+
+- After a Live voice call, conversation history keeps Rebel’s last spoken reply when a sound like a sigh adds stray text to the transcript.
+
+- After reopening Rebel, click Resume to pick up your interrupted reply where it left off.
+
+- Long model menus in Settings no longer leap back to your saved model while you scroll, so the model you click is the one you get.
+
+- When your company turns off your cloud, or removes you from a shared Space, Rebel now says so in your Inbox, where it waits until you've read it. It used to send only a desktop notification, which most people never see because those are off until you turn them on.
+
+- Turning your Mindstone Cloud back on now makes this computer your main computer. It used to wake the cloud, then announce that it "runs from another computer": the one you'd stopped using, which was in no position to argue.
+
+- After adding storage, Settings shows the new size straight away instead of the old one until you leave and come back.
+
+- Adding cloud storage or changing your cloud's speed no longer refuses with "a conversation is active" when nothing is running there. If your cloud really is busy, Rebel says what it's finishing and makes the change once it's done.
+
+- Council mode works again when your Claude model comes through a different connection from your main one, such as your own provider. It now runs the model you picked, the same way an ordinary chat does, instead of insisting on a connection you never set up.
+
+- The Settings tab opens while an approval is waiting.
+
+- Live now answers how to phrase something straight away when you have already given it the story, instead of sending a second answer later.
+
+- After you save a key for a connector such as Perplexity, Rebel now checks it works straight away instead of asking whether you want to change the key you just gave it.
+
+- A permission request opened from the Inbox now says which conversation or automation is asking, and names the action in words rather than its internal tool name. Fewer mystery requests.
+
+- When your company turns off cloud continuity for you, Rebel now says so and keeps working on this computer, and nothing on it is lost. It used to insist continuity was still on, then report that something had gone wrong and suggest you contact support, which was unhelpful on all three counts.
+
+- Rebel now finds a model you run in another app on this computer (LM Studio, oMLX and the like) by itself, while that app is running. If the app stops, Rebel says so plainly and stops offering the model until it's back, rather than promising an answer it can't give.
+
+- Files you add or edit in a shared Space's folder outside Rebel now reach your teammates by themselves, instead of waiting for you to pick Import. If a teammate got there first, Rebel still asks which copy to keep. And when you lose access to a Space, a notification says where Rebel kept its files.
+
+- Weekly AI-habit tips no longer quietly vanish when your company uses a different model: the week now says Rebel couldn't prepare them.
+
+- Rebel leaves removed Library notes out of its searches. Restore one and it’s back on the reading list.
+
+- When your Mindstone Cloud has been turned off, Settings now says so and offers Turn on, instead of insisting it's still running and offering a Reconnect that couldn't work. A Rebel that's already open also notices when your company turns cloud back on for you.
+
+- A reply running in your cloud is no longer thrown away when the cloud stalls for a while mid-reply. When it wakes, it finishes delivering the work it already did.
+
+- On a cloud your company runs in its own cloud account, Settings → Cloud no longer offers Add storage, which never worked there. It says your company manages that storage instead.
+
+- Start an Action on any device and stay in the Inbox while Rebel works. Use View work to open the conversation. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261211-start-an-action-stay-in-the-inbox.mp4)
+
+- Rebel's draft on an Action card now shows its paragraphs, bold, lists and links, rather than a scatter of asterisks.
+
+- Activity now shows that a file removal hasn’t run when Rebel asks for your OK.
+
+- Removing an open document that couldn't be saved first now says so, and that your changes are still open, instead of quietly doing nothing.
+
+- The "still starting" or "couldn't start" notice now closes as soon as Rebel recovers. If a linked app or service is still being set up, you can carry on while it finishes in the background.
+
+- On the web, Rebel no longer sits on "Connecting…" forever when your cloud isn't answering. After 20 seconds it says so and offers Try again.
+
+- Rebel no longer freezes for a second or more about once a minute when you have a busy meeting history.
+
+- Live now checks words you said while it was replying before passing your instructions to a background job.
+
+- If you correct a Live request before Rebel starts working on it, Rebel skips the original and works on your correction.
+
+- Live keeps completed answers focused on the findings, even when you start another lookup in the same breath.
+
+- In Live voice conversations on Windows, Rebel can now wait for the number of seconds you ask for.
+
+- Rebel now limits Qwen and other covered OpenRouter chat models to approved US or EU hosts when you select them by name. If no approved host can run the model, the request fails.
+
+- When your company sets up your cloud and it can’t finish, Rebel now says so instead of going quietly about its day, and it only offers to reconnect a cloud that is actually running.
+
+- When your company turns your cloud back on, this computer now becomes its main computer and copies your work across, instead of claiming the cloud runs from somewhere else. Copy now on an empty cloud also copies straight away, without asking whether to replace files that aren't there.
+
+- Ask Rebel to save a file to Documents on Windows and it now lands in the folder you see in File Explorer, even when OneDrive backs it up.
+
+- When Live ends a call it no longer cuts off what it is still saying, and if you ask for something on your way out, it tries to tell you before it says goodbye. Rude to hang up mid-sentence; ruder to say "I'll check" and leave.
+
+- Library now takes the hint when you delete a file mid-upload and quietly removes the cloud copy on the next sync.
+
+- When moving your cloud to your own server stops part-way, Try again now works: it asks for the server's password once more instead of hitting a wall. Started from a chat, Rebel picks up the problem right there and talks you through the fix. Less staring at error messages, more getting on with it.
+
+- Sync Now retries Library files that failed to download, even while automatic sync is waiting to try them again.
+
+- Pairing your phone with a code that doesn't work now says so, instead of quietly sitting there hoping you'll take the hint.
+
+- Setting your cloud up on your own server now checks the server's Docker before starting and, if anything stops it, says in plain words what went wrong and what to try next. Fewer riddles, more answers.
+
+- The Actions Board and the sidebar now agree. Needs you and Under way hold the same Actions in both places, your Up Next queue leads a To do column instead of lending its name to everything else, and Recently done says plainly that it shows the newest 20.
+
+- On your phone, Actions Board cards now show two lines of title, so "Prepare the port oper…" gets to finish its sentence.
+
+- When your ChatGPT sign-in can't be renewed, Rebel now says so and offers Reconnect, instead of blaming the model service for having a moment. Brief network wobbles still retry quietly on their own.
+
+- Roles you make on the Squadron screen no longer arrive wearing an "Instructions need checking" badge. Their answers were the instructions all along. And when an Operator does need a look, the card now says so in plain words instead of file field names.
+
+- Squadron Role setup now fills in When to handle things yourself and When to bring things to me from your notes when they say it plainly, instead of leaving both empty.
+
+- Drafts can now be removed. Every draft in Ready to send and in its conversation has **Remove**, and **Undo** brings it back word for word. You can also just ask Rebel. A draft you didn't want no longer sits there looking hopeful.
+
+- Ask what Rebel said in an earlier conversation and it now reads the whole thing before answering, instead of trusting a summary that never saw its own replies. Fewer confident claims that nothing was ever recommended.
+
+- On Windows, more of the tools you set up by saving a command can start again, including commands that send results to another program or save them to a file. You can keep your current settings.
+
+- Drafts ready to send now sit inside Act on, three at a time with Show more for the rest. Each still shows its opening lines with Send and Feedback one tap away, and Look first opens the whole draft. Actions scrolls again too, so a stack of drafts no longer takes over the page.
+
+- On a narrow window or phone-sized screen, every Inbox list scrolls to its end and For you to know keeps its **Archive** button within reach.
+
+- When Rebel hands work to its assistants, the card that shows them reads properly again: each assistant's name and task no longer get squeezed into a column one letter wide, and its status says what it's doing in words instead of reciting the computer commands it's running.
+
+- Rebel Wrapped no longer rebuilds your whole year after Rebel restarts or updates. It made it once today; it remembers.
+
+- On your phone, cancelling a share from your year in review no longer leaves the story stuck: Next and Close work again.
+
+- Meeting recap emails now always arrive in their designed layout, not as a jumble of code like <p> and <strong>. Ask Rebel to send one again and it puts a fresh draft in front of you to check and send, rather than firing off a plain copy behind your back.
+
+- A check-back set for another day now says which one: "Picks back up Monday at 08:30", not a bare "08:30" that sounds like this morning.
+
+- Model menus in Settings no longer list a model you can use twice: a working "Opus 5.5" used to come with a greyed-out "Claude Opus 5.5" sulking further down. One model, one row. And a model that is greyed out now tells you how to use it: add it under Your models.
+
+- Long model menus in Settings no longer jump back to your saved model while you scroll, so a click picks the model under the pointer.
+
+- A model you delete from Your models no longer comes back after Rebel restarts. Deleted means deleted.
+
+- When the safety check flags something small but lets it run, Rebel now hears why it was flagged, so it can mention it to you instead of carrying on none the wiser.
+
+- Scheduled App refreshes are no longer stopped by the safety check for saving the App they were told to save.
+
+- **Always allow** now works on approval cards for work running in your cloud, saving only what that card offered. Before, only **Allow once** did.
+
+- Sync details asks before replacing or deleting a file you review on this computer or discarding an empty folder. Held changes stay visible when a refresh fails. If the file changes while you're confirming a choice, Rebel asks you to look again.
+
+- Fixed some shared Spaces not opening on web and phone while your desktop was closed. Your cloud now builds its own copy instead of waiting for a laptop that went home.
+
+- Ask Rebel for a gallery and you get pictures again, not a block of code dressed up as one. It no longer loses track of its own picture viewer while looking for it.
+
+- Ask Rebel to trash a file in a shared Space that Rebel syncs itself, and it goes for everyone, recoverably: anyone who can change the Space can bring it back from **Removed from Rebel**. Whole folders stay put.
+
+- On your phone and the web, removing a file from a Space that syncs with Google Drive now warns that it goes for everyone, as the desktop does.
+
+- You can finish setup while your company’s AI connection is still on its way. After a restore, Rebel waits for your company’s settings to arrive before asking about your own AI key.
+
+- Scheduled jobs in the cloud, Morning Triage among them, now follow the instructions that came with your current Rebel instead of an old copy they'd been quietly clinging to since autumn. Nothing for you to redo.
+
+- After you forget your cloud on a computer, Reconnect for Google and your other connectors opens the sign-in page again, rather than doing absolutely nothing, which was a bold choice for a button.
+
+- A long conversation being saved at the very moment you open it, or continue it from your phone or the web, no longer goes missing or refuses to start. It just waits a beat and reads it again.
+
+- Sync details can show both versions of a held shared Space file without a Rebel Cloud connection. One less reason to call a colleague.
+
+- The cloud icon no longer says everything is synced when your Library can't read the cloud's list of files. It now owns up with "needs another try" until a sync actually gets through.
+
+- Changing a shared Space file from `Notes.md` to `notes.md` and back leaves one file. Capitals are a matter of taste again.
+
+- Edits to shared apps you created could land in your own copy, where your team couldn’t see them. They now go to the shared app, and Rebel tells you where each change was saved. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261207-shared-app-edits.mp4)
+
+- Ask Spark and the other menus are no longer see-through, so the page behind a menu stays behind it.
+
+- Meeting notes and captures now put news worth knowing (a win, a settled question) under For you to know instead of dressing it up as a to-do, and Rebel can move an item between the two when you ask. Those updates tell you what others said or decided, not what you said yourself; you were there. Your to-do list gets to stay a to-do list.
+
+- When your cloud can't be reached, connectors this computer can run (Slack included) now keep working here instead of sitting paused. And if Rebel has to borrow your browser for a connected tool, it says so.
+
+- After you change your computer's time zone and reopen Rebel, a scheduled Automation's card now shows when it really runs next, instead of wrongly saying its next run was hours ago. The jet lag is all yours.
+
+- “Sort them all at once” now turns up whenever several files changed both here and in the cloud, so you can keep all yours, keep all the cloud's, or ask Rebel to sort them in one conversation. Lately it had quietly gone missing.
+
+- The **Work health** line above Actions is gone. It said it was checking, and kept saying so, which is not the kind of honesty we aim for. Your Actions list already shows what's running and what's waiting on you.
+
+- An open App or document now shows changes to its file within seconds, even while lots of other files are syncing. Before, it could sit on an old version for minutes, and a link you shared or updated carried that old version too.
+
+- When your cloud stops accepting the service keys this computer saves for it, Rebel now runs **Check and fix my cloud** for you and shows its progress. The warning stays only if the fix doesn't work. Fewer buttons to press for something you were always going to press.
+
+- A total line drawn over stacked bars now sits on top of the stack. The bars were getting counted twice.
+
+- Opening a very long conversation, one holding a huge tool result, could stall Rebel for a second or more each time. It now opens in a fraction of that.
+
+- When Rebel asks before sharing a conversation, the question now says the link shows the whole conversation, your messages included, not just the board.
+
+- A Library sync that got stuck used to stop all syncing until you restarted Rebel. It now gives up on the stuck round after half an hour and carries on.
+
+- Rebel no longer freezes for a few seconds at a time while a large Library syncs.
+
+- Sharing an App no longer fails with "This app changed while you were sharing it", even when the App keeps updating while the Share window is open. The link now shows exactly what you saw, including your own refreshed results in your copy of someone else's App.
+
+- Sharing while your Library is still loading or busy syncing now gets you a link, not an apology, and Library choices and conflict fixes no longer queue behind a long sync.
+
+- Saving a picture from your year in review no longer leaves the story looking frozen: the Save window stays in front of Rebel instead of slipping behind it. Small histories get a more honest line about their longest conversation, too.
+
+- Edited an Action's draft on two devices while apart? The older edit now stays under Earlier draft. No words left behind.
+
+- A file change Rebel makes with an approved command in a shared Space now reaches your colleagues. Edits you make yourself during the command go with it; file edits after it returns stay local. A command that only updates a file’s times, such as `touch`, can also share an earlier edit Sync has not seen yet; an edit already held for review stays held. Copies or unpacked files that keep older modified times stay for review unless their bytes are already in the Space. A delete you make just before or just after the command can go with it too, if Sync has not seen it yet. Deleted files go to the Space’s trash, and a colleague’s newer edit is kept. Stop, a timeout, or a command running past ten minutes leaves changes for review. A large delete still pauses for you, and a deleted folder’s empty shell is left for you to tidy in Sync details. Fewer files playing hide-and-seek.
+
+- Chief of Staff's weekly review of your Actions now runs, and shows its card at the top of Actions, only when Squadron is on (Squadron is Rebel split into Roles, led by your Chief of Staff, set up in the Operators panel). Until now it ran for everyone, so people without Squadron saw a review line they never asked for. The weekly tidy of your memory notes still runs for everyone, and turning Squadron off stops everything Chief of Staff does in one go, on your computer, phone and the web.
+
+- "Handled for you" opens the conversation behind each Action again, on the desktop and on your phone, and Freshen up leaves Actions that are running or waiting for you on Up Next instead of clearing them off with the rest.
+
+- Live voice now answers a last question before hanging up, recaps only what actually went out, and tells you when a reply is waiting for your approval. Fewer confident goodbyes over unfinished business.
+
+- Refresh an App when nothing has changed in the places it gets its data from, and it now says it's up to date. It used to announce that the update had failed and you were stuck with yesterday's data, which was rude and also untrue. And when you press Try again, it says it's trying again, instead of repeating the old failure until it's done.
+
+- Switching Rebel's cloud to local now really means local. Your Library stops syncing on the spot instead of quietly carrying on in the background, and when you reconnect to the same cloud it picks up where it left off rather than starting over (or asks, if it genuinely can't tell which cloud your Library last talked to).
+
+- When Rebel starts a new conversation for you, the request it wrote now shows as Rebel's, rather than appearing under your name as though you'd said it.
+
+- Moving or renaming a folder in a shared Space now reaches everyone in it, instead of waiting in Sync details as a change made outside Rebel. Rebel carries the files across one at a time, so if it's interrupted, some files are in the old folder and some in the new one, and none are lost; Rebel says so, and you can move the rest yourself. Folders left empty stay where they are for now; an empty folder you move still waits in Sync details, as before.
+
+- A folder you make with New folder in a shared Space is no longer flagged in Sync details as a change someone made outside Rebel. It was yours all along; Rebel now remembers that.
+
+- Starting an Action now shows what you typed on it, under the Action's title, instead of just the title. Rebel also gets the whole Action: where it came from, every file it names (a file Rebel can't find is still listed by name), and a pointer to read the Action itself for anything else. Starting from the homepage card now opens a conversation with View Action at the top and the Action's files attached, as starting from the Actions list already did.
+
+- A meeting moved to another day keeps its agenda on its Calendar row after you open it, instead of claiming there's no agenda yet. It was there all along; the row just hadn't been told.
+
+- Actions now take their state straight from their conversation: **Running** while Rebel works, **Needs you** when it asks you something, **Open** otherwise. The separate run tracker, its stuck rows and the "Did you use this?" follow-up are gone. One source of truth, fewer ways to disagree with itself.
+
+- Rebel no longer blames your storage when a conversation can't be saved for some other reason, including while Rebel is quitting. The warning still tells you when to copy your work somewhere safe.
+
+- Rebel no longer quits with a startup error the first time you open it on some Windows computers. It just opens, which is the least it could do.
+
+- A picture or file the AI saves into a folder you made while offline now stays on this computer and goes to the Space when Rebel reconnects. Before, it could quietly go missing. It no longer does.
+
+- Sharing a file or an App publicly no longer waits for your Library to finish syncing. Rebel sends what you're sharing along with the link, so "couldn't upload all the selected files" is out of a job. Guests see exactly what you shared, even before the rest of your Library catches up.
+
+- Instructions you typed for an Action, and the Role you picked, now wait for you when you close it and come back, on desktop, the web and your phone, instead of quietly vanishing. Start sends them; nothing else does.
+
+- Meeting notes held in Greek, or any other language, or several at once, now end up with the proper transcript a few minutes after the call instead of keeping the live captions' best guess in English. Polyglots, rejoice quietly.
+
+- In a meeting, ask Rebel to show the board (what it is working on, on screen) and it now puts the board on screen, instead of posting a link in the meeting chat. When Rebel shares a link to the whole conversation, it now says the link includes your messages and its replies, and asking it to make a link view-only now covers the board in the meeting too.
+
+- When Library sync hits a problem, the cloud icon now says it needs another try straight away, instead of cheerfully claiming everything is synced while your edits stay put.
+
+- Errors on your phone and the web now say what went wrong and what to try next. The technical monologue stays behind the scenes.
+
+- App saves and pasted images now say when they're saved on this computer, waiting to reach your Space. The delivery receipt has stopped getting ahead of the parcel.
+
+- Rebel now repairs links to its built-in instructions on your laptop and in the cloud. Older Windows copies that match this version are tidied away. Any other version is kept in the Library as `AGENTS (set aside).md` (or `CLAUDE (set aside).md`), with its contents intact. System Health flags anything it cannot repair and tells you where to move or delete a stray copy yourself.
+
+- Suggesting an edit to someone else's skill in a Space with approvals on works again. Your suggestion now waits for the owner or a manager to approve it, instead of failing to send over and over while you typed. And if an edit ever can't be saved, closing the editor now asks whether to keep editing or discard, rather than letting your text vanish.
+
+- Conversation search now finds "proposal" when you type "proposals", and "café" when you type "cafe". On desktop it now lists up to 200 conversations, where it often stopped at 20. Your memory no longer has to be quite so word-perfect. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261204-find-conversations-your-way.mp4)
+
+- On the web and your phone, a Good to know item now opens the conversation it came from, and an Action whose snooze ends reappears in your Inbox straight away instead of waiting for you to click back in.
+
+- When a busy Slack workspace asks Rebel to slow down, Rebel now waits once and tries again by itself, instead of spending ages retrying. Searches across a crowded workspace finish sooner.
+
+- Ask Rebel to send something to your phone and it now does, telling you anything it couldn't confirm first. Asking it to let you know something still gets an answer here, not a buzz.
+
+- Restoring a removed file on the web while your laptop has a new file with the same name no longer stops Library sync for good. You keep both and choose which stays.
+
+- When Google withdraws Rebel's access to your calendar, Settings now keeps saying Sign in again after a restart, instead of claiming Google is connected while your calendar stays empty.
+
+- An empty folder in a shared Space now shows as empty on web and phone, instead of saying your files haven't arrived and asking you to keep Rebel open on your computer.
+
+- The Actions Board now opens without freezing even with thousands of Actions, adding more cards as you scroll. A link to an Action further down still takes you straight to it.
+
+- A scheduled automation that hits a brief rate limit now tries again by itself, whether it ran on schedule, from Run now or as a catch-up, on your computer as well as in the cloud.
+
+- When Rebel reviews its own answer and writes it on the same line as the review note, the answer now stays on screen instead of vanishing, and a review with no changes says No changes needed.
+
+- New files you add to your Library no longer wait silently on your computer when a conflict copy or an unreadable cloud file sits nearby. They reach your cloud on the next sync.
+
+- When you answer one of Rebel's question cards, such as "Put these sessions in your calendar?", the safety check now reads the details the card showed you, so your answer covers exactly what you agreed to and no more.
+
+- After moving your cloud to your own server, Rebel can check and fix the new server again, and asking to move it in a new chat opens the move form instead of the last move's "All moved" card.
+
+- System Health now says plainly when a custom voice profile has no speech address, that voice notes can't be transcribed until it has one, and where to add it in Settings → Agent & Voice → Voice & Audio.
+
+- Shared pictures from your year in review now mark hours saved and working days as estimates, and the conversations card only claims "more than one every working day" when that's actually true.
+
+- In Live, talking over a reply Rebel had held back no longer makes it repeat its opening ("Sure, I'd— Sure, I'd start…") before the real answer.
+
+- In Live, a question you ask while Rebel is reading out a result now gets an answer, instead of being taken as already answered.
+
+- Add to Home on an empty Home now says your Library has no Apps yet, rather than claiming everything is already on your Home.
+
+- After a meeting, Your part now says "No personal feedback yet." until the daily check has run, instead of sounding like the final word.
+
+## v0.4.109 — Dec 4, 2026
+
+### Highlights
+
+- **Meeting recaps for everyone who came** — After a meeting Rebel's notetaker joined, Rebel drafts a recap email for each person it saw there: the outcome, what's theirs and what's still open, under a picture of the meeting map. They wait in Needs you; read them, change anything, then send from your own mailbox. Nobody who skipped the meeting gets one, which is either kind or pointed.
+
+- **Answers with their workings** — After research or work with files, Rebel ends its answer with a summary card; choose “See the work” to inspect the files read and actions taken. The same on your computer, web and phone—one less mystery. Stop an answer and it now says “Interrupted” instead of “Done”. Credit where it's due.
+
+- **A board for every shared Space** — Post updates, pictures and files where everyone and their Rebels can read them. Keep replies in a thread, catch up with your Rebel's summaries, or take a post into a new conversation. The meeting about the update can remain cancelled. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261130-a-board-for-every-shared-space.mp4)
+
+### Improvements
+
+- Rebel's safety check now follows your approval bands and your own Safety Rules, with much shorter default rules, so low-risk actions stop asking for approval they didn't need. If you never edited your Safety Rules, you get the new short version; if you did, yours stay as you wrote them.
+
+- Switch to another app while Rebel works, and the first time it has a question it offers to turn on notifications. Question notifications now name the conversation, so you know which one is waiting. Fewer questions asked to an empty room. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261204-background-question-notifications.mp4)
+
+- **Your work, in view** — Switch Actions to Board on desktop, web and phone to see what needs you, what’s next, what’s moving and what’s done. Activity keeps the questions and decisions close by. Fewer mysteries.
+
+- **Connect Rebel to your private network** — Join your Tailscale network from Settings so Rebel can reach your private devices and services. Sign in in your browser and check the connection in one place.
+
+- When a step Rebel is working on has reported nothing new for three minutes, the progress card now says “Still on this step, longer than usual.” Rebel keeps waiting on that step and stops nothing by itself: you can let it carry on, or stop the reply yourself.
+
+- In Join in, once Rebel's notetaker is in your meeting, a new switch, "Post in chat without asking", lets it put its questions in the meeting chat straight away instead of waiting for you to approve each one. Automatic posts use only what was said in that meeting and appear at most once every three minutes, and anyone can type or say "stop" with its name. Speaking aloud still waits for your nod. Separately, there's a new coach to pick for Join in, Meeting assistant, which asks the questions nobody has asked yet: who owns it, by when, and what exactly was agreed.
+
+- Listen, Coach and Join in now open in a tidy dropdown under their button in the meeting bar, like the live board picker, instead of a pop-up that takes over your screen. Same choices, less drama.
+
+- One click on a meeting in your Calendar now opens its meeting file, no matter where you click. Rename the meeting or delete it right there in the file's header, on your computer, the web and your phone. Half-hour meetings no longer need sniper aim.
+
+- When Rebel works in your own browser, it now points at what is actually on the page instead of guessing, and it can reach forms tucked inside embedded panels and widgets. Fewer missed clicks, fewer polite surrenders.
+
+- Move or rename a shared app and its link follows it, same address and all. Deleting the app, or Stop sharing, still ends the link.
+
+- An Action's Activity now includes questions, waits, results and Chief of Staff decisions. Less detective work, more of the story.
+
+- What Rebel can do is now one short table: change a whole service’s status in one place, with details when you want them. Less small print, more say.
+
+- **A tidier Library, no dramatic exits** — On your computer, apps, files, folders, skills and memory notes have a visible **Remove**, with **Undo** now and **Restore** later in **Removed from Rebel**. Apps disappear from Home or the sidebar while removed; Restore brings them back with their saved data and their place. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261201-remove-and-restore-library-items.mp4)
+
+- Your Library can now sync more files and deeper folders, with longer paths. Rebel has retired the measuring tape.
 
 - Scheduled automations now read the links in their instructions before they start, the way a chat does, so a "summarise this doc every Monday" automation opens with the doc already in hand. Each read follows your permission settings exactly as it would in a chat.
 
 - When Rebel draws you a chart, table or dashboard, it now takes a quick look at the result first, on your laptop or in the cloud, and tidies overlapping labels, empty charts or unreadable text in place. Less squinting all round.
 
-- Automations now show which Role they work for. Filter by Role, or open one from its Role to see every run it has done, including the ones from before it had a Role.
+- Automations now show which Role they work for. Filter by Role, or open one from its Role to see every run it has done, including the ones from before it had a Role. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261202-automations-by-role.mp4)
 
 - Charts, tables and dashboards Rebel draws for you now quietly mark what changed when they update: a short glow and a small "3 changed" note, on laptop, web and phone alike. Apps you've saved into a Space (one of your Library's top-level folders) also take on that Space's colour, so you can tell where one lives at a glance. If your computer or phone is set to reduce motion, nothing glows; the note still tells you.
 
@@ -56,7 +967,51 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - Typing part of a label in the Actions search offers matching labels again, next to Spaces. Pick one and the list narrows to it.
 
+- Pressing Start on an Action now opens an ordinary conversation on the device you're using, with the Action's details and files already in it. Press Start again and you're taken back to that conversation rather than starting a second one.
+
 ### Fixes
+
+- Downloading a big Library onto a new computer no longer stalls for minutes at a time: Rebel checks the folder once while files arrive, not once per file, all at the same time.
+
+- Calendar opens straight onto the meetings it last showed and updates them in place, instead of making you watch "Loading your calendar…" first thing in the morning.
+
+- Move or delete a meeting in Google or Outlook and Calendar now follows along: no violet ghost left at the old time, and your prep file comes with the meeting.
+
+- A brand-new cloud that missed its first copy of your files now keeps trying by itself until they're all there, and web and phone say they're on their way instead of showing an empty Library and hoping you won't notice.
+
+- When something fails, Rebel now says what went wrong in plain words, not raw technical error text. The technical detail stays in the log, where it belongs.
+
+- Automations that tidy your Actions (your to-do list in Rebel) now archive finished ones, which you can still find in Actions under Handled for you, even when they were waiting on you or held a draft, instead of tripping over them. And if one still won't budge, the run says so in its summary rather than pinging you that it didn't finish. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261204-actions-cleanup-archives-held-actions.mp4)
+
+- If your computer can't read its saved company AI key, Rebel now swaps in a fresh one as soon as your company has it ready.
+
+- Conversation search now finds "proposal" when you type "proposals", and "café" when you type "cafe". On desktop it now lists up to 200 conversations, where it often stopped at 20. Your memory no longer has to be quite so word-perfect.
+
+- Answer an approval while your cloud is having a lie-down and Rebel now carries on from your computer at once, instead of waiting for the connection to come back. Suggesting a rule for an Action works the same way.
+
+- On Windows, updates no longer get stuck downloading over and over when the safety check is slow on a busy or just-woken machine. Rebel keeps the download, checks it again later and installs it once it passes. Patience, finally rewarded.
+
+- A browser step Rebel retried and then finished no longer leaves a "failed" notice above the finished task, and when Rebel types into a password or card field in its own browser, the approval shows the field and hides what is typed.
+
+- Connected apps on your computer no longer wait for your cloud. Slack, Google, Microsoft and the apps you sign in to now keep working while your cloud is busy or away, and the two sides renew sign-ins in turn rather than signing each other out.
+
+- Long tasks that read a lot no longer run out of room partway through. Rebel now sums up or files away what it has gathered instead of giving up, so the research you asked for actually arrives.
+
+- Rebel now finds the tools in all your connected apps, including ones you added a moment ago. Ask it to look in one app and it looks in that app, rather than glancing at the popular ones and reporting nothing there.
+
+- When your cloud copy can't read some Library files, the cloud icon now says so and names them, instead of cheerfully claiming everything's synced. Nothing is deleted; Rebel keeps trying.
+
+- On a new computer, Rebel now fetches your company's AI key by itself and keeps checking every minute while it waits. If it still hasn't arrived after a few minutes, Rebel tells you plainly to ask your admin.
+
+- Updating a shared app's link no longer sends you on a trip to Settings. Choose **Share** on the app again, then **Update link**: same address, fresh copy.
+
+- A connector you built yourself in a folder on your computer now runs in your cloud too. Rebel copies the folder across and builds it there from scratch, then copies it again whenever you change it. No more cards asking you to send feedback about it.
+
+- Apps kept in a linked Space can be shared again. A shared App's link now follows it when it moves, so Rebel can point the same address at its new place. When a link can't find its App any more, or your files aren't syncing yet, Rebel says so plainly instead of shrugging "the request could not be completed".
+
+- After an update, Rebel no longer freezes for up to a minute while it tidies up your conversation list. The list shows at once and catches up quietly in the background. Housekeeping, but without making you wait in the hall.
+
+- A full suggestions library makes room for tomorrow's ideas, instead of admiring the ones it already has.
 
 - If you share logs with us each week, Private Mode chats now stay out of them: no messages, titles or tool output, and the log lines Rebel can tie to them are removed too. If a private chat is still working when the logs are due, Rebel waits and tries again later.
 
@@ -150,11 +1105,25 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - A folder you've blocked now stays blocked for saves even when Rebel can't yet read your saved choices, or the folder also fails another check. When in doubt, Rebel asks as usual.
 
+- Text you type into an Action's title or Details is now kept when you press Start, fold the card, move to another Action or quit Rebel. Only Cancel or Escape throws an edit away.
+
+- Pressing Enter on the email sign-in code screen now signs you in, just as the Verify button does.
+
+- The Library no longer says "Syncing your Library" forever: when a file needs your choice, Rebel now tells you. Edits made on the web also reach your laptop's Library promptly again, instead of minutes later.
+
+- Adding a Google Drive folder as a Space that Rebel keeps in sync no longer shows "The space could not be changed safely." while the folder quietly syncs anyway.
+
+- A large Library's first catch-up with your cloud now picks up where it left off if interrupted, and no longer freezes Rebel while it reads the list of files.
+
+- Files you delete on your phone, on the web or through your cloud now stay deleted, instead of reappearing from your laptop. Good riddance should mean good riddance.
+
+- A reply Rebel was working out when your computer slept, or your cloud paused, no longer fails once things wake up again.
+
 ## v0.4.108 — Dec 1, 2026
 
 ### Highlights
 
-- **Change views in place** — In conversations, tables, timelines and outlines Rebel makes now work like mind maps: click, change, move on. No Save button, and Undo puts back your last change. Views from other tools show changes once those tools accept them. Same on laptop, web and phone.
+- **Change views in place** — In conversations, tables, timelines and outlines Rebel makes now work like mind maps: click, change, move on. No Save button, and Undo puts back your last change. Views from other tools show changes once those tools accept them. Same on laptop, web and phone. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261129-change-any-view-in-place.mp4)
 
 - **Ask about any bar, point or row** — In a chart or table Rebel has drawn, click a bar, point, slice or row to see its name and value, with two questions to ask about it, such as "What’s behind this?". Pick one and Rebel answers about that exact item. Works with the keyboard too. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261129-ask-about-a-bar-or-row.mp4)
 
@@ -164,7 +1133,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - **Auto review** — Off by default. Turn it on in the session settings menu beside the message box for a second AI model to catch mistakes in each answer. Rebel updates the answer or confirms it stands. It takes a little longer. Even second opinions need a moment. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261126-auto-review.mp4)
 
-- **A window of their own** — Open your Rebel apps in separate windows, then use Add to desktop to give them a shortcut. Your app gets the stage; the rest of Rebel can wait in the wings.
+- **A window of their own** — Open your Rebel apps in separate windows, then use Add to desktop to give them a shortcut. Your app gets the stage; the rest of Rebel can wait in the wings. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261213-a-window-of-their-own.mp4)
 
 - **A closer look** — Open an image and pinch, Ctrl+scroll or use + and − to zoom. Fit takes you back. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261125-zoom-into-images.mp4)
 
@@ -240,7 +1209,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - The Runway connector now offers Kling 4.0 and Seedance 2.5 for video, Nano Banana Pro and GPT Image 2.6 for images, and ElevenLabs v4 for speech. We added them from Runway's documentation and haven't run them against Runway yet, so treat them as fresh out of the box. Ask for one by name; settings a model doesn't list are turned down before anything is sent.
 
-- An instruction you give a delegated job while it works now sticks, even through a restart. Stop still wins: once you stop a job, an earlier instruction can't start it again. When a job needs your answer, the question appears on its card while it carries on with everything that doesn't depend on it. Answer there when you're ready; the parts that need your answer wait for it, so it never finishes on a guess.
+- When Rebel hands part of a big task to a helper, an instruction you give that delegated job while it works now sticks, even through a restart. Stop still wins: once you stop a job, an earlier instruction can't start it again. When a job needs your answer, its card says what Rebel needs while it carries on with everything that doesn't depend on it. Answer in the conversation when you're ready; the parts that need your answer wait for it, so it never finishes on a guess. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261126-delegated-steers-stick.mp4)
 
 - Mind maps on your phone and on the web are now drawn as maps, as on the desktop, rather than flattened into a list. A meeting map with nothing on it yet says so, instead of looking paused.
 
@@ -396,9 +1365,9 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - **Daily Briefing Refresh works on any AI provider** — If you use ChatGPT, OpenRouter or your own model, your suggestions now refresh every day instead of quietly skipping. If a refresh can't finish, your automation history says so instead of pretending all is well.
 
-- Deleted cloud folders no longer keep your Library “reconnecting” or throw off its file count; selecting a deleted Space shows “Not found” with a Remove link. Gone means gone.
+- Deleted cloud folders no longer keep your Library “reconnecting” or throw off its file count; selecting a deleted Space shows “Not found” with a Remove link. Gone means gone. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261126-remove-a-space-thats-gone.mp4)
 
-- Inbox Actions now follow your usual safety settings instead of refusing anything beyond reading and drafting. When one needs your OK, it waits patiently and picks up where it left off once you Approve or Skip.
+- Inbox Actions now follow your usual safety settings instead of refusing anything beyond reading and drafting. When one needs your OK, it waits patiently and picks up where it left off once you Approve or Skip. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261128-approve-an-inbox-action.mp4)
 
 - Built-in automations such as Morning Triage now always follow the instructions that came with your version of Rebel, on your laptop and in the cloud, instead of an old copy that had quietly stuck around. Rebel also stops reporting its built-in instructions as version 0.0.0 in the cloud.
 
@@ -834,7 +1803,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - **Your rules decide** — Rebel no longer asks solely because an action is not named in your Safety Rules. It still checks your rules, but testing found it missed some broad “ask first” rules more often than before.
 
-- **Kanban boards** — See tasks or a pipeline in columns named and ordered for your work. Drag a card or use **Move** to choose its place. For a board from a connected app, Rebel makes the change under your usual permissions, then redraws; shared boards stay read-only.
+- **Kanban boards** — See tasks or a pipeline in columns named and ordered for your work. Drag a card or use **Move** to choose its place. For a board from a connected app, Rebel makes the change under your usual permissions, then redraws; shared boards stay read-only. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261215-kanban-boards.mp4)
 
 - **Meeting follow-ups, already written** — When a meeting leaves you owing an email ("I'll send it today"), the to-do Rebel adds to your **Actions** now comes with the email drafted. Press **Start**, change what you like, then **Send**: nothing goes out before that. Your promises, kept before you forget them. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261115-meeting-follow-ups-already-written.mp4)
 

@@ -7,7 +7,7 @@ last_updated: 2026-12-03
 
 If your company pays for Rebel's AI, an admin can give each person their own key, so nobody has to find or paste one. This page explains how that works for the person using Rebel and for the admin setting it up, and what to do when a key doesn't seem to arrive.
 
-**The short version:** an admin sets a key for a person on the **Transformation Engine** (Mindstone's company admin site). The next time that person's Rebel checks in, it collects the key and saves it on their computer, and the Rebel backend deletes its own copy (for Fireworks AI and OpenRouter keys, it keeps a copy for 30 days, so the person's other computers can collect the key too). If a key seems stuck, the fix is almost always: **update Rebel to the latest version, then open Settings**.
+**The short version:** an admin sets a key for a person on the **Transformation Engine** (Mindstone's company admin site). The next time that person's Rebel checks in, it collects the key and saves it on their computer, and the Rebel backend keeps a copy for 30 days, so up to three of the person's computers can collect it, then deletes it. If a key seems stuck, the fix is almost always: **update Rebel to the latest version, then open Settings**.
 
 If you bring your own key, none of this applies to you; see [AI Models](rebel://library/rebel-system%2Fhelp-for-humans%2FAI-models.md) and the provider pages.
 
@@ -18,7 +18,7 @@ Think of it like a parcel locker:
 1. **The admin puts the key in the locker.** On the Transformation Engine, the admin sets a key for one person and one AI provider. Give each person their own key from the provider; the bulk tools for OpenRouter and Fireworks AI (below) make a separate one for each person.
 2. **Your Rebel collects it.** Rebel checks in with the Rebel backend when you sign in or start the app, every few minutes while it's running, and when you open Settings or come back to the Rebel window. If a key is waiting, Rebel takes it.
 3. **Rebel saves it on your computer**, tied to you and your organisation.
-4. **The locker is emptied.** The backend deletes its copy and keeps only a note that the key was collected (the admin page calls this **Claimed by the app**). Fireworks AI and OpenRouter keys are the exception: for 30 days after the first collection, the backend keeps a copy so up to three of the person's computers can collect it, then deletes it. From then on, the key is kept by your Rebel: on your computer and, if you use [Cloud Continuity](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md) (Rebel's optional copy of itself in the cloud, so your work can carry on from your phone), on that cloud copy too.
+4. **The locker is emptied.** The admin page shows the key as **Claimed by the app**. For 30 days after the first collection, the backend keeps a copy so up to three of the person's computers can collect it; then it deletes the copy and keeps only a note that the key was collected. From then on, the key is kept by your Rebel: on your computer and, if you use [Cloud Continuity](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md) (Rebel's optional copy of itself in the cloud, so your work can carry on from your phone), on that cloud copy too.
 
 For **OpenRouter** and **Fireworks AI** keys there's one more safety step, called *confirming*: Rebel tells the backend "got it" and waits for the backend to agree before it uses the key. Until then Rebel shows the connection as *checking*, and it doesn't quietly fall back to a key of your own in the meantime: company-paid work stays company-paid. Fireworks keys need version 0.4.63 of Rebel or later.
 
@@ -44,7 +44,7 @@ On the Transformation Engine, open your company's **Settings**:
 
 A person's keys are listed by provider: Anthropic, OpenAI, OpenRouter, Voice (OpenAI or ElevenLabs, whichever your company uses), any custom endpoints, and Fireworks AI. Each row has **Set** (no key yet) or **Replace** (a key is there).
 
-Under each person's Fireworks AI key, you'll see its name, or **Added by hand** if an admin pasted it in. The members CSV export shows the same in its **Fireworks AI key name** column.
+Under each person's Fireworks AI key, you'll see its name, or **Not recorded** if an admin pasted the key in by hand. (In the older Rebel admin, the same key shows **Added by hand**, and the members CSV export has a **Fireworks AI key name** column.)
 
 If the page says "To change these settings, use Rebel for now", your company hasn't moved its Rebel admin to the Transformation Engine yet; Mindstone will tell you when it has.
 
@@ -54,7 +54,7 @@ If the page says "To change these settings, use Rebel for now", your company has
 |---|---|---|
 | **Not set** | No key is assigned for this provider. | Set one if they should have it. |
 | **Set** | The key is waiting in the locker: stored, and not yet collected by their Rebel. | Usually nothing; it's collected the next time they open Rebel. If it stays **Set** while they're using Rebel, see [When a key looks stuck](#when-a-key-looks-stuck). |
-| **Claimed by the app** | Their Rebel collected the key, and the stored copy was deleted (for Fireworks AI and OpenRouter, once its 30 days are up). | Nothing, unless they've since moved to a new computer or reinstalled Rebel. A Fireworks AI or OpenRouter key usually follows them by itself, and Rebel asks you when it can't (see ["Your company's AI key isn't on this computer yet"](#your-companys-ai-key-isnt-on-this-computer-yet)). For other providers a fresh install has no key: use **Replace** to send a new one. |
+| **Claimed by the app** | Their Rebel collected the key. The stored copy is deleted once its 30 days are up. | Nothing, unless they've since moved to a new computer or reinstalled Rebel. Within 30 days of the first collection the key follows them by itself, to up to three computers. After that, use **Replace** to send a new one; Mindstone emails you when a company key is needed and Rebel can't get it (see ["Your company's AI key isn't on this computer yet"](#your-companys-ai-key-isnt-on-this-computer-yet)). |
 | **Waiting for them to sign in** | You added a key for someone you invited who hasn't signed in to Rebel yet. | Nothing; it's delivered the first time they sign in. Removing their invite removes the key. |
 
 Their details also show the last **App version** their Rebel reported, and when. "Not reported" means no version is known yet; an old date means they may have updated since. The version matters, because one older version can't finish collecting a key (below).
@@ -134,14 +134,14 @@ The Rebel backend is the Mindstone service each person's Rebel checks in with fo
 
 **It holds:**
 
-- A key **only until it's collected**, stored encrypted; a Fireworks AI or OpenRouter key for up to 30 days after it's first collected, so the person's other computers can collect it.
+- A key, stored encrypted, for up to 30 days after it's first collected, so up to three of the person's computers can collect it.
 - After that, **a note that it was collected**: which provider, when, and who set it. Not the key.
 - Your company's Rebel settings: models and allowed models, company model profiles, disabled tools, recommended connectors, voice provider and shared spaces.
 - Each member's **Rebel app version**, so admins can see who needs to update.
 
 **It doesn't hold:**
 
-- Keys after they've been collected (or, for Fireworks AI and OpenRouter, after those 30 days); those are kept by the person's Rebel (their computer, and their cloud copy of Rebel if they use Cloud Continuity).
+- Keys after those 30 days; from then on they're kept by the person's Rebel (their computer, and their cloud copy of Rebel if they use Cloud Continuity).
 - Your **OpenRouter management key** or **Fireworks Admin key**.
 - Your conversations, through company keys. Company keys change who pays for the AI, not who can read your work. (Features you choose separately, such as shared spaces or Cloud Continuity, have their own rules; see [What data can leave Rebel](rebel://library/rebel-system%2Fhelp-for-humans%2Fwhat-data-can-leave-rebel.md).)
 

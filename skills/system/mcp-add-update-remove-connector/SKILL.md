@@ -61,11 +61,11 @@ For services found in the catalog, use `rebel_mcp_add_server` with `catalogId`:
 1. **Search**: `rebel_mcp_search_connectors(query: "fathom")` -- get `id`, `setupFields`, `accountIdentity`
 2. **Get details** (if needed): `rebel_mcp_get_connector(connectorId: "bundled-fathom")` -- full setup info
 3. **Check accountIdentity**: If `"email"` or `"workspace"`, ask the user for it before adding
-4. **Add only when no secret setup field is required**: For OAuth or no-setup connectors, call `rebel_mcp_add_server` with the `catalogId` and any non-secret identity field. For API-key connectors, send the user to Settings → Connectors instead.
+4. **Add**: Call `rebel_mcp_add_server` with the `catalogId`, any identity field and any `setupFields`.
 5. **Handle response**: The tool message will say whether the connector was added or already exists, and include explicit `authenticate(package_id: "...")` instructions if OAuth is needed
 
-- **API key connectors** (Fathom, Gamma, etc.): The user adds the key in Settings → Connectors. Never collect it in chat or pass it through `setupFields`.
-- **OAuth connectors** (Notion, Linear, Slack, etc.): The add response returns `requiresAuth: true` with `serverName` -- use `authenticate(package_id: "<serverName>")` with the **server name from the response** (NOT the catalog ID)
+- **API key connectors** (Fathom, Gamma, etc.): The key goes in `setupFields`, or the user adds it in Settings → Connectors.
+- **OAuth connectors** (Notion, Linear, etc.; Slack connects in Settings → Connectors → Slack): The add response returns `requiresAuth: true` with `serverName` -- use `authenticate(package_id: "<serverName>")` with the **server name from the response** (NOT the catalog ID)
 - **Connectors without setup** (Gmail, Google Calendar, etc.): Can also be added via this flow; `setupFields` may be empty
 
 ### Custom (non-catalog) OAuth MCPs
@@ -110,9 +110,8 @@ After `rebel_mcp_add_server` succeeds, the response returns `requiresAuth: true`
 ✓ Call rebel_mcp_search_connectors(query: "fathom")
 ✓ Find "bundled-fathom" in results with setupFields: [{id: "apiKey", ...}]
 ✓ Call rebel_mcp_get_connector(connectorId: "bundled-fathom") for full instructions
-✓ Tell user: "Fathom is a built-in connector. Add its API key in Settings → Connectors."
 ✓ Share the setupUrl from the catalog so they know where to get the key: https://fathom.video/customize#api-access-header
-✓ Pause until they confirm setup is complete; do not collect or pass the key in chat
+✓ Ask for their Fathom email and the key, then call rebel_mcp_add_server({ catalogId: "bundled-fathom", email, setupFields: { apiKey } })
 ```
 
 ### Service not in catalog — off-ramp into the OSS/open-source setup flow
@@ -192,13 +191,13 @@ When adding a connector that supports multiple accounts, **ask for the account i
 - Include it in the tool call: `{ "email": "user@example.com", ... }`
 - The server name will automatically include the email for disambiguation (e.g., "GoogleWorkspace-user-example-com")
 
-### Workspace-based connectors (Slack, Linear)
+### Workspace-based connectors (Linear)
 
 > "What's the name of this workspace? This helps Rebel distinguish between multiple workspaces."
 
 **When workspace is provided:**
 - Include it as the `email` parameter in the tool call: `{ "email": "Acme Corp", ... }` (the `email` field accepts any identity -- email, workspace name, or subdomain)
-- The server name will automatically include the workspace for disambiguation (e.g., "Slack-acme-corp")
+- The server name will automatically include the workspace for disambiguation (e.g., "Linear-acme-corp")
 
 ### When to ask for identity
 
@@ -218,9 +217,9 @@ When adding a connector that supports multiple accounts, **ask for the account i
 - Manual server names with email slugs (these are auto-generated from email)
 - Technical configuration details they shouldn't need to know (transport type, env vars, etc.)
 
-**Catalog connectors that need an API key use the host setup form in Settings → Connectors.** Send the user there and share the catalog's `setupUrl` so they know where to get the key. Never collect the key in chat and never pass it in `setupFields`: tool arguments are model-generated and stored in the conversation record.
+**Catalog connectors that need an API key**: ask the user for it and pass it in `setupFields`, keyed by the field ids the search or get result lists. The same form is also in Settings → Connectors. Share the catalog's `setupUrl` so the user knows where to get the key. To change the key of a connector already added, call again with the same account (its `email`, or the setup field that names the account, such as a Zendesk agent email or a Workday tenant); the result says `updated`. A different account on the same connector is refused until the old one is removed.
 
-**For OAuth connectors** (Notion, Linear, Slack, Fireflies, etc.), initiate authentication directly in chat using `authenticate(package_id: "server-name")`. This returns an OAuth URL for the user to click - no need to visit Settings.
+**For OAuth connectors** (Notion, Linear, Fireflies, etc.), initiate authentication directly in chat using `authenticate(package_id: "server-name")`. This returns an OAuth URL for the user to click - no need to visit Settings.
 
 **Note:** When adding a catalog connector via `rebel_mcp_add_server({ catalogId })`, the response includes `serverName` -- use THAT value for `authenticate(package_id: "<serverName>")`, not the catalog ID.
 
@@ -460,7 +459,7 @@ Note: You can only remove servers directly configured in Rebel's router. Servers
 - **Search catalog first**: Always call `rebel_mcp_search_connectors` before web searching or suggesting custom MCPs
 - **Get full setup details**: Use `rebel_mcp_get_connector` to get complete setup instructions with URLs
 - **Check existing config**: Call `rebel_mcp_list_servers` to see what's already configured
-- **Ask for identity, not technical details**: When the user wants to add a connector, ask for email or workspace name (check catalog's `accountIdentity` field) - NOT for tokens, API keys, or manual server names
-- **OAuth connectors handle auth in chat**: For services like Notion, Linear, Slack, Fireflies - use `authenticate(package_id: "<server-name>")` (use the `serverName` from the add response, NOT the catalog ID)
-- **Instance names are auto-generated**: When email/workspace is provided, the server name automatically includes a slugified version (e.g., "GoogleWorkspace-user-example-com", "Slack-acme-corp") - don't ask users to construct these manually
+- **Ask for identity, not technical details**: When the user wants to add a connector, ask for email or workspace name (check catalog's `accountIdentity` field) - NOT for OAuth tokens or manual server names; an API key goes in `setupFields`
+- **OAuth connectors handle auth in chat**: For services like Notion, Linear, Fireflies - use `authenticate(package_id: "<server-name>")` (use the `serverName` from the add response, NOT the catalog ID)
+- **Instance names are auto-generated**: When email/workspace is provided, the server name automatically includes a slugified version (e.g., "GoogleWorkspace-user-example-com", "Linear-acme-corp") - don't ask users to construct these manually
 - **Custom MCPs only as fallback**: The user can add custom servers via Settings → Connectors → "+" button → "Custom MCP Server" tab, but prefer catalog connectors when available

@@ -24,6 +24,8 @@ If a browser can't do a step, Rebel tells you what failed and which browser it w
 | **Rebel's Browser** | A separate browser Rebel runs on this computer; keeps its own sign-ins | Web tasks on sites none of your other connectors cover: forms, screenshots and collecting information |
 | **Cloud Browser** | Runs browsers online through Browserbase; billed per session with a one-minute minimum | Web tasks that run while you're away, such as scheduled automations |
 
+When a connector covers a task, Rebel uses the connector. If that connector fails, Rebel may do the task in a browser instead, tells you which connector failed and which browser it used, and goes back to the connector next time.
+
 Choose Your Browser for work in accounts you're already signed in to. Choose Rebel's Browser when you want separate sign-ins; it won't use the accounts signed in to Your Browser.
 
 Name the browser in your request: “Use Your Browser”, “Use Rebel's Browser” or “Use Cloud Browser”.

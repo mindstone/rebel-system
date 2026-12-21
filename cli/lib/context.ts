@@ -23,6 +23,7 @@ import { renderFragment } from './template.js';
  */
 export interface SpaceSummary {
   name: string;
+  displayName?: string;
   path: string;
   description: string;
   type?: string;

@@ -1,7 +1,7 @@
 ---
 description: "Privacy policy for the Rebel app (managed app and open-source build)"
-last_updated: "2026-11-16"
-version: "3.6"
+last_updated: "2026-12-16"
+version: "3.7"
 ---
 
 
@@ -20,7 +20,7 @@ This Privacy Policy explains how Mindstone Learning Limited ("Mindstone", "we", 
 
 Rebel is distributed in two builds — the **managed app** that Mindstone operates, and an **open-source build** that you install and run yourself. A few parts of this policy apply differently to each. Unless a section says otherwise, it describes the managed app; see "Open-Source / Self-Hosted Build" below for what differs.
 
-Last updated: 16 Nov 2026 | Version: 3.6 | Owners: CTO & COO
+Last updated: 16 Dec 2026 | Version: 3.7 | Owners: CTO & COO
 
 How Rebel Works
 Rebel is a desktop application that works with data on your local machine and connects to external services you authorise (for example, cloud storage, email, or collaboration tools). It uses AI to help you complete tasks against that data. Rebel stores content and conversations on your device and, when Cloud Continuity is on, on the configured cloud machine. Cloud Continuity turns on when you enable it, or by itself on a computer that never made a choice when your Rebel account already has a Mindstone Cloud (see Section 7). It also routes your instructions to the configured services and AI providers and, in the managed app, collects limited telemetry to ensure reliability. (The open-source build sends Mindstone anonymous usage data by default, which you can switch off, and no error reports at all — see "Open-Source / Self-Hosted Build".)
@@ -287,7 +287,9 @@ Connect to external services (Google Workspace, Slack, Notion, etc.) via built-i
 
 Tracks usage telemetry (e.g., feature usage counts, performance/error metrics) via RudderStack/PostHog (behavioural analytics) and Sentry (error monitoring) to keep the platform reliable. This telemetry includes PII such as email address and IP address. Mindstone makes a best effort to exclude and redact proprietary user data (conversational content, memories, files, API keys, etc.) from monitoring, analytics, and logs, though no redaction system is perfect. In the managed app both categories can be switched off in Settings → Privacy & Safety → Privacy & Data (see "Your Telemetry Choices (Managed App)"); in the open-source build no Mindstone analytics or error-monitoring keys are bundled, so error monitoring does not reach Mindstone and the usage data that does is the anonymous, opt-out channel — a random per-install identifier, no email address and no account (see "Open-Source / Self-Hosted Build").
 
-Produces aggregated usage statistics for reporting (no content, no user‑identifiable transcripts)
+In the managed app, Mindstone uses usage telemetry for reliability and reporting. If your company has a reporting dashboard, its authorised viewers can see daily figures linked to you, including connected-app counts when Share usage analytics is on. Usage telemetry reports do not include content or user‑identifiable transcripts.
+
+See [What data can leave Rebel](what-data-can-leave-rebel.md#share-usage-analytics) for who can see your connected-app counts and how to switch off sharing.
 
 What Rebel does not do:
 
@@ -578,7 +580,7 @@ In desktop-only mode, your conversational content, files, and workspace data are
 
 If you enable Cloud Continuity, your data and relayed credentials are stored on your dedicated cloud instance for as long as you remain connected. With your own provider, that machine is 100% under your control and Mindstone does not get the copy. With Mindstone Cloud, Mindstone holds a copy and never looks at it. For a manual connection, Rebel cannot verify who operates the machine. When you disable Cloud Continuity, the last-synced data remains on the cloud instance until it is deleted. For Mindstone-managed instances, contact hello@mindstone.com for retention details. For self-managed or manually connected instances, consult the operator's policies.
 
-Usage telemetry used to ensure reliability and generate aggregated usage reports is retained for the periods above.
+Usage telemetry used for reliability and reporting is retained for the periods above.
 
 These retention periods apply to data Mindstone actually collects. In the open-source build, Mindstone collects no error reports, so there is nothing of that kind to retain; the anonymous usage data the open build sends by default is retained under the usage-telemetry periods above, and because it carries only a random per-install identifier and no account, it cannot be tied back to an individual. A contact you choose to volunteer is separate: if you fill in the optional email during the "About you" setup step, Mindstone keeps that contact until you ask for it to be deleted (see "Optional contact details in the open build").
 
@@ -612,7 +614,7 @@ Q: Is client data safe if I use it in AI prompts? A: Many providers people use w
 
 Q: What's the biggest privacy risk? A: The main risk is shared cloud storage — colleagues can read files you create in shared locations. Always be mindful of what you store in shared Spaces.
 
-Q: Does Rebel sell my data? A: No. Mindstone does not sell your personal data. In the managed app, usage telemetry is collected for reliability and aggregated reporting only; in the open-source build, Mindstone receives anonymous usage data by default — used for the same purposes, tied to no account, and switchable off.
+Q: Does Rebel sell my data? A: No. Mindstone does not sell your personal data. In the managed app, Mindstone uses usage telemetry for reliability and reporting. If your company has a reporting dashboard, its authorised viewers can see daily figures linked to you, including connected-app counts when Share usage analytics is on. In the open-source build, Mindstone receives anonymous usage data by default — used for the same purposes, tied to no account, and switchable off.
 
 Q: What happens to my voice recordings? A: Audio sent to cloud transcription providers such as OpenAI Whisper or ElevenLabs Scribe is processed for transcription. Text sent to a cloud TTS provider is processed for speech generation. Rebel doesn't store the audio or generated speech. For maximum privacy, use local transcription such as Moonshine (the desktop default) or Parakeet so audio stays on your device. Review your chosen providers' retention policies for the exact details.
 
@@ -796,6 +798,8 @@ We do not knowingly sell or share personal information of residents under 16 yea
 
 Changes to This Policy
 We may update this policy to reflect operational, legal, or regulatory changes. We will indicate the date of the latest update at the top of this page. For material changes, we will make reasonable efforts to notify you (for example, by email or by displaying a prominent notice in the Rebel app).
+
+Material change — Version 3.7 (16 Dec 2026): Explains that authorised viewers of your company’s reporting dashboard can see daily figures linked to you, including connected-app counts when Share usage analytics is on.
 
 Material change — Version 3.4 (4 Sep 2026): Corrects how this policy describes Cloud Continuity custody and credential relay. With Cloud Continuity off, Rebel content and credentials stay on the device. With a user's own provider, copies go to a machine 100% under that user's control and Mindstone does not get them. With Mindstone Cloud, Mindstone holds copies and never looks at them. For a manual connection, Rebel cannot verify who operates the configured machine. The policy now also states plainly that AI keys, Codex OAuth material, connector OAuth tokens, and saved service keys are intentionally relayed to the configured cloud instance so cloud work has desktop-equivalent capability. These changes describe existing behaviour; they do not change what Rebel does.
 

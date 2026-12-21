@@ -366,10 +366,6 @@ Summary of skills already available in the Rebel system, grouped by category. Th
 - **document-skills** (Excel, PowerPoint, PDF, Word) — Document creation for each format
 - **slack-gif-creator** — Animated GIF creation for Slack
 
-### Safety
-- **safety-guard** — Safety evaluation for actions
-- **memory-sensitivity** — Sensitivity assessment for memory writes
-
 ### Admin
 - **read-mac-stickies** — Read, search, and filter macOS Stickies notes
 - **accountability-buddy-calendar-commitments** — Turn goals into calendar pre-commitments

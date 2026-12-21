@@ -1,6 +1,6 @@
 ---
 description: "How to schedule recurring or event-triggered work in Rebel, including built-in automations, transcript triggers, meeting and calendar automations, and run status meanings"
-last_updated: "2026-12-02"
+last_updated: "2026-12-18"
 ---
 
 # Automations
@@ -41,6 +41,18 @@ The easiest method is conversational:
 
 Rebel understands natural language well enough to spare you most of the tedious setup.
 
+After Rebel saves a repeating automation in chat, choose **Run trial now** in the confirmation if you want to check its output while you’re there to fix anything. It runs once with real effects. For example, an automation that posts a message can post it immediately.
+
+Your usual Safety Rules apply. If the trial needs approval, Rebel asks in Notifications. If you decline or leave **Run trial now** alone, the automation still runs at its scheduled time. Find the trial’s result in [Automations](rebel://automations).
+
+## Changing an automation
+
+On your computer, use the star on an automation card to add it to your favourites. Click the star again to remove it.
+
+Choose **Edit with Rebel** on the automation's card. Rebel opens a chat with its current settings filled in. Add what you want to change and send it.
+
+On an automation you created, **Open instructions** opens its instructions file in Library when it has one. On a built-in that runs written instructions, use the pencil beside **Your instructions** to add your own guidance.
+
 ## Schedule types
 
 | Schedule type | What it does |
@@ -57,23 +69,24 @@ Rebel understands natural language well enough to spare you most of the tedious 
 
 Scheduled automations you make have a **Runs on** choice in [Automations](rebel://automations):
 
-- **This computer** — the starting default. Runs while Rebel is open on this computer. With Cloud continuity on and your cloud up to date, your cloud can run it instead while this computer sleeps, about ten minutes after the scheduled time. Otherwise, missed runs follow this computer's usual catch-up rules.
-- **My cloud** — runs in your cloud, so this computer does less. If your cloud misses a run, this computer picks it up about ten minutes later, once your cloud confirms it hasn't run it. If your cloud is down, scheduled automations wait and run when it's back, if there's still time. A run that has waited too long is skipped rather than run very late.
+- **Computer only** — runs only on this computer, while Rebel is open, and never in your cloud. Pick it for anything that needs files or apps that are only on this computer. If this computer was off at the scheduled time, it catches up when you're back, following its usual catch-up rules.
+- **Computer first** — the starting default. Runs while Rebel is open on this computer. With Cloud continuity on and your cloud up to date, your cloud runs it instead while this computer sleeps, about ten minutes after the scheduled time. Otherwise, missed runs follow this computer's usual catch-up rules.
+- **Cloud only** — runs in your cloud, so this computer does less. If your cloud is down, it waits and runs when your cloud is back, if there's still time; this computer doesn't step in. A run that has waited too long is skipped rather than run very late.
 
-Cloud runs need [Cloud continuity](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md), turned on in [Settings → Workspace → Cloud sync](rebel://settings/cloud). Without it, My cloud is unavailable as a new choice; anything already set to My cloud runs on this computer instead. Your cloud is the one you connected, whether Mindstone hosts it or you run it yourself.
+Cloud runs need [Cloud continuity](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md), turned on in [Settings → Workspace → Cloud sync](rebel://settings/cloud). Without it, Computer first and Cloud only are unavailable as new choices; anything already set to Cloud only runs on this computer instead. Your cloud is the one you connected, whether Mindstone hosts it or you run it yourself.
 
 When your cloud is up to date, the Automations page asks once per computer, if you have scheduled automations, whether **new** automations should use your cloud by default. **Use my cloud** also offers to move your existing scheduled automations; **Only new ones** leaves them where they are. Change the default later in **Settings → Workspace → Cloud sync → New automations run on**. Changing the default never moves existing work by itself.
 
-Every started run says **Ran on this computer** or **Ran in your cloud** in its history. If a run in your cloud needs a tool that only works on your computer, its history says so: the run may be incomplete and won't restart by itself. For a This computer automation, your cloud then leaves it to this computer until you edit it. If it's set to My cloud, switch Runs on to This computer.
+In the run history, look for **Ran on this computer**, **Ran in your cloud** or **Run location not recorded**. If a run in your cloud needs a tool that only works on your computer, its history says so: the run may be incomplete and won't restart by itself. If it should never run in your cloud, switch Runs on to Computer only.
 
 A few details matter:
 
-- This computer schedules follow this computer's time zone. My cloud schedules keep the time zone chosen for them.
-- Event-triggered automations run where the event happens. They and Rebel's built-ins have no Runs on control, though scheduled built-ins can still run in your cloud while this computer sleeps.
+- Computer only and Computer first schedules follow this computer's time zone. Cloud only schedules keep the time zone chosen for them.
+- Event-triggered automations run where the event happens, except Computer only ones, which run only on this computer. They and Rebel's built-ins have no Runs on control, though scheduled built-ins can still run in your cloud while this computer sleeps.
 - Automations made in chat on web or phone run in your cloud. You can list, change, pause, delete or run them there. With Cloud continuity, changes sync between your connected computers and cloud, including paused automations. Reconnect your existing Mindstone Cloud on a new computer to bring them with you.
 - In a web or phone chat, state your time zone for wall-clock schedules (for example, “weekdays at 9am, Europe/Berlin”). Otherwise the cloud machine's time zone is used.
 - Before a scheduled run starts, Rebel asks your cloud whether it has already run, so one run doesn't happen in two places. That stops almost all repeats, but it can't promise every run succeeds or that an outside action, like a sent email, never repeats.
-- If this computer cannot reach its cloud, scheduled work can wait even when this computer is awake. That includes when you're signed out of your cloud or a network blocks it. Your cloud can run it only if it already has this computer's automations; otherwise the run may be skipped once it has waited too long. This computer won't run it without hearing from your cloud, in case your cloud already did.
+- If this computer cannot reach its cloud, Computer first work can wait even when this computer is awake. That includes when you're signed out of your cloud or a network blocks it. Your cloud can run it only if it already has this computer's automations; otherwise the run may be skipped once it has waited too long. This computer won't run it without hearing from your cloud, in case your cloud already did. Computer only work never waits for your cloud.
 
 ## Transcript event triggers
 
@@ -127,7 +140,7 @@ If you use Rebel heavily for meetings, these are the ones doing the clever backg
 
 Scheduled automations try not to stomp on your live conversation.
 
-If one becomes due while you're actively chatting, Rebel waits briefly for a natural gap, then continues. Manual **Run now** actions and event-triggered runs start immediately.
+If one becomes due while you're actively chatting, Rebel waits briefly for a natural gap, then continues. If you use a model on your computer and it is answering you, a scheduled run that needs that model waits until the reply ends. Manual **Run now** actions and event-triggered runs start immediately.
 
 ## Run status names
 
@@ -139,8 +152,10 @@ These are the current status labels to know:
 | **Running** | Currently in progress |
 | **Completed** | Finished successfully |
 | **Asked you a question** | Asked for your answer in its conversation |
-| **Some actions didn't run** | Finished with actions that did not run; the recorded reasons are shown under that run in the run history |
-| **Didn't finish** | Couldn't complete its work; open the conversation for the reason |
+| **Some actions didn't run** | Some actions did not run. The run history shows why, including the reason for any other unfinished work |
+| **Partly finished** | Ran to the end but couldn't do part of its work. The notice says what it did first, then what it couldn't do |
+| **Didn't finish** | Stopped before the end, for example after an error; open the conversation for the reason |
+| **Not sure it finished** | Rebel lost track of it part-way, for example because Rebel quit or the computer went to sleep, so some of its work may have happened. Ask Rebel to check what it did |
 | **Blocked by security** | Stopped because approvals or safety rules blocked it |
 | **Cancelled** | Stopped before completion |
 
@@ -149,6 +164,16 @@ If an automation has never run, the card simply shows **Not yet run**.
 ## Results and history
 
 Each run creates a conversation you can open later.
+
+In Rebel on your computer, open [Automations](rebel://automations) and choose **Runs** to see what your automations did, newest first. Use the menus to narrow the list to one automation or to the automations assigned to a [Role such as Chief of Staff](#automations-that-work-for-a-role). Above the list, choose **Needs a look** to show only runs that need your attention. To see a day's successful runs, expand the row marked **completed** beside that day's count.
+
+When a repeating automation or a Role's scheduled run leaves work unfinished for the same reason again, Rebel tells you once. The **Runs** tab still shows each run, why it couldn't finish, and when that problem first came up. If the reason changes, Rebel tells you about the new problem. A finished run clears the sequence. **Run now** and **Retry** follow the same rule, and approval requests and questions still appear as usual.
+
+Select a run to see its status, Rebel's closing message, and any notification sent, when available. If something went wrong, the run explains what happened and offers a next step. **Not sure it finished** means Rebel lost track of the run. Choose **Ask Rebel to check** before retrying so it can check for work that may already be done, such as a message the run sent.
+
+A recurring automation can build on a note left by its previous run, including when that run happened on your computer and the next one runs in your cloud. If a run leaves work unfinished, the next run can pick up where it left off.
+
+If Rebel sends a notification about a run to your computer, click it to open that run in **Automations → Runs**. When the run left items in your Inbox, choose one under **Left in your Inbox** to open it. If you already finished the item and it’s still in your Inbox under **Done**, the link opens its record there.
 
 From the Automations area, you can:
 
@@ -167,6 +192,7 @@ An automation can belong to a Role: one of your [Operators](library://rebel-syst
 
 - In [Automations](rebel://automations), the automation shows **Works for <Role>**. Click it to open that Role on your [Team page](rebel://team), where your Operators live.
 - The **Role** filter shows only one Role's automations.
+- On a Role's page, choose **See runs** in the **Automations** section to open the Runs tab for that Role.
 - The Role's card on your Team page lists its automations. Open one to go straight to it, with its run history open, including runs from before it had the Role. **Back** returns you to the Role.
 - When a Role's automation suggests Actions (to-dos Rebel puts on your Actions list for you to accept), each one shows the Role and the automation it came from, for example "Customer Success · Weekly account review".
 
@@ -176,15 +202,21 @@ Automations are more independent than normal conversations, but they do **not** 
 
 Your safety rules still apply. An action may wait for your approval or be refused outright. A refusal does not create an approval request; its recorded reason appears in the run history.
 
+At the two lowest [safety levels](library://rebel-system/help-for-humans/security-and-tool-safety.md), a doubt alone won't pause your automation: if Rebel can't find anything you wrote that applies, in Privacy & Safety or in the automation's own instructions, it carries on. Other protections, like Blocked folders, still apply.
+
 That includes memory writes as well as tool actions.
 
-When an automation asks for approval, its card shows what the action will do, Rebel's explanation and the full command when there is one. Read those before deciding. Open **View** to return to the run's conversation.
+When an automation asks for approval, its card shows what the action will do, Rebel's explanation and the full command when there is one. Read those before deciding. Open **View** to return to the run's conversation. When a run checks several sources in one step, the actions that need your OK share one card, just as in a conversation.
+
+When the action is a command (an instruction Rebel wants to run, such as a script), the card can also offer **Allow for this automation**: from then on this automation runs that same command without asking, and nothing else gets that permission. It works the same for an automation that [runs in your cloud](#where-automations-run): answer its card on your computer, and the run that was waiting for your OK carries on. If your cloud doesn't confirm in time, the card says so, and you may need to answer it again.
 
 Automations also respect the price of the model you chose for them: if one outgrows that model, Rebel switches only to an available model that can handle the longer task and costs no more; otherwise it stops with a clear reason instead of quietly upgrading to a pricier model. And because automations run without you, Rebel skips the post-run “was anything worth remembering?” check it uses after your own conversations — it almost never was.
 
 ## Troubleshooting
 
 If an automation fails three times for a problem you can fix, Rebel gives you one notice with a route to the fix. A busy company AI provider is different: scheduled runs can spend up to 15 minutes retrying, so results may arrive later. A longer busy spell can still make the run fail.
+
+When a failed run offers **Ask Rebel**, you'll find it next to **Retry**. On a notice about a missing skill or connector, it's next to **Dismiss**. Rebel fills in the details and you send the message. Problems with your AI provider or internet connection have their own fixes.
 
 ### It shows under “Couldn't load”
 
@@ -194,7 +226,7 @@ An automation whose saved schedule is broken — for example a weekly one with n
 
 - Check that it is **enabled**
 - Check the schedule
-- Check **Runs on** and [where automations run](#where-automations-run). Without an updated cloud and Cloud continuity, This computer work needs Rebel open. Built-ins and event-triggered automations have no Runs on control.
+- Check **Runs on** and [where automations run](#where-automations-run). Computer only work always needs Rebel open on this computer, and so does Computer first work without an updated cloud and Cloud continuity. Built-ins and event-triggered automations have no Runs on control.
 
 ### Something keeps posting and you can't find the automation
 
@@ -207,8 +239,9 @@ Ask Rebel, for example “what automations are running in my cloud?” or “whe
 
 ### It says “Some actions didn't run”
 
-- The run finished, but some actions did not run. Read the recorded reasons shown under that run in the run history
+- Some actions did not run. Read the recorded reasons in the run history, including any other work the run couldn't finish
 - Open Show details to see the full record or use Retry. If an approval request exists, review it in Notifications in the desktop app
+- If the run also left other work unfinished, it shows **Partly finished**
 
 ### It seems stuck
 
@@ -222,7 +255,7 @@ Once you replace the key and a turn succeeds again, automations resume on their 
 
 ### A scheduled run was delayed by a connection hiccup
 
-If your cloud is not answering when a scheduled automation is due, Rebel waits and tries again. It runs when your cloud is back, if there is still time; after the allowed time it is skipped. This can affect This computer automations too. The connection notice explains the wait.
+If your cloud is not answering when a scheduled automation is due, Rebel waits and tries again. It runs when your cloud is back, if there is still time; after the allowed time it is skipped. This can affect Computer first automations too, but not Computer only ones, which run on this computer without waiting. The connection notice explains the wait.
 
 If you were away while this happened (desktop closed, or mid-reconnect), the run still shows up in your history in [Automations](rebel://automations) once things reconnect — so you're not left wondering whether it actually ran.
 

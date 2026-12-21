@@ -80,7 +80,7 @@ For email providers not listed above — Fastmail, ProtonMail, corporate email, 
 
 ## Multiple Accounts
 
-Connect additional email accounts by clicking **Set up with Rebel** again for each account you want to add. Each account appears as a separate connection. You can mix providers — for example, iCloud for personal and a custom IMAP account for work.
+Each email tile (iCloud, Yahoo, Custom Email and the two Alibaba tiles) holds one account. Setting a tile up again with a different address is turned away, and the account already there stays connected; remove it first if you want to swap. For several mailboxes, use a different tile for each — for example, iCloud for personal and Custom Email for work.
 
 
 ## Tips

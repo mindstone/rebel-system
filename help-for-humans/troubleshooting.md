@@ -42,7 +42,7 @@ If your computer runs out of disk space, Rebel now shows a calm warning saying s
 
 ### Safe Mode
 
-If Rebel encounters a problem during startup, it enters **Safe Mode**. This disables tools and connectors so you can still talk to Rebel and troubleshoot the issue. Safe Mode automatically opens a troubleshooting conversation to help you understand what went wrong.
+If Rebel has trouble starting, you can restart in **Safe Mode** with your connectors switched off. After the restart, select **Troubleshoot with Rebel** in the banner at the top of the window.
 
 **What triggers Safe Mode:**
 - Startup took too long (usually a tool connection issue)
@@ -51,11 +51,11 @@ If Rebel encounters a problem during startup, it enters **Safe Mode**. This disa
 - You explicitly requested Safe Mode
 
 **What's disabled in Safe Mode:**
-- All connectors and tools (Gmail, Slack, file tools, etc.)
+- Connectors such as Gmail and Slack
 - Background operations like tool discovery
 
 **What still works:**
-- Conversations with Rebel (without tools)
+- Conversations with Rebel and built-in file tools when your AI connection is working
 - Settings, including the Advanced and Diagnostics sections
 - Downloading diagnostic bundles
 
@@ -352,7 +352,7 @@ If you're on a work network that uses extra security (common in larger organisat
 |--------------|---------------|------------|
 | "Having trouble connecting" | Network issue between Rebel and Claude | Check your internet connection; Rebel will retry automatically when you reconnect |
 | "Claude is momentarily busy" | The Claude API is overloaded | Wait a moment; Rebel retries automatically |
-| "API key issue" | Your Anthropic API key is missing or invalid. (If you connect Claude directly with your own key, this message now appears only when your key actually needs attention — it no longer shows up by mistake when your key is fine.) | Go to Settings and enter a valid API key |
+| "API key issue" | Your Anthropic API key is missing or invalid. (If you connect Claude directly with your own key, this message now appears only when your key actually needs attention — it no longer shows up by mistake when your key is fine.) | Go to Settings and enter a valid API key. If Rebel offers **Use company AI** instead, your company has set up an AI for you: choose that and you won't need a key |
 | "Taking a quick breather" | You've hit rate limits | Wait a minute; this resolves itself |
 | "Request was too large" | The message or attached file is too big | Break your request into smaller parts |
 | "Your Library isn't set up yet" | No workspace folder configured | Go to Settings → Workspace and select a folder |
@@ -382,7 +382,9 @@ When reporting an issue, include:
 
 ### Report a Bug
 
-If you encounter a bug during a conversation, use the **Feedback & bugs** option in the Help menu. The bug report dialog automatically pre-fills reproduction steps and expected behavior from your current conversation, so you don't have to describe everything from scratch. After an error, Rebel may also offer **Send report** in the conversation — open its **i** panel to see what goes, review it first, or, if you share logs weekly, choose **Always send without asking**.
+Tell Rebel. Say "report a problem" in any conversation, or choose **Report a problem** from a conversation's menu or the **Feedback & bugs** window. Rebel asks what happened, then shows you the report on a card. Change anything you like, add a screenshot, and press **Send**. Nothing goes before that. If Rebel can't reply, you can fill in the same report yourself, right there in the conversation.
+
+After an error, Rebel may also offer **Send report** in the conversation — open its **i** panel to see what goes, choose **Tell us more** to add to it first, or, if you share logs weekly, choose **Always send without asking**. In a Private Mode chat, **Send report** leaves the conversation out; to include it, choose **Tell us more** and tick the box yourself.
 
 ### Ask Rebel
 

@@ -16,8 +16,6 @@
     - docs/project/MEMORY_SAFETY.md - Memory write approval system
     - docs/project/SECURITY_OVERVIEW.md - High-level security architecture
     - docs/project/PRIVACY_MODE.md - Per-session privacy controls
-    - rebel-system/skills/safety/safety-guard/SKILL.md - Safety evaluation prompt
-    - rebel-system/skills/safety/memory-sensitivity/SKILL.md - Memory sensitivity evaluation
     
     Related resources:
     - Simon Willison's "Lethal Trifecta" newsletter (simonw.substack.com)
@@ -475,7 +473,7 @@
             <li><strong>Save without asking</strong> — for low-sensitivity spaces like scratch notes</li>
             <li><strong>Ask first</strong> — Rebel stages the file for your review before publishing</li>
         </ul>
-        <p>If Rebel wants to save somewhere that asks first, you'll see a staged write in the approvals drawer with <strong>Allow once</strong>, <strong>Deny</strong> (redirects to private memory), and <strong>Preview</strong> options. Nothing is ever lost — a denied save simply lands in your private memory instead of the shared space.</p>
+        <p>If Rebel wants to save somewhere that asks first, you'll see a staged write in the approvals drawer with <strong>Allow</strong>, <strong>Deny</strong> (throws the draft away), and <strong>Preview</strong> options. To save a private copy instead, choose <strong>Keep private</strong> where it's offered.</p>
     </details>
 
     <h3 id="privacy-mode">Protection Layer 3: Privacy Mode</h3>
@@ -553,9 +551,9 @@
     <p><strong>Your options</strong> (these differ a little between staged files and direct writes):</p>
     <ul>
         <li><strong>Allow</strong> — save to the target space. When your Safety Rules paused the save, the drawer says <strong>Just this once</strong>; a staged file's preview says <strong>Allow once</strong>. If a safety check couldn't finish, the drawer says <strong>Do it once</strong> and the staged preview says <strong>Save it once</strong>.</li>
-        <li><strong>Cancel this</strong> or <strong>Deny</strong> (<strong>Don't allow</strong> when your Safety Rules paused the save) — decline. A staged file goes to your private memory instead, so nothing is lost. A direct write is discarded.</li>
+        <li><strong>Cancel this</strong> or <strong>Deny</strong> (<strong>Don't allow</strong> when your Safety Rules paused the save) — decline. Rebel throws away the staged draft. To save a private copy instead, choose <strong>Keep private</strong> where it's offered. A direct write is discarded.</li>
         <li><strong>Preview saved note</strong> (or the file name, for a staged file) — see the content or changes before deciding. A direct write's preview also has <strong>Discard</strong>, which declines it.</li>
-        <li><strong>Allow writes here</strong> — when offered, lets Rebel create and edit files in an eligible folder and its subfolders, for this conversation, until Rebel restarts. It does not allow deleting files. Other safety checks still apply. It isn't offered for shared spaces, or when the card flags something specific in the content.</li>
+        <li><strong>Allow writes here</strong> — when offered, lets Rebel create and edit files in that folder and its subfolders without asking again, for this conversation, until Rebel restarts. It does not allow deleting files, and a Block you set still wins. It isn't offered when the card flags something specific in the content.</li>
     </ul>
     <p>If a note got stuck on its way to a space, a recovery card's choices can include saving it, keeping it (<strong>Keep private</strong> or <strong>Keep note</strong>), or <strong>Discard</strong>, depending on what can be recovered.</p>
 

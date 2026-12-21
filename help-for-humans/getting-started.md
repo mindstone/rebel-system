@@ -1,6 +1,6 @@
 ---
 description: "Step-by-step guide for getting started with Rebel: workspace setup, onboarding, connecting tools, and your first conversation"
-last_updated: "2026-04-16"
+last_updated: "2026-12-17"
 ---
 
 # Getting Started with Rebel
@@ -29,11 +29,15 @@ Rebel stores its own app data separately from your workspace. See [Where Rebel S
 Rebel guides you through setup with a short step-by-step wizard. You'll see Rebel's homepage in the background while you work through the main steps:
 
 1. **Spaces** — Set up your workspace and connect cloud storage (Google Drive, OneDrive, or Dropbox) so Rebel can access your files
-2. **Connect your AI** — Choose the provider card that matches how you want to run Rebel: **ChatGPT Pro**, **OpenRouter**, or **Anthropic**
+2. **Connect your AI** — Choose the provider card that matches how you want to run Rebel: **ChatGPT Pro**, **OpenRouter**, or **Anthropic**. If your company has set up an AI for everyone, you don't need any of these: Rebel says so and uses your company's AI as soon as it reaches your computer, usually within a minute of signing in. You can carry on with setup while it arrives.
 3. **Talk to Rebel** — Send a first message so Rebel can confirm everything is working
 4. **Connectors** — Link your email, calendar, chat, and other services so Rebel can work with them. Browse by category or search for specific tools
 
+If you choose **Connect your own AI service**, add and test a model in **Connect your AI** before continuing. If you resume setup and Rebel asks you to check a model you already saved, choose **Add model from** your service, then **Save** to check it again. Choose **Continue** once the check succeeds. [Custom models and gateways](rebel://library/rebel-system%2Fhelp-for-humans%2Fcustom-models-and-gateways.md#what-test-now-does)
+
 When you finish setup, Rebel opens a **Getting started** conversation. It asks what you doubt it can do, helps you choose one useful experiment, and agrees a weekly plan with you for the coming weeks. You can change the experiment or pace before agreeing.
+
+Once the plan is agreed, a second conversation, **What I learned about you**, appears in your conversation list. In it, Rebel reads what you connected and writes down what it thinks it knows about your work; it keeps going while you carry on in the first one. Open it to check those notes: tell Rebel what is wrong and it corrects every copy of that fact. Until you first open it, the conversation list points it out, and on your phone the Conversations tab shows a small dot.
 
 Your agreed plan appears as **My plan** in the top bar. Click it to see the plan or ask Rebel to change it. If you connected a writable calendar, Rebel can also add the sessions and check-in you agreed; it tells you if an entry could not be added.
 

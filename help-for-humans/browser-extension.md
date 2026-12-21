@@ -1,6 +1,6 @@
 ---
 description: "What Your Browser is, how to install it, what it can see, and what to try when the pairing flow gets temperamental."
-last_updated: "2026-12-03"
+last_updated: "2026-12-07"
 ---
 
 # Your Browser
@@ -9,7 +9,7 @@ Your Browser uses the Rebel extension that lets Rebel see the page you're lookin
 
 ## What it can do
 
-Rebel works in tabs it opens inside your browser, grouped under **Rebel** at the top, in the background. It doesn't switch you to them or bring your browser forward. It works only in those tabs, or in your own tab when you started the conversation from it. You can watch at any time by clicking one of its tabs.
+Rebel works in tabs it opens inside your browser, grouped under **Rebel** at the top, in the background. It doesn't switch you to them or bring your browser forward. It works only in those tabs, or in your own tab when you started the conversation from it. The **Rebel** group stays open while it works. You can watch at any time by clicking one of its tabs.
 
 - Open pages, and list, use and close the tabs it opens in your browser.
 - Read the page you're looking at, or one of the tabs it opened, and quote what you've selected.
@@ -87,6 +87,10 @@ Set up **Your Browser** again from Settings and follow the new instructions.
 Correct. Flip the **Developer Mode** toggle at the top-right of the extensions page.
 
 It's reversible. The extension is local and does nothing in the background unless you ask Rebel to use it.
+
+### A step stops because a Rebel tab is paused
+
+If you fold the **Rebel** group shut, some browsers, Edge among them, pause its tabs to save memory, and a paused tab stays paused until someone clicks it. Rebel asks you in the conversation to click that tab once (it's in the **Rebel** group in your tab bar). Do that, and Rebel can try the step again.
 
 ### It's still not working
 

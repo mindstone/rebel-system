@@ -8,6 +8,9 @@ agent_type: main_agent
 [GOAL]
 Prepare meeting briefing notes by automatically detecting the meeting type and using the right preparation approach.
 
+[OPENING KEY POINTS]
+Every briefing, including the full markdown passed to `rebel_meetings_save_prep`, opens with these three short sections in this exact order and spelling: `## The decision`, `## Worth knowing`, `## Leave with`. Put 1–3 short bullets of the key points under each (no more than 300 characters per section). State uncertainties honestly; do not invent a decision. A meeting title may precede them. Keep all existing detailed sections after these key points; they are still part of the full briefing.
+
 [PROCESS]
 1. Find the meeting on the calendar (by name, time, or next upcoming). Retain the exact calendar tool `id`: it is the required `meetingId` argument for `rebel_meetings_save_prep`, and must be passed to the routed prep skill. If the calendar entry has no `id`, the routed skill must not save at all (it gives the briefing in the conversation and says why it was not filed); never guess an id. Do not save without it.
 2. Check the attendee list:
@@ -18,6 +21,7 @@ Prepare meeting briefing notes by automatically detecting the meeting type and u
    - **External**: Use [meeting-external-prep](meeting-external-prep/SKILL.md) — includes web research on people/companies
 4. **VERIFY the subagent output**: When the subagent Task completes, check that you received a proper briefing document. A valid briefing:
    - Starts with a bold title like `**[Meeting Title] - [Date, Time]**`
+   - Opens with `## The decision`, `## Worth knowing`, `## Leave with`, each with a few short bullets, before all existing detail
    - Has sections: Attendees, See also, Context, Likely Topics, Prep Notes
    - Contains actual content (not just "I searched for emails and found...")
    
@@ -28,6 +32,13 @@ Prepare meeting briefing notes by automatically detecting the meeting type and u
    > Here's your briefing for the meeting:
    >
    > **Team Sync - December 17, 2024, 2:00 PM**
+   >
+   > ## The decision
+   > - [Choice to resolve]
+   > ## Worth knowing
+   > - [Key fact or constraint]
+   > ## Leave with
+   > - [Outcome, owner and date]
    >
    > **Attendees:** [names]
    > 
@@ -57,3 +68,17 @@ Prepare meeting briefing notes by automatically detecting the meeting type and u
 If you can't determine meeting type (e.g., no attendees listed):
 1. Ask the user: "Is this an internal team meeting or does it include people outside your company?"
 2. Route based on their answer
+
+[FINAL OUTPUT CHECK]
+Before saving or replying, verify that the briefing begins with this structure (a title may come first):
+
+## The decision
+- [The choice or question to resolve, and the grounded recommendation.]
+
+## Worth knowing
+- [The key facts, constraints or uncertainties.]
+
+## Leave with
+- [The outcome, owner, next step and date to agree.]
+
+Replace the placeholders with 1–3 short bullets per section. This opening is required even for a quick or one-page prep. Keep the existing detailed briefing after it. A research summary or alternative headings do not replace these three sections. Check the saved markdown and the displayed briefing, not just the researcher's response.

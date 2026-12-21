@@ -19,7 +19,9 @@ When something goes wrong, Rebel can generate a diagnostic bundle to help troubl
 
 1. Open [Settings](rebel://settings) (or Cmd+, / Ctrl+,)
 2. Go to **Advanced**
-3. Open **Support & Diagnostics** and look for **System Health**
+3. Open **Support** and look for **System Health**
+
+When a check finds something Rebel can look into, it offers **Ask Rebel to fix this**, which opens a chat where Rebel finds out why and fixes what it can.
 
 You can also access diagnostics directly from the Help menu: **Help → Download Diagnostics...** for a quick export without navigating to Settings.
 
@@ -32,7 +34,7 @@ The health check runs a comprehensive diagnostic of your system configuration. C
 
 | Category | What's Verified |
 |----------|-----------------|
-| **Workspace** | Library directory accessible, disk space available, write permissions |
+| **Workspace** | Library directory accessible, disk space available, write permissions, Rebel's built-in files match the version you're running |
 | **API Keys** | Claude API key valid, voice provider keys configured |
 | **Connectors** | Configuration valid, connector service running, tool connections healthy |
 | **Permissions** | Microphone access, workspace path accessible |

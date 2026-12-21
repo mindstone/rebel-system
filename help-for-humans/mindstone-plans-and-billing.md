@@ -35,9 +35,11 @@ Each tier includes a curated set of models. You can see exactly which ones in **
 
 Mindstone updates that set as better models arrive, so this page doesn't list them, and models named elsewhere in these help pages don't tell you which ones your plan includes. Ask Rebel which models your plan includes and it reads your plan's own list.
 
-If you pick a model outside your tier mid-conversation, Rebel switches to an included one and says so ("Your plan runs on … Using it for this one.") rather than stopping with an error. Need frontier-class models? **Upgrade to Rogue** from the same settings section. Full behaviour is in [AI models](rebel://library/rebel-system%2Fhelp-for-humans%2FAI-models.md#picking-a-model-outside-your-plan).
+When you pick an **Everyday work** model and let Rebel choose the connection, Mindstone covers that exact model if your plan includes it. Otherwise, an eligible connected subscription can cover the same model. If neither covers your saved choice, Rebel uses an included model for the turn when running on your Mindstone plan and says so ("Your plan runs on … Using it for this one.").
 
-A Mindstone plan is **in use** when its row in **Settings → Agent & Voice** says **In use**; having a subscription alone is not enough. While it is in use, paid models from your other accounts and API keys use your plan's allowance first, then their own paid connection when the allowance runs out. Models supplied by the plan use its allowance. Local services stay on your computer, ChatGPT subscription models use your ChatGPT plan, and company-managed models stay company-paid. An organisation's OpenRouter connection still uses the Mindstone allowance first while that plan is in use.
+If you pick a named subscription setup directly, that connection's allowance covers the work. Need frontier-class models? **Upgrade to Rogue** from the same settings section. Full behaviour is in [AI models](rebel://library/rebel-system%2Fhelp-for-humans%2FAI-models.md#models-outside-your-plan).
+
+A Mindstone plan is **in use** when its row in **Settings → Agent & Voice** says **In use**; having a subscription alone is not enough. While it is in use, Rebel can cover paid models from your other accounts and API keys with your plan's allowance, then use their own paid connection when the allowance runs out. Models supplied by the plan use its allowance. Local services stay on your computer, work that runs through your ChatGPT subscription uses your ChatGPT allowance, and company-managed models stay company-paid. An organisation's OpenRouter connection still uses the Mindstone allowance first while that plan is in use.
 
 ## Plans for a whole company
 

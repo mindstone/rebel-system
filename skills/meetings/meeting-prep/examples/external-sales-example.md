@@ -10,6 +10,23 @@ generated_by: skills/meetings/meeting-prep/SKILL.md
 
 ---
 
+## The decision
+
+- Decide whether this opportunity warrants a technical deep-dive.
+- Test budget, buying process and fit before committing more time.
+
+## Worth knowing
+
+- The prospect is evaluating several vendors for a Q1 decision.
+- The budget holder has not joined this conversation.
+
+## Leave with
+
+- A dated technical follow-up with an owner.
+- A route to the budget holder and clear qualification gaps.
+
+---
+
 ## Executive Summary
 
 First discovery call with GlobalRetail Inc., a $2.8B retail chain (450 stores, 12K employees) exploring analytics solutions to improve inventory forecasting. Meeting with VP Operations (Jennifer Torres) and Director of Analytics (Michael Chen), both new in role (<6 months) and building business case for exec leadership. They're evaluating 2-3 vendors and decision expected by end of Q1. Goal is to qualify opportunity, understand decision process, and secure technical deep-dive with their data engineering team.

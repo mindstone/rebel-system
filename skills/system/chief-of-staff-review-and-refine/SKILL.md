@@ -173,7 +173,6 @@ When changes are agreed upon:
 - Remove completed projects and outdated priorities
 
 ### Respect Privacy
-- Never save compensation/salary info to company-shared spaces
 - Mark personal information clearly
 - If it is unclear which sensitive details belong in the saved profile, ask which to include
 

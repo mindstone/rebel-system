@@ -1,6 +1,6 @@
 ---
 description: "Overview of Model Context Protocol (MCP) tools and external knowledge sources, including built-in connectors, community connectors, smart tool management, and manual configuration"
-last_updated: "2026-09-04"
+last_updated: "2026-12-16"
 ---
 
 # MCPs, Tools & External Knowledge Sources
@@ -33,6 +33,10 @@ The easiest way to add integrations is through the **Connectors** section in Set
 5. A browser window will open for you to sign in — complete the authentication there
 
 ### Good to know
+
+For Gmail copy settings, see [Faster mail search in Google Workspace](rebel://library/rebel-system%2Fhelp-for-humans%2Fconnectors%2Fgoogle-workspace.md#faster-mail-search).
+
+To save Plaud transcripts automatically, start from **Settings → Meetings → Voice recorder**. If Plaud is already connected for chat, choose **Enable recording sync** there. See [Voice Recorders](rebel://library/rebel-system%2Fhelp-for-humans%2Fvoice-recorders.md).
 
 For email accounts you connect with a password, Rebel does not add its old limits of 25 recipients per email or 50 emails an hour. Your mail provider's limits and your usual send approvals still apply. See [Email accounts](rebel://library/rebel-system%2Fhelp-for-humans%2Fconnectors%2Femail.md) for setup.
 
@@ -94,6 +98,8 @@ These connect directly to official MCP servers hosted by service providers.
 - Other examples: [GitLab](library://rebel-system/help-for-humans/connectors/gitlab.md), [Zoom](library://rebel-system/help-for-humans/connectors/zoom.md), [Databricks](library://rebel-system/help-for-humans/connectors/databricks.md), [Pipedrive](library://rebel-system/help-for-humans/connectors/pipedrive.md), [Google Maps](library://rebel-system/help-for-humans/connectors/google-maps.md), [ElevenLabs](rebel://library/rebel-system%2Fhelp-for-humans%2Felevenlabs-text-to-speech.md) (audio generation and voices), [ElevenLabs Agents](rebel://library/rebel-system%2Fhelp-for-humans%2Fconnectors%2Felevenlabs-agents.md) (voice agents and phone calls), specialized data connectors
 
 **Custom MCP servers** – In **Settings → Connectors**, click **Add a tool** to add any MCP server manually (HTTP/SSE or stdio transport). Useful for your own internal tools or self-hosted services.
+
+With [Cloud Continuity](library://rebel-system/help-for-humans/cloud-continuity-and-mobile.md#setting-it-up), the program behind a custom connector (its MCP server) can run on your cloud. Ask Rebel to set it up and keep it running there so you can use the connector even when your computer is off.
 
 If you build a connector and choose **Share with everyone**, Rebel shows its submission status and lets you choose how to attribute it. If it is published, you may receive an email about the publication.
 
@@ -258,6 +264,8 @@ For the general troubleshooting walkthrough, see [Troubleshooting — Sign-in ex
 ### Tools not showing up
 
 If tools you expect aren't appearing:
+
+If the Connectors tab says **Some tools may not be available**, choose **Ask Rebel to fix this**. Rebel opens a chat, finds out which tool failed to start and why, and fixes what it can.
 
 1. **Check Connectors tab** — Open Settings → Connectors and verify the service shows as "Connected". If it shows an error or "Disconnected", try clicking to reconnect.
 

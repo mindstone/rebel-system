@@ -16,9 +16,12 @@ Use their data, not invented figures.
 - A page to print or open in a browser, including a tracker presented as a page, or a report needing a page layout beyond the available blocks, belongs here.
 - Anything a native view covers, including pictures to pick from (gallery), belongs in `rebel_canvas_view`; its tool description lists the available views, asked for or not, whether its data comes from the conversation, files or connectors. When the person wants to keep the view, use `rebel_save_app`. Before creating an app, look for an existing one with the same purpose (Glob **/*.rebelapp). Update an existing app when the person means that app; otherwise save alongside it under a clear name (for example with the period in the name). Offer to save at most once, only for a view the person asked for and will clearly reuse. Never schedule anything unless asked.
 - To change one item in a saved view App, read the app for ids, then use `rebel_edit_view` with `app_path`; new or replaced sections, columns or layout use `rebel_save_app` with the complete `{version, viewId, view}` wrapper.
-- A tool the person will keep using that the blocks can't express (a timer, a tracker, a checklist
-  that remembers what was ticked) is a code app: follow [CODE APPS] below. Blocks first: never write
-  code for a chart, table or dashboard the blocks can show.
+- Use a native outline in `rebel_canvas_view` for a checklist, savable with `rebel_save_app`.
+  View-owned checklists keep ticks in the view. For a checklist from a file or connected source, use
+  `writesTo: "source"` and show the progress recorded there. Explain that the person can edit the source
+  or ask Rebel to tick things off.
+- A tool the person will keep using that the blocks can't express (such as a timer) is a code app:
+  follow [CODE APPS] below. Blocks first: never write code for a view the blocks can show.
 - A sidebar tab, dashboard or page that stays current is an app too. Use an automation to refresh
   it only when asked; read [refresh-app](../refresh-app/AUTOMATION.md). Never generate TSX plugins, even
   when the person uses the old word. Use Apps for saved tools and pages, and Connectors for integrations.
@@ -95,7 +98,9 @@ if the CDN library is unavailable too, the HTML table still works.
 [CODE APPS]
 A code app is one HTML document. Look for an existing app with the same purpose first
 (Glob **/*.rebelapp), then save it with `rebel_save_app`: `mode: 'create'`, a `name`, and the
-document as `html`. To change one, read it and pass the whole updated document as `html`.
+document as `html`. To change one, read it and pass `htmlEdits`: exact replacements, each `old_str`
+copied from the html Read shows, with the `baseContentSha256` from that Read, so nothing is retyped.
+To rebuild it, pass the whole new document as `html`.
 When the person says an app shows nothing or an error, read it: an app saved before the rules below
 may send a tool's name to `rebel(...)`, such as `rebel('connector_accounts', ...)`, or call `use_tool`
 without `account` when they have several accounts. Change those calls as below and save the app at
@@ -109,6 +114,48 @@ An automation cannot do this rebuild.
   Read colours from the kit's variables, as above, so the app follows light and dark.
 - Libraries only from the pinned cdnjs URLs above. No fetch or XHR: use Rebel's connector calls for data.
 - The whole document must stay under 512 KB.
+- Charts: put `<meta name="rebel-app-runtime" content="chart-v1">` in the `<head>` and call
+  `Rebel.chart(element, description)` rather than loading Chart.js. The description is the same
+  `chart` section a view uses (a `title`, `columns`, `rows`, and `series` of `bar`, `line`, `area`, `scatter`,
+  `pie`, `funnel` or `heatmap`); Rebel draws it as it draws views, follows light and dark, and works
+  without the internet. The chart takes its own height; pass `{ fit: 'container' }` as a third argument
+  to fill an element you sized, such as a widget. It returns `{ update(description), dispose() }`.
+  A mistake in a description shows its reason where the chart would be. Keep the marker when you change
+  the app. Example: [apps/sales-app.html](examples/apps/sales-app.html). Pages keep Chart.js, above.
+
+Give any app the person will check again a `widget` when you save it. List the sizes it reads well
+at in `sizes` and choose one of them as `default`. The available sizes are Small (`1x1`), Wide
+(`2x1`), Large (`2x2`), Across (`4x1`), Tall (`1x2`), Tower (`1x4`), Long (`2x4`) and Banner
+(`4x2`). The person sees it on Home and in conversations, and switches
+between it and the full app. A code app learns its form from `globalThis.__MCP_HOST_CONTEXT__`
+(also in the `ui/initialize` answer's `hostContext`): `form` is `'full'` or `'widget'`, and a
+widget's `widgetSize` is its size. Rebel also marks the page's `<html>` element with
+`data-rebel-form` (`widget` or `full`) and `data-rebel-widget-size`. When a Home card opens full
+screen, the same running app switches to `full`: Rebel updates the context and the marks and fires
+a `rebel:hostcontextchange` event, so drafts stay. Key the compact layout to the marks in CSS, or
+redraw on the event. In widget form the app's window is its tile, so draw a compact version that fits the
+window without scrolling. The tile uses 168-pixel cells with 12-pixel gaps in both directions. On
+Home the card's title takes the top 30 pixels, or 50 pixels for coarse pointers. Show one figure or
+the next item at 1x1, a few figures or a short list at 2x1, most of the app at 2x2, and a row of
+figures side by side or the day as a line at 4x1:
+
+```css
+/* Only the sizes with a compact layout hide the full view; Rebel sets the size mark only in widget form. */
+.compact-1x1 { display: none; }
+html[data-rebel-widget-size="1x1"] .full { display: none; }
+html[data-rebel-widget-size="1x1"] .compact-1x1 { display: block; }
+```
+
+```js
+// Show or hide parts already drawn rather than redrawing, so what the person typed stays.
+const show = () => {
+  const { form, widgetSize } = globalThis.__MCP_HOST_CONTEXT__ ?? {};
+  fullView.hidden = form === 'widget' && widgetSize === '1x1';
+  compactView.hidden = !fullView.hidden;
+};
+show();
+addEventListener('rebel:hostcontextchange', show);
+```
 
 Using Rebel from a code app: the app sends Rebel JSON-RPC messages through `window.parent`,
 and each answer carries the same `id`:
@@ -138,13 +185,28 @@ never `rebel('connector_accounts', ...)`, which Rebel refuses.
 
 - Remember things: `tool('app_state_set', { key, value })`, `tool('app_state_get', { key })` and
   `tool('app_state_delete', { key })`. Values are JSON. Add `scope: 'shared'` for data everyone in a
-  shared Space sees; otherwise it is the person's own.
+  shared Space sees; otherwise it is the person's own. `app_state_get` returns the saved value
+  itself, or `null` when nothing is saved: read it as it comes. It is not a `use_tool` reply, so never
+  read it through `.structuredContent`.
 - An app reopens as the person left it: save every choice they make in it (a picked account, a
   filter, a tab, a sort) with `app_state_set` when they make it, and read it back with
   `app_state_get` when the app opens, as the example below does with its account picker.
 - Read: `read_library_file` (`{ path }`), `rebel_search_files`, `rebel_search_sources`,
   `rebel_conversations_list`, `rebel_conversations_search` and `rebel_conversations_get_summary`.
   An app in a shared Space reads only that Space, and no conversations.
+- What Home shows the person now: `tool('rebel_live_read', { source, limit })`, where `source` is
+  `actions` (Act on), `updates` (Good to know), `day` (Your day), `recent` (Pick up) or `ideas`.
+  It returns `{ status, revision, at, items }`, the items Home would show (at most `limit`, up to
+  10), for whoever has the app open. `status` is `ready`, `loading`, `stale` (an older list kept) or
+  `failed` (with `error`): say so in the app rather than showing an empty list. Read again when the
+  app opens and when the person comes back to it; an unchanged `revision` means nothing changed.
+  For a plain list of these, a blocks app's `live` section is simpler: use code only for more.
+- Each person's own, or everyone's: an app that calls `rebel_live_read` is saved with
+  `data: { from: 'viewer' }` (rebel_save_app), "each person sees their own", in any Space, even
+  one only its person uses: Rebel refuses the read otherwise. Such an app can't save
+  `scope: 'shared'` data, since that would hand one person's Actions or meetings to the team, and
+  its saved data stays each person's own if the app is moved or shared later. Keep `space` (or leave
+  `data` out) for a team tracker that shows everyone the same.
 - Use a connector: `tool('use_tool', { family, tool, arguments })`, where `family` is the connector's
   name without an account, such as `GoogleWorkspace`. The viewer may have several accounts of it:
   `tool('connector_accounts', { family })` returns `{ accounts }`, the viewer's own (emails or

@@ -90,6 +90,8 @@ That's honestly 90% of what you'll need for most documents!
 
 When viewing `.md` files in Rebel, the document preview drawer renders them with nice formatting automatically. Click any Markdown file in your library to see it rendered.
 
+When you open a meeting file, the header shows the meeting’s current status. Use it to open the meeting conversation and its prep or follow-up.
+
 For editing Markdown files, you can:
 - Edit the document directly in Rebel's built-in editor
 - Ask Rebel to make changes directly ("update the meeting notes to add...")
@@ -129,7 +131,7 @@ You can add images to a Markdown file in a few ways:
 If Rebel or another device edits a file you currently have open, you'll see a **conflict notice** banner at the top of the editor:
 
 - The banner explains that the file was changed elsewhere
-- You'll be given two options: **Keep my version** (your edits win, the incoming change is discarded) or **Keep external version** (the incoming change wins, your unsaved edits are dropped)
+- You'll be given two options: **Keep my version** (your edits win, the incoming change is discarded) or **Keep external version** (**Keep Rebel's version** when Rebel made the change; the incoming change wins, your unsaved edits are dropped)
 
 This keeps you in control when cloud sync or an agent update touches something you are working on. Choose the option that fits — no work is silently overwritten.
 

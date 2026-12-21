@@ -1,6 +1,6 @@
 ---
 description: "Build, open, share and refresh apps: your pages, dashboards and small tools in Rebel"
-last_updated: "2026-12-03"
+last_updated: "2026-12-19"
 ---
 
 # Apps
@@ -11,11 +11,25 @@ An app is a page, dashboard or small tool you keep in Rebel. Ask for a weekly re
 
 Try “Make me a dashboard of this week's meetings” or “Build a checklist that remembers what I've ticked.” Rebel checks for an existing app first, so asking to change your dashboard updates that dashboard.
 
-Ask for a small change to an app you saved from a view, and Rebel changes just that part, leaving the rest as you set it.
+Not sure where to start? While you have no apps, **Library → Apps** shows a few ideas, such as a weekly numbers page or a reading list. Choose one and Rebel opens a new conversation with the request written for you: change anything you like, then send it.
+
+To browse an app before opening it, press **Cmd+K** on Mac or **Ctrl+K** on Windows and Linux to open [Find](rebel://library/rebel-system%2Fhelp-for-humans%2Fquick-open.md), then select the app for its live preview. Choose **Open app** to use it. Previewing an app does not run an update scheduled for when you open it.
+
+Ask for a small change to an app you saved from a view, and Rebel changes just that part, leaving the rest as you set it. In a checklist you tick in the app, your ticks stay when the app updates itself, and **Undo** takes back your last one. A checklist from a file or connected source shows the progress recorded there. To update it, edit the source or ask Rebel to tick things off.
+
+Rebel can make a list you clear item by item, in a conversation or a saved app, on your computer, on the web or on your phone. Each open item has a button you can use to ask Rebel to do something, such as draft a reply, snooze it or archive it.
 
 For a view in a conversation, choose **Save as app** to keep it. Find your apps in **Library → Apps** (Library is in the sidebar). Pin one to **Your apps**, the list in the sidebar, to keep it close, or add it to Home, the first screen Rebel opens on. **Ask Rebel to change it** starts a conversation about that app; you send the request when you're ready.
 
-To give an app the whole window, choose **Full screen** on the app, or click its card on Home. Zoom in or out with the buttons at the top, and press Esc or **Close full screen** to go back. Anything you typed in the app is still there.
+Choose **Ask Rebel about this** from the three dots on a Home card or while the app is open full screen. Rebel starts a draft with the app already mentioned. Edit the question and choose **Send** when you're ready. On your computer, you can also use **@** to pick an app from Library. The sent message shows a widget, a small live version of the saved app you can use in the conversation. Choose **Full screen** to use the whole app, then **Close full screen** to return to the conversation.
+
+To give an app the whole window, choose **Full screen** on the app, or use the expand button in the corner of its Home card. Zoom with **Ctrl/Cmd +**, **Ctrl/Cmd −** or **Ctrl/Cmd 0**, a Ctrl-wheel or pinch gesture, or the desktop **View** menu's **Zoom In**, **Zoom Out** and **Actual Size**. Outside Home, when you open an App with **Full screen** elsewhere, the zoom buttons at the top also work. Press Esc or **Close full screen** to go back. Anything you typed in the app is still there.
+
+Some apps also have a widget that shows just what matters at a glance. On such an app, **Show as** switches between **Full** and the sizes the app offers. Ask Rebel to give an app a widget or to change which sizes it offers. On Home, use a card's **Resize** to ask Rebel to make a layout for the size you choose. See [Homepage](library://rebel-system/help-for-humans/homepage.md).
+
+On iPhone, you can also [show a Rebel App on your Home Screen](cloud-continuity-and-mobile.md#show-a-rebel-app-on-your-iphone-home-screen).
+
+For an app saved from a view, **⋯** (**View actions**) offers **Copy as picture**, **Save as PDF**, and **Download the data (CSV)** when it has data in rows, on your computer, on the web and on your phone where supported. The PDF is a one-page picture; its text isn't selectable. On iOS, file exports open the share sheet; on Android, pick a folder to save them. Saved Apps don't offer Undo for item edits. See [View controls](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md#what-works-on-mobile-and-browser).
 
 On your computer, an app can also have a window of its own: choose **Open in new window** on the app or from its Library menu. While it's out, Rebel's main window says the app is open in its own window, and **Show window** brings it to the front. Where available, **Add to desktop** puts a shortcut on your desktop that opens just that app.
 
@@ -27,9 +41,19 @@ Ask Rebel to set up updates when you want them: on a schedule or when you open t
 
 You can choose **Keep this current** while saving a view as an app, or afterwards. **When I open it** refreshes on opening, at most once every 15 minutes. The app shows its linked update schedules and last runs; open an automation there to change it, or run it now. The last snapshot stays visible while an update runs.
 
+An app can also hold a live part of Home: **Act on**, **Good to know**, **Your day**, **Pick up where you left off** or **Ideas from Rebel**. Try “Make me a board with my Act on list and today's meetings.” That part is always current with no update to set up. Good to know opens with one to three lines on what your newest updates add up to; when you use the cloud, it writes them, so you see the same lines on every device. It shows the items Home shows you, and you can act on them the same way, on your computer, on the web and on your phone. Such an app is set to show each person their own data, so a colleague who opens it in a shared Space sees their own list, never yours. Shared links don't include it, and they say so.
+
+Rebel comes with one app for each of these, in the `apps` folder of your Chief-of-Staff Space. They are ordinary apps: open them, ask Rebel to change them, or delete them. When Rebel improves one, it updates your copy only if you haven't changed it; once you have, it's yours and stays as you left it. A deleted one isn't put back.
+
+The **Act on** app refreshes the Actions it shows as work starts or changes.
+On your computer, a live **Act on** section shows how many approvals are waiting and how long the oldest has waited, with **Review** to open the Notifications drawer.
+On your computer, dismissing an Action from a live **Act on** section gives you the option to [teach Rebel what to file](library://rebel-system/help-for-humans/actions.md#what-goes-in-your-actions).
+
 An app saved in a Space (one of your Library's top-level folders) has a thin frame in that Space's colour, so you can tell where it lives at a glance.
 
-If an update needs your OK, review the request in Rebel. If an update fails, the last saved data stays visible with a notice.
+If an update needs your OK, review the request in Rebel. If an update fails, the last saved data stays visible with a notice, and **Try again** shows the update running in its place. An update that finds nothing newer in the app's sources leaves the app as it is and counts as checked, not failed.
+
+A chart can mix kinds. Ask for what you want to see, such as "bars for each region side by side", "revenue as bars with margin as a line on its own axis" or "stacked bars with the total as a line on top", and Rebel draws it as one chart.
 
 ## Ask about a value
 
@@ -37,21 +61,25 @@ In a chart or table view, click or tap a bar, point, slice or row to see its val
 
 ## Share an app
 
-To show an app to anyone, choose **Share** on its page. You get a link that people can open in any browser. For most apps it's read-only and updates by itself whenever the app does. An app that runs its own code is shared as a copy, with the data it has saved: guests can use it, their changes stay on their screen and never reach you, and the copy doesn't update by itself (choose **Share** on the app again, then **Update link**, to replace it at the same address). You can also ask Rebel in a conversation to share an app, and it gives you the same link; see [Share apps](library://rebel-system/help-for-humans/Rebel-interface.md). To let your team use the app, move or copy it into a shared [Space](library://rebel-system/help-for-humans/spaces.md), a folder you share with your team, through the Library's sharing action. Each person uses their own sign-ins for Connectors, the accounts you link to Rebel, such as your calendar or email; sharing an app never shares your accounts. If you've connected more than one account for a connector, say two email accounts, an app can use each of them, or just the one you pick. An app may keep personal data for each viewer or shared data for everyone in that Space.
+To show an app to anyone, choose **Share** on its page. You get a link that people can open in any browser. For most apps it's read-only and updates by itself whenever the app does. An app that runs its own code is shared as a copy, with the data it has saved: guests can use it, their changes stay on their screen and never reach you, and the copy doesn't update by itself (choose **Share** on the app again, then **Update link**, to replace it at the same address). Before you make the link, the **Share** box runs that copy with its saved data, so you can try what guests will get; anything you change there stays in the preview, and links in it open only on the shared page. You can also ask Rebel in a conversation to share an app, and it gives you the same link; see [Share apps](library://rebel-system/help-for-humans/Rebel-interface.md). To let your team use the app, move or copy it into a shared [Space](library://rebel-system/help-for-humans/spaces.md), a folder you share with your team, through the Library's sharing action. Each person uses their own sign-ins for Connectors, the accounts you link to Rebel, such as your calendar or email; sharing an app never shares your accounts. If you've connected more than one account for a connector, say two email accounts, an app can use each of them, or just the one you pick. An app may keep personal data for each viewer or shared data for everyone in that Space.
 
 The first time an app reads your accounts or acts for you, Rebel may ask you to allow it, saying what it wants to do; you can say no. Your Safety Rules, the limits you set on what Rebel may do without asking, still apply to its actions. See [Connectors and trust](library://rebel-system/help-for-humans/connectors-and-trust.md).
 
 When you open a colleague's app that keeps itself current, Rebel sets up your own updates using your data and connections. Your results do not go back into their shared app. If a needed connector is missing, connect your own account when prompted.
 
-When saving or moving an app, choose any Space you can write to. Your Private Space is the default. If you move or rename a shared app, its link follows it and keeps the same address; deleting the app or choosing **Stop sharing** ends the link. An older link may need **Update link** once before it can follow. If a link still can't find its app (say, you've kept two copies of it), **Shared links** in **Settings** says so. Give Rebel the old link in a conversation about the app, and it points that link at the app, with the same address.
+If you created an app in a shared Space, your edits go to the version your team sees. So do updates you set up to run on a schedule or when you open the app. When Rebel saves a change to an app in a shared Space, it tells you whether it went to the shared app or to your own copy.
+
+When saving or moving an app, choose any Space you can write to. Your Private Space is the default. If you move or rename a shared app, its link follows it and keeps the same address. **Stop sharing** ends the link, and so does deleting the app once your Library has finished syncing it. An older link may need **Update link** once before it can follow. If a link still can't find its app (say, you've kept two copies of it), **Shared links** in **Settings** says so. Give Rebel the old link in a conversation about the app, and it points that link at the app, with the same address.
 
 ## Remove an app and bring it back
 
-On your computer, choose **Remove** on an app's Library card or row, or in its open header. **Undo** brings it straight back; later, open **Library → Removed from Rebel** and choose **Restore**. Its saved data and its place on Home or in **Your apps** in the sidebar return too.
+On your computer, choose **Remove** on an app's Library card or row, or in its open header. **Undo** brings it straight back; later, open **Library → Removed from Rebel** and choose **Restore**. The app keeps its saved data.
 
-See [Remove and restore Library items](rebel://library/rebel-system%2Fhelp-for-humans%2Fremove-and-restore-library-items.md) for shared Spaces and items that cannot be removed.
+See [Remove and restore Library items](rebel://library/rebel-system%2Fhelp-for-humans%2Fremove-and-restore-library-items.md) for what happens to its shortcut on the Home screen and how restoring works in folders you share.
 
 ## Change an app's saved access
+
+If an app asks for access while open full screen from Home, choosing **Allow** reloads it and keeps the full-screen view open.
 
 Open [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger) and find the app under **Apps**. Choose **Ask again** to remove its saved answer, whether you previously allowed or declined access. Rebel will ask when you next open the app.
 

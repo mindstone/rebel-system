@@ -22,20 +22,15 @@ Ultrathink.
 
 ### 2. Surface new actionable items from overnight activity
 
-Read `rebel-system/skills/memory/source-capture/action-finder.md` and apply it to all activity loaded in step 1 since the last run, with `source: { kind: 'automation', automationId: 'system-morning-triage', automationName: 'morning-triage' }`. Source Capture creates meeting prep.
+Apply the Actions guidance to all activity loaded in step 1 since the last run, with `source: { kind: 'automation', automationId: 'system-morning-triage', automationName: 'morning-triage' }`. Source Capture creates meeting prep.
 
 ### 3. Enrich existing items (oldest first)
 
-For each existing item:
+For each existing Action (updates under For you to know need no enrichment):
 
-a. **Calendar match** — If the item relates to a meeting happening today:
-   - If no `relevantDate`, set it to today
-   - If no `dueBy` and the meeting hasn't happened yet, set `dueBy` to meeting start time
+a. **Calendar match** — If the item relates to a meeting today, fill an unset `relevantDate` with today. For a meeting still ahead, fill an unset `dueBy` with the meeting's start time.
 
-b. **Missing dueBy** — If a follow-up without `dueBy`:
-   - If category is meeting-action, set `dueBy` to 48h after item creation
-
-c. **Missing tags** — If no tags but the topic is clear, add 1-3 relevant tags
+b. **Missing tags** — If no tags but the topic is clear, add 1-3 relevant tags
 
 ### 4. Check for completions (targeted searches)
 
@@ -47,9 +42,9 @@ When archiving in this step, always pass `resolution` (see Rules) — `'complete
 
 Build a priority queue and check completion candidates in that order. Prioritise: (1) overdue or due-today items, (2) items with exact email/URL/workspace/ticket references and completion-prone titles ("reply/respond/follow up/check/confirm/review/comment/approve"), (3) oldest remaining items.
 
-**Backlog sweep exception:** if the user explicitly asks for a first-time cleanup / backlog sweep / "go through all my Actions", follow the [actions-review skill](../actions-review/SKILL.md). It carries the interactive receipt, approval, questions and drafts; this step remains the home of the evidence rules.
+For an interactive backlog sweep, use [Actions Review](../actions-review/SKILL.md).
 
-**Leaving items active:** Actions left active after being checked without conclusive evidence (a thread that can't be read included) are this step's normal outcome: say in your summary how many were left and why, and don't end with `Incomplete:` for them. That never covers an archive or other write in this step that failed or whose outcome is unknown, or a required read or write that failed elsewhere in the run. The one exception is a few Actions whose archive was refused while the rest went through: name them in your summary instead. Do not start a new background resolver or crawl whole workspaces. Don't schedule extra runs to finish the list. Backlog sweeps are dry-run receipts in batches and require user authorisation before applying.
+**Leaving items active:** Actions left active after being checked without conclusive evidence (a thread that can't be read included) are this step's normal outcome: say in your summary how many were left and why, and don't end with `Incomplete:` for them. That never covers an archive or other write in this step that failed or whose outcome is unknown, or a required read or write that failed elsewhere in the run. The one exception is a few Actions whose archive was refused while the rest went through: name them in your summary instead. Do not start a new background resolver or crawl whole workspaces. Don't schedule extra runs to finish the list.
 
 For email-action items ("reply to", "follow up with", "email X about"):
 - If the item has an email reference with threadId/messageId, fetch that specific thread first
@@ -106,7 +101,6 @@ Log: N new items created, M items enriched, K items archived. Be brief.
 - **Drafts/clarifying questions are a caution flag, not an absolute block.** Do not archive a pending draft just because it exists. However, if exact source/reference evidence or a targeted search shows the underlying open loop was already completed by the user or another responsible teammate, archive it. Example: an item drafted as "ask Alex whether Operators is feature-flagged" can resolve if Alex/product already answered that in the referenced thread.
 - **Prefer targeted email searches** over broad ones to minimize API usage and cost.
 - **Resolve from evidence, not vibes.** Do not archive because a related topic was mentioned; archive only when the evidence closes the user's open loop.
-- **Backlog sweep receipts should be user-facing.** After an authorised backlog sweep, report: "Rebel found X Actions that were already handled and cleared them." Keep the receipt short; do not create a new Action for the receipt.
 - **Every archive passes `resolution`.** Use `resolution: 'completed'` when there is evidence the task is genuinely done (reply sent, PR merged, issue closed, document finalised) — it lands in Completed, attributed to Rebel. Use `resolution: 'stale'` when the item is no longer relevant rather than done (past meeting, non-attendance, superseded, system receipts, delegated work) — it lands in the Auto-archived log the user reviews. Pass the evidence in `evidenceNote` (preferred) or `archiveReason`.
 - **Every archive confirms the item's identity.** When you set `resolution`, also pass `expectedTitle` (the item's exact title, copied verbatim from the list) and `expectedThreadId` when it has an email reference. The server rejects the call if they don't match the id — so when you triage several items in one pass, each item's evidence is applied to *that* item, never another's.
 - **Every resolved/dismissed item needs evidence.** Add a short evidence note naming the connector/source and why it closes the loop. Receipts must include counts by outcome and connector work performed. Never hide uncertainty; uncertain items stay active or go to needs-user-review.

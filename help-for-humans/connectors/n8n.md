@@ -33,7 +33,7 @@ You'll need an **n8n API key** (any n8n version 0.183+ works, including older se
    - **n8n API Key** — the key you just copied
 5. Click **Set up with Rebel**
 
-The connector runs on your computer and needs [Node.js](https://nodejs.org/) installed.
+The connector runs on your computer, using the Node.js that comes with Rebel, so there's nothing extra to install.
 
 
 ## Tips
@@ -44,7 +44,7 @@ The connector runs on your computer and needs [Node.js](https://nodejs.org/) ins
 
 ## Troubleshooting
 
-- **"npx command not found"**: Install [Node.js](https://nodejs.org/).
+- **"npx command not found"**: Rebel brings its own Node.js, so this shouldn't happen. Quit and reopen Rebel; if it keeps happening, install the latest Rebel.
 - **"Invalid API key"**: Double-check the key — copy errors are common. If unsure, generate a fresh one in n8n.
 
 

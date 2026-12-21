@@ -19,6 +19,20 @@ Key facts:
 - [Current focus: active projects, priorities]
 - [Working on: link to active topic files]
 
+## Role
+
+### Who you are
+
+### Principles for deciding
+
+### When to bring things to me
+
+### When to handle things yourself
+
+### Principles for advice
+
+### Context to take into account
+
 ## Template Variables
 
 When a skill references `{COMPANY_NAME}`, resolve it as the organisation whose data the skill is operating on:

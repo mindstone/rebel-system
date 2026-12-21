@@ -1,5 +1,5 @@
 ---
-description: "How Plaud transcript sync and Rebel's Quick Capture recorder handle in-person meetings, waiting transcripts, and recoverable audio"
+description: "How Plaud transcript sync and Rebel's Quick Capture recorder handle in-person meetings, finished transcripts and recoverable audio"
 last_updated: "2026-08-29"
 ---
 
@@ -12,7 +12,7 @@ For a conversation happening in the room, Rebel offers two routes: connect Plaud
 - [Voice and Audio](rebel://library/rebel-system%2Fhelp-for-humans%2Fvoice-and-audio.md) — Voice providers, dictation, and audio settings
 - [Meetings and Notetaker](rebel://library/rebel-system%2Fhelp-for-humans%2Fmeetings-and-notetaker.md) — Video meetings, imports, and meeting transcripts
 - [Spaces](rebel://library/rebel-system%2Fhelp-for-humans%2Fspaces.md) — Where transcripts and successful recording audio are stored
-- [Actions](rebel://library/rebel-system%2Fhelp-for-humans%2Factions.md) — Where Plaud waiting reminders and meeting follow-ups appear
+- [Actions](rebel://library/rebel-system%2Fhelp-for-humans%2Factions.md) — Where meeting follow-ups appear
 
 ## Plaud Devices
 
@@ -22,33 +22,15 @@ Your Voice provider in Rebel therefore does not affect Plaud imports.
 
 ### Setup
 
-1. Go to **Settings → Meetings → Voice recorder**.
-2. Choose **Connect Plaud** and sign in.
-3. Allow Rebel to access your Plaud recordings.
+1. Open **Settings → Meetings → Voice recorder**.
+2. Choose **Connect Plaud** and sign in on the Plaud connector card. If you already signed in through Connectors, choose **Enable recording sync** on the Plaud row instead.
 
-### What happens after you record
+### After you record
 
-1. Sync the recording in the Plaud app.
-2. Let Plaud finish its transcript.
-3. Rebel checks for finished transcripts every 15 minutes by default. Choose **Sync** in Settings if you would rather not wait for the next check.
-4. The imported transcript is filed in your meeting transcript destination with a useful title.
+1. Upload the recording in the Plaud app and let Plaud finish the transcript.
+2. Leave Rebel open. It checks for finished transcripts every 15 minutes by default and files them in **Library → Chief of Staff**.
 
-### If Plaud has not transcribed it yet
-
-Rebel shows the recording as waiting. Waiting is not failure, and Rebel does not invent a transcript or quietly send the audio somewhere else.
-
-If it is still waiting after a day, Rebel adds an Action explaining what is missing and checks again daily. Open the Plaud app, finish the transcription there, then choose **Sync** or wait for the next check.
-
-There is no **Retranscribe** action in Rebel. Plaud owns the Plaud transcript, which keeps one recording from acquiring two competing versions of what was said.
-
-### Plaud troubleshooting
-
-| Problem | What to do |
-|---------|------------|
-| Recording is waiting for a transcript | Open the Plaud app and let Plaud finish transcribing it, then choose **Sync** |
-| Recordings are not appearing | Check that they uploaded in the Plaud app and that Plaud shows a finished transcript |
-| Plaud says it is not connected | Reconnect it in **Settings → Meetings → Voice recorder** |
-| Sync looks stuck | Choose **Sync** for a fresh check |
+If a transcript is missing, check that it is finished in the Plaud app. If Meetings says sync is paused, choose **Sign in again**. Rebel checks again automatically.
 
 ## Quick Capture
 
@@ -76,3 +58,5 @@ If you selected an on-device provider and it fails, Rebel tells you. It does not
 ## Transcript notes
 
 In-room recordings usually contain one mixed audio stream, so they may not have reliable speaker labels. The resulting transcript still follows the same storage and meeting-analysis workflow as other meeting sources.
+
+If a Plaud import or Quick Capture transcript has no calendar match, Rebel gives it its own meeting. Open its file in **Library → Chief of Staff** for the transcript link, notes and meeting map. Rebel files each recording once, even if you sync again.

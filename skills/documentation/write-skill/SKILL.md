@@ -201,6 +201,8 @@ Use exactly these section names in square brackets:
 
 ## Writing process
 
+**Optional input — draft folder.** Save `SKILL.md` as `<draft folder>/<category>/<skill-name>/SKILL.md`. Keep all related files and edits inside that draft folder. Use the examples, duplicate decision and persona the caller already settled without asking again. Quote the person’s excerpt verbatim in their private Role draft. Use an `examples/` file when the caller asks for a separate example. Apply the placeholder rule below to skills written to share.
+
 - Analyze requirements - understand core intent and scope
 - Check if this skill already exists (use subagent if available):
    - Use semantic search (`@files`) or browse `skills/` categories for skills with same/similar goal

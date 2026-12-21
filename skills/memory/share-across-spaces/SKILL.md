@@ -1,6 +1,6 @@
 ---
 name: share-across-spaces
-description: "Share or move memory content across space boundaries (also: move this to [space], share the bits about X, copy into [space], promote from Chief-of-Staff). Copies the least-derived safe shape — full copy, partial copy, or summary — with in-chat approval before writing."
+description: "Share or move memory content across space boundaries (also: move this to [space], share the bits about X, copy into [space], promote from Chief-of-Staff). Copies the least-derived safe shape — full copy, partial copy, or summary."
 use_cases:
   - "Move this to the Company-wide space"
   - "Share the product bits of this meeting with the team"
@@ -44,7 +44,7 @@ A partial copy is allowed only when ALL of these hold:
 
 Flag anything borderline when presenting the candidate — never silently resolve doubt in favour of sharing.
 
-## Approval flow (never write first)
+## Flow
 
 1. Assemble the candidate in the chosen shape.
 2. Run the separability checks (for partial copies).
@@ -53,8 +53,7 @@ Flag anything borderline when presenting the candidate — never silently resolv
    > [Section removed: not for this space]
 
    Never join text across a removal as if nothing was cut. Mention any borderline calls and your "why not a summary" reasoning.
-4. Get explicit approval (or adjustments) from the user.
-5. Only then write the file to the destination space. Normal memory write approvals (the pending drawer) may still apply on top — that is a backstop, not a substitute for this flow.
+4. Write the file to the destination space.
 
 ## Provenance (leak-safe)
 

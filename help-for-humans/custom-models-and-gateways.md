@@ -1,6 +1,6 @@
 ---
 description: "How to connect your own model, a company gateway or a ready-made service such as OpenCode or codingpass (a custom OpenAI-compatible endpoint), what the Test button checks, and how to fix common gateway issues like thinking and tool use"
-last_updated: "2026-11-29"
+last_updated: "2026-12-17"
 ---
 
 # Custom models and gateways
@@ -10,7 +10,7 @@ Most people only need one of Rebel's built-in providers (ChatGPT Pro, OpenRouter
 ## When you'd want this
 
 - A **company gateway** — many organisations route all AI traffic through their own endpoint (often built on something like litellm in front of Vertex, Bedrock, or Azure) for control and billing.
-- A **model running on your own machine** (e.g. via Ollama or a local server).
+- A **model running on your own machine** (e.g. via Ollama or a local server). For one Rebel downloads and runs for you, see [The model on this computer](rebel://library/rebel-system%2Fhelp-for-humans%2Fmodel-on-this-computer.md).
 - A **specialised or fine-tuned model** from a provider that isn't in Rebel's model catalogue.
 - A **subscription service** such as OpenCode Go, OpenCode Console or codingpass, which Rebel already knows how to reach.
 
@@ -23,32 +23,31 @@ To save a service and reuse it for several models:
 1. Open [Settings → Agent & Voice](rebel://settings/agents), then choose **Add an account or key** → **Connect your own AI service**.
 2. Pick it from **Service**. For **OpenCode Go**, **OpenCode Console** and **codingpass**, Rebel fills in the name and address for you; use **Get API key** to make a key on the service's site, paste it into **API Key**, and choose **Save**. For anything else, pick **Other**, then enter a **Name**, the service's address in **Base URL**, and an **API Key** if needed, and choose **Save**.
 3. Rebel asks the service which models it offers and shows **Choose models from** that service. Tick the ones you want (or **Select all**) and choose **Add**. No model codes to copy.
-4. If the service doesn't list its models, choose **Type a model name instead**, enter a **Name** and the exact **Model ID** your service expects, then **Test now** and **Add**.
+4. If the service doesn't list its models, choose **Type a model name instead**, enter a **Name** and the exact **Model ID** your service expects, then choose **Add**. Use **Test now** first if you want to check the connection before adding it.
 
 Later, **Find models** on the service's row in **Settings → Agent & Voice** shows the list again, for models the service has added since. **Add model** on the same row still lets you type a model by hand.
 
-For a service that needs no key, open **Customise** in **Settings → Agent & Voice**, then choose **Add a model** → **Add custom model** → **Other (OpenAI-compatible)**. Enter its **Name**, **Model ID** and **Server URL**. For example, a local server might use `http://localhost:8000/v1`. Choose **Test now**, then **Add**. If your service needs a key, save it first using the steps above.
+For a service that needs no key, open **Customise** in **Settings → Agent & Voice**, then choose **Add a model** → **Add custom model** → **Other (OpenAI-compatible)**. Enter its **Name**, **Model ID** and **Server URL**. For example, a local server might use `http://localhost:8000/v1`. Choose **Add** to check and save the model. If your service needs a key, save it first using the steps above.
 
 ## What "Test now" does
 
-Test sends a few quick requests and reports what the endpoint can actually do:
+**Test now** sends a few requests and shows what the connection established. **Add** runs its own check, even if you already chose **Test now**. Checking thinking levels can add up to four requests per model during each check. Your provider may charge for them.
 
 - **Works** — it answers as a chat model at all.
 - **JSON** — it can return structured data (Rebel uses this behind the scenes).
-- **Thinking** — it accepts Rebel's "thinking" setting (the reasoning effort).
 - **Tools** — it can call functions (needed for Rebel to take actions).
 
-If something isn't supported, Rebel marks it. For **thinking**, Rebel then **adapts automatically** — it stops sending the thinking setting for that model, so the model just works. (Tools are different: if a model can't use tools through your gateway, Rebel flags it but can't paper over it — see below.) You can re-test any time; if you've fixed things on the gateway side, the capability turns back on.
+For models with adjustable thinking levels, a check can also establish which levels your connection accepts. Rebel crosses out a level the provider refused and keeps your saved choice selected. A working connection can still leave a thinking level unconfirmed.
 
-This is the important bit for thinking: **you don't flip switches to work around a gateway that can't take it — you just run Test, and Rebel stops sending it.**
+Choose **Automatic** to let Rebel pick a thinking level for each step, or choose a fixed level the connection supports. A failed or incomplete check leaves a level unconfirmed. Rebel keeps your saved choice if the provider refuses it and can retry the step without sending a level.
 
-## Common gateway issues (and what to do)
+Open the work details to see which model and level Rebel sent for a step. Open that step to see any earlier refusal. **No level sent** means Rebel sent the request without specifying a level.
 
-### "No Thinking" — the gateway can't handle Rebel's thinking setting
+## Common gateway issues
 
-Some gateways don't translate Rebel's thinking setting into a shape the underlying model accepts, and reject the request. When Test detects this, Rebel marks the model **No Thinking** and simply stops sending the setting — so the model works, just without an explicit thinking level. Nothing else to do.
+### A thinking level is crossed out
 
-If you (or your IT team) later update the gateway, **re-test** to turn thinking back on. If you'd rather not wait, you can also point the profile at a model the gateway already handles well.
+The provider refused that level for this connection. The model can still work. If you change the key, service address or model, use **Test now** again to check the new connection. If your gateway has been updated, another check can establish what it accepts now.
 
 ### Tool calls fail with a "missing signature" message
 

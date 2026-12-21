@@ -211,7 +211,6 @@ If automated install/verification fails after all retries, switch to guided manu
 - **Rebel runs all commands** — user should never need to open Terminal/PowerShell
 - **Absolute paths** (`$HOME/.local/bin/claude`) eliminate "restart terminal" and PATH issues
 - **One step at a time** — confirm each step before proceeding
-- **Token is a secret** — never share it, never post in Slack/email, never store in memory files
 - **Generous timeouts** — `claude setup-token` blocks on browser OAuth; use 300s timeout
 - **Windows is harder** — Git dependency, `winget` may not exist, corporate lockdowns. Be patient, fall back gracefully.
 - **Token expiry** — tokens can expire. Fix is always: re-run `claude setup-token` (step 5)

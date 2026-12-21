@@ -1,6 +1,6 @@
 # Chief of Staff: examples for your Role answers
 
-Your Chief of Staff helps you organise work and weigh decisions in Rebel. Its Role is a saved set of instructions, written as the six answers below. Rebel uses them to guide its work and advice in later conversations. Ask Rebel to help you write or change an answer, using these examples as a starting point. Change the details to fit you. You don't need all six: Rebel saves only the answers you give it, in your words. The names in these examples are fictional.
+Your Chief of Staff helps you organise work and weigh decisions in Rebel. The six sections under **Role** in your Chief of Staff notes guide its work and advice. These examples can help you review a draft in Squadron or find the words for an answer you want Rebel to save in chat. Change the details to fit you. When you ask Rebel in chat to save an answer, it saves the words you give it. The names in these examples are fictional.
 
 Role answers never override Rebel's Safety Rules: the rules for what Rebel may do without asking you. Review them in [Settings → Privacy & Safety](rebel://settings/safety#safetyRules).
 

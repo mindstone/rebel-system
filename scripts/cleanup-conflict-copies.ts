@@ -115,8 +115,8 @@ import path from 'node:path';
 // ============================================================================
 
 /**
- * Marker suffix produced by `cloudWorkspaceSync` when local and cloud edits
- * diverge. Kept in lock-step with the `rebel-cloud-conflict` entry of
+ * Marker suffix in older Rebel Library conflict copies. Kept in lock-step
+ * with the `rebel-cloud-conflict` entry of
  * `CONFLICT_PATTERNS`.
  */
 export const WORKSPACE_CONFLICT_MARKER = '.conflict-cloud';

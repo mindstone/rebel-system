@@ -183,6 +183,7 @@ Collect required frontmatter fields:
 **Optional fields** (include when applicable):
 - `participants` — List of people involved (for meetings/threads)
 - `duration_minutes` — Meeting length
+- `started_at` — Actual meeting start with timezone, when the connector supplies it. Keep `occurred_at` as the filing date.
 - `truncated` — Set to `true` if content was truncated
 - `file_type` — Original file format (for documents: `pdf`, `xlsx`, `docx`, etc.)
 - `author` — Creator/author of the source (for documents, articles)
@@ -293,7 +294,7 @@ The examples below cover common source types. For unlisted types, follow the gen
 **Source systems:** Fireflies, Otter, Fathom, Zoom transcripts, Google Meet, Teams
 **Getting content:** Use the appropriate MCP connector to retrieve meeting transcripts
 **Key metadata:** Include `participants` and `duration_minutes`
-**Content format:** Preserve speaker attribution in the transcript (e.g., `**Jane Doe:** We should...`)
+**Content format:** Preserve speaker attribution in `## Appendix` (e.g., `**Jane Doe:** We should...`). Rebel uses the saved transcript for the meeting conversation and follow-up. Include `joined` with attendee names and verified addresses only when the connector supplies who actually joined.
 
 **Example frontmatter:**
 ```yaml
@@ -318,8 +319,8 @@ When the same meeting is captured by multiple notetakers (e.g., Rebel + Fireflie
 **Consolidation approach:**
 
 1. **Pick a canonical source** using this priority order: Rebel > Fathom > Fireflies > Notion > Zoom
-2. **Use the canonical source's frontmatter** (`source_system`, `source_uid`, `source_url`)
-3. **Add alternate sources** to frontmatter:
+2. **Use the canonical source's frontmatter** (`source_system`, `source_uid`, `source_url`). For a Rebel Notetaker bot transcript, copy `source_system: recall` and the original `source_uid` (the bot ID). Keep those exact values when listing it under `alternate_sources`.
+3. **Add alternate sources** to frontmatter. Include `account` for each alternate when its connector account is known.
    ```yaml
    alternate_sources:
      - system: fireflies

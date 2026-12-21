@@ -7,11 +7,9 @@ last_updated: "2026-05-11"
 
 This guide walks you through setting up Rebel's cloud continuity on **your own cloud account** instead of Mindstone's managed one. Rebel calls this "self-managed" or **BYOK** (bring your own cloud).
 
-This article focuses on **Fly.io**, which is the simplest of the three providers Rebel supports.
+This guide covers **Fly.io**. If you already rent a Debian or Ubuntu server with a public IP address, see [Your Cloud on Your Own Server](rebel://library/rebel-system%2Fhelp-for-humans%2Fown-server-cloud.md) for requirements and setup.
 
 > **Heads up:** Cloud continuity and the mobile app are currently in **beta**. Self-managed cloud works, but there are a couple of tradeoffs worth reading before you commit (see [Should You Choose This?](#should-you-choose-this) below).
->
-> **DigitalOcean and Hetzner are temporarily hidden** from the in-app provider picker while we investigate setup issues that some users reported. Existing DigitalOcean and Hetzner instances keep working as normal — only the option to set up *new* ones is paused. Fly.io is unaffected and remains the recommended BYOK route for now.
 
 ## See also
 
@@ -25,9 +23,9 @@ This article focuses on **Fly.io**, which is the simplest of the three providers
 
 ## Should You Choose This?
 
-There are two reasonable paths for cloud continuity. Neither is wrong — they suit different people.
+Here's how Fly.io compares with Mindstone Cloud.
 
-| | **Mindstone Cloud** (managed) | **Self-managed (Fly.io / DigitalOcean / Hetzner)** |
+| | **Mindstone Cloud** (managed) | **Fly.io** (self-managed) |
 |---|---|---|
 | Who handles the infrastructure | Mindstone | You (via your provider) |
 | Who gets billed | Mindstone, included in your plan | You, directly by the provider |
@@ -266,16 +264,14 @@ If your desktop has been offline for a long time while mobile was in heavy use, 
 
 ---
 
-## Other Providers: DigitalOcean and Hetzner
+## Already using DigitalOcean or Hetzner?
 
-Rebel also supports DigitalOcean and Hetzner on the same BYOK route, but **both are temporarily hidden from the in-app picker** while we investigate setup issues some users ran into. Existing DO and Hetzner instances keep syncing as normal — only the option to set up *new* ones is paused. We'll re-enable them once the underlying issues are fixed.
+You can still manage your existing cloud in **Settings → Workspace → Cloud sync**. Rebel no longer rents servers on either service for you. To set up a new cloud on a server you rent yourself, choose **Your own server** in Cloud sync.
 
-For reference, when they're back:
+To manage or remove an existing server directly, open your provider's dashboard.
 
-- **DigitalOcean** — token page: [cloud.digitalocean.com/account/api/tokens](https://cloud.digitalocean.com/account/api/tokens). Predictable monthly billing; droplets from ~$6/mo.
-- **Hetzner Cloud** — token page: [console.hetzner.cloud](https://console.hetzner.cloud) → your project → Security → API Tokens. EU-based, billed in euros; servers from ~€4.51/mo.
-
-All the Fly-specific advice above (auto-update caveat, cleanup, recovery) applies equally to the other two.
+- [DigitalOcean dashboard](https://cloud.digitalocean.com/)
+- [Hetzner Cloud dashboard](https://console.hetzner.cloud/)
 
 
 ---
@@ -297,6 +293,8 @@ No. Your cloud instance lives in your Fly account, under your billing, on your v
 ### Can I move from BYOK to Mindstone Cloud later (or vice versa)?
 
 Yes. You can switch modes from **Settings → Workspace → Cloud sync**. Conversations and most workspace files transfer, though individual files above **~7 MB** (and anything excluded by workspace-size limits — roughly **~50 MB** per file) may need to re-sync from your desktop after the switch rather than travelling via the cloud. Give your desktop a minute to finish the resync once the new mode is healthy.
+
+Rebel keeps your previous cloud after the switch, in case anything didn't make the move. Until you remove it, it may keep costing you money and its scheduled automations may run twice. Once you've checked your conversations and files arrived, delete the old Fly app as in [Stopping and Cleaning Up](#stopping-and-cleaning-up). If the old one was Mindstone Cloud, **Settings → Workspace → Cloud sync** shows both clouds and lets you choose which to keep.
 
 ### What happens to paired mobile devices if I rebuild my cloud?
 

@@ -1,7 +1,7 @@
 ---
 name: cross-platform-shell-delay-sleep-wait
 description: "How to pause/sleep in shell commands on macOS, Linux, and Windows — use this when the agent needs to wait before running the next command."
-last_updated: 2026-02-13
+last_updated: 2026-12-09
 ---
 
 # Cross-Platform Shell Delay
@@ -13,7 +13,7 @@ When the agent needs to wait for a period of time (e.g., waiting for a port to r
 | Platform | Command | Notes |
 |----------|---------|-------|
 | macOS / Linux | `sleep <seconds>` | POSIX standard; supports decimals (`sleep 0.5`) |
-| Windows (cmd.exe) | `timeout /t <seconds> /nobreak` | Built-in; `/nobreak` prevents user from skipping |
+| Rebel's Bash tool on Windows | `bash -c "sleep <seconds>"` | Uses bundled Git Bash without console input |
 | Windows (PowerShell) | `Start-Sleep -Seconds <seconds>` | Native cmdlet; also supports `-Milliseconds` |
 
 ## In Chained Commands
@@ -25,9 +25,9 @@ Use `&&` to chain a delay before the next command:
 sleep 2 && npm run dev
 ```
 
-**Windows (cmd.exe):**
+**Rebel's Bash tool on Windows (cmd.exe)**
 ```cmd
-timeout /t 2 /nobreak && npm run dev
+bash -c "sleep 2" && npm run dev
 ```
 
 **Windows (PowerShell):**
@@ -59,14 +59,12 @@ const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 await sleep(2000);
 ```
 
-See `src/main/services/demoModeService.ts` for the canonical example of platform-branching with `process.platform`.
-
 ## Platform Detection
 
-Branch on `process.platform` when spawning shell commands:
+Branch on `process.platform` when spawning shell commands in Rebel's shell environment.
 
 ```typescript
 const delay = process.platform === 'win32'
-  ? 'timeout /t 2 /nobreak &&'
+  ? 'bash -c "sleep 2" &&'
   : 'sleep 2 &&';
 ```

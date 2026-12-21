@@ -84,7 +84,7 @@ Phone and browser continuity continues to work: Rebel sends your local changes u
 
 A file edited on your **phone or in the web app**, or changed by Rebel in your cloud, now reaches your Drive folder automatically when the laptop's copy has not also been edited since the last sync. Rebel first gives your cloud app time to deliver it, then brings the file up to date if needed.
 
-With an up-to-date cloud, you do not need to click to update it, and the update does not create extra `(1)` copies. If your cloud hasn't updated yet, you may still see **Newer versions ready**; choose **Update to newest** to bring the file down.
+If you see **Newer versions ready** in Rebel, choose **Update to newest** to bring the file down before the automatic update.
 
 If both copies changed, Rebel keeps both for you to review. Choose either version or keep both, from your laptop or from the **Actions** tab on your phone or the web, where Rebel lists things needing your attention. Your answer stays saved until Rebel can reach the file to apply it. See [File Conflict Resolution](cloud-continuity-and-mobile.md#file-conflict-resolution).
 
@@ -99,7 +99,7 @@ See [Using Rebel on Multiple Devices](library://rebel-system/help-for-humans/usi
 
 When your workspace lives inside Google Drive, Rebel scans and indexes your files for the Library and search. Cloud folders can contain shortcuts and placeholder paths that lead nowhere useful — and following them used to leave Rebel stuck on **"Scanning your files and folders…"** indefinitely.
 
-Rebel now recognises Google Drive folders (and **iCloud Documents** on Mac) and skips those problematic shortcuts while still indexing your actual files. Indexing should finish normally instead of hanging forever. Your files were never at risk; Rebel was just being overly thorough in the wrong places.
+Rebel now recognises Google Drive folders (and **iCloud Documents** on Mac) and skips the shortcuts that lead nowhere useful while still indexing your actual files. Indexing should finish normally instead of hanging forever. On a Mac, a shortcut to another folder in the same drive does open in your Library, so its files show there and you can find them by name. Your files were never at risk; Rebel was just being overly thorough in the wrong places.
 
 For faster, more reliable access, mark folders you work in as **Available offline** (see [Offline Access](#offline-access)) — Rebel works best with files actually on your machine.
 

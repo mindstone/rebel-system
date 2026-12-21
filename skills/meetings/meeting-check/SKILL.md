@@ -1,7 +1,7 @@
 ---
 name: meeting-check
 description: "Each morning, look back at yesterday's saved meetings (and any unchecked one from the past week) and add a private How it went note to each meeting file: seven checks, each met, needs attention, unknown or doesn't apply, and one thing for next time."
-last_updated: 2026-11-19
+last_updated: 2026-12-05
 agent_type: main_agent
 ---
 
@@ -17,7 +17,7 @@ This is a heuristic about the **meeting**, never a score of a person. It is priv
 2. Find the meeting files that started on each date with `rebel_meetings_find_prep` (`meetingDate` = that date, `timeZone` = the person's zone), all 7 calls at once. Check every file found that has no `meetingCheckedAt`; skip one that has it, as it is already checked. You only check meetings that have a file.
 3. For each meeting file, read it, and read only what it links to: its transcript, decisions and actions. Optionally use `rebel_meetings_history` for transcript status.
 4. Judge the seven checks below. Use only evidence you found. When the evidence is missing or unreliable, the status is `unknown`; never guess and never mark a check `needs_attention` for lack of evidence.
-5. Save it with `rebel_meetings_save_meeting_check`: the file's `recordPath`, all seven checks, a short `headline`, one `suggestion`, `nextAgendaText` when the suggestion fits on an agenda, and `timeZone`.
+5. Add **Your part** using the rules below. Save with `rebel_meetings_save_meeting_check`: the file's `recordPath`, all seven checks, a short `headline`, one `suggestion`, `nextAgendaText` when the suggestion fits on an agenda, `timeZone`, and `yourPart`.
 6. Finish with a one-line summary per meeting checked (title and score, or "Not enough data"). Nothing else.
 
 ## The seven checks
@@ -47,6 +47,27 @@ One practical thing for next time, about the meeting, aimed at a check that need
 `nextAgendaText` is the suggestion as one agenda line, e.g. "Leave 2 minutes to confirm an owner for each next step." Leave it out when it doesn't fit an agenda.
 
 `headline` is a few words on the meeting overall, e.g. "A useful meeting. One loose end." Leave it out when nothing could be judged.
+
+## Your part
+
+Private feedback on the person using Rebel, never on anyone else. Include `yourPart` with `role` (`organiser`, `attendee` or `unknown`) and all six unique `criteria` below, each with `key`, `status` and `evidence`. Use the same four statuses as the meeting checks. Infer role only from explicit organiser or attendee information, never from who talks first or most.
+
+**Attribution fails closed.** The person's account display name is `user_name` in `<dynamic_env>`, when available. Their own attendee entry in this meeting's record or linked transcript can also give their name: a name paired with an email matching the meeting's `source_account` (for example in `joined`). Being the host (`isHost`) does not identify them. Judge the person only when exactly one reliable transcript speaker label matches their known full name or that meeting's own attendee display name. A first name alone, a fuzzy match, an email alone (including `source_account`), or a generic Speaker 1 is not proof. Swapped, duplicate or uncertain labels are not proof either. Without certainty, set all six statuses to `unknown`, explain the missing attribution in each evidence line, and omit `strength` and `nextStep`. This displays **Not enough data**. Do not penalise missing evidence or offer personal praise or criticism in its place.
+
+| Key | Organiser: met when their own words show | Attendee: met when their own words show |
+|---|---|---|
+| `clearPurpose` | They state the purpose and intended outcome. | They clarify the purpose or connect their contribution to it; they need not open the meeting. |
+| `relevantInformation` | They bring context needed for the discussion. | They contribute information relevant to the question. |
+| `listenedAndFollowedUp` | They respond to a point and follow it up. | They acknowledge a point and ask or answer a useful follow-up. |
+| `madeRoomForOthers` | They invite another perspective. | They make space for another contribution; they need not facilitate the whole call. |
+| `helpedReachDecision` | They bring the discussion to a clear decision. | They help weigh an option or clarify the decision. |
+| `clearNextSteps` | They confirm next steps and who owns them. | They clarify or accept their own next step, or ask who owns one. |
+
+Use `needs_attention` only for an observable missed opportunity in the person's own words. Use `not_applicable` when the criterion has no opportunity to apply (for example no decision in an informational meeting); otherwise absence is `unknown` with a reason, not a quotation. A late start or a partial recording alone says nothing about this person's contribution. With an unknown role, judge only contributions that do not depend on assuming they organised the meeting.
+
+For each judged `met` or `needs_attention` criterion, include a brief exact quote of the person's own words in double quotation marks and its timestamp. Never quote another speaker as evidence about the person. Keep evidence under 300 characters. If any criterion can be judged, include exactly one practical `strength` and one `nextStep` (under 300 characters each), grounded in those observations. No personal score, grade, statistics, comparison or ranking.
+
+Keep Your part out of the meeting's `headline`, `suggestion` and `nextAgendaText`. Never put its words, quotes, findings or paraphrases into a proposed next agenda. The meeting-level suggestion remains about the meeting. Existing checked meetings stay checked; do not backfill personal feedback.
 
 ## If saving is refused
 

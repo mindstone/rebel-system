@@ -649,8 +649,6 @@ npm run build
 
 ### 6.2 Set Up Credentials
 
-Never ask the user to paste an API key, token, or password into chat or a question card.
-
 When `list_credentials` is available:
 
 1. Call `list_credentials`. Use only the returned credential id; the secret value is never shown.

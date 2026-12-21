@@ -79,6 +79,8 @@ Cloud continuity is the bridge between desktop and the companion clients.
 
 Turn it on in **[Settings → Workspace → Cloud sync](rebel://settings/cloud)**, choose **Cloud continuity**, and then pair your phone, tablet, or browser.
 
+With **Enable cloud auto-update** turned on, Rebel can install its own updates in your cloud. While this computer is on, Rebel can start a troubleshooting chat on its own if it detects a problem that persists. The chat appears in **Conversations** and starts with what Rebel found. If your cloud keeps running short of room, **Cloud sync** can tell you what’s running short and show you the options. See [Let Rebel look after your cloud](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md#let-rebel-look-after-your-cloud).
+
 ### What the companions can do now
 
 - Open the **Conversations** tab on mobile
@@ -89,12 +91,14 @@ Turn it on in **[Settings → Workspace → Cloud sync](rebel://settings/cloud)*
 - Manage **Actions** — the tab for requests and files needing your attention
 - With Squadron on, choose **Who does this** for an Action before or after it starts ([Actions](actions.md))
 - Review conflicting file copies in **Actions**, choose either version or keep both, even while your laptop is off
+- Read an Action's **Earlier draft**, kept when you edited its draft on two devices that couldn't sync and the newer edit won ([Editing an item](actions.md#editing-an-item))
 - Read Chief of Staff's weekly review of your Actions under **This week's review**
+- Edit and send the drafts waiting under **Ready to send**, the same cards as on your computer ([Actions](actions.md#viewing-and-executing))
 - Read and post to a shared Space's **Board**, reply in threads and add pictures ([The Space board](spaces.md#the-space-board))
 - Respond to **approval requests** (tool safety, memory writes, "Ask Rebel a question" moments)
 - Use Rebel from a browser as well as the mobile app
 
-On desktop, web and phone, **Actions** has a **List / Board** switch. Your choice is remembered per device, so choosing Board in your browser leaves your computer's choice alone. Board has **Needs you**, **Up Next**, **In progress** and **Done** columns; Done shows the newest finished Actions with their **Activity**, and **See all in List** opens the full Done list. See [Actions](rebel://library/rebel-system%2Fhelp-for-humans%2Factions.md#viewing-and-executing).
+On desktop, web and phone, **Actions** has a **List / Board** switch. Your choice is remembered per device, so choosing Board in your browser leaves your computer's choice alone. Board has **Needs you**, **To do**, **Under way** and **Recently done** columns; Recently done shows the newest finished Actions with their **Activity**, and **See all in List** opens the full Done list. See [Actions](rebel://library/rebel-system%2Fhelp-for-humans%2Factions.md#viewing-and-executing).
 
 ### What still requires desktop
 

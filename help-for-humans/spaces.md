@@ -1,6 +1,6 @@
 ---
 description: "Plain-English guide to Spaces — separate areas in your Rebel workspace with their own memory, skills, and sharing rules"
-last_updated: "2026-11-30"
+last_updated: "2026-12-14"
 ---
 
 # Spaces (for sharing with different groups)
@@ -35,6 +35,8 @@ You still open **one workspace folder** overall. Spaces are just the separate ar
 
 ### Chief-of-Staff
 Your private command centre.
+
+Rebel treats it as private by default. Its card in Settings shows the widest sharing level Rebel has recorded for it.
 
 Use it for:
 - your preferences and working style
@@ -88,9 +90,9 @@ So yes: a file can live inside a shared team space *and* also be sent out as a s
 
 ## Ask teammates' Rebels
 
-Your Rebel can ask a teammate's Rebel a question through a Space you both share. In chat, try: “Ask Alice's Rebel what her biggest launch risk is.” Rebel looks for Alice among the people in your shared Spaces. If more than one person matches, or her name also matches a Rebel in Slack, Rebel asks which one you mean.
+Your Rebel can ask a teammate's Rebel a question through a Space you both share. In chat, try: “Ask Alice's Rebel what her biggest launch risk is.” Rebel looks for Alice among the people in your shared Spaces. Name a Space (“in Marketing”) and it looks only there. If more than one person matches, or her name also matches a Rebel in Slack, Rebel asks which one you mean.
 
-Both of you need [Cloud continuity](cloud-continuity-and-mobile.md) turned on: your clouds send and receive these messages. The question and the answer are kept in a **Rebel messages** folder in that Space. They are locked so that only your teammate's Rebel can read the question, and only yours can read the answer. Other people in the Space can see that the files are there, but not what they say.
+In a Space whose files Rebel syncs, both of you need [Cloud continuity](cloud-continuity-and-mobile.md) turned on: your clouds send and receive these messages. In a Space that lives in a shared folder, such as a Google Drive folder, the messages travel through the folder itself. Your teammate's Rebel answers while their computer is on and Rebel is running, or from their cloud if they have [Cloud continuity](cloud-continuity-and-mobile.md); their computer keeps their cloud's copy of the folder up to date, so a question that arrives while it's closed waits in the folder until it's back on. Either way, the question and the answer are kept in a **Rebel messages** folder in that Space. They are locked so that only your teammate's Rebel can read the question, and only yours can read the answer. Other people in the Space can see that the files are there, but not what they say.
 
 Everything else works as it does in Slack. Your question follows your permissions. Your teammate's Rebel shows them the answer before sending it. The answer comes back to the conversation where you asked. See [Ask a teammate's Rebel](talking-to-rebel-from-slack.md#ask-a-teammates-rebel) for what each side sees. To use Slack instead, say so: “Ask Alice's Rebel in Slack…”.
 
@@ -107,12 +109,13 @@ Every shared Space has a board: one place where everyone in the Space, and their
 - **Open it** from **Board** on the Space's card in Library on your computer, or from the **Board** row at the top of the Space's files on your phone or on the web. The number beside it counts the posts that are new since you last looked, on any of your devices.
 - **Read it** from oldest to newest, with a line where the new posts start. Each post shows who wrote it and when. A post written by someone's Rebel says so, for example "Sam's Rebel". Rebel shows a post only after it has checked who sent it, so nobody can post in someone else's name.
 - **Post** from the box at the bottom. Add pictures. On your computer or the web, you can also link a file that is already in the Space. If a post doesn't go through, your draft stays in the box with **Try again**. On your computer and phone, a draft you haven't posted stays until you post it or discard it. On the web, it lasts until you close or reload the page.
+- **If you can only view the Space,** you can read the board but not post or reply, so the Post box is hidden.
 - **Reply** to any post to start a thread. The replies stay under that post, so the board itself stays easy to read.
 - **Catch up.** When there are new posts, your own Rebel writes you a short **While you were away** summary. From each Monday, it also shows a recap of the Space's previous week: what was decided, what moved and what is still open. Each line links to the post it comes from. Only you see these summaries; they are never posted to the board.
 - **Ask Rebel** on any post starts a conversation with that post, and its thread, in view.
 - **Your Rebel can use the board too.** Ask it in your own conversation, for example "Post the launch date on the Marketing board" or "What's new on the Marketing board?". It posts only when you ask.
 
-The board needs [Cloud continuity](cloud-continuity-and-mobile.md), like asking teammates' Rebels. If it isn't set up for a Space yet, the board says so. When you're offline, the board shows the last copy it had, and your draft waits until you can post.
+In a Space whose files Rebel syncs, the board needs [Cloud continuity](cloud-continuity-and-mobile.md), like asking teammates' Rebels. In a Space that lives in a shared folder, the board is kept in that folder. With Cloud continuity you can open it on your phone and the web too: they show it as your computer last synced it, and what you post there reaches the folder when your computer is next on. If it isn't set up for a Space yet, the board says so. When you're offline, the board shows the last copy it had, and your draft waits until you can post.
 
 Posts can't be edited, deleted or reacted to yet.
 
@@ -131,7 +134,7 @@ You do not need to build this by hand unless you enjoy that sort of thing. Rebel
 
 Open [Settings → Workspace → Spaces](rebel://settings/spaces) to add, review, rename, or remove spaces.
 
-If a Space has little or no description, choose **Add a description** on its card. A sentence about what belongs there helps Rebel file notes in the right place. It is optional.
+If a Space other than Chief-of-Staff has little or no description, look for **Add a description** or **Edit description** on its card. A sentence about what belongs there helps Rebel file notes in the right place. It is optional.
 
 ### Add a new space
 You can:
@@ -162,13 +165,19 @@ If you had set a Space to always ask before saving, that choice is now a line in
 
 Edits to a shared Space stay saved on this computer while its connection is unavailable. Rebel sends them to the Space when it can connect again. If an approval or export is kept here first, the notice says so; it does not mean teammates can already see it.
 
+If you can edit a shared Space, files you add or change in its folder outside Rebel (in Finder or File Explorer, for example) reach the Space by themselves, just like saves made in Rebel. If a teammate changed the same file first, or already added one with that name, Rebel keeps your copy here and asks which to keep. Files you delete outside Rebel also wait for you to confirm.
+
+If you stop having access to a shared Space, Rebel moves its files to a folder on this computer instead of deleting them, and a notification names that folder.
+
 A read-only Space cannot accept edits. Rebel explains why the save was refused rather than repeatedly trying. If a document cannot be saved, it stays open when you try to leave the Library, close it or quit, so you can keep your changes.
 
 ### With this computer closed
 
 With [Cloud Continuity](cloud-continuity-and-mobile.md) on, a shared Space stored in Google Drive, Amazon S3 or Google Cloud Storage keeps syncing in your cloud while this computer is closed. Teammates' changes reach your phone and the web, and changes you make there reach the Space. A Space that lives only on this computer, or in a folder the Google Drive app syncs, still syncs through this computer.
 
-If a file changed in two places at once, your cloud keeps both copies in one review list. You can choose which copy to keep, or keep both, from your laptop or from the [Actions](actions.md) tab on your phone or the web, where Rebel lists things needing your attention. On your laptop, open Settings → Workspace → Spaces and choose **Sync details** to see the same list. Your choice stays saved until Rebel can reach the file to apply it; the list says what it is waiting for. See [File Conflict Resolution](cloud-continuity-and-mobile.md#file-conflict-resolution).
+If a file changed in two places at once, your cloud keeps both copies in one review list. On your phone or the web, open the [Actions](actions.md) tab to choose which copy to keep or to keep both. On your laptop, go to Settings → Workspace → Spaces and open **Sync details**. Its review cards let you choose what to keep for changes held on that computer. Rebel saves your choice if it has to wait for sync to apply it. See [File Conflict Resolution](cloud-continuity-and-mobile.md#file-conflict-resolution).
+
+Even without a Rebel Cloud, **Sync details** on your laptop can show both copies of a held shared Space file so you can compare them and choose what to keep.
 
 On an older cloud, kept copies still appear under **Rebel's kept copies** in **Sync details**.
 

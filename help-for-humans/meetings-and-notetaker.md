@@ -1,6 +1,6 @@
 ---
-description: "How Rebel captures online and in-person meetings, including Plaud waiting transcripts, Quick Capture recovery, meeting prep, and follow-up"
-last_updated: "2026-11-26"
+description: "How Rebel captures online and in-person meetings, including Plaud transcript imports, Quick Capture recovery, meeting prep, and follow-up"
+last_updated: "2026-12-18"
 ---
 
 # Meetings and Notetaker
@@ -10,40 +10,50 @@ Rebel can join your video meetings as a notetaker, capturing transcripts and gen
 
 ## See Also
 
-- [Actions](rebel://library/rebel-system%2Fhelp-for-humans%2Factions.md) — Meeting analysis results and Plaud waiting reminders appear in your Actions
+- [Actions](rebel://library/rebel-system%2Fhelp-for-humans%2Factions.md) — Find meeting follow-up in your Inbox
 - [Spaces](rebel://library/rebel-system%2Fhelp-for-humans%2Fspaces.md) — Where transcripts are stored
 - [Settings and Configuration](rebel://library/rebel-system%2Fhelp-for-humans%2Fsettings-and-configuration.md) — Customize meeting behaviour in Settings
 - [Automations](rebel://library/rebel-system%2Fhelp-for-humans%2Fautomations.md) — Trigger workflows automatically when transcripts arrive
-- [Voice Recorders](rebel://library/rebel-system%2Fhelp-for-humans%2Fvoice-recorders.md) — Plaud and Quick Capture setup, waiting states, and kept audio
+- [Voice Recorders](rebel://library/rebel-system%2Fhelp-for-humans%2Fvoice-recorders.md) — Plaud and Quick Capture setup and recoverable audio
 - [The Open Build](rebel://library/rebel-system%2Fhelp-for-humans%2Ffair-source-and-open-source-build.md) — In the open build the recorder is a one-time add-on you install yourself, using your own recording account
 
 
 ## Getting Started
 
-New accounts start with the meeting notetaker turned off — no surprise bot appearances in your first week. When you're ready:
+Open **Settings → Meetings**. Meeting Notetaker starts off on a new profile.
 
-1. Go to **Settings → Meetings**
-2. Toggle the notetaker on
-3. Choose your preferred join mode
+1. Choose an avatar under **Meeting Notetaker** to turn it on.
+2. Choose when it can join. **Join only when I ask** lets you invite it to one meeting at a time. **Ask me first** and **Auto-join** also turn on meeting detection.
 
-Once enabled, Rebel detects your video meetings (Zoom, Google Meet, or Microsoft Teams) and offers to send a notetaker. Rebel recognises more meeting-link formats than before — additional Zoom and Teams URL shapes, including some it used to skip. Day boundaries and timezone handling are also more accurate, so today's meetings land on the right day even around midnight or when daylight saving shifts.
+Your choice takes effect as soon as it saves. Use **Turn off notetaker** to stop new invitations and detection. You can still stop a recording in progress and find its notes. **Record from mic** is available in **Notetaker options** whenever the menu is idle.
+
+In **Ask me first** and **Auto-join**, Rebel detects video meetings on Zoom, Google Meet, and Microsoft Teams. Rebel recognises more meeting-link formats than before — additional Zoom and Teams URL shapes, including some it used to skip. Day boundaries and timezone handling are also more accurate, so today's meetings land on the right day even around midnight or when daylight saving shifts.
 
 The notetaker joins as a participant, records the conversation, and saves a transcript to your workspace when the meeting ends.
 
 While a meeting is being recorded by the notetaker, your phone, your watch or another computer, it shows as in progress at the top of Rebel on your computer and in the green bar on your phone. Open its notes from either place once it has them.
 
-**Open-source build:** The managed notetaker above isn't included there — you install a local recorder add-on instead. See [The Open Build — The meeting recorder](library://rebel-system/help-for-humans/fair-source-and-open-source-build.md#the-meeting-recorder) for the one-time **Set up recorder** flow in [Settings → Meetings](rebel://settings/meetings).
+### Choose what the Notetaker does
+
+Both of these choices are on by default for a new profile and for an existing profile without a saved choice:
+
+- **Attendee recap emails** — after the call, Rebel can prepare recap email drafts for verified attendees it saw there. You review and edit each draft, then choose **Send**. Nothing is sent automatically.
+- **Share live notes** — let the notetaker automatically show highlights to attendees on its video tile. Turn sharing off to clear those highlights while your private notes can still update in Rebel.
+
+Turning one choice off leaves the other unchanged. Rebel keeps both saved choices when you turn the notetaker off and back on. Once the Notetaker is on, these rows appear in **Settings → Meetings**. Change them there.
+
+**Open-source build:** The managed notetaker above isn't included there — you install a local recorder add-on instead. See [The Open Build — The meeting recorder](library://rebel-system/help-for-humans/fair-source-and-open-source-build.md) for the one-time **Set up recorder** flow in [Settings → Meetings](rebel://settings/meetings).
 
 
 ## Sending a Notetaker
 
-When Rebel detects a meeting, a banner appears in the title bar. You have options depending on your settings:
+Tell meeting participants that Rebel will record before you send the notetaker or schedule it to join. If you use Auto-join, tell participants before it joins. Your join mode tells Rebel when to offer or send the notetaker.
 
 | Join Mode | Behavior |
 |-----------|----------|
 | **Ask me first** | Rebel prompts you before joining — you can configure how many minutes before the meeting to show the prompt |
-| **Auto-join** | Rebel automatically sends a notetaker to meetings with recognised video links. Upcoming meetings are scheduled in advance so the bot is ready, and meetings starting within 15 minutes use instant join so it arrives on time. |
-| **Don't join** | Rebel won't surface meetings or send a notetaker automatically. Use **Paste a meeting link** when you want one. |
+| **Auto-join** | Rebel automatically sends a notetaker to meetings with recognised video links. From 24 hours before a meeting, Rebel books the notetaker in advance, as long as Rebel is open and online on your computer; if it isn't then, Rebel books the notetaker once it is. Once booked, it joins even if your laptop is closed. For a meeting 15 minutes or less away, Rebel tries to join at the start instead. |
+| **Join only when I ask** | Rebel sends nothing automatically. Choose **Join this meeting** on the calendar, paste a meeting link and select **Send now**, or give Rebel the link in chat and ask it to send the notetaker. |
 
 Click **Join with Rebel** to send the notetaker immediately.
 
@@ -53,7 +63,25 @@ Click **Join with Rebel** to send the notetaker immediately.
 
 **Personalized notetaker:** The notetaker joins with a friendly name based on your first name (e.g., "Alex & co.") so other participants know who requested it.
 
-Configure these options in **Settings → Meetings**, which shows your connected meeting services in a card-based layout.
+### Choose from the calendar
+
+On an upcoming video meeting, the notetaker’s status shows what will happen, and clicking it changes that date. Click **Will join** to skip that date; it then reads **Skipping this meeting**. Click it again to ask Rebel to join. If you see **Join requested**, Rebel has your request. Your computer books the notetaker from 24 hours before the meeting while Rebel is open and online there, so a request made days ahead stays **Join requested** until then. For a meeting 15 minutes or less away, Rebel tries to join at the start instead.
+
+If the card says **Not booked yet**, Rebel is still trying to book the notetaker. If it says **Won’t join**, Rebel has stopped trying for that meeting. The card shows the reason when one is available.
+
+For a recurring meeting, open its details and choose **Skip series**. Want notes just this Tuesday? Click **Series skipped** on Tuesday’s meeting. The rest of the series stays skipped. Choose **Allow this series again** to go back to your usual settings.
+
+With **Ask me first** or **Auto-join**, open **Settings → Meetings → Calendars the notetaker can join** on your computer. All calendars start on. After you pick some, any calendar you add later starts switched off; switch it on in the same list. You’ll still see meetings on calendars you turn off, and you can click **Calendar off** to ask Rebel to join just that date.
+
+After a meeting, **Joined** or **Didn’t join** appears when Rebel can confirm what happened. Otherwise the status stays blank.
+
+#### Choose a coach for a meeting
+
+Click the lightbulb beside an upcoming meeting, on your computer or in the browser, to choose a live coach for it (see [Real-Time Meeting Coaching](#real-time-meeting-coaching)). Rebel saves the choice for that date and starts coaching privately when the notetaker joins. Picking a coach also sends the notetaker to that meeting. Choose **No coach** for notes only, or **Edit** to change the coach's instructions. Coaching runs while Rebel is open on your computer. If the coach you chose has since been deleted or renamed, the meeting bar says so and Rebel just takes notes; pick another there.
+
+To use the same coach in every meeting your notetaker joins, and in calendar meetings you record on your computer, choose a **Default coach** in **Settings → Meetings**. It guides your prep for calendar meetings too. A calendar choice takes priority, including **No coach** for a meeting where you just want notes.
+
+**Coaches can use your memories**, also in **Settings → Meetings**, is on by default: your coach's private tips can draw on your notes, files and past meetings. Turn it off and the coach won't look in them for its tips; it works from what's being said and your prep. What Rebel says or posts in the meeting follows that meeting's brain button (🧠) instead (see [Knowledge Q&A Toggle](#knowledge-qa-toggle)).
 
 
 ## During the Meeting
@@ -70,17 +98,25 @@ If the bot waits too long in a waiting room, you'll see a warning. Some meetings
 
 ### Live meeting board
 
-In the meeting conversation, ask Rebel to share a live board. People with the link can follow the board and recent captions. On a Retro, Sprint planning or Parking lot board, guests can enter a name and add and change their own cards from the start. A Decisions & actions board is watch-only until you turn on **Guests can edit**, next to **Copy link** on the board; turn it off to make any board watch-only. Sharing ends when the notetaker leaves or after 12 hours. This live surface is separate from a published conversation snapshot. Once a board is open, hosts can switch between Retro, Decisions & actions, Sprint planning, and Parking lot using the Board type menu on the card or by typing a request to the notetaker in meeting chat.
+In the meeting conversation, ask Rebel to share a live board. People with the link can follow the board and recent captions. On a Retro, Sprint planning or Parking lot board, guests can enter a name and add and change their own cards from the start. A Decisions & actions board is watch-only until you turn on **Guests can edit**, next to **Copy link** on the board; turn it off to make any board watch-only. Asking Rebel to make a shared link view-only also turns off **Guests can edit** on the meeting's board. Sharing ends when the notetaker leaves or after 12 hours. This live surface is separate from a published conversation snapshot. Once a board is open, hosts can switch between Retro, Decisions & actions, Sprint planning, and Parking lot using the Board type menu on the card or by typing a request to the notetaker in meeting chat.
 
 On a board people can edit, everyone can vote on a card with its up and down arrows. The card shows both counts, and yours as **Your vote**. Press your arrow again to take your vote back, or the other one to change it. To group cards in the same column, drag one onto another, or choose **Group with…** in the card's **…** menu. Grouped cards sit together, marked with how many cards the group holds, and **Ungroup** takes a card out again. Rebel reads the votes and groups when it writes up the board, but never sees who voted for what.
 
-Once the board is shared, choose **Show in meeting** on the meeting card to put it on screen in the call as the notetaker's shared screen, so everyone sees it without opening the link. **Stop showing** takes it off screen. You can also just ask Rebel to show the board in the meeting.
+Once the board is shared, choose **Show in meeting** on the meeting card to put it on screen in the call as the notetaker's shared screen, so everyone sees it without opening the link. **Stop showing** takes it off screen. You can also just ask Rebel to show the board in the meeting; it puts the board on screen rather than posting a link in the meeting chat. If you share the whole conversation as a link, that link shows your messages and Rebel's replies, not just the board.
 
-You can add and edit board notes from your phone or browser. Open the meeting conversation and select a card to edit it. While the guest link is open, **Guests can edit** is also available on phone and browser, even when Rebel on your computer is closed or disconnected. **Board type**, sharing and **Show in meeting** still need Rebel open and connected on your computer. Changing the board type keeps people's saved notes. Cards can be marked **Open** or **Decided**.
+You can add and edit board notes from your phone or browser. Open the meeting conversation and select a card to edit it. **Undo** in the view's header puts back your last change across the board, and appears when you have a change to undo. The board has **Full screen** and a **⋯** menu for **Copy as picture**, **Download the data (CSV)** and **Save as PDF** where supported; on your computer these exports join the existing **App actions** menu. The PDF is a picture, with no selectable text. On iOS, exported files open the share sheet; on Android, pick a folder to save them. While the guest link is open, **Guests can edit** is also available on phone and browser, even when Rebel on your computer is closed or disconnected. **Board type**, sharing and **Show in meeting** still need Rebel open and connected on your computer. Changing the board type keeps people's saved notes. Cards can be marked **Open** or **Decided**.
 
 You can also ask Rebel in the meeting conversation to add, change, move or remove a card, for example "put the points from this link on the board". Rebel changes just that card, and its cards stay on the board as the board keeps up with the meeting, the same as yours.
 
 Select a topic on the meeting map to edit it where it sits. The editor shows who added it. Your private meeting map is separate from the board you share with guests.
+
+### Show a story in the meeting
+
+Ask Rebel to turn charts, tables or other views from any of your conversations into a story. Use **Previous step** and **Next step** to page through it, or choose **Present** for full screen. No slide software required.
+
+When your notetaker is in the call, **Show in meeting** puts the current step on screen for everyone. Paging then moves the call along with you. **Stop showing** takes it off screen.
+
+You can do this from your computer, your browser or your phone. To show it in the call from your browser or phone, keep Rebel open, connected and up to date on your computer. If more than one meeting is running, choose the meeting first.
 
 ### If your computer drops off
 
@@ -105,10 +141,24 @@ Active participation builds on the interactive avatar feature. When the avatar i
 
 Configure participation behavior in **Settings → Meetings**.
 
+### Posting in the chat without asking
+
+The meeting mode menu on the meeting bar has three modes: **Listen**, **Coach** and **Join in**. In **Join in**, Rebel's notetaker (the bot that joins your call) raises its hand when it has a point, and waits for you to approve it. Once the notetaker is in your meeting, that menu also shows a switch, **Post in chat without asking**. It is for meetings that move too fast for you to approve each point: turn it on and Rebel posts its points straight to the meeting chat instead; the button then reads **Join in · Auto chat**, and the last post shows under the meeting bar.
+
+- **Chat only.** Speaking out loud still needs your approval, every time.
+- **Only this meeting.** Automatic posts use only what was said in this meeting. A point drawn from your notes or files still raises its hand and waits for you.
+- **Sparing.** At most one post every three minutes, and ten in a meeting.
+- **Anyone can stop it.** The first time it is turned on, Rebel tells the room in the chat; anyone who types or says "stop" with its name turns the switch off.
+- **Your coach's own hello.** If your live coach's instructions have a section headed **Welcome message**, Rebel posts that text as its hello instead of the standard one, followed by the line about how to stop it. A chat message has room for about 500 characters, so a longer welcome is shortened.
+
+The switch is off at the start of every meeting, and clearing the coach (see [Clearing the Coach](#clearing-the-coach) below) turns it off.
+
 
 ## Real-Time Meeting Coaching
 
 Rebel can coach you during meetings — surfacing insights, suggestions, and reminders at conversationally relevant moments rather than interrupting at random intervals. Live coaches are set up in the same place as your [Operators](library://rebel-system/help-for-humans/operators.md).
+
+To change a coach’s instructions, open its Role in Squadron and choose **Edit**. Describe the coach under **Who you are** and **What you help with**. Use **During the meeting** for when to speak up and what to say. Use **Before the meeting** for what Rebel should look up or think through when it prepares you for a calendar meeting you picked that coach for. Keep private prep instructions in that section. Add a **Welcome message** if you want the coach to greet the room in its own words.
 
 ### How Coaching Works
 
@@ -128,6 +178,10 @@ For leadership meetings, strategy sessions, and executive conversations, the **E
 - **Commitment-driving** — Helps ensure decisions get made and next steps are clear
 
 Enable this skill in your meeting settings when you want a more active thinking partner during high-stakes conversations.
+
+### Meeting Assistant Coach
+
+For everyday meetings, the **Meeting assistant** coach asks the questions the room has not got to yet: who owns a decision, when an action is due, a question that got talked past, a term half the room may not know, a risk nobody named, or what exactly was agreed. It asks one short, neutral question at a time, uses only what was said in the meeting, and stays quiet most of the time.
 
 ### Clearing the Coach
 
@@ -237,40 +291,84 @@ Rebel is more accurate about this now — trying to send a notetaker no longer h
 
 When the meeting ends:
 
-1. **Transcript saved** — Open the meeting file in **Library → Chief of Staff** for the transcript link. If you had no prep, Rebel creates the meeting file after a call with the notetaker, Rebel's desktop recording, or a recording from your phone or watch.
+1. **Transcript saved** — Open the meeting file in **Library → Chief of Staff** for the transcript link. If there's no meeting file yet, Rebel creates one when it saves the transcript.
 2. **AI summary generated** — Key points, action items, decisions, and participants extracted
-3. **Your next steps surfaced** — Rebel adds Actions only for things that need you: your own next steps, requests you need to send to hand work off, and follow-up drafts. Review them in Actions.
+3. **Follow-up saved** — Rebel can save your next steps, requests to hand work off, and follow-up drafts as Actions. For a meeting you missed, Rebel can save an outcome worth knowing about, such as a signed deal, under **For you to know**. Rebel follows [your Actions guidance](library://rebel-system/help-for-humans/actions.md#what-goes-in-your-actions) when it decides what to file.
 
 If you promised an email, the Action can include a prepared draft. Choose **Start**, make your changes and **Send** when it is ready.
 
 ### Recaps for everyone who came
 
-After a meeting the notetaker joined, Rebel drafts a recap email for each person it saw there: the outcome, what is theirs, what is still open and what changed since last time, under a picture of the meeting map that links to the full map. Nobody who only appeared on the invite gets one. The drafts wait together as one Action in **Needs you**. Choose **Start** to open the conversation that holds them, change anything you like, and send each one from your own mailbox. Nothing is sent without you.
+When **Attendee recap emails** is on, after a meeting the notetaker joined, Rebel can prepare a recap email draft for each verified attendee it saw there: the outcome, what is theirs, what is still open and what changed since last time. A map image and link are included only when a meeting map is available. People who only appeared on the invite are excluded, and the meeting platform may not identify every attendee or recipient. The drafts wait together as one Action in **Needs you**. Choose **Start** to open the conversation that holds them, review and edit each draft, and choose **Send** from your own mailbox. Nothing is sent without you.
+
+### Your meeting, from prep to follow-up
+
+A calendar meeting has one conversation: open **Prep me**, come back when the recording starts,
+or open it afterward and you return to the same place. Each date of a repeating meeting has its own.
+
+When your prep is ready, the meeting card has **Open prep** in its header, before, during and
+after the meeting. It opens the prep file as a plain document, with its lists, web links and tables:
+beside the conversation on your computer, in a file window on the web, full screen on your phone.
+After the meeting, **How it went** shows your private feedback.
+
+Rebel’s own prep opens with the key points. If Rebel is still working, the card says
+**Preparing your meeting…**. If you see **Prep file is no longer available**, ask Rebel for fresh prep.
+During a recording, the card folds to one line with **Recording**.
+On your computer the recording controls sit on that line. On your phone they’re in the recording banner.
+The arrow on the right of the card folds it to one line or opens it again. Rebel remembers your
+choice on your computer, your phone and the web until the meeting moves on: when the recording
+starts or ends, the card goes back to how that part of the meeting starts.
+
+For meetings your notetaker is set to join, if there is no prep and you haven't skipped it,
+Rebel starts preparing within the 15 minutes before your meeting. Prep can start while your
+computer sleeps if **Cloud continuity** is on and your cloud is up to date. If you open
+Rebel late, it can prepare when the recording starts. It keeps this quiet: no notification
+or sudden change of screen. A failed prep stays visible in the conversation for you to retry.
 
 ### How it went
 
-Each morning, Rebel's **Daily meeting check** looks back at yesterday's saved meetings. It adds a private **How it went** note to each meeting file: the agenda, decisions, owners and one suggestion for next time. It is about the meeting, not a ranking of people. In Calendar, **Week** sums up last week and **Table** has a column for it. You can add the suggestion to the next agenda with one tap.
+Each morning, Rebel’s **Daily meeting check** looks back at yesterday’s saved meetings.
+By default, it covers the agenda, decisions, owners and one suggestion for next time.
+In Calendar, **Week** sums up last week and **Table** shows each meeting’s result.
+
+Ask Rebel to change your **Daily meeting check** to give you the feedback you want, with or
+without a score. For example, “Change my Daily meeting check to suggest one thing I could
+do differently next time and skip the score.”
+Each check rewrites the whole **How it went** section.
+
+When you edit the meeting file, use **Heading 3** (`###` in Markdown) for a heading within
+a section. **Heading 2** (`##`) starts a new section.
+
+### Your part
+
+Rebel’s usual check includes **Your part** in **How it went**. It gives you one strength and one next step, with six checks
+under **Checks and evidence**. It considers your role: attending a meeting doesn't mean you
+had to chair it. There is no personal score and no comparison with colleagues.
+
+If Rebel cannot be certain which recorded words are yours, it says **Not enough data** and
+gives no personal feedback. Missing parts of the recording stay unknown, never a mark against you.
+
+**How it went is private to you.** Rebel leaves it out when you share the meeting or send an agenda
+and never uses it to draft the next agenda. **Add to the next agenda** uses only the meeting's
+suggestion from How it went. Meetings already checked keep their existing feedback.
+
 
 ### Keep the meeting map close
 
-The meeting conversation's **Meeting map** follows topics, decisions and open questions as people talk, usually updating about every two minutes. **Pin** keeps it in sight. If an update fails, the last map stays marked **Paused** until an update succeeds. Your own **My notes** stay as you wrote them. Afterwards, **Open the meeting map** in the meeting file takes you back to the conversation with its map pinned.
+The meeting conversation's **Meeting map** can follow topics, decisions and open questions as people talk, usually updating about every two minutes when updates are available. If an update fails, the last map stays marked **Paused** until an update succeeds. **Pin** keeps the map in sight. Your own **My notes** stay as you wrote them. If a live map is linked, **Open the meeting map** in the meeting file takes you back to the conversation with its map pinned.
 
-The notetaker's video tile can show decisions, actions and open questions to the room. Use the board icon beside **Listen / Coach / Join in** to hide or restore it. With wider context on, you can also ask it to show a saved app, then ask for the board back.
+When **Share live notes** is on, the notetaker's video tile can show decisions, actions and open questions to the room when the meeting supports it. Use the board icon beside **Listen / Coach / Join in** to hide or restore it. A board you ask Rebel to share is separate from these automatic live notes. With wider context on, you can also ask it to show a saved app, then ask for the board back.
 
 During the meeting, Rebel builds a structured understanding of the conversation — tracking topics, decisions, and questions as they happen. This feeds into richer post-meeting analysis and more useful Q&A answers.
 
 **Note:** Transcript quality may improve a few minutes after the meeting ends as AI-powered cleanup processes the full recording.
 
 
-## Local Fallback Recording
+## Record locally instead
 
-If cloud transcription is unavailable (network issues, service outages), Rebel automatically falls back to local recording:
+While the Notetaker is joining, the meeting bar may offer **Record locally instead**. If joining fails, times out or is rejected, the same option is labelled **Plan B** when available. Choose the option to start recording from your computer and grant any permissions Rebel asks for. Check the meeting bar for the local recording indicator and its Stop button before relying on the recording.
 
-- **Automatic:** No action needed — Rebel detects the issue and switches seamlessly
-- **Where stored:** Local recordings are saved in your workspace alongside cloud transcripts
-- **Quality:** Local recordings capture the full audio but may have simpler speaker identification
-
-When cloud service is restored, Rebel will use cloud transcription for future meetings. Your meetings are captured either way.
+If the Notetaker stops before local recording starts, you may miss audio in between. If local recording fails to start, Rebel shows a message explaining what happened. Local capture records on your computer. Rebel still uses cloud services to transcribe the audio and saves the transcript in your workspace.
 
 
 ## How the Notetaker Works Behind the Scenes
@@ -281,7 +379,7 @@ The notetaker runs as a cloud service, not on your computer. When you send a not
 - **Infrastructure** — The notetaker uses a Mindstone backend service (Cloudflare) and Recall.ai for meeting capture. Meeting data is temporarily processed through these services to generate your transcript.
 - **Data flow** — Your meeting link is sent to the backend, which dispatches a bot to join. The bot captures audio and generates a transcript, which is then downloaded to your computer and saved in your workspace.
 - **Temporary storage** — Meeting metadata and limited meeting artifacts (such as chat messages used for interactive features) are stored temporarily (up to 7 days) for coordination — for example, to avoid duplicate bots when multiple Rebel users are in the same meeting. Transcripts are not permanently stored on the backend.
-- **Local fallback** — If the cloud service is unavailable, Rebel falls back to a local capture method. This fallback still uses cloud services for transcription processing.
+- **Local capture** — When Rebel offers **Record locally instead** or **Plan B**, you can [record on your computer](#record-locally-instead). Transcription still uses cloud services.
 - **Security** — Each bot session uses a unique security credential so only you (and other Rebel users in the same meeting) can retrieve the transcript.
 
 For full details on data handling, see the [Privacy Policy](library://rebel-system/help-for-humans/Rebel-privacy-policy.md).
@@ -312,7 +410,7 @@ Rebel will:
 - Surface relevant context from your spaces
 - Suggest talking points
 
-Click (or tap) the meeting in **Calendar**, or open **Library**, go to your **Chief of Staff** space and open the file named after the meeting. A meeting that moved to another day still opens the same file. For your own meetings, the file's header holds the meeting's name, which you can edit to rename it in your calendar, and **Delete event**, with Undo for a moment afterwards. The file holds your prep, **My notes** and a transcript link added after the call. Its filename ends in `-prep.md`, even for a call with the notetaker or Rebel's desktop recording that had no prep. **Actions from this meeting** is a list of links inside the file; the action items themselves live on Rebel's **Actions** page, each with a link back to the meeting file. Less filing, more remembering why you agreed to things.
+Click (or tap) the meeting in **Calendar**, or open **Library**, go to your **Chief of Staff** space and open the file named after the meeting. A meeting that moved to another day still opens the same file. For your own calendar meetings, the file's header holds the meeting's name, which you can edit to rename it in your calendar, and **Delete event**, with Undo for a moment afterwards. The file holds your prep, **My notes** and a transcript link added after the call. Its filename ends in `-prep.md`, even if the meeting had no prep. **Actions from this meeting** is a list of links inside the file; the action items themselves live on Rebel's **Actions** page, each with a link back to the meeting file. Less filing, more remembering why you agreed to things.
 
 **My notes** is yours: type there yourself, or ask Rebel in the **meeting companion** — the conversation Rebel opens for the meeting — to “note that…” and it adds your note there. Speaking to the notetaker in the call is a separate conversation. Rebel never changes your notes otherwise. When Rebel analyzes the transcript afterward, it uses your prep and notes to compare what you intended to discuss with what actually came up.
 
@@ -330,7 +428,7 @@ Transcripts are routed to your spaces based on meeting type:
 
 Configure routing in **Settings → Meetings → Transcript storage**.
 
-Either way, an existing meeting file in **Library → Chief of Staff** links to the transcript. For a meeting with the notetaker, Rebel's desktop recording, or a recording from your phone or watch, Rebel creates that file after the call if you had no prep.
+The meeting file in **Library → Chief of Staff** links to the transcript. If an imported transcript or an in-person recording has no calendar match, Rebel gives it its own meeting file, with the same notes and meeting map as your other meetings. A second sync still leaves you with one meeting.
 
 
 ## Recording In-Person Meetings
@@ -341,7 +439,7 @@ For a conversation in the room, you can import a Plaud transcript or record dire
 
 Connect Plaud under **Settings → Meetings → Voice recorder**, record as usual, then sync through the Plaud app. Plaud transcribes the recording; Rebel imports that finished transcript and files it with your other meetings. Your Voice provider in Rebel is not used for Plaud.
 
-If Plaud has not made a transcript yet, Rebel shows the recording as **waiting** and checks again. After a day, an Action tells you what is missing. Open the Plaud app, let it finish transcribing, then choose **Sync** in Rebel. There is no Retranscribe action in Rebel, because it no longer runs a competing transcription pass over Plaud recordings.
+If a transcript is missing, let Plaud finish it in the Plaud app. Rebel checks again automatically. See [Voice Recorders](rebel://library/rebel-system%2Fhelp-for-humans%2Fvoice-recorders.md) for help with recording sync.
 
 ### Quick Capture
 
@@ -365,11 +463,13 @@ Imported transcripts get the same AI analysis as native recordings.
 
 When the **Source Capture** automation later files information from a meeting into memory, Rebel checks the note's source details and folder location. If something is wrong, it requests one corrected version; if that still fails, it keeps a note rather than quietly throwing the capture away. This check is separate from transcript syncing itself.
 
+When a new meeting note is saved from any recorder (Fireflies, Fathom, Plaud or Rebel Notetaker), Rebel also considers it once for the shared Spaces it might belong in, on your computer or in the cloud. Where a meeting might fit a Space but Rebel isn't sure it does, it asks you in [Actions](rebel://tasks) with the summary it would share, instead of sharing or skipping it quietly. Sensitive meetings stay private as before, and each save still follows that Space's saving permissions and your Safety Rules. Meetings saved before this change aren't considered automatically; you can still ask Rebel to share one.
+
 ### How Sync Works
 
-- **Automatic sync:** Rebel checks for new transcripts every 30 minutes in the background
+- **Automatic sync:** Rebel checks for new transcripts every 30 minutes in the background. If a model on your computer is answering you at the time, the check waits until the reply ends
 - **Manual sync:** Click **Sync now** in Settings → Meetings to import immediately
-- **Where they go:** Open **Library → Chief of Staff**. Follow the transcript link in an existing meeting file, or open the imported transcript there.
+- **Where they go:** Open the meeting file in **Library → Chief of Staff** to find the transcript link, notes and meeting map. If Rebel finds a calendar match, it uses that meeting. Otherwise it creates a meeting for the transcript and files it once.
 
 ### Troubleshooting External Providers
 
@@ -396,8 +496,7 @@ If a transcript import is interrupted — for example, by closing Rebel mid-sync
 
 **General tips:**
 
-- **Already imported:** Rebel tracks which transcripts it's already imported to avoid duplicates
-- **Check your Actions:** Imported transcripts appear in your Actions after AI analysis completes
+- **Check your Inbox:** Once Rebel has reviewed the transcript, check for follow-up Actions and, for meetings you missed, **For you to know** updates.
 - **Provider limits:** Some providers limit how many transcripts you can fetch per time period
 
 
@@ -447,7 +546,7 @@ Select your avatar in **Settings → Meetings**.
 | Still processing | Wait 5–10 minutes — processing takes time after meeting ends |
 | Check status | Look at the title bar or Settings → Meetings for current status |
 | Stuck on "Upgrading" | Transcript upgrade can take up to 3 hours; basic transcript is usually available sooner |
-| Connection issue | If cloud transcription failed, check for a local fallback recording |
+| Notetaker connection issue | If the meeting bar offers **Record locally instead** while joining or **Plan B** after a failure, timeout or rejection, choose it and check that local recording starts. |
 | Brief network blip during save | Rebel now retries saving the transcript instead of treating a momentary drop as final — give it a few minutes before assuming it's lost |
 | Check your Actions | Look in your Rebel Actions for error notifications |
 

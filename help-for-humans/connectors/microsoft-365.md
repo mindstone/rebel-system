@@ -48,7 +48,7 @@ If your organization uses Microsoft 365 with managed accounts, a tenant administ
 
 **How admin consent works:**
 
-1. Admin follows the admin-consent step Rebel shows during setup
+1. Admin visits **https://rebel.mindstone.com/microsoft/admin-consent**
 2. Click **"Grant Admin Consent"** button
 3. Sign in with admin credentials and approve the requested permissions
 4. After approving, you'll be redirected back with success/error status

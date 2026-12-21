@@ -9,7 +9,17 @@ description: "Diagnostic skill to validate Rebel workspace configuration includi
 
 **Usage**: Run this when setting up a new workspace or troubleshooting configuration issues.
 
-**Action**: READ-ONLY - Reports issues with clear suggestions but does NOT make changes.
+**Standalone workspace check**: Read-only. Report what you find and suggest next steps.
+
+## When asked to fix a specific finding
+
+Start with the finding in the request. Use the available diagnostics and read tools to confirm the symptom and narrow down its cause. Keep the investigation focused on that finding.
+
+For invalid Space configuration, list the workspace folders or find their `README.md` files with Glob. Read the opening YAML block in the candidate Space READMEs to identify which one needs repair. Edit only the invalid or missing configuration in that block, preserving valid settings and the rest of the README.
+
+Make the smallest repair the existing tools and Safety Rules allow. Use the normal tool approval path when approval is required. Leave app-managed files alone. If the repair needs a restart, a permission grant, or another step the person must take, explain that step.
+
+Check the result after the repair. Tell the person what you verified and what still needs their attention.
 
 ---
 
@@ -155,7 +165,7 @@ Once these are in place, your Rebel workspace will be fully functional!
 
 ### For AI Assistants
 
-When a user invokes this skill:
+For a standalone workspace check:
 
 1. **Scan workspace root** for required files/directories
 2. **Check `rebel-system/` accessibility** - can you read rebel-system/AGENTS.md?

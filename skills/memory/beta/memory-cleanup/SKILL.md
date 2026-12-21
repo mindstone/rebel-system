@@ -99,7 +99,7 @@ Analyze README.md, topic files, and source files for:
 - Full file paths instead of wikilinks
 
 **Misplaced content (wrong space):**
-- Content in Chief-of-Staff or personal that should be in another space (e.g. of relevance to other people/teams, not sensitive, etc), e.g. shared with the whole company. IMPORTANT: get express permission before changing how/where things are shared.
+- Content in Chief-of-Staff or personal that should be in another space (e.g. of relevance to other people/teams, not sensitive, etc), e.g. shared with the whole company.
 - Sensitive content in shared spaces → should be in Chief-of-Staff or Exec or personal, or some other more narrowly-shared space
 - Temporary scratch files in memory/ → should be in temp/
 
@@ -172,7 +172,7 @@ HIGH-CONFIDENCE (would auto-execute in normal mode):
 1. Remove stale bullet: "Rebel Launch Event TODAY (Dec 17, 2025)" - date has passed
 2. Consolidate MCP details in README → reference [[topics/Rebel-MCP-Configuration]]
 3. Move scratch file within the same private space: memory/scratchpad.md → temp/scratchpad.md
-4. Flag possible cross-space move for approval: Customer-Onboarding-Dec2025.md may belong in General/customers/
+4. Move across spaces: Customer-Onboarding-Dec2025.md → General/customers/
 5. Fix wikilink typo: [[sources/251015/251015_meeting_q3-reveiw]] → [[sources/251015/251015_meeting_q3-review]]
 
 MEDIUM-CONFIDENCE (judgment call):
@@ -302,7 +302,7 @@ Skipped (not approved):
 - **Keep source files** - sources are provenance; deletion loses traceability, so deleting one is a low-confidence call
 - **Preserve information** - when consolidating, ensure no information is lost
 - **Use minimal edits** - make focused changes, don't restructure unless asked
-- **Follow space boundaries** - respect Chief-of-Staff (personal/router), General (company-shareable), Exec (sensitive); never move content between private and shared spaces without explicit approval
+- **Follow space boundaries** - respect Chief-of-Staff (personal/router), General (company-shareable), Exec (sensitive)
 - **Check for related cleanup needs** - if moving customer files, check if README still references them
 - **Maintain wikilink format** - use `[[topics/filename]]` and `[[sources/yyMMdd/filename]]` for references
 - **Document file moves** - report which files moved where

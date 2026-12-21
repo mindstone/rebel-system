@@ -60,8 +60,8 @@ This is the best first step when behavior is confusing or seems to repeat despit
 
 If Rebel seriously misbehaved and local diagnosis didn't help:
 
-- **Ask Rebel** — just say "report a bug" or "submit feedback" in the chat and Rebel can open the form for you, pre-filled with context from your conversation.
-- **Or directly** — [Report a Bug](rebel://feedback/bug) or click the **help icon** (?) in the app, then **Feedback & Bugs**.
+- **Ask Rebel** — just say "report a bug" in the chat. Rebel asks what happened and writes the report with you, on a card in the conversation. Check it, change anything you like, and press **Send**. Nothing goes before that.
+- **Or start fresh** — [Report a problem](rebel://feedback/bug) opens a new conversation for it. It's also under **Feedback & bugs** in the Help menu.
 
 Diagnostic information is included automatically with your report to help the team investigate.
 

@@ -46,6 +46,27 @@ Most community Google integrations require creating your own Google Cloud projec
 Connect additional Google accounts (personal + work, or multiple workspaces) by clicking **Set up with Rebel** again.
 
 
+## Faster mail search
+
+Open **Settings → Connectors**, then expand your connected **Google Workspace** card to find **Faster mail search**.
+
+**Keep a copy of my mail** starts off. With it off, Rebel searches Gmail directly. Turn it on to keep recent Gmail messages from each connected account on this computer. The copy helps Rebel find the right emails faster and use them in its answers.
+
+Rebel searches the copy on this computer without asking Gmail. If the copy finds nothing, or you ask for mail older than the copy holds, Rebel searches Gmail instead, which also looks inside attachments. When the copy does find emails, words that appear only inside an attachment aren't searched. If few or no emails match your words, Rebel may also suggest emails related by meaning, under **Related by meaning**.
+
+While the copy is made, the card shows how many emails are copied and, once Rebel can tell, roughly how long is left. You can leave the page and carry on: if Rebel closes, the copy picks up where it left off. When it’s done, the card says **Ready**.
+
+The copy starts with the last 12 months of mail. Use **Months of mail to keep** to change how far back the copy goes. A shorter period removes older messages from the copy.
+
+**Cloud Continuity** lets you use Rebel on your phone or in a browser. When Cloud Continuity and mail copying are both on, Rebel also keeps a copy on your own Rebel cloud computer by default. Check Cloud Continuity in **Settings → Workspace → Cloud sync**.
+
+The copy includes message details such as the sender, recipients, subject, and date, plus message text and attachment names. Attached files stay in Gmail. Who can access the copy and whether it is encrypted depend on the protections for the computer or cloud storage where it lives.
+
+Turn off **Also keep a copy in your Rebel cloud** to remove the cloud copy. Rebel can still search Gmail directly from your cloud, and those searches may take longer.
+
+Turning off **Keep a copy of my mail** removes Rebel’s copies from this computer and your cloud. Disconnecting one Google account removes that account’s copies. Your original mail stays in Gmail.
+
+
 ## Tips
 
 - **Email search**: Use Gmail syntax: `from:alice`, `subject:invoice`, `has:attachment`, `newer_than:7d`

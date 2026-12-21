@@ -1,10 +1,12 @@
 ---
-description: "Use Quick Open (Cmd/Ctrl+O) to instantly find and open any file in your Library"
+description: "Use Find (Cmd/Ctrl+K or Cmd/Ctrl+O) to find, preview, favourite and open workspace files"
 ---
 
-# Quick Open
+# Find (Quick Open)
 
-Press **Cmd+O** (Mac) or **Ctrl+O** (Windows/Linux) to instantly open any file in your Library.
+Press **Cmd+K** or **Ctrl+K** to find a file, skill, memory or app. **Cmd+O** or **Ctrl+O** still opens Find, too.
+
+Find searches your Library, the collection of files and folders Rebel can access in your workspace.
 
 ## How It Works
 
@@ -13,20 +15,26 @@ Press **Cmd+O** (Mac) or **Ctrl+O** (Windows/Linux) to instantly open any file i
 3. **Use arrow keys** — Navigate results
 4. **Press Enter** — Open the selected file
 
-Quick Open reaches every file, however large your workspace — see [Library and very large workspaces](library-and-very-large-workspaces.md).
+Find reaches every file, however large your workspace — see [Library and very large workspaces](library-and-very-large-workspaces.md).
+
+## Preview and edit
+
+Move through the results to see a preview of the selected item. Skills show their instructions and related automations. Memories show the saved text and the conversation Rebel learned it from, when known. Apps show their own view. In a narrow window, choose the Preview button beside a result, then use Back to results.
+
+Click **Open** or press Enter to open the result. For editable files, choose **Edit file** or press **Cmd+E** (Mac) or **Ctrl+E** (Windows and Linux). Click the star or press **Cmd+D** (Mac) or **Ctrl+D** (Windows and Linux) to toggle the selected item's star. For shortcuts, keep focus in the Find search box. Starred files appear under Pinned in the Library.
 
 ## Recent Files
 
-At the top of Quick Open, you'll see **Recent Files** — the files you've accessed most recently. This makes it fast to jump back to what you were just working on.
+At the top of Find, you'll see **Recent Files** — the files you opened most recently. This makes it fast to jump back to what you were just working on.
 
 ## Filter Tabs
 
-Quick Open shows tabs to narrow your search:
+Find shows tabs to narrow your search:
 
 - **Everything** — All searchable files in your Library
-- **Spaces** — Files in Spaces, excluding skills and memory
-- **Skills** — Just workflow instructions
-- **Memory** — Just your memory files
+- **Spaces** — Regular files in your Spaces (folders you use to organise work)
+- **Skills** — Reusable instructions for tasks you ask Rebel to do
+- **Memory** — Saved notes about you and your work
 
 There's also a **Filter by space** selector: pick **All spaces** to search everywhere, or a single space to scope results to just that one.
 
@@ -40,9 +48,10 @@ Each result shows an icon indicating what type of file it is:
 
 ## Tips
 
-- **Fuzzy matching** — You don't need exact names; "mtg prep" finds "meeting-external-prep.md"
+- **Partial names** — You don't need exact names; "meet prep" finds "meeting-external-prep.md"
 - **Recent files first** — Files you've accessed recently appear higher in results
-- **Works from anywhere** — Quick Open works whether you're in a conversation or browsing the Library
+- If a folder could not be searched, check that its connected storage service is available, then try again.
+- **Works from anywhere** — Find works whether you're in a conversation or browsing the Library
 
 ## See Also
 

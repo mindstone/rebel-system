@@ -10,6 +10,23 @@ generated_by: skills/meetings/meeting-prep/SKILL.md
 
 ---
 
+## The decision
+
+- Agree Sprint 24 scope and whether quick export belongs in it.
+- Decide what to carry forward from Sprint 23.
+
+## Worth knowing
+
+- Three stories remain incomplete.
+- The authentication bug blocks two launches on January 22.
+
+## Leave with
+
+- A prioritised scope with an owner for the blocker.
+- Dates and owners for the carried-forward work.
+
+---
+
 ## Executive Summary
 
 Sprint 23 wrapped with 3 incomplete stories (authentication bug, mobile UI regression, API rate limiting), and the team needs to finalize Sprint 24 scope while resolving blockers from the last sprint. The authentication bug is blocking 2 enterprise customer launches scheduled for Jan 22, and Product wants to add a new "quick export" feature that wasn't in the roadmap. Decision needed on whether to carry forward incomplete work or deprioritize in favor of new customer requests.

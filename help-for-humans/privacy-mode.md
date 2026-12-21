@@ -29,7 +29,7 @@ The first time you turn it on, Rebel confirms: "Private mode on. Rebel uses its 
 
 ### You can still approve actions
 
-When Rebel asks, the approval card offers the usual choices: allow once, allow for this conversation, always allow, or Block. Always allow and Block are saved until you remove them in Settings → Privacy & Safety, exactly as in a normal chat. One difference: when Rebel wants to run a command on your computer, a Private chat doesn't offer to remember that command.
+When Rebel asks, the approval card offers the usual choices: allow once, allow for this conversation, always allow, or Block. Always allow and Block are saved until you remove them in Settings → Privacy & Safety, exactly as in a normal chat, commands on your computer included.
 
 ## What it doesn't do
 

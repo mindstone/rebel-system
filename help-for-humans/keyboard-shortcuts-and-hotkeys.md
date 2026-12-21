@@ -13,7 +13,9 @@ Use keyboard shortcuts to work more efficiently with Mindstone Rebel.
 | Shortcut | Action |
 |----------|--------|
 | ⌘/Ctrl+N | New chat |
-| ⌘/Ctrl+O | Quick Open file (filter by All/Skills/Memory) |
+| ⌘/Ctrl+K or ⌘/Ctrl+O | Find files, skills, memories and apps |
+| ⌘/Ctrl+E | Edit the selected file in Find, when it's editable |
+| ⌘/Ctrl+D | Toggle the star on the selected item in Find |
 | Ctrl+Tab | Next active session |
 | Shift+Ctrl+Tab | Previous active session |
 | ⌘/Ctrl+I | Open Actions |
@@ -37,6 +39,8 @@ Use keyboard shortcuts to work more efficiently with Mindstone Rebel.
 | Right-click | Context menu (cut/copy/paste) in any input field |
 
 **Platform note:** On Mac, most shortcuts use ⌘ (Command). On Windows/Linux, use Ctrl. Exception: Ctrl+Tab uses Ctrl on all platforms.
+
+Keep the cursor in the Find search box to use the Edit file and star shortcuts. When Rebel knows which conversation a memory came from, Find shows it in the preview. [Find (Quick Open)](quick-open.md)
 
 ## See Also
 

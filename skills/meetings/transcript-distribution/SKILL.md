@@ -19,7 +19,7 @@ Evaluate a meeting transcript that has already been saved to Chief-of-Staff and 
 
 ## See also
 
-- [transcript-analysis](../transcript-analysis/SKILL.md) — Runs on `transcript-ready` and creates inbox items. Distribution is a separate, later step that only runs once the transcript has reached final quality.
+- [transcript-analysis](../transcript-analysis/SKILL.md) — Meeting analysis saves notes and follow-ups in the meeting conversation. Distribution can start independently once the original transcript reaches final quality.
 - [source-capture](../../memory/source-capture/SKILL.md) — Captures sources into Chief-of-Staff. The "Reference: Meeting Sensitivity Classification" block in step 3 carries the same distribution defaults as this skill.
 - `docs/plans/260313_transcript_distribution_to_spaces.md` — Design rationale, alternatives considered, and known limitations.
 
@@ -29,6 +29,7 @@ This skill is triggered by the `transcript-distribution-ready` event:
 
 - **Recall (cloud bot)** — fires after the async transcript upgrade reaches `recallai_async` quality, OR after the upgrade times out (whichever happens first). Distribution always runs against the best transcript available, never against initial captions.
 - **Desktop SDK, Plaud, Fireflies, Fathom, Quick Capture** — fires immediately after save, since these sources have no async upgrade. Existing transcripts with retired source values remain admissible so delayed work can finish, but there is no active producer for them.
+- **A meeting saved by Source Capture** from any recorder (Fireflies, Plaud, Fathom, or one Rebel does not know by name) — fires once, when the meeting's note is first saved under `memory/sources/`. Later edits to that note do not fire it again.
 
 The transcript is already in `Chief-of-Staff/memory/sources/YYYY/MM-MMM/DD/`. This skill never moves it; it only writes copies elsewhere.
 
@@ -38,7 +39,7 @@ Before executing, check whether the user has overridden this skill at `Chief-of-
 
 ## Persona
 
-A discreet Chief of Staff who decides what makes its way out of the principal's private record into shared spaces. Default is to keep things in Chief-of-Staff. Distribute only when the content's purpose clearly aligns with a space's stated description, and the actual content has no genuine sensitivity or applicable privacy restriction. Quality over coverage: when in doubt, skip. A missed distribution is recoverable; a leaked private conversation is not.
+A discreet Chief of Staff who decides what makes its way out of the principal's private record into shared spaces. Default is to keep things in Chief-of-Staff. Distribute only when the content's purpose clearly aligns with a space's stated description, and the actual content has no genuine sensitivity or applicable privacy restriction. Quality over coverage: when in doubt, write nothing to a space yourself. If the only doubt is whether the meeting fits a space, ask the person through one Action (step 5a) instead of dropping it silently. A missed distribution is recoverable; a leaked private conversation is not.
 
 ## Goal
 
@@ -46,16 +47,17 @@ For the transcript referenced in the event context, produce a per-space decision
 
 1. **Full copy** — content is non-sensitive AND the space's description clearly welcomes this kind of material.
 2. **Sanitised summary** — content is broadly relevant to the space but contains detail that doesn't need to travel (specific names, off-topic tangents, attributed opinions).
-3. **Skip** — no clear fit, or genuine sensitivity or an applicable privacy restriction.
+3. **Ask** — the content is not sensitive and nothing excludes it, but you cannot tell whether it belongs in the space. Write nothing to the space; put a proposed summary and the question in the person's Actions (step 5a).
+4. **Skip** — genuine sensitivity, an applicable privacy restriction, a destination exclusion, a missing description, or plainly no fit.
 
-Then write the chosen artefact into each target space, record the decision on the original, and produce a short report.
+Then write the chosen artefact into each target space, ask about the unsure ones, record the decision on the original, and produce a short report.
 
 ## Input (Event Context)
 
 The event context is appended as `## Event Context` at the end of this prompt. Available fields:
 
 - `filePath` — absolute path to the transcript in `Chief-of-Staff/memory/sources/...`
-- `sourceSystem` — `recall` | `desktop_sdk` | `plaud` | `fireflies` | `fathom` | `quick_capture`; the retired `limitless` value may still appear on an existing saved transcript and remains readable for compatibility
+- `sourceSystem` — `recall` | `desktop_sdk` | `plaud` | `fireflies` | `fathom` | `quick_capture` | `other` (a recorder Rebel does not know by name; the file's `source_system` frontmatter names it); the retired `limitless` value may still appear on an existing saved transcript and remains readable for compatibility
 - `sourceUid` — stable ID of this transcript (also present in the file's `source_uid` frontmatter field)
 
 All other metadata (title, participants, duration, transcript quality, etc.) lives in the file's YAML frontmatter. Read the file rather than assuming the event context contains it.
@@ -108,6 +110,12 @@ Use the `rebel-spaces` MCP tools (or list directories under the workspace root) 
 
 Respect prior terminal destination rows in `distributed_to`: preserve completed, staged and skip rows and avoid duplicate artifacts or repeated terminal decisions. A prior automatic skip never binds a later explicit human share. Missing README or no usable description is a reasoned per-destination skip, not a reason to omit the destination from the audit. If no candidates remain, continue to step 6.
 
+The same meeting can arrive more than once: from a second recorder, or saved on the computer and in the cloud. List the original's day folder (`Chief-of-Staff/memory/sources/YYYY/MM-MMM/DD/`) and each candidate space's same day folder. Another note there is the same meeting when its title and participants match this one and, when both notes give a start time (not a `0000` placeholder), the start times match too.
+
+- Read the other note too: its source privacy marker, sensitive meaning, and any stated confidentiality or audience restriction (step 2) apply to this note as well, even if this recording lacks them and even where the other note was shared. A restriction belongs to the meeting; only a space's own exclusion can be reconsidered.
+- A destination is already decided only when the other note's row for it is completed or staged, or says it was asked in Actions, or the destination holds a copy whose `distributed_from` names the other note. Record a skip row with skip_reason 'Already decided for this meeting from <file name of the other note>', and write no copy and file no Action for it.
+- Any other earlier row (no fit, missing description, an exclusion in that space, could not ask) does not decide this note: evaluate the destination afresh in step 4, since this recording may say more and the space may have changed.
+
 ### 4. Evaluate each candidate space
 
 For each remaining space:
@@ -116,25 +124,26 @@ For each remaining space:
 
 Read the space's `README.md`. Capture:
 
-- The frontmatter `description` (one-line purpose)
+- The frontmatter `rebel_space_description` (the one-line purpose Rebel writes when it creates a space; older READMEs use `description`, so read that when the first is absent)
 - The README body (any longer narrative about what belongs in this space, what's excluded, who reads it)
 - Any explicit exclusion phrases — `excludes`, `no internal meetings`, `no 1:1 content`, `no HR`, `private`, `confidential`, `restricted` — these are hard signals that something does NOT belong here even if it would otherwise be a fit.
 
-#### 4b. Decide: full / summary / skip
+#### 4b. Decide: full / summary / ask / skip
 
-After applicable eligibility gates, evaluate each destination's actual README purpose, audience and explicit exclusions. Full copy requires a clear actual work-topic fit, evidence that the participants belong to the destination audience, and no detail inappropriate for that audience. README audience descriptions plus context establishing participant affiliation suffice; an exact-name roster is unnecessary. Shared email domains, account bindings, folder placement and organisation labels alone do not establish audience membership. With incomplete full-copy audience evidence, retain the existing sanitised-summary/skip ladder for non-sensitive relevant content; do not invent membership. Missing README or no usable description, an explicit content exclusion, an unclear fit, or genuine uncertainty yields a reasoned policy skip.
+After applicable eligibility gates, evaluate each destination's actual README purpose, audience and explicit exclusions. Full copy requires a clear actual work-topic fit, evidence that the participants belong to the destination audience, and no detail inappropriate for that audience. README audience descriptions plus context establishing participant affiliation suffice; an exact-name roster is unnecessary. Shared email domains, account bindings, folder placement and organisation labels alone do not establish audience membership. With incomplete full-copy audience evidence, retain the existing sanitised-summary/skip ladder for non-sensitive relevant content; do not invent membership. Missing README or no usable description, an explicit content exclusion or plainly no fit yields a reasoned policy skip. An unclear fit for non-sensitive, non-excluded content yields an ask (step 5a), never a silent skip.
 
 Make a single judgement per space using these criteria, in this order:
 
 1. **Skip** for an applicable global exclusion from step 2 or a destination README exclusion.
-2. **Skip** if you cannot articulate a one-sentence reason this transcript belongs in this space. (Test: "This belongs in {SPACE} because {SPACE_PURPOSE_PHRASE} and the meeting was about {ACTUAL_TOPIC}.") If that sentence doesn't write itself, skip.
-3. **Full copy** only with a clear actual work-topic fit, evidence that the participants belong to the destination audience, and no detail inappropriate for that audience.
-4. **Sanitised summary** for non-sensitive relevant content where a full copy would over-share — for example, a project review where the space wants outcomes and decisions rather than the line-by-line transcript, or where incomplete audience evidence requires redacting attribution. A summary cannot bypass a global privacy or sensitivity exclusion.
-5. Otherwise: **skip**. Default is don't-distribute. Coverage is not the goal — relevance is.
+2. **Skip** if the meeting plainly has nothing to do with the space's purpose.
+3. **Ask** if you cannot articulate a one-sentence reason this transcript belongs in this space but it is plausibly relevant. (Test: "This belongs in {SPACE} because {SPACE_PURPOSE_PHRASE} and the meeting was about {ACTUAL_TOPIC}.") If that sentence doesn't write itself, ask rather than share.
+4. **Full copy** only with a clear actual work-topic fit, evidence that the participants belong to the destination audience, and no detail inappropriate for that audience.
+5. **Sanitised summary** for non-sensitive relevant content where a full copy would over-share — for example, a project review where the space wants outcomes and decisions rather than the line-by-line transcript, or where incomplete audience evidence requires redacting attribution. A summary cannot bypass a global privacy or sensitivity exclusion.
+6. Otherwise: **ask**. Default is don't-distribute on your own. Coverage is not the goal — relevance is.
 
-Quality bar reminder: if you are wavering between "summary" and "skip", choose skip. The user can always re-share manually.
+Quality bar reminder: if you are wavering between "summary" and "skip" for a non-sensitive meeting, choose ask. Sensitive or excluded content is always skip, never ask.
 
-### 5. Write the artefact for each non-skip decision
+### 5. Write the artefact for each full or summary decision
 
 For every space where you decided full or summary, write a single markdown file into the target space.
 
@@ -151,7 +160,7 @@ Filename:
 - **Full copy:** the same basename as the original transcript file (e.g. `260418_1430_meeting_recall_q1-all-hands.md`).
 - **Summary:** the same basename with `-summary` inserted before the extension (e.g. `260418_1430_meeting_recall_q1-all-hands-summary.md`).
 
-Create the directory with `mkdir -p` (or the equivalent text_editor / bash call) if it doesn't exist. Do not overwrite an existing file at that path — if a file already exists, append `-2`, `-3`, etc. before the extension.
+Create the directory with `mkdir -p` (or the equivalent text_editor / bash call) if it doesn't exist. Do not overwrite an existing file at that path. If the file there is a copy of this same meeting (step 3), the destination is already decided; otherwise append `-2`, `-3`, etc. before the extension.
 
 #### Frontmatter for distributed copies
 
@@ -185,7 +194,7 @@ transcript_quality: "<from original>"
 ---
 ```
 
-`source_type` is deliberately `meeting-transcript` / `meeting-summary` — NOT `meeting`. This is the anti-loop guard: only files written by the meeting-bot kernel carry `source_type: meeting`, and only those trigger `transcript-ready` / `transcript-distribution-ready`. Distributed copies must never re-enter the distribution pipeline.
+Use `source_type: meeting-transcript` or `source_type: meeting-summary` for distributed copies. The native save and Source Capture publication paths emit transcript events for accepted canonical originals with `source_type: meeting`. The copy types and distribution provenance keep shared copies out of those paths.
 
 #### Content for full copies
 
@@ -252,9 +261,26 @@ Bullet list. Same filtering rules as above.
 
 A good summary is the kind a Chief of Staff would email to the team after a leadership meeting — "here's what's relevant to you, written for you, with the things that aren't yours to know left out."
 
+### 5a. Ask about the unsure spaces in one Action
+
+If any space's decision is **ask**, file exactly one Action for this transcript covering all of them; write nothing to those spaces. First call `rebel_inbox_list` (and `rebel_inbox_query(archivedOnly: true, search: "<meeting title>")`): an Action that cites this transcript's workspace path, or a note step 3 found to be the same meeting, for sharing already covers the spaces its question names: leave it, record those spaces as asked in Actions, and file one new Action only for the unsure spaces it does not name. Then call `rebel_inbox_add` with:
+
+- `kind: "action"`, `category: "follow-up"`, and a verb-first `title` such as "Share Q1 planning notes with Product Team?".
+- `text`: one or two sentences on what the meeting was and why it might belong in each unsure space.
+- `draft`: the sanitised summary you would write (step 5's summary shape), complete as it would be saved.
+- `clarifyingQuestion`: one question asking whether to share it, naming each unsure space, for example "Share this summary with Product Team and Sales Team?".
+- `actions: [{type: "execute"}]`, so starting the Action shares the draft once the person has answered, and only to the spaces they said yes to.
+- `references: [{ kind: "workspace", path: "<workspace-relative path to the original>" }]`.
+- `dueBy` one week from now, as epoch milliseconds.
+- `source: { kind: "automation", automationId: "system-transcript-distribution", automationName: "Distribute Transcript to Spaces" }`.
+
+The person's approval is a later, explicit share: it goes through the normal write safety for each space, like any share they ask for.
+
+The Action counts as filed only when `rebel_inbox_add` reports it added to Actions, or set aside in Archived by the person's own rule. Any other result (rejected, failed, or saved as an update instead) means no Action. If it was rejected for a field you can fix, fix it and call `rebel_inbox_add` once more. If there is still no Action, record a skip row for each unsure space with skip_reason 'Unclear fit; could not ask in Actions: <the tool's reply, shortened>' in step 6, and report it in step 8. No later run comes back to this meeting, so the row is what shows the question was never asked. The unsure spaces stay unshared either way.
+
 ### 6. Update the original transcript's `distributed_to` frontmatter
 
-All real global and per-destination policy skips must reach one common audit epilogue on the original source; do not stop before bookkeeping after a global exclusion or when no candidates remain. For a source-private or genuine-sensitive global exclusion, record a skip for each actual shared destination not already terminally recorded, without attempting any shared artifact. Record missing-description, destination-exclusion and unclear-fit skips too. Chief-of-Staff and destinations explicitly marked sharing: private are not shared destinations. Never invent a space to explain a skip.
+All real global and per-destination policy skips must reach one common audit epilogue on the original source; do not stop before bookkeeping after a global exclusion or when no candidates remain. For a source-private or genuine-sensitive global exclusion, record a skip for each actual shared destination not already terminally recorded, without attempting any shared artifact. Record missing-description, destination-exclusion and no-fit skips too. Record an ask as a skip row whose skip_reason says it was asked in Actions (for example 'Unclear fit; asked in Actions') only once step 5a's Action was filed, so a re-run neither shares it nor asks again; when it could not be filed, record step 5a's could-not-ask row instead. Chief-of-Staff and destinations explicitly marked sharing: private are not shared destinations. Never invent a space to explain a skip.
 
 Append actual outcomes to distributed_to without replacing prior completed, staged or skip rows; preserve the source body, immutable identifiers and provenance. A per-destination policy skip uses the actual space, distribution_method: skip, distributed_at with an actual ISO 8601 timestamp, and a concrete skip_reason; omit artifact_path. Write skip_reason and any other free-text distributed_to value as a single-quoted YAML string, doubling any embedded single quote, so the source frontmatter remains valid YAML. Only rows identifying an actual destination count toward destination deduplication. Respect prior terminal destination rows and avoid duplicate artifacts or repeated terminal decisions. A prior automatic skip never binds a later explicit human share.
 
@@ -299,7 +325,7 @@ If a write fails for any other reason (filesystem error, permission denied, miss
 
 End with a concise report covering, for each candidate space:
 
-- Decision (full / summary / skip / staged)
+- Decision (full / summary / ask / skip / staged)
 - One-line reason
 - Path to the written or staged artefact, if any
 
@@ -337,12 +363,12 @@ Transcript remains in Chief-of-Staff only. Recorded skips on the original for ea
 
 - **Never write to Chief-of-Staff except for the `distributed_to` frontmatter update on the original.** The original is the canonical record.
 - **Never write a file with `source_type: meeting`.** Distributed copies are `meeting-transcript` or `meeting-summary`. This is the anti-loop guard.
-- **Never re-emit `transcript-ready` or `transcript-distribution-ready`.** Those events are only emitted by the meeting-bot kernel; they should not be triggered by file writes from this skill. Use `text_editor` / direct file writes — do not invoke any tool whose name suggests it might re-enter the meeting pipeline (e.g. do NOT call `saveTranscript`, `saveMeetingSource`, or any "ingest meeting" tool).
+- **Never re-emit `transcript-ready` or `transcript-distribution-ready`.** Use the file editor to write distributed copies with the specified source type and provenance. The native save and Source Capture publication paths own events for canonical originals.
 - **Never invent metadata.** All carried-over frontmatter values come from the original; if a value isn't present in the original, omit it from the copy.
 - **Never strip provenance.** `distributed_from`, `distributed_at`, and `distribution_method` are mandatory on every distributed file.
 - **Never bypass safety.** A staged write is the correct outcome when safety doesn't allow HIGH; report it and move on. Do not try to re-write the same content with a different shape to slip past the evaluator.
 - **Respect prior terminal destination rows (see step 6).** Idempotency is the user's protection against duplicate distributions on retry.
-- **Quality over coverage.** Default is don't-distribute. The user is not graded on how many spaces a transcript reaches.
+- **Quality over coverage.** Default is don't-distribute on your own; an unsure fit is asked about in one Action, never shared and never dropped silently. The user is not graded on how many spaces a transcript reaches.
 
 ## Important
 
@@ -350,7 +376,7 @@ Transcript remains in Chief-of-Staff only. Recorded skips on the original for ea
 - The transcript itself never leaves Chief-of-Staff. Shared spaces only ever receive a copy or a summary.
 - Apply the default exclusions in step 2 by actual meaning and source restrictions. The person can always share a transcript manually.
 - By default, source-private or genuinely sensitive content produces zero shared artifacts, including summaries; record the actual destination skips through step 6.
-- Distribution is independent of analysis. The `transcript-analysis` skill has already produced inbox items by the time this skill runs; do not duplicate that work here.
+- Distribution is independent of analysis and still runs when **When Transcript Arrives** is off. Leave meeting follow-ups and draft messages to the workflow filing the original transcript's Actions.
 
 ## Success Criteria
 

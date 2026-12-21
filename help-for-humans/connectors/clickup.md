@@ -11,7 +11,7 @@ Manage ClickUp workspaces from Rebel: browse spaces, folders, and lists, then cr
 
 - **Tasks**: Create, search, and update tasks
 - **Comments**: Add comments to tasks
-- **Workspace**: Browse workspaces, spaces, folders, and lists
+- **Workspace**: Browse workspaces, spaces, folders, and lists, and create lists
 
 
 ## Setup
@@ -32,6 +32,8 @@ Manage ClickUp workspaces from Rebel: browse spaces, folders, and lists, then cr
 - **Workspace browsing**: "Show the lists in our Engineering space"
 - **Task search**: "Which tasks are in progress in the Engineering space?"
 - **Comments**: "Add a comment to that task saying we're on track"
+- **No deletion**: Rebel can't delete ClickUp items; do that in ClickUp.
+- **Rate limits**: ClickUp limits how many requests come in at once, so very large jobs may slow down.
 
 
 ## See Also

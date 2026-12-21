@@ -54,7 +54,7 @@ The primary way you interact with Rebel. Each conversation maintains its own his
 
 Organised areas for different parts of your work. Each space has its own skills, memory, and sharing settings.
 
-- **Personal spaces** — Private to you (Chief-of-Staff, personal projects)
+- **Personal spaces** — Private by default (Chief-of-Staff, personal projects)
 - **Team spaces** — Shared with your team (company context, shared skills)
 - **Sharing boundaries** — Control what's visible where. Personal notes stay personal; company context is shared
 - **Shared folder backing** — Connect spaces to Google Drive, OneDrive, Dropbox, or Box for team sync
@@ -258,7 +258,7 @@ Pages, dashboards and small tools you keep in Rebel. Describe what you need, and
 Full shortcut set for power users:
 
 - **⌘/Ctrl+N** — New conversation
-- **⌘/Ctrl+O** — Quick Open (fast file access)
+- **⌘/Ctrl+K** or **⌘/Ctrl+O** — Find (fast file access and previews)
 - **Ctrl+Tab** — Cycle through conversations with drafts
 - **⌘/Ctrl+Shift+N** — Scratchpad
 - **Global hotkey** — Configurable voice activation
