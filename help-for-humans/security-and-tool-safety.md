@@ -278,7 +278,7 @@ These choices appear in the service's details in [Settings → Privacy & Safety 
 
 An Always you choose on your phone or the web also applies on your computer, for the same connected service, once both are up to date. A Block or your organisation's switched-off tools still win.
 
-For a terminal command, **Always** can cover that command on this computer with different options and files, in automations and Private mode too. Read the confirmation: an older permission may still cover only its exact line. Remove it in **What Rebel can do** if you change your mind. When you approve a command, Rebel honours that approval even if it reads where connected apps keep settings or keys; the command's effects are part of what you are approving.
+For a terminal command, **Always** can cover that command on your computers and your cloud with different options and files, in automations and Private mode too. You can choose it in a chat on your computer, in a cloud chat, or from your phone or the web. Read the confirmation: an older permission may still cover only its exact line. Remove it in **What Rebel can do** if you change your mind. When you approve a command, Rebel honours that approval even if it reads where connected apps keep settings or keys; the command's effects are part of what you are approving.
 
 Some file and memory approval screens still offer **Allow and remember…** to help you choose a written rule. You can also write or edit Safety Rules yourself in **[Settings → Privacy & Safety](rebel://settings/safety)**.
 
