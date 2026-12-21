@@ -77,7 +77,7 @@ After a meeting, **Joined** or **Didn’t join** appears when Rebel can confirm 
 
 #### Choose a coach for a meeting
 
-Click the lightbulb beside an upcoming meeting, on your computer or in the browser, to choose a live coach for it (see [Real-Time Meeting Coaching](#real-time-meeting-coaching)). Rebel saves the choice for that date and starts coaching privately when the notetaker joins. Picking a coach also sends the notetaker to that meeting. Choose **No coach** for notes only, or **Edit** to change the coach's instructions. Coaching runs while Rebel is open on your computer. If the coach you chose has since been deleted or renamed, the meeting bar says so and Rebel just takes notes; pick another there.
+Click the lightbulb beside an upcoming meeting, on your computer or in the browser, to choose a live coach for it (see [Real-Time Meeting Coaching](#real-time-meeting-coaching)). Rebel saves the choice for that date and starts coaching privately when the notetaker joins. Picking a coach also sends the notetaker to that meeting. Choose **No coach** for notes only, **Edit** to change the coach's instructions, or **Make a coach** to create your own. Coaching runs while Rebel is open on your computer. If the coach you chose has since been deleted or renamed, the meeting bar says so and Rebel just takes notes; pick another there.
 
 To use the same coach in every meeting your notetaker joins, and in calendar meetings you record on your computer, choose a **Default coach** in **Settings → Meetings**. It guides your prep for calendar meetings too. A calendar choice takes priority, including **No coach** for a meeting where you just want notes.
 
@@ -157,6 +157,8 @@ The switch is off at the start of every meeting, and clearing the coach (see [Cl
 ## Real-Time Meeting Coaching
 
 Rebel can coach you during meetings — surfacing insights, suggestions, and reminders at conversationally relevant moments rather than interrupting at random intervals. Live coaches are set up in the same place as your [Operators](library://rebel-system/help-for-humans/operators.md).
+
+To make your own coach, choose **Make a coach** in the Calendar's coach menu, or ask Rebel to make you one. Rebel asks four quick questions: which calls, how often to speak up, how to greet the room, and what to do before each call. Then it writes the coach, adds it to your Squadron and shows you the text. Already have a Role that knows the subject? Ask Rebel to turn it into a meeting coach; its own text stays as it is. Whatever the text says, Rebel always tells the room how to stop the coach.
 
 To change a coach’s instructions, open its Role in Squadron and choose **Edit**. Describe the coach under **Who you are** and **What you help with**. Use **During the meeting** for when to speak up and what to say. Use **Before the meeting** for what Rebel should look up or think through when it prepares you for a calendar meeting you picked that coach for. Keep private prep instructions in that section. Add a **Welcome message** if you want the coach to greet the room in its own words.
 

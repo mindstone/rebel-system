@@ -34,7 +34,7 @@ Open [Squadron](rebel://team) from the sidebar — the Users icon, tooltip "Chie
 
 The page is called **Squadron**, and has two tabs:
 
-- **Your Squadron** — the Roles you have, Chief of Staff first (its card says it **Leads your Squadron**). A Role of your own that you haven't personalised yet says **Generic for now**, beside its **Personalise** button. A Role you follow from a shared Space doesn't say it, even though you can still personalise it: that would make you a private copy, which stops following your team's version. A coach that only joins meetings says **Meetings only**.
+- **Your Squadron** — the Roles you have, Chief of Staff first (its card says it **Leads your Squadron**). A Role of your own that you haven't personalised yet says **Generic for now**, beside its **Personalise** button. A Role you follow from a shared Space doesn't say it, even though you can still personalise it: that would make you a private copy, which stops following your team's version. A coach that only joins meetings says **Meetings only**; a Role that does both says **Coaches meetings**.
 - **Add a Role** — Roles you can add, in groups: **From your team** (shared in another of your Spaces), **Ready-made** (shipped with Rebel, after a **Make your own Role** card) and **Live meeting coaches**, which surface tips during meetings (see [Meetings and notetaker](library://rebel-system/help-for-humans/meetings-and-notetaker.md)). Activating or adding one takes you back to Your Squadron, where it now appears. If your Squadron already has that Role, the new copy stays on Add a Role, where you can add it as well, and Rebel tells you so.
 
 A **search box** filters the current tab by name or what a Role is for. The search sticks when you switch tabs; press Escape to clear it.
@@ -89,7 +89,11 @@ You can also teach an Operator about your context so its advice is more tailored
 
 ## Live meeting coaches
 
-Some advisors double as **live meeting coaches**, and a few are meeting-only. When enabled, a coach surfaces proactive tips during a meeting instead of waiting to be asked. See [Meetings and notetaker](library://rebel-system/help-for-humans/meetings-and-notetaker.md) for setup and behaviour.
+Some advisors double as **live meeting coaches**, and a few are meeting-only. A coach surfaces proactive tips during a meeting instead of waiting to be asked. To make one, choose **Make a coach** when you pick a coach in the Calendar, or just ask Rebel, for example "Make me a coach for my sales calls" or "Turn my Sales Role into a meeting coach". To stop a Role coaching, ask Rebel that too; the Role and its text stay. To go without a coach in one meeting, choose **No coach** for it in the Calendar.
+
+If a coach comes from a Space you share, asking Rebel to change it, or to stop it coaching, makes a copy of your own and changes that. The shared coach stays as it is for everyone, and a meeting you already chose it for keeps it, so pick again there. Add the coach to your Squadron first: Rebel can't change one you haven't added.
+
+See [Meetings and notetaker](library://rebel-system/help-for-humans/meetings-and-notetaker.md) for setup and behaviour.
 
 
 ## Example
