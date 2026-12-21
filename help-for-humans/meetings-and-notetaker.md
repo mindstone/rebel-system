@@ -311,13 +311,15 @@ or open it afterward and you return to the same place. Each date of a repeating 
 When your prep is ready, the meeting card has **Open prep** in its header, before, during and
 after the meeting. It opens the prep file as a plain document, with its lists, web links and tables:
 beside the conversation on your computer, in a file window on the web, full screen on your phone.
-After the meeting, **How it went** shows your private feedback.
+Once Rebel has checked how the meeting went, the same button shows **How it went** and its score,
+such as **How it went · 5/7** (just **5/7** where space is tight and on your phone), and opens the
+same file, where your private feedback is.
 
 Rebel’s own prep opens with the key points. If Rebel is still working, the card says
 **Preparing your meeting…**. If you see **Prep file is no longer available**, ask Rebel for fresh prep.
 During a recording, the card folds to one line with **Recording**.
 On your computer the recording controls sit on that line. On your phone they’re in the recording banner.
-The arrow on the right of the card folds it to one line or opens it again. Rebel remembers your
+When the card has more to show, the arrow on the right folds it to one line or opens it again. Rebel remembers your
 choice on your computer, your phone and the web until the meeting moves on: when the recording
 starts or ends, the card goes back to how that part of the meeting starts.
 
