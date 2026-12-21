@@ -38,7 +38,7 @@ If you only remember one thing: keep `README.md` short and useful. It is the fro
 
 ## Change or forget a memory
 
-Ask Rebel to correct a memory, remove a fact or forget it altogether. A forgotten memory stops appearing in search; if you tell Rebel the fact again later, it can remember it again.
+Ask Rebel to correct a memory, remove a fact or forget it altogether. A forgotten memory stops appearing in search, and Rebel stops repeating it from earlier chats (unless you ask what was said back then); if you tell Rebel the fact again later, it can remember it again.
 
 You can also edit memory pages yourself in Library. Your edits take priority over older background updates. They do not lock the page: when you ask Rebel to change it, it can use your edited version as its starting point, with the usual save permissions.
 
