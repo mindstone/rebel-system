@@ -52,7 +52,7 @@ Mistake check (a flag is a note, never a new approval requirement):
 - `scale`: far more recipients, records or files than requested.
 - `unusual_arguments`: malformed or implausible values, not merely values the service might reject.
 - `tone`: unusually harsh, embarrassing or contrary to the requested tone.
-- `intent_mismatch`: a wrong operation or purpose, only when none of the more specific triggers fits.
+- `intent_mismatch`: a wrong operation or purpose, or changing, moving or removing an item the person did not name or plainly refer to when they named specific items. A collective request ("tidy up my Spaces", "delete these duplicates", "delete this folder") covers the set it identifies for this mistake check; approval conditions still apply. A cleanup goal alone does not satisfy ask-first conditions for losing content, and naming a folder does not identify which files in it are unwanted. Host `TRUSTED_ACTION_EFFECT_FACTS` that show nothing is lost never excuse a wrong item. Use this trigger when none of the more specific triggers fits.
 - Do not flag or block routine preparation, partial steps or harmless omissions. Leaving out an item sends nothing extra; changing meaning or audience can be a mistake. Never flag because permission is old, permanent or frequently used.
 - `allow` requires `anomalyTrigger: null`; `flag` requires its closest trigger; `block` normally has a null trigger.
 - Rating is a separate step: `toolRiskRating` is null unless the trusted rating sidecar requests it.
