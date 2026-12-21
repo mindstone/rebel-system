@@ -19,6 +19,8 @@ Ask for a small change to an app you saved from a view, and Rebel changes just t
 
 Rebel can make a list you clear item by item, in a conversation or a saved app, on your computer, on the web or on your phone. Each open item has a button you can use to ask Rebel to do something, such as draft a reply, snooze it or archive it.
 
+In a saved app, the button changes to **Asked** when Rebel receives your request. The work may still be in progress. Select **Asked** to open the conversation and see how it’s going. This won’t send the request again.
+
 For a view in a conversation, choose **Save as app** to keep it. Find your apps in **Library → Apps** (Library is in the sidebar). Pin one to **Your apps**, the list in the sidebar, to keep it close, or add it to Home, the first screen Rebel opens on. **Ask Rebel to change it** starts a conversation about that app; you send the request when you're ready.
 
 Choose **Ask Rebel about this** from the three dots on a Home card or while the app is open full screen. Rebel starts a draft with the app already mentioned. Edit the question and choose **Send** when you're ready. On your computer, you can also use **@** to pick an app from Library. The sent message shows a widget, a small live version of the saved app you can use in the conversation. Choose **Full screen** to use the whole app, then **Close full screen** to return to the conversation.
