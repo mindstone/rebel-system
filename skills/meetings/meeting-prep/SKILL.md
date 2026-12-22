@@ -11,6 +11,14 @@ Prepare meeting briefing notes by automatically detecting the meeting type and u
 [OPENING KEY POINTS]
 Every briefing, including the full markdown passed to `rebel_meetings_save_prep`, opens with these three short sections in this exact order and spelling: `## The decision`, `## Worth knowing`, `## Leave with`. Put 1–3 short bullets of the key points under each (no more than 300 characters per section). State uncertainties honestly; do not invent a decision. A meeting title may precede them. Keep all existing detailed sections after these key points; they are still part of the full briefing.
 
+## Meeting coach
+
+If the prep instructions (the coach's `[COACH PREP INSTRUCTIONS]` block, or
+what the person asked for) name a coach for this kind of meeting, call
+`rebel_set_meeting_coach` for this meeting with that coach name. The tool uses
+this meeting's occurrence. It never replaces a coach already picked without
+asking. Leave the coach as it is when the prep instructions name no coach.
+
 [PROCESS]
 1. Find the meeting on the calendar (by name, time, or next upcoming). Retain the exact calendar tool `id`: it is the required `meetingId` argument for `rebel_meetings_save_prep`, and must be passed to the routed prep skill. If the calendar entry has no `id`, the routed skill must not save at all (it gives the briefing in the conversation and says why it was not filed); never guess an id. Do not save without it.
 2. Check the attendee list:

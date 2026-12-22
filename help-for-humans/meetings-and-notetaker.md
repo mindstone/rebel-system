@@ -148,10 +148,10 @@ The meeting mode menu on the meeting bar has three modes: **Listen**, **Coach** 
 - **Chat only.** Speaking out loud still needs your approval, every time.
 - **Only this meeting.** Automatic posts use only what was said in this meeting. A point drawn from your notes or files still raises its hand and waits for you.
 - **At your coach's pace.** When Rebel isn't busy speaking or answering, it posts the points your coach offers for the room. Your coach looks for one every two minutes, unless its own instructions set another pace, and also when someone asks a question or a decision is made.
-- **Anyone can stop it.** The first time it is turned on, Rebel tells the room in the chat; anyone who types or says "stop" with its name turns the switch off.
+- **Anyone can stop it.** The first time it is turned on, Rebel tells the room in the chat; anyone who types or says "stop" with its name turns the switch off for the rest of that meeting.
 - **Your coach's own hello.** If your live coach's instructions have a section headed **Welcome message**, Rebel posts that text as its hello instead of the standard one, followed by the line about how to stop it. A chat message has room for about 500 characters, so a longer welcome is shortened.
 
-The switch is off at the start of every meeting, and clearing the coach (see [Clearing the Coach](#clearing-the-coach) below) turns it off.
+Whether the switch starts on is one choice for every meeting: **When your coach has a point for everyone**, in **Settings → Meetings**. **Ask me first**, the default, starts it off; **Post in chat freely** turns it on each time a meeting goes into **Join in**. Once you flip the switch yourself, or someone in the meeting tells it to stop, the setting no longer changes the switch in that meeting. After a stop, you can still turn it back on yourself. Clearing the coach (see [Clearing the Coach](#clearing-the-coach) below) turns it off.
 
 
 ## Real-Time Meeting Coaching
