@@ -32,6 +32,7 @@ agent_type: main_agent
 
 Memory example (v3):
 - Include in `README.md`: high-frequency facts and brief summaries that should auto-load (50%+ utility).
+- Keep standing personal preferences under `## AI Working Context` in `Chief-of-Staff/README.md` regardless of frequency, merging duplicates on the same subject into one line there.
 - Signpost to details in `memory/topics/` rather than duplicating.
 - Cross-space topics live in `Chief-of-Staff/memory/topics/` and are linked from the top-level `README.md`.
 - Space-specific topics live in `<Space Name>/memory/topics/` and are linked from that space's `README.md`.

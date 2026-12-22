@@ -37,7 +37,7 @@ This skill maintains memory hygiene by:
 - Removing or archiving stale time-sensitive content
 - Consolidating information that's duplicated between README and topic files
 - Flagging customer/company content that may belong in another space
-- Keeping README focused on genuinely high-frequency (50%+ utility) context
+- Keeping README focused on genuinely high-frequency (50%+ utility) context and keeping standing personal preferences under `## AI Working Context` in `Chief-of-Staff/README.md`
 - Identifying stale or underutilized sources that could be consolidated into topic summaries
 - Detecting broken wikilinks to non-existent sources
 - Flagging orphaned sources not cited by any topic (for awareness, not deletion)
@@ -93,6 +93,9 @@ Analyze README.md, topic files, and source files for:
 - Meeting notes from past dates still in "Frequently Useful References"
 
 **README bloat (information that doesn't meet 50%+ utility threshold):**
+
+Standing personal preferences under `## AI Working Context` in `Chief-of-Staff/README.md` stay there regardless of frequency, even if they also appear in topic files. In manual cleanup, merge duplicate preferences on the same subject into one line there.
+
 - Detailed setup instructions that exist in topic files (e.g., MCP integration details)
 - Low-frequency references in "Frequently Useful References" (or where the references haven't been modified in a while)
 - Customer-specific onboarding docs with specific dates
@@ -143,7 +146,7 @@ Analyze README.md, topic files, and source files for:
 - Whether to keep brief mention of high-value but stale items vs fully remove
 - Which space to move content to when multiple valid destinations
 - Any move between private and shared spaces, even when the destination seems obvious
-- Whether specific bullets meet 50%+ utility threshold
+- Whether other context bullets meet 50%+ utility threshold
 - Restructuring README sections for better organization
 - Whether to consolidate old sources into topic summaries
 - What to do with broken source wikilinks when the source file doesn't exist (remove citation, find correct source, or note provenance gap)

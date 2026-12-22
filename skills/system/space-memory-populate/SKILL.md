@@ -41,7 +41,7 @@ Gathers information from connected MCPs and populates a space's memory in two ph
 2. **External contacts directory** - Expands people directories with clients, partners, vendors
 3. **Comprehensive source capture** - Captures more meetings, substantive threads, key documents
 4. **Pattern recognition** - Identifies recurring themes, projects, and relationships
-5. **Updates README** with high-utility facts (50%+ threshold per [memory-update](../../memory/memory-update/SKILL.md))
+5. **Updates README** with standing personal preferences in Chief-of-Staff and high-utility facts (50%+ threshold for other context per [memory-update](../../memory/memory-update/SKILL.md))
 
 **Re-runnable:** Safe to run multiple times — adds new information without overwriting existing memory.
 
@@ -351,11 +351,12 @@ Classify gathered information by utility:
 
 | Utility | Destination | Examples |
 |---------|-------------|----------|
+| **Standing personal preference (any frequency)** | `Chief-of-Staff/README.md` (`## AI Working Context`) | How the person wants a kind of task done |
 | **50%+** | README.md (AI Working Context) | Key collaborators, active projects, communication patterns |
 | **25-49%** | topics/ + README reference | Important customers, major initiatives |
 | **<25%** | topics/ only | Project details, meeting summaries, historical context |
 
-**For shared spaces**: be conservative with README promotion. One person's "high-utility" context may reflect their individual perspective, not the team's. Only promote facts that are stable, broadly relevant, and clearly team-level (e.g., team structure, shared projects, company-wide priorities). Personal working context and individual interpretations stay in topics.
+**For shared spaces**: be conservative with README promotion. One person's "high-utility" context may reflect their individual perspective, not the team's. Only promote facts that are stable, broadly relevant, and clearly team-level (e.g., team structure, shared projects, company-wide priorities). Keep standing personal preferences in the private Chief-of-Staff README as above. Other personal working context and individual interpretations stay in topics.
 
 **Organization checklist:**
 - [ ] Combine related items? (don't create one topic per email)
@@ -471,7 +472,7 @@ Safe to run multiple times:
 - **Internal team directory in Phase 1** — quick win that helps with future interactions
 - **External contacts directory in Phase 2** — requires more history to identify external people
 - **Cite sources in topics** — use wikilinks for provenance: `[[sources/yyMMdd/...]]`
-- **Follow memory-update guidelines** — use 50%+ utility threshold for README updates
+- **Follow memory-update guidelines** — keep standing personal preferences under `## AI Working Context` in `Chief-of-Staff/README.md`, merging duplicates on the same subject into one line there. Use the 50%+ utility threshold for other README updates.
 - **Shared spaces need extra care** — read `sharing` from frontmatter early; filter out personal/1:1 content; be conservative with README writes; the platform enforces approval for shared-space memory writes
 - **Always scan existing topics before creating new ones** — merge into existing files rather than creating duplicates
 - **Always offer vocabulary update** — after either phase, offer to run transcription-vocabulary-suggest

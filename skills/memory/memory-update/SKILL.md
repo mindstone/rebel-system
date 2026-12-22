@@ -28,7 +28,7 @@ If **NO** (the conversation is ONLY debugging, error recovery, file browsing, ca
 - Respond with: `Memory checked: no new facts to save`
 - Make **NO** tool calls. STOP here.
 
-**Already handled by this turn.** A note the main turn already saved, or whose save is waiting for the person's approval or choice of where it goes, is handled. Do not save its content again in any space, even to correct its location: the person decides where it goes in that save, not you. Merely discussing a note does not count. Other facts from the turn remain candidates; if none remain, this is a NO.
+**Already handled by this turn.** A note the main turn already saved, or whose save is waiting for the person's approval or choice of where it goes, is handled. Do not save its content again in any space, even to correct its location: the person decides where it goes in that save, not you. When the reply merely discusses a note or claims it was saved without a tool result showing the save, carry those facts into Step 1 like any others. Other facts from the turn remain candidates; if none remain, this is a NO.
 
 If **YES**, continue to Step 1.
 
@@ -67,8 +67,9 @@ A fact is worth saving when ALL of:
 
 Choose the file where the fact belongs:
 
-- **`README.md`** (auto-loaded every task) — only for facts useful to roughly 50%+ of future requests. **Extremely rare.** Profile basics (name, email, role), top-level working context, and very stable preferences only.
-- **Squadron Role notes** — when an eligible, lasting instruction is about a specific Role the person owns, refine its `## Role` section. Read the current notes first. The Chief of Staff's Role is in its Space README, or the Space's `AGENTS.md` if it supplies the notes. Other Roles keep it in the body of their own `OPERATOR.md`. Use the same source, sensitivity and user-edit rules as for other memory. Refine only answers already written under `## Role`. If a heading is still empty, the person has not set up that answer yet: leave it empty, save the fact elsewhere if it qualifies, and let the person fill it in during Squadron setup.
+- **Standing personal preferences** — Save how the person wants you to work, in general or for a kind of task, as a short line under `## AI Working Context` in the private `Chief-of-Staff/README.md`, even if a related topic note exists. Add the heading if missing and replace any older line for that preference. Instructions about a filled Role’s own work go to its Role notes. Agreed team conventions follow the Space rules.
+- **Other `README.md` context** (auto-loaded every task) — only for facts useful to roughly 50%+ of future requests. **Extremely rare.** Profile basics (name, email, role) and top-level working context only.
+- **Squadron Role notes** — for an eligible, lasting instruction about a Role the person owns, edit only the affected answer under `## Role`. Read the current notes first. The Chief of Staff's Role is in its Space README, or the Space's `AGENTS.md` if it supplies the notes. Other Roles keep it in the body of their own `OPERATOR.md`. Use the same source, sensitivity and user-edit rules as for other memory. Refine only answers already written under `## Role`. If a heading is still empty, the person has not set up that answer yet: leave it empty, save the fact elsewhere if it qualifies, and let the person fill it in during Squadron setup.
 - **`memory/topics/<descriptive-filename>.md`** — for everything else. Most facts go here.
   - **People**: `memory/topics/people/Firstname-Lastname.md`
   - **Companies**: `memory/topics/companies/Company-Name.md`
@@ -76,7 +77,7 @@ Choose the file where the fact belongs:
   - Search for an existing file before creating a new one — prefer **update** over **create**.
   - **Cluster only obvious related topic files.** Before creating a new top-level `memory/topics/*.md` file, check for closely related, recently updated top-level sibling topic file(s) in the same space. If the new file and sibling(s) clearly form one subject cluster, prefer `memory/topics/<cluster>/…` and move the sibling(s) with [rename-or-move-and-update-references](../../system/rename-or-move-and-update-references/SKILL.md). Do not hand-move. If the cluster is not obvious, leave the existing files as-is.
 
-**README write gate:** For general README context, ask whether this fact should be pinned into almost every future agent turn. For a Role's `## Role` section, wherever it lives, ask whether it is a lasting instruction for that Role's work. If the answer is unclear, skip the edit. Volatile project/customer details, current deal status, meeting-specific facts, and tool-output-only facts do not belong in README.
+**README write gate:** For other README context, ask whether this fact should be pinned into almost every future agent turn. For a Role's `## Role` section, wherever it lives, ask whether it is a lasting instruction for that Role's work. If the answer is unclear, skip the edit. Volatile project/customer details, current deal status, meeting-specific facts, and tool-output-only facts do not belong in README.
 
 ### Step 5 — Write the file via tools
 
@@ -116,4 +117,3 @@ If nothing was written (Step 0 STOP gate, or all candidates skipped at Step 3): 
 - **Optimise for semantic search.** Descriptive filenames with keywords; front-load key concepts in the first paragraph.
 - **Sources for provenance.** When facts come from a captured source, cite it. Topics cite sources; sources do not backlink to topics (one-way linking).
 - Always return the full filepaths of the files you modified in the completion message.
-- **Keep README lean.** README is pinned context, not a general memory bucket. Use topics for durable detail unless the fact is stable and broadly useful across most future requests.

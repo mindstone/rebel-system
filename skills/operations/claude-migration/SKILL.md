@@ -182,8 +182,9 @@ Based on what the user wants to keep and their chosen space:
 Use the [memory-update](../../memory/memory-update/SKILL.md) skill patterns:
 
 1. **Memory entries → README.md or topics/**
+   - Standing personal preferences (any frequency) → `Chief-of-Staff/README.md` under `## AI Working Context`, merging duplicates on the same subject into one line there.
    - High-utility facts (50%+) → `{chosen-space}/README.md` "AI Working Context"
-   - Detailed context (<50%) → `{chosen-space}/memory/topics/imported-claude-context.md`
+   - Other detailed context (<50%) → `{chosen-space}/memory/topics/imported-claude-context.md`
 
 2. **Conversation patterns → Consider skills or automations**
    - Topics discussed 5+ times are candidates for Rebel skills

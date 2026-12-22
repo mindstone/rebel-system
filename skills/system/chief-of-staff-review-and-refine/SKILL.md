@@ -56,7 +56,7 @@ Most Chief-of-Staff configuration files contain these sections:
 ### Technical Sections
 - **MCPs (integrations)** - Which services the assistant can access
 - **Memory storage** - Where different types of information live
-- **Auto-Loaded Memory** - High-frequency context (aim for 50%+ utility)
+- **Auto-Loaded Memory** - Standing personal preferences and high-frequency context (aim for 50%+ utility for other context)
 
 ## Review Process
 
@@ -136,8 +136,8 @@ If the user wants to focus on specific sections:
 
 ### Context & Memory Management
 **Key questions to explore**:
-- Is all auto-loaded context still high-frequency (50%+ utility)?
-- Should some context move to `memory/topics/` instead?
+- Apart from standing personal preferences, is auto-loaded context still high-frequency (50%+ utility)?
+- Should some other context move to `memory/topics/` instead?
 - Are there missing references that would be frequently useful?
 
 **Example refinements**:
@@ -168,7 +168,8 @@ When changes are agreed upon:
 ## Important Guidelines
 
 ### Keep It Focused
-- Auto-loaded context should be **high-frequency** (used 50%+ of the time)
+- Keep standing personal preferences under `## AI Working Context` in `Chief-of-Staff/README.md` regardless of frequency. Merge duplicates on the same subject into one line there.
+- Other auto-loaded context should be **high-frequency** (used 50%+ of the time)
 - Move topic-specific details to `memory/topics/`
 - Remove completed projects and outdated priorities
 

@@ -172,12 +172,14 @@ Based on what the user wants to keep and their chosen space:
 Use the [memory-update](../../memory/memory-update/SKILL.md) skill patterns:
 
 1. **Custom Instructions → README.md "AI Working Context"**
-   - Extract preferences that affect 50%+ of interactions
-   - Add to `{chosen-space}/README.md`
+   - Keep standing personal preferences under `## AI Working Context` in `Chief-of-Staff/README.md` regardless of frequency, merging duplicates on the same subject into one line there.
+   - Extract other preferences that affect 50%+ of interactions
+   - Add those to `{chosen-space}/README.md`
 
 2. **Memories → topics/ or README.md**
+   - Standing personal preferences → `Chief-of-Staff/README.md` under `## AI Working Context`, merging duplicates on the same subject into one line there.
    - High-utility facts (50%+) → README.md
-   - Detailed context (<50%) → `{chosen-space}/memory/topics/imported-chatgpt-context.md`
+   - Other detailed context (<50%) → `{chosen-space}/memory/topics/imported-chatgpt-context.md`
 
 3. **Frequent topics → Consider skills or automations**
    - Topics discussed 5+ times are candidates for Rebel skills
