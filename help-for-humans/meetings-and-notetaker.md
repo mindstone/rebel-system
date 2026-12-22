@@ -293,7 +293,7 @@ Rebel is more accurate about this now — trying to send a notetaker no longer h
 
 When the meeting ends:
 
-1. **Transcript saved** — Open the meeting file in **Library → Chief of Staff** for the transcript link. If there's no meeting file yet, Rebel creates one when it saves the transcript.
+1. **Transcript saved** — Open the meeting file in **Library → Private Space** for the transcript link. If there's no meeting file yet, Rebel creates one when it saves the transcript.
 2. **AI summary generated** — Key points, action items, decisions, and participants extracted
 3. **Follow-up saved** — Rebel can save your next steps, requests to hand work off, and follow-up drafts as Actions. For a meeting you missed, Rebel can save an outcome worth knowing about, such as a signed deal, under **For you to know**. When Rebel can tell you weren't there, it doesn't add the meeting to your conversations, and you can find its recap by choosing **Meeting recaps** under **Show** in the conversation filter. Rebel follows [your Actions guidance](library://rebel-system/help-for-humans/actions.md#what-goes-in-your-actions) when it decides what to file.
 
@@ -432,7 +432,7 @@ Transcripts are routed to your spaces based on meeting type:
 
 Configure routing in **Settings → Meetings → Transcript storage**.
 
-The meeting file in **Library → Chief of Staff** links to the transcript. If an imported transcript or an in-person recording has no calendar match, Rebel gives it its own meeting file, with the same notes and meeting map as your other meetings. A second sync still leaves you with one meeting. A transcript you paste into a conversation gets all of this too, once you ask Rebel to save it as a meeting note.
+The meeting file in **Library → Private Space** links to the transcript. If you recorded the same call twice, Rebel puts both transcripts in one meeting file when the times and what was said show it was the same call. An imported transcript or in-person recording that matches no calendar event and no meeting Rebel already has gets its own meeting file, with the same notes and meeting map as your other meetings. A second sync still leaves you with one meeting. A transcript you paste into a conversation gets all of this too, once you ask Rebel to save it as a meeting note.
 
 
 ## Recording In-Person Meetings
@@ -473,7 +473,7 @@ When a new meeting note is saved from any recorder (Fireflies, Fathom, Plaud or 
 
 - **Automatic sync:** Rebel checks for new transcripts every 30 minutes in the background. If a model on your computer is answering you at the time, the check waits until the reply ends
 - **Manual sync:** Click **Sync now** in Settings → Meetings to import immediately
-- **Where they go:** Open the meeting file in **Library → Chief of Staff** to find the transcript link, notes and meeting map. If Rebel finds a calendar match, it uses that meeting. Otherwise it creates a meeting for the transcript and files it once.
+- **Where they go:** Open the meeting file in **Library → Private Space** to find the transcript link, notes and meeting map. If Rebel finds a calendar match, or already has a meeting for the same call, it uses that meeting. Otherwise it creates a meeting for the transcript and files it once.
 
 ### Troubleshooting External Providers
 

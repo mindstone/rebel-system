@@ -28,7 +28,7 @@ Your Voice provider in Rebel therefore does not affect Plaud imports.
 ### After you record
 
 1. Upload the recording in the Plaud app and let Plaud finish the transcript.
-2. Leave Rebel open. It checks for finished transcripts every 15 minutes by default and files them in **Library → Chief of Staff**.
+2. Leave Rebel open. It checks for finished transcripts every 15 minutes by default and files them in **Library → Private Space**.
 
 If a transcript is missing, check that it is finished in the Plaud app. If Meetings says sync is paused, choose **Sign in again**. Rebel checks again automatically.
 
@@ -61,4 +61,4 @@ If you selected an on-device provider and it fails, Rebel tells you. It does not
 
 In-room recordings usually contain one mixed audio stream, so they may not have reliable speaker labels. The resulting transcript still follows the same storage and meeting-analysis workflow as other meeting sources.
 
-If a Plaud import or Quick Capture transcript has no calendar match, Rebel gives it its own meeting. Rebel names the meeting from what was said, not "Plaud Recording" or the time it started. Open its file in **Library → Chief of Staff** for the transcript link, notes and meeting map. Rebel files each recording once, even if you sync again.
+If you recorded a call twice, say with Notetaker and Plaud, Rebel keeps one meeting with both transcripts when the times and what was said show it was the same call. A Plaud import or Quick Capture transcript that matches no calendar event and no meeting Rebel already has gets its own meeting. Rebel names the meeting from what was said, not "Plaud Recording" or the time it started. Open its file in **Library → Private Space** for the transcript link, notes and meeting map. Rebel files each recording once, even if you sync again.
