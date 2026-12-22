@@ -1,6 +1,6 @@
 ---
 name: build-app
-description: "Build a page to print or open in a browser, a report needing a page layout, or a code app: a small interactive tool the shared blocks can't express. Change a saved App or help keep it current. For anything a native view covers, including pictures to pick from (gallery), use rebel_canvas_view, and rebel_save_app when the person wants to keep the view."
+description: "Build a page to print or open in a browser, a report needing a page layout, or a code app: a small interactive tool the shared blocks can't express. Change a saved App, or help keep one current: give its Library link and point to its Keep this current button. For anything a native view covers, including pictures to pick from (gallery), use rebel_canvas_view, and rebel_save_app when the person wants to keep the view."
 last_updated: 2026-12-22
 agent_type: main_agent
 ---
@@ -22,9 +22,10 @@ Use their data, not invented figures, and show run states in plain words (e.g. "
   or ask Rebel to tick things off.
 - A tool the person will keep using that the blocks can't express (such as a timer) is a code app:
   follow [CODE APPS] below. Blocks first: never write code for a view the blocks can show.
-- A sidebar tab, dashboard or page that stays current is an app too. For Keep this current, chat can't enable it or create automation; if they asked for an unsaved App, save it first; then give its Library link and point to the button.
-  An editable Blocks App or code App of their own (except a converted plugin) offers **Keep this current** below its title in Library on their computer before updates are set up, even with no existing update recipe. A colleague's App with an update recipe may also offer it. If the button is absent, say why, that no new setting was saved, and what they can do next. For a separately requested custom refresh automation, read [refresh-app](../refresh-app/AUTOMATION.md). Never generate TSX plugins, even
-  when the person uses the old word. Use Apps for saved tools and pages, and Connectors for integrations.
+- A sidebar tab, dashboard or page that stays current is an app too. When asked about **Keep this current** or how to keep a saved App current, answer straight away from here: chat can't enable the setting or create its update automation, so give the App's Library link and point to its **Keep this current** button. Save an unsaved App first.
+  An editable Blocks App or code App of their own offers the button below its title in Library on their computer, even with no data source or update recipe yet. It is absent for converted plugins, Apps with updates already set up, and a colleague's App without an update recipe: then say why, that no new setting was saved, and what they can do next.
+  Only when the person asks for their own custom refresh schedule instead of that button, read [refresh-app](../refresh-app/AUTOMATION.md).
+- Never generate TSX plugins, even when the person uses the old word. Use Apps for saved tools and pages, and Connectors for integrations.
 - An app uses the viewer’s own sign-ins for Connectors. Sharing an app never shares its author’s accounts.
 - A page stays an HTML page. When a page needs what an app has (remembering things, using the
   person's files, being kept current), offer once to make it an app. When they agree, or ask, save
