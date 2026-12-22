@@ -295,7 +295,7 @@ When the meeting ends:
 
 1. **Transcript saved** — Open the meeting file in **Library → Chief of Staff** for the transcript link. If there's no meeting file yet, Rebel creates one when it saves the transcript.
 2. **AI summary generated** — Key points, action items, decisions, and participants extracted
-3. **Follow-up saved** — Rebel can save your next steps, requests to hand work off, and follow-up drafts as Actions. For a meeting you missed, Rebel can save an outcome worth knowing about, such as a signed deal, under **For you to know**. Rebel follows [your Actions guidance](library://rebel-system/help-for-humans/actions.md#what-goes-in-your-actions) when it decides what to file.
+3. **Follow-up saved** — Rebel can save your next steps, requests to hand work off, and follow-up drafts as Actions. For a meeting you missed, Rebel can save an outcome worth knowing about, such as a signed deal, under **For you to know**. When Rebel can tell you weren't there, it doesn't add the meeting to your conversations, and you can find its recap by choosing **Meeting recaps** under **Show** in the conversation filter. Rebel follows [your Actions guidance](library://rebel-system/help-for-humans/actions.md#what-goes-in-your-actions) when it decides what to file.
 
 If you promised an email, the Action can include a prepared draft. Choose **Start**, make your changes and **Send** when it is ready.
 
