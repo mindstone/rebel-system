@@ -1,6 +1,6 @@
 ---
 description: "Build, open, share and refresh apps: your pages, dashboards and small tools in Rebel"
-last_updated: "2026-12-19"
+last_updated: "2026-12-22"
 ---
 
 # Apps
@@ -42,6 +42,8 @@ An app shows saved data until it is refreshed. The date tells you when the data 
 Ask Rebel to set up updates when you want them: on a schedule or when you open the app. Updates run through [Automations](library://rebel-system/help-for-humans/automations.md), Rebel's scheduled tasks, where you can change or stop them. Rebel never schedules updates just because you saved an app. When an app has a refresh automation, **Refresh** runs it now.
 
 You can choose **Keep this current** while saving a view as an app, or afterwards. **When I open it** refreshes on opening, at most once every 15 minutes. The app shows its linked update schedules and last runs; open an automation there to change it, or run it now. The last snapshot stays visible while an update runs.
+
+An update that needs your permission waits, and its button says **Waiting for your OK**. If you choose **Don't allow**, that update stops and the app keeps its last data. You can refresh again whenever you like, and the next scheduled update may ask again.
 
 An app can also hold a live part of Home: **Act on**, **Good to know**, **Your day**, **Pick up where you left off** or **Ideas from Rebel**. Try “Make me a board with my Act on list and today's meetings.” That part is always current with no update to set up. Good to know opens with one to three lines on what your newest updates add up to; when you use the cloud, it writes them, so you see the same lines on every device. It shows the items Home shows you, and you can act on them the same way, on your computer, on the web and on your phone. Such an app is set to show each person their own data, so a colleague who opens it in a shared Space sees their own list, never yours. Shared links don't include it, and they say so.
 
