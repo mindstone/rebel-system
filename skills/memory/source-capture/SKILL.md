@@ -72,7 +72,7 @@ Sources (`memory/sources/`) capture citable content that topics can reference:
 
 | Source Type | Create Source File When... | Just Extract to Topics When... |
 |-------------|---------------------------|-------------------------------|
-| **Meetings** | Always (high-value by default) | Never — meetings always get files |
+| **Meetings** | Follow the [meeting capture rule](#5-check-for-existing-source-deduplication) | Never |
 | **Documents (PDF, Notion, etc.)** | Rich, frequently-referenced content | Simple pages, ephemeral notes |
 | **Message threads (Slack, email)** | Substantive discussions (5+ messages, decisions made) | Quick Q&A, logistics |
 | **Tickets (Linear, Jira)** | Major features, architectural decisions | Bug fixes, small tasks |
@@ -150,14 +150,17 @@ Create the directory hierarchy if it doesn't exist.
 
 ### 5. Check for existing source (deduplication)
 
-Before creating a new source file, search for existing sources with the same canonical identifier:
+Before writing a source file, search for existing sources with the same canonical identifier:
 - Unique key: `{source_system}:{source_account}:{source_uid}`
 - Search **within `Chief-of-Staff/memory/sources/`** for matching `source_system`, `source_account`, and `source_uid` in frontmatter
 
-If a matching source exists in Chief-of-Staff:
-- **Update** the existing file if the source content has changed (keep original `stored_at`, add `updated_at` if desired)
-- **Skip** creation if the content is identical
-- Report what was found to the user
+Save each meeting transcript in a source note. Check the date and start time, title or meeting URL, and participants to match across recorders.
+
+- If a source note already holds the transcript for the same meeting occurrence and recording segment, leave it alone, even if the new transcript has more detail.
+- If an earlier summary-only source note has the same `source_system`, `source_account`, and `source_uid`, add the transcript to that note and keep what the person wrote.
+- Otherwise, create a source note for the transcript. Leave prep or agenda records (`type: meeting-prep`) and summary-only notes from other recorders alone.
+
+For other sources, update the existing file if the source content has changed (keep the original `stored_at`, add `updated_at` if useful). Skip writing when the content is identical. Report what you found.
 
 If the new source is the next item in a recurring series you have captured before, reuse that series' `description` slug in the filename so one pattern covers them all.
 
@@ -289,7 +292,7 @@ The examples below cover common source types. For unlisted types, follow the gen
 
 ### Meetings
 
-**Always create source files for meetings** — they are high-value by default.
+Follow the [meeting capture rule](#5-check-for-existing-source-deduplication).
 
 **Source systems:** Fireflies, Otter, Fathom, Zoom transcripts, Google Meet, Teams
 **Getting content:** Use the appropriate MCP connector to retrieve meeting transcripts
@@ -310,41 +313,7 @@ duration_minutes: 45
 
 #### Handling Duplicate Meeting Sources
 
-When the same meeting is captured by multiple notetakers (e.g., Rebel + Fireflies, or multiple external providers), **consolidate into a single source file** rather than creating duplicates.
-
-**Detection:** Before creating a meeting source, search for existing meetings with:
-- Same `occurred_at` date (within same day)
-- Overlapping `participants`
-- Similar title or meeting URL
-
-**Consolidation approach:**
-
-1. **Pick a canonical source** using this priority order: Rebel > Fathom > Fireflies > Notion > Zoom
-2. **Use the canonical source's frontmatter** (`source_system`, `source_uid`, `source_url`). For a Rebel Notetaker bot transcript, copy `source_system: recall` and the original `source_uid` (the bot ID). Keep those exact values when listing it under `alternate_sources`.
-3. **Add alternate sources** to frontmatter. Include `account` for each alternate when its connector account is known.
-   ```yaml
-   alternate_sources:
-     - system: fireflies
-       uid: abc123
-       url: https://app.fireflies.ai/view/abc123
-     - system: fathom
-       uid: xyz789
-       url: https://fathom.video/call/xyz789
-   ```
-4. **Merge content thoughtfully:**
-   - Compare transcripts and summaries from each source
-   - Use the best quality transcript (usually highest-priority source)
-   - If sources disagree on key facts or quotes, note discrepancies at the top of the Summary section
-   - Combine unique insights from each source's AI-generated summary into Key Takeaways
-
-**Example discrepancy note:**
-```markdown
-## Summary
-
-> **Note:** This meeting was captured by both Rebel and Fireflies. The sources differ on the Q2 budget figure ($450k vs $480k) — verify with Jane Doe.
-
-[Rest of summary...]
-```
+Apply [Check for existing source](#5-check-for-existing-source-deduplication) before any capture. When several transcripts arrive together for the first capture of one segment, use the best transcript verbatim in the appendix. Keep its exact source metadata, list the others under `alternate_sources` with `system`, `uid`, `url`, and `account` when known, and note material disagreements in the summary.
 
 **When to keep separate files:** If the "duplicate" is actually a different segment of the same calendar event (e.g., breakout rooms, or someone joined late), keep them as separate source files with clear titles indicating the segment.
 
@@ -502,7 +471,7 @@ source_url: workspace://assets/diagrams/architecture-v2.png
 
 - **One-way linking only** — Sources do NOT backlink to topics. Topics cite sources for provenance.
 - **Always preserve raw content** — Every source file must include the full/raw transcript or text as an Appendix (when available). This is non-negotiable — raw materials enable re-processing, different analyses, and direct citation of the original as evidence.
-- **Meetings always get files** — Never skip source file creation for meetings.
+- **Meetings** — Follow the [meeting capture rule](#5-check-for-existing-source-deduplication).
 - **Provenance is mandatory** — Every source must have `source_url` pointing to the canonical source.
 - **Use exact dates** — `occurred_at` is when the source happened, not when you captured it. `stored_at` is today.
 - **Respect 1MB limit** — Truncate and set `truncated: true` if content exceeds 1MB. Always note where to find full content.

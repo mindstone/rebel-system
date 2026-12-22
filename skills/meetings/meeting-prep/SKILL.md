@@ -20,17 +20,19 @@ this meeting's occurrence. It never replaces a coach already picked without
 asking. Leave the coach as it is when the prep instructions name no coach.
 
 [PROCESS]
-1. Find the meeting on the calendar (by name, time, or next upcoming). Retain the exact calendar tool `id`: it is the required `meetingId` argument for `rebel_meetings_save_prep`, and must be passed to the routed prep skill. If the calendar entry has no `id`, the routed skill must not save at all (it gives the briefing in the conversation and says why it was not filed); never guess an id. Do not save without it.
+1. Use the supplied calendar occurrence when it identifies the meeting. Otherwise find the meeting on the calendar by name, time or next upcoming. Pass the exact calendar event id to the routed prep skill as `meetingId` for `rebel_meetings_save_prep`. If no id is available, give the briefing in the conversation and explain why it could not be filed.
 2. Check the attendee list:
+   - If no other guests are listed, prepare as an internal meeting and state the assumption in the briefing.
    - If ALL attendees are from {COMPANY_DOMAIN} → Internal meeting
    - If ANY attendees are from outside {COMPANY_DOMAIN} → External meeting
+   - If the evidence is unclear, prepare as internal and state that assumption. Treat an unclear name as the meeting topic, not a company.
 3. Route to the appropriate skill:
-   - **Internal**: Use [meeting-internal-prep](meeting-internal-prep/SKILL.md) — focuses on recent emails/Slack context
-   - **External**: Use [meeting-external-prep](meeting-external-prep/SKILL.md) — includes web research on people/companies
+   - **Internal**: Use [meeting-internal-prep](../meeting-internal-prep/SKILL.md) for connected mail, documents and other relevant context.
+   - **External**: Use [meeting-external-prep](../meeting-external-prep/SKILL.md) for the same sources plus research on confirmed people and organisations.
 4. **VERIFY the subagent output**: When the subagent Task completes, check that you received a proper briefing document. A valid briefing:
-   - Starts with a bold title like `**[Meeting Title] - [Date, Time]**`
+   - Starts with a bold title and the meeting date or time
    - Opens with `## The decision`, `## Worth knowing`, `## Leave with`, each with a few short bullets, before all existing detail
-   - Has sections: Attendees, See also, Context, Likely Topics, Prep Notes
+   - Includes See also and the detailed sections in the routed skill's template
    - Contains actual content (not just "I searched for emails and found...")
    
    If the subagent returned metadata/summary instead of the actual briefing, tell the user: "The skill returned incomplete results. Let me show you what I can based on what was gathered."
@@ -67,15 +69,9 @@ asking. Leave the coach as it is when the prep instructions name no coach.
 [IMPORTANT]
 - **When asked for relative meetings** (e.g., "my next meeting", "my 2pm meeting"), always check the current time first to ensure you're finding the correct meeting relative to NOW
 - Default to the user's next upcoming meeting if not specified
-- If the meeting can't be found, ask for clarification
-- If calendar access fails, explain and suggest checking Settings
-- Always tell the user whether you detected it as internal or external
+- If the calendar can't confirm the meeting, use the available details and say what you couldn't verify. Continue automatic prep and requests that supply meeting details without asking for input or guessing an id. In a chat, ask one short question only if nothing identifies which meeting the person means.
+- Prepare even when there is no video link or Notetaker. Say in the briefing whether you prepared for an internal or external meeting.
 - **NEVER fabricate briefing content.** If the subagent fails to return a proper briefing, tell the user what went wrong — do not fill in the gaps yourself.
-
-[FALLBACK]
-If you can't determine meeting type (e.g., no attendees listed):
-1. Ask the user: "Is this an internal team meeting or does it include people outside your company?"
-2. Route based on their answer
 
 [FINAL OUTPUT CHECK]
 Before saving or replying, verify that the briefing begins with this structure (a title may come first):

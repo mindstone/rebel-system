@@ -323,11 +323,14 @@ When the card has more to show, the arrow on the right folds it to one line or o
 choice on your computer, your phone and the web until the meeting moves on: when the recording
 starts or ends, the card goes back to how that part of the meeting starts.
 
-For meetings your notetaker is set to join, if there is no prep and you haven't skipped it,
-Rebel starts preparing within the 15 minutes before your meeting. Prep can start while your
-computer sleeps if **Cloud continuity** is on and your cloud is up to date. If you open
-Rebel late, it can prepare when the recording starts. It keeps this quiet: no notification
-or sudden change of screen. A failed prep stays visible in the conversation for you to retry.
+Rebel prepares for calendar meetings with other people that you're attending, including
+in-person and phone meetings, whether or not the notetaker joins. A video meeting with no guests
+listed also qualifies. Rebel includes invitations you've marked maybe or haven't answered and skips
+all-day entries. If there's no prep yet and you haven't skipped prep, Rebel starts in the
+15 minutes before the meeting. Prep can start while your computer sleeps if **Cloud continuity**
+is on and your cloud is up to date. If you open Rebel late, it can prepare when the recording
+starts. Prep runs quietly without a notification or a sudden change of screen. A failed prep
+stays visible in the conversation for you to retry.
 
 ### How it went
 

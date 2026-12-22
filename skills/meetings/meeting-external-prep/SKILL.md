@@ -1,6 +1,6 @@
 ---
 name: meeting-external-prep
-description: "Prepares comprehensive meeting briefing notes for external meetings using internal CRM research and web research for participant and company context."
+description: "Prepares external meeting briefings from connected mail, documents, and web research on participants and organisations."
 last_updated: 2025-12-17
 agent_type: subagent
 ---
@@ -38,25 +38,25 @@ Every briefing, including the full markdown passed to `rebel_meetings_save_prep`
 
 [PROCESS]
 1. Search calendar for the meeting if not provided
-2. Continue only if attendees include non-{COMPANY_DOMAIN} emails
-3. Run internal-CRM-researcher for emails/transcripts with the same people
-4. Run web-researcher for company + individual participant research
+2. Use the external attendees identified by the routing skill or, if called directly, identify attendees outside {COMPANY_DOMAIN}.
+3. Search connected mail and documents using whichever connectors the person has. Look for prior context with the attendees and on the meeting topic.
+4. Run web research on confirmed participants and organisations. Treat an unclear name as the meeting topic, not a company.
 5. Create briefing per template below
 6. **Return the FULL BRIEFING as your final output** — your response MUST:
    - Start with: `**Meeting: [date] - [meeting title]**`
    - Include ALL sections from the template below (See also, Meeting goal, Participant info, Company info, Industry context)
-   - Contain actual researched content (minimum 200 words of real context from emails, web research, etc.)
+   - Synthesize the evidence found without padding sparse results.
    - Be formatted as complete, ready-to-display markdown
    
-   Your output goes to the parent agent who will display it verbatim. If you cannot gather enough context, still output the template structure with honest placeholders like "No prior emails found" — never return just metadata or a partial response.
+   Your output goes to the parent agent who will display it verbatim. Finish with what you have. Say which sources you could not reach and which you searched without finding anything relevant.
 7. Save the prep using `rebel_meetings_save_prep` tool from RebelMeetings MCP:
    - meetingStartTime: ISO 8601 datetime (e.g., "2025-01-15T14:30:00Z")
    - meetingTitle: Meeting title
    - prepContent: The full briefing markdown (without frontmatter)
    - participants: List of attendee emails
-   - meetingId (**required**): Exact `id` returned by the calendar tool (e.g., "google:abc123"). Do not call the save tool without it.
+   - meetingId (**required**): Exact `id` returned by the calendar tool. Do not call the save tool without it.
 
-   **Gate before saving (do this check every time):** look at the calendar entry you found for this meeting. If it has no `id` field, **stop — do not call `rebel_meetings_save_prep`**, not even with the title or a guessed id. Instead, give the briefing in the conversation and say the prep could not be filed against the meeting because the calendar entry carries no id; suggest a calendar re-sync or ask which meeting to file it under. An unsaved briefing is fine; a briefing filed against the wrong meeting or a made-up id is not.
+   If the calendar entry has no `id`, give the briefing in the conversation and say why it could not be filed.
    
    **File location:** The tool saves to `memory/sources/` following the conventions in [source-capture](../../memory/source-capture/SKILL.md).
 
@@ -64,7 +64,7 @@ Every briefing, including the full markdown passed to `rebel_meetings_save_prep`
 Structure as follows:
 - **Title**: Meeting: [date] - [meeting title]
 - The three opening sections above, then all the detail below
-- **See also** section after the key points: Key sources (emails, Slack messages, .md files, URLs) with brief context for each - follow [signposting-to-single-source-of-truth](../../documentation/signposting-to-single-source-of-truth/SKILL.md) guidelines
+- **See also** section after the key points: key sources with brief context for each. Follow [signposting-to-single-source-of-truth](../../documentation/signposting-to-single-source-of-truth/SKILL.md).
 - Meeting goal
 - Participant info (relevant background)
 - Company info (recent news relevant to meeting)
@@ -74,13 +74,9 @@ Style: Succinct, complete, tailored, easy to read
 
 [IMPORTANT]
 - Default timezone: {DEFAULT_TIMEZONE} unless specified
-- Date field format: {"start": "YYYY-MM-DD"}
 - Make sure the date is part of the title of the note you save
-- If database errors: try title-only first, omit complex fields
-- Set date/tag fields appropriately when saving
-- Be extremely detailed in your output
 - If the meeting is a recurring meeting, briefly mention what was discussed last time as well
-- **ALWAYS include "See also" section after the key points** with key sources (emails by subject/date, Slack messages, .md files with relative paths, URLs). Keep concise - one line per source with brief context. Good signposting enables verification and follow-up
+- **ALWAYS include "See also" after the key points**, with one line per source.
 
 [FINAL OUTPUT CHECK]
 Before saving or replying, verify that the briefing begins with this structure (a title may come first):

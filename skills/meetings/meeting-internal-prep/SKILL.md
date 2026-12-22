@@ -1,6 +1,6 @@
 ---
 name: meeting-internal-prep
-description: "Prepares briefing notes for internal meetings by researching recent emails, Slack messages, and prior context with attendees."
+description: "Prepares internal meeting briefings from connected mail, documents, and prior context."
 last_updated: 2025-12-17
 agent_type: subagent
 ---
@@ -15,7 +15,7 @@ Prepare focused meeting briefing notes for internal meetings by gathering recent
 Your FINAL response MUST BE the actual briefing document itself — NOT a summary of what you researched.
 
 WRONG (do not do this):
-> "I searched emails and Slack and found 5 relevant threads. Here's a summary..."
+> "I found 5 relevant threads. Here's a summary of my research..."
 
 CORRECT (do this):
 > **Team Sync - December 17, 2024, 2:00 PM**
@@ -40,29 +40,26 @@ Every briefing, including the full markdown passed to `rebel_meetings_save_prep`
 
 [PROCESS]
 1. Search calendar for the meeting if not provided
-2. Identify the attendees (should be internal/{COMPANY_DOMAIN} emails)
-3. For each attendee, search for recent context:
-   - Recent emails to/from this person (last 2 weeks)
-   - Recent Slack/DM conversations with this person
-   - Any shared documents or notes mentioned
+2. Identify the listed attendees and carry any routing assumption into the briefing.
+3. Search connected mail and documents using whichever connectors the person has. Search by meeting topic when there are no other guests, and use relevant recent messages and prior notes too.
 4. Identify any open threads, pending decisions, or action items
 5. If recurring meeting, check for notes from the last occurrence
 6. Create briefing per template below
 7. **Return the FULL BRIEFING as your final output** — your response MUST:
    - Start with: `**[Meeting Title] - [Date, Time]**`
    - Include ALL sections from the template below (Attendees, See also, Context, Likely Topics, Prep Notes)
-   - Contain actual synthesized content from emails/Slack (minimum 150 words of real context)
+   - Synthesize the evidence found without padding sparse results.
    - Be formatted as complete, ready-to-display markdown
    
-   Your output goes to the parent agent who will display it verbatim. If you cannot gather enough context, still output the template structure with honest placeholders like "No recent emails found" — never return just metadata or a partial response.
+   Your output goes to the parent agent who will display it verbatim. Finish with what you have. Say which sources you could not reach and which you searched without finding anything relevant.
 8. Save the prep using `rebel_meetings_save_prep` tool from RebelMeetings MCP:
    - meetingStartTime: ISO 8601 datetime (e.g., "2025-01-15T14:30:00Z")
    - meetingTitle: Meeting title
    - prepContent: The full briefing markdown (without frontmatter)
    - participants: List of attendee emails
-   - meetingId (**required**): Exact `id` returned by the calendar tool (e.g., "google:abc123"). Do not call the save tool without it.
+   - meetingId (**required**): Exact `id` returned by the calendar tool. Do not call the save tool without it.
 
-   **Gate before saving (do this check every time):** look at the calendar entry you found for this meeting. If it has no `id` field, **stop — do not call `rebel_meetings_save_prep`**, not even with the title or a guessed id. Instead, give the briefing in the conversation and say the prep could not be filed against the meeting because the calendar entry carries no id; suggest a calendar re-sync or ask which meeting to file it under. An unsaved briefing is fine; a briefing filed against the wrong meeting or a made-up id is not.
+   If the calendar entry has no `id`, give the briefing in the conversation and say why it could not be filed.
    
    **File location:** The tool saves to `memory/sources/` following the conventions in [source-capture](../../memory/source-capture/SKILL.md).
 
@@ -86,7 +83,7 @@ Structure as follows:
 **Attendees:** [List of people]
 
 **See also:** 
-- [Key email thread or Slack message with brief context]
+- [Key mail or message thread with brief context]
 - [Any relevant docs or prior notes]
 
 **Context & Recent Activity:**
@@ -109,14 +106,8 @@ Style: Succinct, scannable, actionable
 - Focus on recent communications (last 1-2 weeks unless context suggests otherwise)
 - Don't just summarize — surface what's relevant for this specific meeting
 - If recurring meeting, briefly mention what was discussed/decided last time
-- **ALWAYS include "See also" section** with key sources (email subjects/dates, Slack channels/threads) for verification
+- **ALWAYS include "See also" section** with key sources for verification
 - Keep it actionable — what does the user need to know or do?
-
-[FALLBACK]
-If email or Slack access fails:
-- Acknowledge which tool couldn't be reached
-- Still provide whatever context is available
-- Suggest the user check that integration in Settings
 
 [FINAL OUTPUT CHECK]
 Before saving or replying, verify that the briefing begins with this structure (a title may come first):
