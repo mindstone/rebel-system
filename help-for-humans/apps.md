@@ -91,6 +91,8 @@ If an app asks for access while open full screen from Home, choosing **Allow** r
 
 Open [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger) and find the app under **Apps**. Choose **Ask again** to remove its saved answer, whether you previously allowed or declined access. Rebel will ask when you next open the app.
 
+Once you allow an app, Rebel keeps your answer when you ask it to change that app. If a colleague changes it, Rebel asks you again.
+
 ## Your earlier apps
 
 If you made plugins (small tools built in earlier versions of Rebel), they are apps now, with their data. If you never made one, nothing here changes for you. Open them from Library or Your apps as before. If something works differently, for example a button that needs your OK again, the app says what changed. If it cannot open, its earlier code is still in your Library and **Ask Rebel to rebuild it** lets you request a replacement. Rebel does not rebuild it unless you ask.
