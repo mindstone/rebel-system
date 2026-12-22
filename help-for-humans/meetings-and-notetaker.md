@@ -432,7 +432,7 @@ Transcripts are routed to your spaces based on meeting type:
 
 Configure routing in **Settings → Meetings → Transcript storage**.
 
-The meeting file in **Library → Chief of Staff** links to the transcript. If an imported transcript or an in-person recording has no calendar match, Rebel gives it its own meeting file, with the same notes and meeting map as your other meetings. A second sync still leaves you with one meeting.
+The meeting file in **Library → Chief of Staff** links to the transcript. If an imported transcript or an in-person recording has no calendar match, Rebel gives it its own meeting file, with the same notes and meeting map as your other meetings. A second sync still leaves you with one meeting. A transcript you paste into a conversation gets all of this too, once you ask Rebel to save it as a meeting note.
 
 
 ## Recording In-Person Meetings

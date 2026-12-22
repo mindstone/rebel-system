@@ -183,7 +183,7 @@ Collect required frontmatter fields:
 **Optional fields** (include when applicable):
 - `participants` — List of people involved (for meetings/threads)
 - `duration_minutes` — Meeting length
-- `started_at` — Actual meeting start with timezone, when the connector supplies it. Keep `occurred_at` as the filing date.
+- `started_at` — Actual meeting start with timezone, whenever the transcript, export or connector gives it. Keep `occurred_at` as the filing date.
 - `truncated` — Set to `true` if content was truncated
 - `file_type` — Original file format (for documents: `pdf`, `xlsx`, `docx`, etc.)
 - `author` — Creator/author of the source (for documents, articles)
@@ -293,7 +293,7 @@ The examples below cover common source types. For unlisted types, follow the gen
 
 **Source systems:** Fireflies, Otter, Fathom, Zoom transcripts, Google Meet, Teams
 **Getting content:** Use the appropriate MCP connector to retrieve meeting transcripts
-**Key metadata:** Include `participants` and `duration_minutes`
+**Key metadata:** Include `participants`, `duration_minutes`, and `started_at` whenever the source gives a start time. Rebel uses it to recognise the same meeting from another recorder
 **Content format:** Preserve speaker attribution in `## Appendix` (e.g., `**Jane Doe:** We should...`). Rebel uses the saved transcript for the meeting conversation and follow-up. Include `joined` with attendee names and verified addresses only when the connector supplies who actually joined.
 
 **Example frontmatter:**
@@ -304,6 +304,7 @@ source_account: user@example.com
 source_uid: abc123xyz
 source_url: https://app.fireflies.ai/view/abc123xyz
 participants: [Jane Doe, User A, User B]
+started_at: 2026-03-12T10:00:00+00:00
 duration_minutes: 45
 ```
 
