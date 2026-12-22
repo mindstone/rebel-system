@@ -147,7 +147,7 @@ The meeting mode menu on the meeting bar has three modes: **Listen**, **Coach** 
 
 - **Chat only.** Speaking out loud still needs your approval, every time.
 - **Only this meeting.** Automatic posts use only what was said in this meeting. A point drawn from your notes or files still raises its hand and waits for you.
-- **Sparing.** At most one post every three minutes, and ten in a meeting.
+- **At your coach's pace.** When Rebel isn't busy speaking or answering, it posts the points your coach offers for the room. Your coach looks for one every two minutes, unless its own instructions set another pace, and also when someone asks a question or a decision is made.
 - **Anyone can stop it.** The first time it is turned on, Rebel tells the room in the chat; anyone who types or says "stop" with its name turns the switch off.
 - **Your coach's own hello.** If your live coach's instructions have a section headed **Welcome message**, Rebel posts that text as its hello instead of the standard one, followed by the line about how to stop it. A chat message has room for about 500 characters, so a longer welcome is shortened.
 
