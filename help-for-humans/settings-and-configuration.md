@@ -142,7 +142,7 @@ Use **Settings → Privacy & Safety** for:
 - **[What goes in your Actions](rebel://settings/safety#actionsRules)** — see how Rebel decides which Actions and updates to file, and edit your own guidance
 - **[What Rebel can do](rebel://settings/safety#approvalAuthorityLedger)** — one table with a status per service. Open a service's details for its saved permissions, permanent blocks and each action's level.
 - **Saving to Spaces** — your saving preferences are lines in [Safety Rules](rebel://settings/safety#safetyRules); edit them there.
-- **Saved folder choices** — folders you've allowed or blocked for reading, listed under **What Rebel can do**; they apply on the computer where you made them
+- **Saved folder choices** — find and remove folder permissions and blocks from this computer and your connected cloud chats under **What Rebel can do**
 - **Privacy Mode** — a temporary master switch for extra caution on sensitive work
 - **What Rebel can do → Recent activity** — a record of what Rebel has done
 - **Privacy and data cards** — how your data is stored and used
