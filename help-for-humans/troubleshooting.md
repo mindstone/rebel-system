@@ -382,7 +382,7 @@ When reporting an issue, include:
 
 ### Report a Bug
 
-Tell Rebel. Say "report a problem" in any conversation, or choose **Report a problem** from a conversation's menu or the **Feedback & bugs** window. Rebel asks what happened, then shows you the report on a card. Change anything you like, add a screenshot, and press **Send**. Nothing goes before that. If Rebel can't reply, you can fill in the same report yourself, right there in the conversation.
+Tell Rebel. Say "report a problem" in any conversation, or choose **Report a problem** from a conversation's menu or the **Feedback & bugs** window. Rebel asks which conversation it was in (unless it already knows), what happened, whether you have a screenshot and how much it gets in your way, then shows you the report on a card. Pictures you paste into that conversation are already on it. Change anything you like and press **Send**. Nothing goes before that. If Rebel can't reply, you can fill in the same report yourself, right there in the conversation.
 
 After an error, Rebel may also offer **Send report** in the conversation — open its **i** panel to see what goes, choose **Tell us more** to add to it first, or, if you share logs weekly, choose **Always send without asking**. In a Private Mode chat, **Send report** leaves the conversation out; to include it, choose **Tell us more** and tick the box yourself.
 
