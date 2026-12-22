@@ -15,7 +15,9 @@ Not sure where to start? While you have no apps, **Library → Apps** shows a fe
 
 To browse an app before opening it, press **Cmd+K** on Mac or **Ctrl+K** on Windows and Linux to open [Find](rebel://library/rebel-system%2Fhelp-for-humans%2Fquick-open.md), then select the app for its live preview. Choose **Open app** to use it. Previewing an app does not run an update scheduled for when you open it.
 
-Ask for a small change to an app you saved from a view, and Rebel changes just that part, leaving the rest as you set it. In a checklist you tick in the app, your ticks stay when the app updates itself, and **Undo** takes back your last one. A checklist from a file or connected source shows the progress recorded there. To update it, edit the source or ask Rebel to tick things off.
+In an outline, mind map, timeline or table Rebel made, select an item and edit it right in the app. Your changes save as you leave each field. **Refresh** keeps your edits when their items are still there, and **Undo** can still take back your last change. For an outline or checklist from a file or connected app, edit the source or ask Rebel to change it there.
+
+Ask Rebel for a small change to a saved app, such as adding an Owner column to a table. It changes just that part, leaving the rest as you set it. You can ask Rebel to take back a column it added.
 
 Rebel can make a list you clear item by item, in a conversation or a saved app, on your computer, on the web or on your phone. Each open item has a button you can use to ask Rebel to do something, such as draft a reply, snooze it or archive it.
 
