@@ -255,6 +255,8 @@ On your phone or in your browser, open an Action to start it or assign it to a R
 
 **Connected tools on mobile:** Your desktop connections are synced to your cloud instance, so Rebel on mobile can use the same connected services without making you set them up again.
 
+**Model connection errors:** If a reply fails on your phone or in the browser, the error card can show the provider, saved model profile, model, and key or subscription label used for that reply. Use those details to identify the connection. To switch connections, open **Settings → Agent & Voice** on your main computer.
+
 **Summary of the work:** After an answer involving research or actions, a summary card shows what Rebel did and delivered, just as on your computer. Tap **See the work** to inspect the recorded steps. Where available, a step shows the model and thinking level Rebel sent. If Rebel tried more than once, open **Earlier requests** on that step in the browser, or tap the level on your phone, to see the earlier tries. Stopped work says **Work stopped** and keeps the steps so far; plain replies have no card.
 
 **Exploring views:** In the browser, click or tap a chart bar, point, slice or table row to see its value, then choose a suggested question to ask Rebel about it. Amount flow views offer the same questions on phone and web. In a table you can change, clicking a row opens it for editing instead; use its **Ask Rebel** button to ask about it. Shared views let you inspect values only.
