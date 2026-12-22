@@ -8,17 +8,64 @@ What's new in Rebel. We ship fast, so there's always something.
 
 ### Improvements
 
+- Say yes to an app once and Rebel remembers, even after you ask it to change that app. If a colleague changes the app, Rebel still asks. Trust is lovely, but it isn't hereditary.
+
+- Your first notes and apps appear sooner in the Library while Rebel keeps looking through your folders.
+
+- Rebel's window opens sooner on a big account: it no longer waits for your calendar check, and reads a large Inbox once instead of three times.
+
+- Ask Rebel to set a meeting's coach, or name a coach in your prep instructions and Rebel fills it in before the meeting. A coach you picked yourself always wins; Rebel knows its place.
+
+- Settings → Meetings now has **When your coach has a point for everyone**: **Ask me first**, or **Post in chat freely** in every meeting where it joins in. Saying anything out loud still waits for you, and anyone in the meeting can still tell it to stop.
+
+- With **Post in chat freely** on, your meeting coach now posts at its own pace instead of a fixed one every three minutes and ten a meeting. A coach that says less is still welcome to; that's now up to its instructions.
+
+- In Calendar, a meeting with no coach picked now names your default coach from Settings, since that's who will coach it. Pick **No coach** in its menu to skip coaching for that meeting.
+
+<!-- feature: old-always-choices-retired | detail: Very old Always choices that Rebel could no longer match to a tool are dropped instead of repaired, and the Settings list of inactive old rules is gone. People who had one are asked once more per tool and can choose Always again. -->
+- If you have used Rebel since its early days, it may ask once more about a tool you had set to Always: a few very old choices could no longer be matched, so we retired them instead of keeping a list of things that did nothing. Choose Always again and it sticks. Settings has one less list to puzzle over.
+
+- Each Role in Squadron now has its own **Can act** switch, so one Role can get on with its work while another sticks to advice. Every Role starts as advice only, so turn on the ones you want. **Chief of Staff can act** now covers only what Chief of Staff does itself. If you have Roles in Squadron, you can now choose one for an Action even when all of them only advise.
+
+- Review one draft at a time in Inbox. Edit it, approve the send if needed, and move on once it’s sent.
+
+- Charts and tables can now come with what-if controls. Nudge a slider or tick a box and Rebel redraws the numbers, no spreadsheet surgery required. Where Rebel adds one, a small line under a tick box says what you get with it unticked, so there's no guessing. Works on your phone too. In a saved App, your change is saved to the App; if the save needs your OK or can't go through, the conversation that opens tells you what happened to it.
+
 - When you put your name to a bug report, your own email, name and file paths now stay readable in it, so we can tell which problem is yours. Everyone else's details, along with passwords and keys, still get the black marker.
 
 - **Clearer Space removal guidance** — When Rebel is still setting up or changing how a Space syncs, it tells you to wait and try Remove again.
-
-- With Post in chat without asking on, your meeting coach now posts at its own pace instead of a fixed one every three minutes and ten a meeting. A coach that says less is still welcome to; that's now up to its instructions.
 
 - Rebel on a server you run yourself now compresses its replies, so the web app loads faster on slow connections.
 
 - In Library notes on your phone, tap a marked name to choose which person it means. You can undo the choice from the same note.
 
 ### Fixes
+
+- A notetaker booked the day before no longer gives up on the meeting's transcript at the first hiccup: Rebel keeps trying for a full day after the meeting, not after the booking.
+
+- Charts in apps Rebel builds for you now draw even when the app's code forgets to say "this is a chart". Some showed "This chart can't be drawn" instead. Apps you've already saved are fixed too, with nothing to rebuild.
+
+- Your first-week and graduation celebrations now turn up reliably. We’ve sorted out the invitations.
+
+- When Rebel can confirm your meeting notes were saved, a late error no longer makes them look unfinished. If notes really do fail, Retry now works on that same meeting. Before, it could wander off and pick a different one.
+
+- Rebel no longer holds on to old copies of your conversation list while a window stays open, so its memory use stays level through the day instead of creeping up.
+
+- On the desktop, if Rebel has trouble saving the end of a reply, its backup save now keeps both the work it did and any error notice.
+
+- A file conflict waiting for your choice no longer has Rebel re-reading your whole Library every half minute. It now checks every few minutes and hears from the cloud the moment you choose, so your laptop gets a quieter afternoon.
+
+- Tools start faster on busy computers, and Rebel no longer says your connectors are back when you hadn't connected any.
+
+- When Rebel matches two recordings of the same call, say from Notetaker and your own recorder, it keeps both transcripts in one meeting, even if one recorder started late. Two meetings in a row still stay two.
+
+- When your voice recorder syncs again, recordings Rebel already saved for you are no longer saved a second time. Once is plenty.
+
+- Rebel stays responsive while it works in the background: reading a big mailbox leaves room for whatever else you are doing, and checking a large Library no longer freezes the window.
+
+- Rebel on your phone and on the web now tells you when it answered without planning first, and why, for example because the model that plans its work was paused or not connected. They used to keep quiet, which is no way to break news.
+
+- Ask Rebel to send a draft email and you can review it in Drafts if it needs approval. Send steps aside until you decide.
 
 - Research Hub no longer opens with a note about things it can't do any more. It was brand new. It had nothing to be nostalgic about.
 
@@ -70,6 +117,8 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - The memory card counts the notes Rebel saved and stops calling ordinary files memories.
 
+- When Rebel sets aside a pending memory it couldn't read, Library > Memory now says when it was staged instead of "a while ago", even if that was a minute ago.
+
 - A meeting transcript you paste into a chat now gets its meeting record, mind map and notes, like any other. And Rebel no longer says it made them before it has.
 
 - Cloud settings shows the next step when connected services are missing sign-in details. If the cloud already has data and nothing is sent, Rebel keeps the unfinished work and help visible.
@@ -77,6 +126,8 @@ What's new in Rebel. We ship fast, so there's always something.
 - On web and phone, Rebel now tells you to open Connector settings on your computer.
 
 - Ask for "just the text" and you now get it straight away, instead of Rebel quietly going off to work out what you meant first.
+
+- In a reply's Details, the note under each step now says what will count as done, instead of guessing the result before anything has run.
 
 - An automation you only run by hand no longer promises to run again at its next scheduled time when it didn't finish. It never had one; it now points you to Retry.
 
@@ -95,6 +146,12 @@ What's new in Rebel. We ship fast, so there's always something.
 - When Rebel has the connection details, model errors show which connection failed and what you can do next. A provider billing refusal pauses waiting work only when Rebel confirms the connection has run out of credit or reached its usage limit.
 
 - Closing the rating box by accident no longer throws away your half-written note. It waits for you until you send it.
+
+- With a model running on your own computer, titles, safety checks and memory updates no longer time out while they wait their turn behind your reply.
+
+- Ask Rebel how much room your cloud has and it now quotes the same figures Settings shows, rather than its own slightly rosier sums.
+
+- Agree your onboarding plan in the small hours and that day's sessions now start that day, not a week later. Rebel no longer asks you to approve deleting what it just made.
 
 ## v0.4.114 — Dec 21, 2026
 
