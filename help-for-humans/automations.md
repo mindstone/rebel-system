@@ -218,7 +218,7 @@ Automations also respect the price of the model you chose for them: if one outgr
 
 If an automation fails three times for a problem you can fix, Rebel gives you one notice with a route to the fix. A busy company AI provider is different: scheduled runs can spend up to 15 minutes retrying, so results may arrive later. A longer busy spell can still make the run fail.
 
-When a failed run offers **Ask Rebel**, you'll find it next to **Retry**. On a notice about a missing skill or connector, it's next to **Dismiss**. Rebel fills in the details and you send the message. Problems with your AI provider or internet connection have their own fixes.
+**Retry** on a meeting's failed notes tries that same meeting again. If its notes turn out to be saved already, Rebel writes nothing new, and the failed run then reads “fixed since”. When a failed run offers **Ask Rebel**, you'll find it next to **Retry**. On a notice about a missing skill or connector, it's next to **Dismiss**. Rebel fills in the details and you send the message. Problems with your AI provider or internet connection have their own fixes.
 
 ### It shows under “Couldn't load”
 
