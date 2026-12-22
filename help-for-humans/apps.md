@@ -61,6 +61,12 @@ A chart can mix kinds. Ask for what you want to see, such as "bars for each regi
 
 In a chart or table view, click or tap a bar, point, slice or row to see its value, then choose a suggested question to ask Rebel about it. You can do the same with an amount in a flow view. Rebel opens the answer in a conversation about your choice. Shared views show the value only.
 
+## Try a what-if
+
+Ask Rebel to add [what-if sliders or tick boxes](rebel://library/rebel-system%2Fhelp-for-humans%2FRebel-interface.md#views-you-can-work-with) to a chart, table or dashboard. In a saved App, including one you've pinned, changing a control opens a new conversation where Rebel recalculates and tries to save the result back to the App. Once it's saved, reopen the App to see the new scenario.
+
+If the save can't finish, say it needs your approval or the App can't be changed, Rebel shows the recalculated view in that conversation when it can, and otherwise tells you why not. The controls work the same on your computer, phone and web. In a public shared copy, these controls are shown for reference only.
+
 ## Share an app
 
 To show an app to anyone, choose **Share** on its page. You get a link that people can open in any browser. For most apps it's read-only and updates by itself whenever the app does. An app that runs its own code is shared as a copy, with the data it has saved: guests can use it, their changes stay on their screen and never reach you, and the copy doesn't update by itself (choose **Share** on the app again, then **Update link**, to replace it at the same address). Before you make the link, the **Share** box runs that copy with its saved data, so you can try what guests will get; anything you change there stays in the preview, and links in it open only on the shared page. You can also ask Rebel in a conversation to share an app, and it gives you the same link; see [Share apps](library://rebel-system/help-for-humans/Rebel-interface.md). To let your team use the app, move or copy it into a shared [Space](library://rebel-system/help-for-humans/spaces.md), a folder you share with your team, through the Library's sharing action. Each person uses their own sign-ins for Connectors, the accounts you link to Rebel, such as your calendar or email; sharing an app never shares your accounts. If you've connected more than one account for a connector, say two email accounts, an app can use each of them, or just the one you pick. An app may keep personal data for each viewer or shared data for everyone in that Space.
