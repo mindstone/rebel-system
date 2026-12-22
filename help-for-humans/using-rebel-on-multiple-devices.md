@@ -89,7 +89,7 @@ With **Enable cloud auto-update** turned on, Rebel can install its own updates i
 - Start a **new** conversation
 - Use the message composer to **type and send** messages (including voice input and attachments on mobile)
 - Manage **Actions** — the tab for requests and files needing your attention
-- With Squadron on, choose **Who does this** for an Action before or after it starts ([Actions](actions.md))
+- Use **Who does this** on an Action to choose the Role that handles the task. See [how to let a Role start its tasks automatically](cloud-continuity-and-mobile.md#what-works-on-mobile-and-browser).
 - Review conflicting file copies in **Actions**, choose either version or keep both, even while your laptop is off
 - Read an Action's **Earlier draft**, kept when you edited its draft on two devices that couldn't sync and the newer edit won ([Editing an item](actions.md#editing-an-item))
 - Read Chief of Staff's weekly review of your Actions under **This week's review**
