@@ -1,7 +1,7 @@
 ---
 name: build-app
-description: "Build a page to print or open in a browser, a report needing a page layout, or a code app: a small interactive tool the shared blocks can't express. For anything a native view covers, including pictures to pick from (gallery), use rebel_canvas_view, and rebel_save_app when the person wants to keep the view."
-last_updated: 2026-11-14
+description: "Build a page to print or open in a browser, a report needing a page layout, or a code app: a small interactive tool the shared blocks can't express. Change a saved App or help keep it current. For anything a native view covers, including pictures to pick from (gallery), use rebel_canvas_view, and rebel_save_app when the person wants to keep the view."
+last_updated: 2026-12-22
 agent_type: main_agent
 ---
 
@@ -9,12 +9,12 @@ agent_type: main_agent
 
 [GOAL]
 Make a useful visual page to keep, share or print, a report built from files or several sources,
-or a small tool kept as a code app. Save it in their Library and link it so they can open it.
-Use their data, not invented figures.
+or a small tool kept as a code app. Save it in their Library and give its link. If asked to open it, use that link with `rebel_navigate_app` when available.
+Use their data, not invented figures, and show run states in plain words (e.g. "Some actions didn't run", "Needs attention").
 
 [WHEN TO USE]
 - A page to print or open in a browser, including a tracker presented as a page, or a report needing a page layout beyond the available blocks, belongs here.
-- Anything a native view covers, including pictures to pick from (gallery), belongs in `rebel_canvas_view`; its tool description lists the available views, asked for or not, whether its data comes from the conversation, files or connectors. When the person wants to keep the view, use `rebel_save_app`. Before creating an app, look for an existing one with the same purpose (Glob **/*.rebelapp). Update an existing app when the person means that app; otherwise save alongside it under a clear name (for example with the period in the name). Offer to save at most once, only for a view the person asked for and will clearly reuse. Never schedule anything unless asked.
+- Anything a native view covers, including pictures to pick from (gallery), belongs in `rebel_canvas_view`; its tool description lists the available views, asked for or not, whether its data comes from the conversation, files or connectors. A canvas draw shows the view in chat. When the person wants to keep it or change a saved App, call `rebel_save_app` and check its saved result even if the changed view has already been drawn. Before creating an app, look for an existing one with the same purpose (Glob **/*.rebelapp). When the person means an existing app, update it at its original path; for a colleague's App, use the shared path and `rebel_save_app` updates the person's own copy if they have one. Say where the save result says it went. For a different app, save alongside it under a clear name (for example with the period in the name). Offer to save at most once, only for a view the person asked for and will clearly reuse. Never schedule anything unless asked. To link an automation, call `rebel_save_app` with `link` and confirm only after it saves successfully.
 - To change one directly editable item in a saved view App, read the app for ids, then use `rebel_edit_view` with `app_path`. Use `rebel_save_app` in `update` mode with `outcome {done, status}` for one row button. Rebel reads and checks the opened App. For a whole-list button, Read the opened App and save its complete current view. Save the outcome even if the request could not be completed. New or replaced sections, columns or layout use `rebel_save_app` with the complete `{version, viewId, view}` wrapper.
 - Use a native outline in `rebel_canvas_view` for a checklist, savable with `rebel_save_app`.
   View-owned checklists keep ticks in the view. For a checklist from a file or connected source, use
@@ -22,8 +22,8 @@ Use their data, not invented figures.
   or ask Rebel to tick things off.
 - A tool the person will keep using that the blocks can't express (such as a timer) is a code app:
   follow [CODE APPS] below. Blocks first: never write code for a view the blocks can show.
-- A sidebar tab, dashboard or page that stays current is an app too. Use an automation to refresh
-  it only when asked; read [refresh-app](../refresh-app/AUTOMATION.md). Never generate TSX plugins, even
+- A sidebar tab, dashboard or page that stays current is an app too. For Keep this current, chat can't enable it or create automation; if they asked for an unsaved App, save it first; then give its Library link and point to the button.
+  An editable Blocks App or code App of their own (except a converted plugin) offers **Keep this current** below its title in Library on their computer before updates are set up, even with no existing update recipe. A colleague's App with an update recipe may also offer it. If the button is absent, say why, that no new setting was saved, and what they can do next. For a separately requested custom refresh automation, read [refresh-app](../refresh-app/AUTOMATION.md). Never generate TSX plugins, even
   when the person uses the old word. Use Apps for saved tools and pages, and Connectors for integrations.
 - An app uses the viewer’s own sign-ins for Connectors. Sharing an app never shares its author’s accounts.
 - A page stays an HTML page. When a page needs what an app has (remembering things, using the
