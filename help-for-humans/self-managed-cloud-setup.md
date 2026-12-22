@@ -55,15 +55,15 @@ You'll need:
 
 ### What It Costs (Roughly)
 
-Fly bills you directly. As of April 2026, typical costs are:
+Fly.io bills you directly. These monthly estimates assume the cloud runs full-time and include 50 GB of storage.
 
-- **Storage:** about **$0.15/GB/month**. A default Rebel instance uses ~15 GB of storage, so roughly **$2-3/month** in storage.
-- **Server:** from about **$1.94/month** for the smallest shared-CPU machine. Rebel sizes the machine adaptively based on your workspace.
-- **Total:** expect around **$4-8/month** for typical use.
+- **Standard:** about **US$34.29/month**.
+- **Faster:** about **US$73.50/month**.
+- **Heavy work:** about **US$139.50/month**.
 
-> Prices can drift. The Cloud Sync panel in Rebel shows you an up-to-date estimate for your chosen volume size before it provisions anything.
+Prices vary by region. These estimates use [Fly.io pricing](https://fly.io/docs/about/pricing/) checked on 22 Dec 2026. Cloud settings shows an estimate for the performance and storage you choose before setup.
 
-When you increase storage, Rebel's confirmation explains that Fly.io bills the **full volume size each month**, not just the space your files use. Without a payment card on the Fly.io account, storage stops at **20 GB**.
+Fly.io charges US$0.15 per GB per month for the full storage size, even if the cloud is stopped. Fly.io requires a payment method for more than 20 GB.
 
 ### What Rebel Creates on Your Fly Account
 
@@ -314,5 +314,5 @@ In your [Fly dashboard](https://fly.io/dashboard). You'll see one app named `reb
 - **SSO command:** `fly tokens create org --org <your-org-slug>`
 - **Fly dashboard:** [fly.io/dashboard](https://fly.io/dashboard)
 - **Billing page:** [fly.io/dashboard/personal/billing](https://fly.io/dashboard/personal/billing)
-- **Typical cost:** $4-8/month for normal use
+- **Typical cost:** About US$34.29/month for Standard running full-time with 50 GB of storage. Prices vary by region.
 - **Updating the cloud build:** `flyctl deploy --app <your-app>` (or switch to Managed and back)

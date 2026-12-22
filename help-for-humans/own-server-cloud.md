@@ -28,7 +28,7 @@ Rebel needs three things from you: the server's **address**, a **user name** (us
 
 ### What It Costs
 
-Your hosting provider bills you directly; Mindstone doesn't. As a guide, in December 2026 Hetzner's smallest suitable server in Germany (2 GB of memory, 40 GB of disk) cost about **€6 a month** including VAT. The same size costs more in some other regions and with other providers. For comparison, a typical Fly.io cloud costs around $4-8 a month.
+Your hosting provider bills you directly; Mindstone doesn't. As a guide, in December 2026 Hetzner's smallest suitable server in Germany (2 GB of memory, 40 GB of disk) cost about **€6 a month** including VAT. The same size costs more in some other regions and with other providers. For comparison, a Fly.io cloud on Standard costs about US$34.29 a month when running full-time with 50 GB of storage. Fly.io prices vary by region.
 
 Prices change, so check your provider's own price list.
 
@@ -78,7 +78,7 @@ After the move, **pair your phone again** so it can reach the new address. Choos
 
 ### Starting from Mindstone Cloud
 
-If Mindstone runs your cloud today and you'd rather run it on a server you rent or own, for example for more power or disk space, you can get there in two moves. The stop in between is a cloud in your own account with Fly.io, a hosting company that bills you directly (typically around $4-8 a month, for as long as you keep it). If you're happy on Mindstone Cloud, you don't need to do any of this.
+If Mindstone runs your cloud today and you'd rather run it on a server you rent or own, for example for more power or disk space, you can get there in two moves. The stop in between is a cloud in your own account with Fly.io, a hosting company that bills you directly. Standard running full-time with 50 GB of storage costs about US$34.29 a month. Prices vary by region. If you're happy on Mindstone Cloud, you don't need to do any of this.
 
 1. **Move to Fly.io.** Go to **Settings → Workspace → Cloud sync**, choose **Move your cloud** and pick **Your Fly.io account**. [Self-Managed Cloud Setup: Fly.io](rebel://library/rebel-system%2Fhelp-for-humans%2Fself-managed-cloud-setup.md) explains how to get an account and an access token. Files larger than 7 MB, and images, PDFs and other non-text files that are only in your cloud and not on this computer, may be left behind. They aren't deleted: Rebel keeps your Mindstone Cloud.
 2. **Check that everything arrived.** Look through your conversations and files. If something is missing, it's still in your Mindstone Cloud. Once you're sure you have everything, choose which cloud to keep on the same **Cloud sync** page. Until then both clouds may run your scheduled automations, so a daily summary could arrive twice, for example.
