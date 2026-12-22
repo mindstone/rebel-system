@@ -75,7 +75,7 @@ When saving or moving an app, choose any Space you can write to. Your Private Sp
 
 ## Remove an app and bring it back
 
-On your computer, choose **Remove** on an app's Library card or row, or in its open header. **Undo** brings it straight back; later, open **Library → Removed from Rebel** and choose **Restore**. The app keeps its saved data.
+On your computer, choose **Remove** on an app's Library card or row, or in its open header. **Undo** brings it straight back; later, open **Library → Removed from Rebel** and choose **Restore**. The app keeps its saved data. If the app keeps itself current, removing it stops its updates, and bringing it back starts them again.
 
 See [Remove and restore Library items](rebel://library/rebel-system%2Fhelp-for-humans%2Fremove-and-restore-library-items.md) for what happens to its shortcut on the Home screen and how restoring works in folders you share.
 
