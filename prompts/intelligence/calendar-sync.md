@@ -29,6 +29,9 @@ You are syncing the user's calendar to populate the meeting cache.
      * location field (often contains Zoom/Teams links)
      * description field (scan for zoom.us, meet.google.com, teams.microsoft.com URLs)
    - participants: List of attendee names/emails (OMIT if empty - do NOT pass null)
+   - invitedEmails: Email addresses of every invitee, whatever their answer (accepted, declined, tentative or unanswered). Omit the calendar's own address.
+   - participantNamesByEmail: A map of provider-paired addresses to display names for all invitees, including the calendar account if named. Use actual provider data, never guess a name or email.
+   - calendarAccountEmail: Address of the connected calendar account queried for this event (which may differ from the organiser). Omit if unknown.
 
 3. Call rebel_meetings_sync (from RebelMeetings MCP) with:
    - meetings: Array of all meetings found
