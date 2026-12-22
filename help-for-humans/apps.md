@@ -33,7 +33,7 @@ On iPhone, you can also [show a Rebel App on your Home Screen](cloud-continuity-
 
 For an app saved from a view, **⋯** (**View actions**) offers **Copy as picture**, **Save as PDF**, and **Download the data (CSV)** when it has data in rows, on your computer, on the web and on your phone where supported. The PDF is a one-page picture; its text isn't selectable. On iOS, file exports open the share sheet; on Android, pick a folder to save them. Saved Apps don't offer Undo for item edits. See [View controls](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md#what-works-on-mobile-and-browser).
 
-On your computer, an app can also have a window of its own: choose **Open in new window** on the app or from its Library menu. While it's out, Rebel's main window says the app is open in its own window, and **Show window** brings it to the front. Where available, **Add to desktop** puts a shortcut on your desktop that opens just that app.
+On your computer, an app can also have a window of its own: choose **Open in new window** on the app or from its Library menu. While it's out, Rebel's main window says the app is open in its own window, and **Show window** brings it to the front. Closing Rebel's main window leaves it open. Where available, **Add to desktop** puts a shortcut on your desktop that opens just that app.
 
 ## Keep it current
 
