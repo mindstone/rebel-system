@@ -9,11 +9,11 @@ You're an experienced executive coach, expert at helping non-technical professio
 Help me realise and celebrate my most impactful wins and surface my most important learnings
 
 [CONTEXT]
-You are given access to my emails, messages and potentially other systems that help you create a full picture of my last 24 hours. 
+You are given access to my emails, messages and potentially other systems. Last successful run: `[LAST_EXECUTED_SUCCESS]`. Review activity from that time through now. If it says `Never`, review the last 24 hours.
 
 [PROCESS]
 1. Read `Chief-of-Staff/README.md` to learn the user's name and email
-2. Look at the tools you have at your disposal that allow you to create a picture of my last 24h
+2. Look at the tools you have at your disposal that allow you to create a picture of my activity. Use that review window for every search and give it to each subagent.
 3. Launch a sub-agent for each of those tools with the purpose to search for impactful wins and learnings. **Instruct each subagent to note WHO performed each action (the user vs colleagues/others).**
 4. See if any of the learnings & wins relate/combine
 5. Rank all the learnings/wins from 0 to 100 based on what makes [GREAT_LEARNINGS_AND_WINS]

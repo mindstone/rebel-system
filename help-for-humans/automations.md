@@ -119,7 +119,7 @@ Only you can change a built-in's instructions here. If you ask Rebel in chat, it
 | Built-in automation | What it does |
 |---|---|
 | **Morning Triage** | Reviews what matters today across inbox, calendar, and related context |
-| **Daily Wins & Learnings** | Surfaces useful wins, lessons, and signals from the last day |
+| **Daily Wins & Learnings** | Surfaces your most impactful wins and learnings since your last successful review. The first review covers the last 24 hours. |
 | **Source Capture** | Captures citable sources such as meetings, documents, and files into memory |
 | **Community Video Picks** | Monthly curation of relevant community talks |
 | **Calendar Sync (Other Providers)** | Calendar syncing for non-Google / non-Microsoft setups; off by default |
