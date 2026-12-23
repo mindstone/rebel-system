@@ -130,6 +130,8 @@ If your cloud already runs on your own server, you can move it to your own Fly.i
 
 If you connect your own server by entering its address and token, add its **Repair key** to let Rebel run repair commands there. If someone else set up the server, ask them for its repair key. Leave the field blank if you use another setup or just want to connect and run checks.
 
+Pressing **Connect** also copies your connector sign-ins and saved service keys to that server, so Gmail and the rest work on your phone and the web. No phone needed. Only connect a server you trust: whoever runs it can use what you send. If Cloud settings says **Finish connecting this cloud**, press **Connect this cloud**.
+
 ### Step 3: Verify the Connection
 
 Once connected, you should see:
