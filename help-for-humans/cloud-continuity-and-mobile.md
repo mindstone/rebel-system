@@ -307,13 +307,13 @@ On Home, **Act on** can show how many approvals are waiting and when the oldest 
 
 On Rebel Home, open an App’s **⋯** menu, choose **Add to home screen**, and tap the size you want. Rebel shows the picture and the steps to finish. You can also choose **Rebel App** in your iPhone’s widget gallery and add **Small**, **Wide**, or **Large**. It starts with the first App on Rebel Home at that size, or the first other App if there is none on Home. To keep a particular App, touch and hold the widget, choose **Edit Widget**, then **App** and select it. The list shows Apps on Rebel Home at that size first, followed by other Apps that offer that size. An App has a small picture beside its name once your iPhone has shown it at that size. App widgets need iOS 17 or later.
 
-The widget shows a picture and when it was drawn. It can refresh while Rebel is closed, and tapping it opens the App in Rebel. Anyone who can see your Home Screen can see the picture.
+The widget shows a picture and when it was drawn. It can refresh while Rebel is closed, and tapping it opens the App in Rebel. If it says **Needs your OK**, tap it to see what the App asks for. Anyone who can see your Home Screen can see the picture.
 
 ### Show a Rebel App on your Android Home screen
 
 On Rebel Home, open an App’s **⋯** menu, choose **Add to home screen**, and tap the size you want. Your phone asks whether to add it, or Rebel shows you the steps to add it by hand. You can also open your phone’s widget list, find **Rebel**, and add **Rebel App** in the small, wide, large or across size. Tap an App’s picture to choose it. To pick a different App later, touch and hold the widget and choose its reconfigure or settings option if your launcher offers one; otherwise remove the widget and add it again.
 
-The widget works like the iPhone one: it shows a picture and when it was drawn, refreshes while Rebel is closed, and opens the App in Rebel when you tap it. Widgets don't show on the lock screen. If you sign out, the widget says **Signed out** and stops showing the picture.
+The widget works like the iPhone one: it shows a picture and when it was drawn, refreshes while Rebel is closed, and opens the App in Rebel when you tap it. Widgets don't show on the lock screen. If the widget says **Needs your OK**, tap it to see what the App asks for. If you sign out, the widget says **Signed out** and stops showing the picture.
 
 
 ---
