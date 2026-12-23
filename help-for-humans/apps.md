@@ -31,7 +31,7 @@ To give an app the whole window, choose **Full screen** on the app, or use the e
 
 Some apps also have a widget that shows just what matters at a glance. On such an app, **Show as** switches between **Full** and the sizes the app offers. Ask Rebel to give an app a widget or to change which sizes it offers. On Home, use a card's **Resize** to ask Rebel to make a layout for the size you choose. See [Homepage](library://rebel-system/help-for-humans/homepage.md).
 
-On iPhone, you can also [show a Rebel App on your Home Screen](cloud-continuity-and-mobile.md#show-a-rebel-app-on-your-iphone-home-screen).
+You can also show a Rebel App on your phone's home screen: see the steps for [iPhone](cloud-continuity-and-mobile.md#show-a-rebel-app-on-your-iphone-home-screen) and [Android](cloud-continuity-and-mobile.md#show-a-rebel-app-on-your-android-home-screen).
 
 For an app saved from a view, **⋯** (**View actions**) offers **Copy as picture**, **Save as PDF**, and **Download the data (CSV)** when it has data in rows, on your computer, on the web and on your phone where supported. The PDF is a one-page picture; its text isn't selectable. On iOS, file exports open the share sheet; on Android, pick a folder to save them. Saved Apps don't offer Undo for item edits. See [View controls](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md#what-works-on-mobile-and-browser).
 
