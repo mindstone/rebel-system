@@ -1,6 +1,6 @@
 ---
 description: "How to schedule recurring or event-triggered work in Rebel, including built-in automations, transcript triggers, meeting and calendar automations, and run status meanings"
-last_updated: "2026-12-18"
+last_updated: "2026-12-23"
 ---
 
 # Automations
@@ -87,6 +87,10 @@ A few details matter:
 - In a web or phone chat, state your time zone for wall-clock schedules (for example, “weekdays at 9am, Europe/Berlin”). Otherwise the cloud machine's time zone is used.
 - Before a scheduled run starts, Rebel asks your cloud whether it has already run, so one run doesn't happen in two places. That stops almost all repeats, but it can't promise every run succeeds or that an outside action, like a sent email, never repeats.
 - If this computer cannot reach its cloud, Computer first work can wait even when this computer is awake. That includes when you're signed out of your cloud or a network blocks it. Your cloud can run it only if it already has this computer's automations; otherwise the run may be skipped once it has waited too long. This computer won't run it without hearing from your cloud, in case your cloud already did. Computer only work never waits for your cloud.
+
+## Start an automation from a form
+
+Share an app that has a form in it, and choose which automation the form starts. It runs in your cloud, so an automation set to **Computer only** can’t be used. To find the runs a form started, open the conversation list’s filter and choose **Show → Automations**. See **Share apps** in [Rebel interface](library://rebel-system/help-for-humans/Rebel-interface.md).
 
 ## Transcript event triggers
 
