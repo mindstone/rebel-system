@@ -155,6 +155,8 @@ The Homepage is your landing surface — the screen you see when you open Rebel,
 
 At the bottom, find quick links to "What's New", the community, and help. See [Homepage](library://rebel-system/help-for-humans/homepage.md) for the full guide.
 
+When a saved app on Home reads from a connected account, it asks for access if it needs it. See [Keep an app current](rebel://library/rebel-system%2Fhelp-for-humans%2Fapps.md#keep-it-current).
+
 ### Calendar
 
 **Calendar** shows your meetings across all your calendars by **Day**, **Week**, **Month**, **List** or **Table** on your computer and the web. On your phone it shows **Day**, **Week** and **Month**; adding, moving and resizing events, and hiding calendars, are done on your computer or the web.

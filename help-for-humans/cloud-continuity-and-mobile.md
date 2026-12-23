@@ -275,6 +275,8 @@ When Rebel has prepared its email or message, **Send** sends it as shown, as on 
 
 **Finding files:** Open **Files** and search by filename; matches from your Spaces come first. Below search, choose a Space or **Browse all files**. Use Back to return the way you came. Wide document tables scroll sideways.
 
+**Opening apps:** An app built to read your connected accounts can fetch fresh data on your phone or in the browser. If something the app asks to do needs your approval, the app says so and shows **Review approval**: press it to answer right there, without leaving the app. The same card also waits under **Needs your OK** in the **Actions** tab on your phone and on the **Approvals** page in the browser. See [Apps](rebel://library/rebel-system%2Fhelp-for-humans%2Fapps.md#keep-it-current).
+
 **Projects:** **New project** and **Open project** on Inbox and Calendar work on your phone and in the browser as on your computer. See [Projects](projects.md).
 
 **Meeting coach:** In the browser, Calendar lets you choose a live coach for an upcoming meeting, as on your computer. Coaching itself runs while Rebel is open on your computer. See [Choose a coach for a meeting](meetings-and-notetaker.md#choose-a-coach-for-a-meeting).

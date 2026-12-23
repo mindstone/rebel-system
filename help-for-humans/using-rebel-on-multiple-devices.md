@@ -1,6 +1,6 @@
 ---
 description: "What syncs — and what does not — when you use Rebel on more than one computer, or with the web and mobile companions"
-last_updated: "2026-12-03"
+last_updated: "2026-12-18"
 ---
 
 # Using Rebel on Multiple Devices
@@ -95,6 +95,7 @@ With **Enable cloud auto-update** turned on, Rebel can install its own updates i
 - Read Chief of Staff's weekly review of your Actions under **This week's review**
 - Edit and send drafts in the **Ready to go** section, the same cards as on your computer ([Actions](actions.md#viewing-and-executing)). Choose **Drafts** and review one message at a time. Your other drafts wait under Ready to go. Only a confirmed **Send** advances to the next draft. A draft stays in **Drafts** when sending needs approval or fails. If Rebel says it may already have been sent, check the original app before trying again. **Remove** takes a draft out of Drafts without sending it, and **Undo** brings it back.
 - Read and post to a shared Space's **Board**, reply in threads and add pictures ([The Space board](spaces.md#the-space-board))
+- Open saved apps and read fresh data from your connected accounts. See [Apps](rebel://library/rebel-system%2Fhelp-for-humans%2Fapps.md#keep-it-current).
 - Respond to **approval requests** (tool safety, memory writes, "Ask Rebel a question" moments)
 - Use Rebel from a browser as well as the mobile app
 

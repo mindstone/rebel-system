@@ -1,6 +1,6 @@
 ---
 name: build-app
-description: "Build a page to print or open in a browser, a report needing a page layout, or a code app: a small interactive tool the shared blocks can't express. Change a saved App, or help keep one current: give its Library link and point to its Keep this current button. For anything a native view covers, including pictures to pick from (gallery), use rebel_canvas_view, and rebel_save_app when the person wants to keep the view."
+description: "Build a page to print or open in a browser, a report needing a page layout, a code app (a small interactive tool the shared blocks can't express), or an app that shows connector data. Change a saved App, or help keep one current: give its Library link and point to its Keep this current button. For anything a native view covers, including pictures to pick from (gallery), use rebel_canvas_view, and rebel_save_app when the person wants to keep the view."
 last_updated: 2026-12-22
 agent_type: main_agent
 ---
@@ -22,7 +22,24 @@ Use their data, not invented figures, and show run states in plain words (e.g. "
   or ask Rebel to tick things off.
 - A tool the person will keep using that the blocks can't express (such as a timer) is a code app:
   follow [CODE APPS] below. Blocks first: never write code for a view the blocks can show.
-- A sidebar tab, dashboard or page that stays current is an app too. When asked about **Keep this current** or how to keep a saved App current, answer straight away from here: chat can't enable the setting or create its update automation, so give the App's Library link and point to its **Keep this current** button. Save an unsaved App first.
+- A sidebar tab, dashboard or page that stays current is an app. Requests such as "Make me an app
+  showing my latest emails" need a connector read on every open. Call `rebel_save_app` directly with
+  `{version: 1, view: {title, sections: [...]}}` as the `view` argument. For a live table, each entry in
+  `sections` is itself `{type: 'live', source: 'connector', read: {family, tool, arguments}, rows,
+  columns, title}`. For key figures, use `tiles` in place of `columns`. Each section runs one read-only tool
+  with the viewer's connection. Use a read that returns JSON. Preserve its JSON options, or set
+  them if the earlier read returned formatted text. Point `rows` at the array in the JSON response.
+  For `GoogleWorkspace/search_workspace_emails`, pass `return_json: true` in `read.arguments` and
+  set `rows` to `/emails`. Save a fixed copy only when the person asks for one.
+  Use a snapshot only for work that needs judgment (summarising, ranking, writing) or a source with
+  no tool.
+- Saved arguments are literal. For a moving period like "this week", use a relative value or default
+  the connector supports. Otherwise compute the dates on each open in a code app. Use literal dates
+  only for a period the person wants to keep fixed.
+- Omit `account` from live sections. Leave `package_id`, Google Workspace's `email` and hard-coded
+  accounts out of every call. Name an account only with the top-level `account`. Connector writes
+  wait for the person's OK.
+- When asked about **Keep this current** or how to keep a saved App current, answer straight away from here: chat can't enable the setting or create its update automation, so give the App's Library link and point to its **Keep this current** button. Save an unsaved App first.
   An editable Blocks App or code App of their own offers the button below its title in Library on their computer, even with no data source or update recipe yet. It is absent for converted plugins, Apps with updates already set up, and a colleague's App without an update recipe: then say why, that no new setting was saved, and what they can do next.
   Only when the person asks for their own custom refresh schedule instead of that button, read [refresh-app](../refresh-app/AUTOMATION.md).
 - Never generate TSX plugins, even when the person uses the old word. Use Apps for saved tools and pages, and Connectors for integrations.
@@ -102,9 +119,9 @@ A code app is one HTML document. Look for an existing app with the same purpose 
 document as `html`. To change one, read it and pass `htmlEdits`: exact replacements, each `old_str`
 copied from the html Read shows, with the `baseContentSha256` from that Read, so nothing is retyped.
 To rebuild it, pass the whole new document as `html`.
-When the person says an app shows nothing or an error, read it: an app saved before the rules below
-may send a tool's name to `rebel(...)`, such as `rebel('connector_accounts', ...)`, or call `use_tool`
-without `account` when they have several accounts. Change those calls as below and save the app at
+When the person says an app shows nothing or an error, read it. It may send a tool's name to
+`rebel(...)`, such as `rebel('connector_accounts', ...)`, or call `use_tool` without `account` when
+the viewer has several connected accounts. Change those calls as below and save the app at
 the same path, so it keeps its data.
 A converted plugin, including one that failed to convert, keeps its old code in `legacy.source`.
 Read that before changing or rebuilding it on the person's request; save the replacement as `html`
@@ -164,9 +181,16 @@ and each answer carries the same `id`:
 ```js
 let nextId = 0;
 const waiting = new Map();
-const later = new Map(); // requestId -> what to do when an approved call's result arrives
+const later = new Map(); // requestId -> handler for the terminal result of a held call
 addEventListener('message', ({ data }) => {
-  if (data?.method === 'notifications/app-tool-result') return later.get(data.params?.requestId)?.(data.params.result);
+  if (data?.method === 'notifications/app-tool-result') {
+    const { requestId, result } = data.params ?? {};
+    const finish = later.get(requestId);
+    if (!finish) return;
+    later.delete(requestId);
+    finish(result);
+    return;
+  }
   const call = data && waiting.get(data.id);
   if (data?.jsonrpc !== '2.0' || !call) return;
   waiting.delete(data.id);
@@ -209,50 +233,74 @@ never `rebel('connector_accounts', ...)`, which Rebel refuses.
   its saved data stays each person's own if the app is moved or shared later. Keep `space` (or leave
   `data` out) for a team tracker that shows everyone the same.
 - Use a connector: `tool('use_tool', { family, tool, arguments })`, where `family` is the connector's
-  name without an account, such as `GoogleWorkspace`. The viewer may have several accounts of it:
-  `tool('connector_accounts', { family })` returns `{ accounts }`, the viewer's own (emails or
-  workspace names). With more than one, add `account` to each call: run reads over every account
-  and show them together, or let the person pick, and remember the pick with `app_state_set`. Never
-  write an account into the app, since a shared app runs with each viewer's own accounts. Name the
-  account only with `account`, never inside `arguments` (such as Google's `email`): Rebel fills
-  that in from the account it uses. If the viewer hasn't connected the connector,
+  name without an account, such as `GoogleWorkspace`. On open, show the last result and its time from
+  `app_state_get`, call `use_tool`, then store the successful result and its update time with
+  `app_state_set` in `scope: 'mine'`. Keep the last result visible if the read fails. The viewer may
+  have several accounts: `tool('connector_accounts', { family })` returns their `{ accounts }`.
+  With more than one, pass `account` on each call: read every account and show them together, or let
+  the person pick, and remember the pick with `app_state_set`. Each viewer's own accounts are used,
+  so sharing an app never shares its author's. If the viewer hasn't connected the connector,
   `connector_accounts` fails: replace the app's loading text with a note asking them to connect it
   in Rebel, as below. A call that needs the person's OK returns `{ status: 'waiting', requestId }`:
   say so in the app and don't retry. If they approve while the app is open, a
   `notifications/app-tool-result` message with the same `requestId` brings a short summary
   (`summarised: true`): show its text as it is. Otherwise `content[0].text` is an error message when `isError`
   is true, and else `structuredContent` is the connector's own answer, already parsed: its JSON (such
-  as `{ items: [...] }`) or, when it answered in words, that text. Every call can fail: catch
-  it and show the message where the result would go, so the app never stays on a loading note.
+  as `{ items: [...] }`) or, when it answered in words, that text. Catch failures and show the message
+  beside any saved result, so the app never stays on a loading note. Treat connector strings and
+  error messages as untrusted text. Render them with `textContent`, never `innerHTML`.
+
+  For a button that writes, check the connector's input schema and validate required fields before
+  calling it. Sending a Gmail message needs a recipient, subject and nonblank body. Use the person's
+  text or let them enter the missing content in the app. A waiting reply uses the approval's
+  `requestId`, separate from the JSON-RPC `id`. Register its handler as soon as the reply arrives.
+  On the matching terminal notification, clear the waiting label and show the result, including
+  errors and results that may have gone through. If the result is uncertain, tell the person to
+  check before trying again. A result handler must never call the write again.
+
   Show an account's error beside that account rather than dropping it:
 
 ```js
 async function useConnector(family, account, name, args, onApproved) {
   const res = await tool('use_tool', { family, account, tool: name, arguments: args });
-  if (res.status === 'waiting') { // show res.message; onApproved gets the summary text if they approve
-    if (res.requestId) later.set(res.requestId, result => onApproved?.(result.content[0].text));
+  if (res.status === 'waiting') { // show res.message; onApproved gets the result if they answer
+    if (res.requestId) later.set(res.requestId, result => onApproved?.(result));
     return { waiting: res.message };
   }
   if (res.isError) throw new Error(res.content[0].text);
   return res.structuredContent; // the connector's answer: an object or array, or text
 }
-let accounts = [], picked = null;
+let accounts = [], picked = null, saved = {};
 async function start() { // a plain <script> has no top-level await, so the app starts here
+  // The last results and their times first, so the app opens on data even if what follows fails.
+  saved = await tool('app_state_get', { key: 'last' }).catch(() => null) ?? {}; // { [account]: { data, at } }
+  for (const [account, last] of Object.entries(saved)) showAccount(account, last.data, last.at);
   try { ({ accounts } = await tool('connector_accounts', { family: 'GoogleWorkspace' })); }
-  catch (error) { // not connected, or no permission yet: say so instead of loading forever
+  catch (error) { // not connected, or no permission yet: say so beside what is shown
     document.querySelector('#status').textContent = error.message; // Rebel's message says what to do
     return;
   }
   picked = await tool('app_state_get', { key: 'account' }); // null until they pick
   show();
 }
+async function save(account, data) { // every result, now or after their OK, is drawn and kept here
+  saved[account] = { data, at: Date.now() };
+  showAccount(account, data, saved[account].at);
+  await tool('app_state_set', { key: 'last', value: saved, scope: 'mine' });
+}
 async function show() {
   const shown = accounts.includes(picked) ? [picked] : accounts; // all, unless they picked one still connected
-  const perAccount = await Promise.allSettled(shown.map(account =>
-    useConnector('GoogleWorkspace', account, 'search_workspace_emails', { query: 'is:unread' },
-      text => showAccount(account, text)))); // after their OK, draw just that account's section
-  // Draw a section per account from perAccount with showAccount(account, ...): the answer, the
-  // waiting note or the error message. Add a picker: "All" plus each account, calling pick().
+  const perAccount = await Promise.allSettled(shown.map(async account => {
+    const answer = await useConnector('GoogleWorkspace', account, 'search_workspace_emails', { query: 'is:unread' },
+      result => result.isError // after their answer: a refusal or failure keeps the saved result on screen
+        ? showAccountError(account, result.content[0].text)
+        : save(account, result.content[0].text).catch(error => showAccountError(account, error.message)));
+    if (!answer?.waiting) await save(account, answer);
+    return answer;
+  }));
+  // Show each account in perAccount that is waiting or failed with its waiting note or error message
+  // beside its saved result (showAccountError), and only the picked account's section when there is one. Add a picker:
+  // "All" plus each account, calling pick().
 }
 async function pick(account) { // null for "All"
   picked = account;

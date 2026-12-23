@@ -39,9 +39,9 @@ On your computer, an app can also have a window of its own: choose **Open in new
 
 ## Keep it current
 
-An app shows saved data until it is refreshed. The date tells you when the data was fetched or the app was saved. Opening an app does not by itself fetch new data unless you have asked for updates on open.
+An app built to read from a connected account, such as your email or calendar, fetches fresh data when you open it. Rebel may ask for your permission the first time. If the app has a previous result, it shows that first. The **Updated** time tells you when the data was last fetched. This runs directly, without starting an AI conversation. If the read fails, the app tells you and keeps any previous result it still has.
 
-Ask Rebel to set up updates when you want them: on a schedule or when you open the app. Updates run through [Automations](library://rebel-system/help-for-humans/automations.md), Rebel's scheduled tasks, where you can change or stop them. Rebel never schedules updates just because you saved an app. When an app has a refresh automation, **Refresh** runs it now.
+For saved results that need Rebel to work something out again, ask it to set up updates on a schedule or when you open the app. Change or stop those updates on the [Automations page](rebel://automations). Rebel never schedules updates just because you saved an app. If an app has a refresh automation, choose **Refresh** in the app's linked automations section to run it now.
 
 You can choose **Keep this current** while saving a view as an app, or afterwards. **When I open it** refreshes on opening, at most once every 15 minutes. The app shows its linked update schedules and last runs; open an automation there to change it, or run it now. The last snapshot stays visible while an update runs.
 
