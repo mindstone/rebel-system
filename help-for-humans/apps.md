@@ -37,6 +37,8 @@ For an app saved from a view, **⋯** (**View actions**) offers **Copy as pictur
 
 On your computer, an app can also have a window of its own: choose **Open in new window** on the app or from its Library menu. While it's out, Rebel's main window says the app is open in its own window, and **Show window** brings it to the front. Closing Rebel's main window leaves it open. Where available, **Add to desktop** puts a shortcut on your desktop that opens just that app.
 
+In the Library, apps have a picture when Rebel can draw one. If an app says **Needs your OK**, open it to review what it wants to access.
+
 ## Keep it current
 
 An app built to read from a connected account, such as your email or calendar, fetches fresh data when you open it. Rebel may ask for your permission the first time. If the app has a previous result, it shows that first. The **Updated** time tells you when the data was last fetched. This runs directly, without starting an AI conversation. If the read fails, the app tells you and keeps any previous result it still has.
