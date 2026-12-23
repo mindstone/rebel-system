@@ -43,9 +43,11 @@ An app built to read from a connected account, such as your email or calendar, f
 
 For saved results that need Rebel to work something out again, ask it to set up updates on a schedule or when you open the app. Change or stop those updates on the [Automations page](rebel://automations). Rebel never schedules updates just because you saved an app. If an app has a refresh automation, choose **Refresh** in the app's linked automations section to run it now.
 
-You can choose **Keep this current** while saving a view as an app, or afterwards. **When I open it** refreshes on opening, at most once every 15 minutes. The app shows its linked update schedules and last runs; open an automation there to change it, or run it now. The last snapshot stays visible while an update runs.
+You can choose how to keep a view up to date while saving it as an app, or afterwards. **When I open it** refreshes saved results at most once every 15 minutes. An app that shows everything live needs no extra update when it opens. The app shows its linked schedules and last runs. Open an automation there to change it or run it now. Your earlier data stays visible while an update runs.
 
 An update that needs your permission waits, and its button says **Waiting for your OK**. If you choose **Don't allow**, that update stops and the app keeps its last data. You can refresh again whenever you like, and the next scheduled update may ask again.
+
+If your app is missing a choice about its sources, choose **Ask Rebel to change it**. Rebel opens a draft to help you choose what the app should count, such as which calendar and events to include. You can also choose **Try again**.
 
 An app can also hold a live part of Home: **Act on**, **Good to know**, **Your day**, **Pick up where you left off** or **Ideas from Rebel**. Try “Make me a board with my Act on list and today's meetings.” That part is always current with no update to set up. Good to know opens with one to three lines on what your newest updates add up to; when you use the cloud, it writes them, so you see the same lines on every device. It shows the items Home shows you, and you can act on them the same way, on your computer, on the web and on your phone. Such an app is set to show each person their own data, so a colleague who opens it in a shared Space sees their own list, never yours. Shared links don't include it, and they say so.
 
@@ -77,7 +79,7 @@ To show an app to anyone, choose **Share** on its page. You get a link that peop
 
 The first time an app reads your accounts or acts for you, Rebel may ask you to allow it, saying what it wants to do; you can say no. Your Safety Rules, the limits you set on what Rebel may do without asking, still apply to its actions. See [Connectors and trust](library://rebel-system/help-for-humans/connectors-and-trust.md).
 
-When you open a colleague's app that keeps itself current, Rebel sets up your own updates using your data and connections. Your results do not go back into their shared app. If a needed connector is missing, connect your own account when prompted.
+When you open a colleague's app that refreshes saved results, Rebel sets up your own updates using your data and connections. Your results stay in your copy. If a needed connector is missing, connect your own account when prompted.
 
 If you created an app in a shared Space, your edits go to the version your team sees. So do updates you set up to run on a schedule or when you open the app. When Rebel saves a change to an app in a shared Space, it tells you whether it went to the shared app or to your own copy.
 
