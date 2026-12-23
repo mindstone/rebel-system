@@ -6,13 +6,47 @@ What's new in Rebel. We ship fast, so there's always something.
 
 ## Unreleased
 
+### Highlights
+
+- **Your Apps, at home** — Put a Rebel App on your phone’s home screen. See how it looks at each size before adding it. One less app to open.
+
 ### Improvements
+
+- **Coming back to a conversation that hasn't changed skips the full re-check.** Rebel used to compare every step with the saved copy each time. Thorough, but nobody had touched it.
+
+- **Leaving a conversation no longer saves it for no reason.** If you only came to look, Rebel now leaves the file alone.
+
+- Open an attachment from its draft card to check the file before you send it.
+
+- App shortcuts get their own names and icons. Rebel offers to add one only when there’s no shortcut for that app on your desktop.
+
+- Rebel repeats less work when a long reply has failed steps.
+
+- When nothing in your cloud Library has changed, Rebel no longer downloads its whole file list every few minutes to find that out. A quiet Library now costs a quiet laptop almost nothing.
+
+- Apps show a preview in the Library, so you can spot the one you want before opening it.
+
+- Big Library documents open, close and come back faster. Opening a stack of them no longer slows the next one down.
+
+- Rebel now gets you ready for every meeting with other people that you are going to: in a room, on the phone or on video, whether or not the notetaker is invited. Focus time is left in peace.
+
+- Edit outlines, mind maps, timelines and tables right inside your saved Apps. App refreshes and slider changes keep compatible edits and their Undo, and tell you if an edit couldn't be kept. Ask Rebel to add a column and the rest of the table stays put.
+
+- Choose “Always allow when…” on an automation’s save card to let it keep saving to that file, folder or Space. Remove the permission any time in that automation’s settings.
+
+- Fifteen models and no patience for fifteen dropdowns? Ask Rebel to change how hard a model thinks, or to set them all to Automatic, and it's done. Automatic lets Rebel choose how much thinking a task needs, where the model allows it, and new models now start there. Models on the old Medium default have moved to Automatic, as has the ChatGPT model Rebel set up for you at High. Models you set to Low, High or Extra High stay put, and you can set a fixed level again any time, in Settings or by asking.
+
+- Apps that read from tools like Google Calendar show their last result on open, then refresh on desktop, web, and phone.
 
 - Say yes to an app once and Rebel remembers, even after you ask it to change that app. If a colleague changes the app, Rebel still asks. Trust is lovely, but it isn't hereditary.
 
 - Your first notes and apps appear sooner in the Library while Rebel keeps looking through your folders.
 
 - Rebel's window opens sooner on a big account: it no longer waits for your calendar check, and reads a large Inbox once instead of three times.
+
+- Rebel is ready to use sooner after it opens. It loads the tools for slide decks, RTF files and Word export only when you first need them, stops re-checking which models you can use, and no longer freezes during the daily settings backup, a first launch's catch-up reports or background Action checks.
+
+- Press Start or Prep on a Today card and it shows Prepping straight away, not once Rebel gets round to answering. A Home message that couldn't be sent because a mentioned file failed now comes back with every word, even if you've moved on.
 
 - Ask Rebel to set a meeting's coach, or name a coach in your prep instructions and Rebel fills it in before the meeting. A coach you picked yourself always wins; Rebel knows its place.
 
@@ -41,6 +75,134 @@ What's new in Rebel. We ship fast, so there's always something.
 
 ### Fixes
 
+- Edit an email draft in a long conversation with far less stutter. Rebel used to reload the whole conversation every time you paused to think.
+
+- A dropped connection part way through a reply no longer stops the rest of the conversation from saving. Losing the line was quite enough drama.
+
+- Conversations now get a proper title even when the model naming them is slow. Good names take a moment.
+
+- Chief of Staff now reads whole Actions when checking for duplicates, and whole files before starting work. It is told when a file is too long to read, so it can leave the Action for you.
+
+- In the cloud, Rebel can find relevant files sooner when you send a long message, by searching with a short phrase instead of everything you wrote.
+
+- Long messages no longer slow down Rebel's search through your files, past conversations and Inbox. It now searches with the words that matter rather than every one you wrote.
+
+- Phone widgets for Apps that came up empty show their picture again once Home on your updated desktop has shown the App at that size.
+
+- A reply that was interrupted and picked up again many times no longer takes ages to read back. Rebel skips the attempts that never got as far as an answer.
+
+- If you stop a deeper answer before it starts writing, Go deeper now comes back by itself on your phone or the web.
+
+- **Report a problem** now asks all of its questions, every time: which conversation, what happened, a screenshot and how much it hurts, skipping only what it already knows. Some AI models were getting impatient and jumping to the report early.
+
+- Typing stays smooth while Rebel reads your files and mail.
+
+- A connection whose first download got cut short no longer stays broken. Rebel now spots the half-finished download and fetches it again before starting, and a slow download shows as still connecting, not as an error. Some things just need a second go.
+
+- Ask Rebel to keep a saved App current and it’ll share the App’s link and point you to **Keep this current** on your computer.
+
+- A note you typed while rating a reply now waits for you even after a detour through another conversation. Each conversation keeps its own until you send it, which seemed only fair.
+
+- When a memory Rebel drafted clashes with a newer change and Rebel left no note of its own, the choice now shows what the draft was for, instead of a shrug of "Rebel didn't say why."
+
+- Search gets its turn sooner while Rebel reads your files.
+
+- Opening an app from its desktop shortcut no longer brings up the whole Rebel window when Rebel is slow to start.
+
+- The hourly Inbox tidy no longer rereads every linked conversation before deciding to do nothing.
+
+- Rebel’s inbox checks now read long Actions right to the end.
+
+- A draft no longer lingers in Ready to go after a different message went to the same person. It steps aside, says it wasn't sent, and Undo brings it back.
+
+- A draft whose message already went out another way, word for word, now leaves Ready to go and its card says Sent, so you're never offered the same email twice. Searching Ready to go also stops claiming nothing matched when a draft did.
+
+- Apps show when an update worked and what went wrong when it failed. If an app is missing a source choice, Rebel helps you choose what it should count. Live apps skip the extra update on open.
+
+- After you change an automation’s schedule, Rebel follows the new times. If one you created was already waiting to make up a missed run, that run shows as Skipped under **View runs**.
+
+- Unfinished edits to sent messages now wait for you when you switch conversations, files and all.
+
+- If you quit Rebel while a message was waiting its turn, "Try again" now sends that message even after a failed attempt offline. It had been waiting very politely, and rather too long. Try again also keeps whatever you added after the reply it is retrying, instead of tidying it away.
+
+- Ask Rebel to keep more months of Gmail and it now fetches only the mail it's missing. Starting again from the top was thorough, but nobody asked for it.
+
+- Rebel now reads a Space’s entire README before saving there. The last line counts, too.
+
+- Meeting cards stop offering prep or a new meeting time once the meeting has ended. Unrated meetings say so and explain that ratings use your notes or a recording. If the notetaker can’t join, Rebel tells you what to do next.
+
+- Full resync no longer undoes choices you saved in your cloud. A tool you blocked there stays blocked, and an Always you removed there stays removed.
+
+- Clicking back to the conversation you just left now takes you back. Rebel used to carry on opening the other one.
+
+- When a scheduled automation is waiting on your answer, its question is still under Notifications after you restart Rebel. It could vanish until you opened that conversation, which is a lot to ask of someone who hadn't been told.
+
+- Email sign-in on a sluggish computer: if Rebel times out before reaching the server, it tries your code again by itself and keeps it in the box, and a code left too long now says it expired instead of calling itself invalid.
+
+- Long conversations open sooner and stay put once they appear. Rebel no longer keeps you waiting for a page that was already there.
+
+- If an old answer differs between your computer and the cloud, Rebel now notes it once and moves on, instead of uploading the conversation over and over.
+
+- Meeting prep now draws on your connected email and documents, and gets on with it when nobody else is on the invite. Agendas remember the last meeting in a monthly series, follow-up emails use files Rebel has already read, and a meeting note that already has its transcript is left alone.
+
+- A meeting whose transcript did get saved no longer shows it as failed, even when the notetaker went quiet first. Mixed signals, now resolved in favour of the file that exists.
+
+- Ask Rebel to change a draft you've edited and it now reads all of it, to the last paragraph.
+
+- Ratings hold their place while they load, and empty permission panels no longer pop in when you open a conversation.
+
+- When answering from older conversations, Rebel is less likely to bring back a memory you asked it to save and later removed.
+
+- In a Squadron Role, opening an answer and choosing Done without changing it no longer marks it "Edited by you".
+
+- A notetaker booked the day before now files its transcript under the day the meeting happened, not the day you booked it. Time travel remains unsupported.
+
+- Edited email drafts keep their attachments in view when you switch devices. If a file can’t be opened there, Send has the good sense to wait.
+
+- Say **Don't allow** while an app is updating and the update now stops there, keeps your last data and says so. It used to take your no as an invitation to rephrase the question. While it waits for you, the button says "Waiting for your OK".
+
+- Daily Wins & Learnings picks up where your last successful review left off, even if your computer slept through a day.
+
+- Rebel no longer rereads every app on the Apps page whenever any file in your Library changes. It checks the one that changed and leaves the rest in peace.
+
+- Your App and what you typed stay put when the App tries to open another page.
+
+- Send Rebel a message from your phone, spoken or typed, and it shows as sent as soon as your cloud has it, not when the reply is done. Spoken words appear as soon as they're ready, and while Rebel plans, the screen says so. Messages with a file attached still wait for the reply. Less guessing, same thinking.
+
+- **App widget previews** — Size previews match their Home cards, and Android gives Rebel a little longer to draw each App’s picture before giving up.
+
+- Full-screen Apps keep their side margins and only scroll sideways when there’s more to see.
+
+- Open your laptop and Rebel now gives the internet a moment to come back before declaring it missing. Meeting prep and scheduled check-backs wait until your computer is properly awake, too. Nobody does their best work half asleep.
+
+- Going through your Actions with Rebel now saves dates on the day you agreed to, even across New Year, instead of occasionally a day late. Calendars are hard; we have stopped improvising.
+
+- Numbered lists you write in a Squadron Role now stay in place when you reopen it.
+
+- Feedback on a draft in a saved App now opens the revised draft in a new conversation.
+
+- When your conversations sync, Rebel now updates the ones that changed instead of reloading the whole list. Long lists stay quicker, and Rebel gets its afternoons back.
+
+- Change the picture on a recap you have sent, and Rebel treats it as a new draft instead of insisting it has already gone out. Recaps sent before this update still read as sent.
+
+- Someone who joined your meeting without ever answering the invite can now get a recap too. Not replying is not the same as not coming.
+
+- Meeting notes keep up with you. Rename a meeting in Rebel and its saved notes follow, notes taken in the cloud land in the folder you chose, and moving a note no longer makes Rebel start sharing it all over again.
+
+- Connecting your own cloud by hand now sends your sign-ins and saved keys straight away, so Gmail works on web and phone. No QR code ceremony required. Already connected? If Cloud settings asks, press **Connect this cloud** once.
+
+- Go deeper now goes deeper: new details, examples or practical steps, rather than the quick answer in a nicer jacket.
+
+- When Rebel can't open a conversation's file, it now says new messages could be lost when you quit, and lets you copy the conversation first. Also, a hiccup right at the end of a reply no longer drops messages that were already saved.
+
+- Cloud chats now remember your Always and Block choices for files and folders. Find and remove them in Settings under **What Rebel can do**.
+
+- The Space Board’s “While you were away” catch-up now skips posts you wrote.
+
+- Rebel syncs your current Library before changing folders. If a file needs your attention, Settings tells you what to do next.
+
+- When you switch Library folders, Bring in keeps your cloud files and both copies of any files that differ.
+
 - A notetaker booked the day before no longer gives up on the meeting's transcript at the first hiccup: Rebel keeps trying for a full day after the meeting, not after the booking.
 
 - Charts in apps Rebel builds for you now draw even when the app's code forgets to say "this is a chart". Some showed "This chart can't be drawn" instead. Apps you've already saved are fixed too, with nothing to rebuild.
@@ -54,6 +216,8 @@ What's new in Rebel. We ship fast, so there's always something.
 - On the desktop, if Rebel has trouble saving the end of a reply, its backup save now keeps both the work it did and any error notice.
 
 - A file conflict waiting for your choice no longer has Rebel re-reading your whole Library every half minute. It now checks every few minutes and hears from the cloud the moment you choose, so your laptop gets a quieter afternoon.
+
+- A file conflict waiting for your choice no longer convinces Rebel that your Library is still copying, so your cloud can take over a scheduled automation when your laptop hands it on, and the carry-over question stops saying files are on their way.
 
 - Tools start faster on busy computers, and Rebel no longer says your connectors are back when you hadn't connected any.
 
@@ -151,7 +315,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - Ask Rebel how much room your cloud has and it now quotes the same figures Settings shows, rather than its own slightly rosier sums.
 
-- Agree your onboarding plan in the small hours and that day's sessions now start that day, not a week later. Rebel no longer asks you to approve deleting what it just made.
+- Agree your onboarding plan midweek, or in the small hours, and it now starts that day rather than a week later, without asking you to approve deleting what it just made. Correct a detail along the way and each fact stays with its own thing: your new favourite venue no longer inherits the old one's seats and prices.
 
 ## v0.4.114 — Dec 21, 2026
 
