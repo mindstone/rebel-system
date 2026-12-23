@@ -232,6 +232,13 @@ never `rebel('connector_accounts', ...)`, which Rebel refuses.
   `scope: 'shared'` data, since that would hand one person's Actions or meetings to the team, and
   its saved data stays each person's own if the app is moved or shared later. Keep `space` (or leave
   `data` out) for a team tracker that shows everyone the same.
+- For calendar and meeting Actions reads, save with `data: { from: 'viewer' }`. Call `tool('rebel_meetings_agenda', { start, end })` with ISO times no more than 32 days apart.
+  When `notLoaded` is nonempty, show which calendars are missing for these dates alongside any results.
+  For an App about a person, populate the attendee picker on open from agenda `meetings` using `participantEmails` and `participantNamesByEmail`.
+  Call `tool('rebel_meetings_person', { person })` with the selected address or an entered name or email. It returns `meetings` and `actions`.
+  Both reads return objects directly. Show the tool's error message and let the viewer retry or refine a missing or ambiguous match by full name or email.
+  For an App about a person, let Ask Rebel draft a question about the selection with `rebel('ui/sendMessage', { role: 'user', content })`.
+  Reread on `notifications/app-calendar-changed`. Use only returned data for people, meetings and Actions.
 - Use a connector: `tool('use_tool', { family, tool, arguments })`, where `family` is the connector's
   name without an account, such as `GoogleWorkspace`. On open, show the last result and its time from
   `app_state_get`, call `use_tool`, then store the successful result and its update time with
