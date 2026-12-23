@@ -275,7 +275,9 @@ Open **Customise** in **Settings → Agent & Voice** to find **Your models**, th
 - **On/Off per model** — each row has a clear On/Off toggle. Switch a model off and Rebel stops using it. It stays in your list so you can turn it back on without deleting and re-adding it.
 - **Add a model** — opens a picker with a live **search** (by name or provider), a **Recommended for most people** shortlist for when you're not sure where to start, and — if you're on a Mindstone plan — an **Included with your Mindstone plan** group surfacing the models your subscription already covers, one click to add.
 
-New models start with **Rebel can pick it** on, even for dearer models; models you already added keep their choices. Untick it to leave a model out of smart picking. Model menus use the same order and names, with any name you gave a model shown after its real name.
+New models start with **Rebel can pick it** on, even for dearer models; models you already added keep their choices. Untick it to leave a model out of smart picking.
+
+Each model's **Thinking level** sets how hard it thinks. **Automatic** lets Rebel choose for each task, where the model allows it, and is where new models start; pick Low, Medium, High or Extra High to fix a level. To change several at once, ask Rebel, for example "set all my models to Automatic" or "put this model on High". Model menus use the same order and names, with any name you gave a model shown after its real name.
 
 When a newer version of a model you chose offers the same thinking level at no higher price, Rebel can offer a switch once. **Switch** updates the jobs that used it; **Keep** or closing the offer leaves them alone and stops that suggestion. You can still change models in Settings. Company-set choices and the Mindstone plan's choices are handled separately.
 
