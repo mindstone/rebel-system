@@ -129,7 +129,8 @@ Buttons you may see:
 
 - **Edit your saving preferences.** Open [Safety Rules](rebel://settings/safety#safetyRules) and change the line for the Space. Settings → Workspace → Spaces also links there.
 - **Allow saves to a Space for this conversation.** If the save card offers **Allow saves to [space] for this conversation…**, choosing it lets Rebel create and edit files anywhere in that Space without asking until the conversation ends. It can’t delete files, and another conversation or another Space still asks.
-- **Always allow saves here.** The same menu can allow saves to this file, this folder or all of the Space from now on. The choice works the same on your laptop, your phone and the web, and covers your automations as well as your conversations. It never lets Rebel delete files. You can remove it any time on your computer, in **Settings → Privacy & Safety → What Rebel can do**.
+- **Always allow saves here.** The same menu can allow saves to this file, this folder or all of the Space from now on, with **Always allow in every chat and automation**. The choice works the same on your laptop, your phone and the web. You can remove it any time on your computer, in **Settings → Privacy & Safety → What Rebel can do**.
+- **Always allow when an automation runs.** When an automation asks, the menu also offers **Always allow when** followed by the automation's name. Only that automation stops asking about saves there; other chats and automations still ask. You can remove it in that automation's settings. Neither Always choice lets Rebel delete files.
 - **Check what happened without a card.** **Recent activity** under **[What Rebel can do](rebel://settings/safety#approvalAuthorityLedger)** shows what Rebel saved without asking and why.
 
 ## Where staged files live before you decide
