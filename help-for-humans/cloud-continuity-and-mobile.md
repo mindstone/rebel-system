@@ -78,6 +78,12 @@ Connections your cloud runs use the sign-ins from your main computer. If you cho
 
 ---
 
+### Changing your Library folder
+
+When your cloud is connected and you pick a new **Library folder** in **Settings → Workspace**, Rebel first syncs your current Library one last time, so nothing you changed there is left behind. If a file is still waiting to sync, has a conflict, or can't sync under its name, Rebel keeps your current folder and names that file just below the folder path (the **Location** field), with what to do about it, such as resolving the conflict in Library or renaming the file. Then try again. If the old folder can't be reached at all (an unplugged drive, say), Rebel still changes folders and tells you it couldn't check edits made there.
+
+If the new folder is missing files your cloud has, Rebel asks once and offers **Bring my cloud files into this folder**, which adds them and deletes nothing. Rebel never empties your cloud to match a new folder. Without a cloud, changing folders works as before.
+
 ## Setting It Up
 
 ### Step 1: Choose your mode
