@@ -82,7 +82,7 @@ You can also just ask Rebel: it can create, activate, edit and remove Operators,
 
 To start an Action with a Role straight away, pick it under **Who does this** and choose **Start**. See [Rebel Actions](library://rebel-system/help-for-humans/actions.md#to-execute-a-task).
 
-An Operator can also do work on its own, on a schedule: give it an automation and it becomes that automation's Role. Its card then lists its **Automations**; open one to see what each run found. On the Role’s page, choose **See runs** in **Automations** to see all its runs together. See [Automations that work for a Role](library://rebel-system/help-for-humans/automations.md#automations-that-work-for-a-role).
+An Operator can also do work on its own, on a schedule: give it an automation and it becomes that automation's Role. Its card then shows up to three of its **Automations**; open one to see what each run found, or choose **See all** when there are more. On the Role’s page, choose **See runs** in **Automations** to see all its runs together. See [Automations that work for a Role](library://rebel-system/help-for-humans/automations.md#automations-that-work-for-a-role).
 
 You can also teach an Operator about your context so its advice is more tailored.
 

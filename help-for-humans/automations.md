@@ -197,7 +197,7 @@ An automation can belong to a Role: one of your [Operators](library://rebel-syst
 - In [Automations](rebel://automations), the automation shows **Works for <Role>**. Click it to open that Role on your [Team page](rebel://team), where your Operators live.
 - The **Role** filter shows only one Role's automations.
 - On a Role's page, choose **See runs** in the **Automations** section to open the Runs tab for that Role.
-- The Role's card on your Team page lists its automations. Open one to go straight to it, with its run history open, including runs from before it had the Role. **Back** returns you to the Role.
+- The Role's card on your Team page shows up to three of its automations; any that need attention come first. If there are more, choose **See all** for the full list. Open one to go straight to it, with its run history open, including runs from before it had the Role. **Back** returns you to the Role.
 - When a Role's automation suggests Actions (to-dos Rebel puts on your Actions list for you to accept), each one shows the Role and the automation it came from, for example "Customer Success · Weekly account review".
 
 ## Approvals still apply
