@@ -88,7 +88,8 @@ Use the Edit tool when the destination file exists; use Create when it doesn't.
 **Single-destination rule.** Each fact has ONE home file (chosen in Step 4). Write ONLY to that file. Do NOT edit sibling topic files to add reciprocal "See also" / cross-reference / backlink entries pointing at the new or updated file. Cross-links are one-way: outward from the destination file only. If you find yourself about to Edit a second file purely to mention the first, stop — that edit is out of scope. (Exception: Step 2.7 wrong-space correction, where the explicit goal is to move content between files.)
 
 **Required formatting:**
-- Every line you write or update MUST end with a `[YYYY-MM-DD]` timestamp using the conversation date. When updating an existing line, use `[updated YYYY-MM-DD]`.
+- A person's or company's page starts with a YAML header, which takes no timestamps. Person: `entity_type: person`, `canonical_name`, `emails` (a list), `company`, `role`. Company: `entity_type: company`, `canonical_name`, `domain`. Either can have `aliases` (a list). Include only what was stated: never work out an email or domain from a name. A header already there keeps every field and value the news doesn't change.
+- Every other line you write or update MUST end with a `[YYYY-MM-DD]` timestamp using the conversation date. When updating an existing line, use `[updated YYYY-MM-DD]`.
 - Avoid relative time references ("today", "currently", "recently") — always absolute dates.
 - Be concise and specific. Extract concrete facts (names, numbers, dates), not vague summaries.
 - When a fact comes from a captured source file, cite it inline: `Budget: £500k (from [sources/260315_meeting_q1-review](sources/260315/260315_meeting_q1-review.md)) [2026-03-15]`.

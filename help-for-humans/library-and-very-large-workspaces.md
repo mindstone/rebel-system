@@ -1,6 +1,6 @@
 ---
 description: "Open people and company pages, browse large workspaces, and understand when cloud files or search are unavailable"
-last_updated: "2026-12-20"
+last_updated: "2026-12-23"
 ---
 
 # Library and Very Large Workspaces
@@ -10,6 +10,8 @@ Some workspaces are enormous. Rebel copes with that — and won't get stuck on c
 ## People and companies
 
 Open a file from the Library, where Rebel shows the files in your Spaces. Select a person's or company's name if it appears as a link at the top. On their page, **Mentioned in** lists related files. Select one to open it. If a file is missing from this list, try looking it up by name in [File Search](file-search.md).
+
+Inside a document, a thin underline marks a link to another page in your Library: a person, a company, a project or a note. Rest your mouse on it, or press and hold it on your phone, and a small card shows who or what it is, a few details from that page and, when Rebel knows, who can see it: only you (**Private**), your team (**Team-only**) or more people. It also names the Space, the folder your files are grouped in, where the page is kept. Select it to open the page. If Rebel can't find the page, or can't tell which of two people a link means, the card says so. When you share or export the document, these links become plain words, because they only open in Rebel.
 
 On your phone, Rebel marks a name in a note when two or more people in that Space share it, such as two people called Dana. Tap the name with a tinted background and choose the right person. The name then opens their page. **Undo** stays just below that text, so you can take the choice back at any time. If you move the note to a different Space, the name loses its link, because the people there may be different. If two or more people there share the name, you can choose again.
 
