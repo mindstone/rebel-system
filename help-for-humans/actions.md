@@ -63,7 +63,7 @@ Choose **Edit** to change your guidance, **Earlier versions** to read or restore
 
 You can teach Rebel as you go. When you dismiss an Action, write what you'd like Rebel to do next time and choose **Dismiss and teach Rebel**. After archiving an update, choose **Tell Rebel why**. Use **Add more like this** on an Action to ask Rebel to suggest similar items for your approval. Each saves the sentence you see to **Your guidance**, with **Undo** in the confirmation.
 
-You can also ask Rebel in chat to change your guidance. If you often dismiss the same kind of item, Rebel may offer a sentence under **Suggested**. Open it to review the wording in chat. Save it from the conversation on your computer.
+Choose **Your guidance** at the top of your inbox, on your computer, the web or your phone, to see the first lines of it. The same guidance decides what goes under **For you to know**. Type what you want changed and Rebel starts a chat, suggests the change and saves it once you agree; on the desktop, **Open all of it** shows the whole guidance. If you often dismiss the same kind of item, Rebel may offer a sentence under **Suggested**. Open it to review the wording in chat, and save it from the conversation on any device.
 
 ### How Rebel keeps the list useful
 
