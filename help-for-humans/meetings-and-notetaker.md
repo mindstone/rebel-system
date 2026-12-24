@@ -323,14 +323,32 @@ When the card has more to show, the arrow on the right folds it to one line or o
 choice on your computer, your phone and the web until the meeting moves on: when the recording
 starts or ends, the card goes back to how that part of the meeting starts.
 
-Rebel prepares for calendar meetings with other people that you're attending, including
-in-person and phone meetings, whether or not the notetaker joins. A video meeting with no guests
-listed also qualifies. Rebel includes invitations you've marked maybe or haven't answered and skips
-all-day entries. If there's no prep yet and you haven't skipped prep, Rebel starts in the
-15 minutes before the meeting. Prep can start while your computer sleeps if **Cloud continuity**
-is on and your cloud is up to date. If you open Rebel late, it can prepare when the recording
-starts. Prep runs quietly without a notification or a sudden change of screen. A failed prep
-stays visible in the conversation for you to retry.
+Before a calendar meeting, Rebel can write you a short briefing, called prep: the key points, saved
+in the meeting's file. It does this for meetings you're attending, including in-person and phone
+meetings, whether or not you send the notetaker (Rebel's recorder that joins video calls). It includes
+invitations you've marked maybe or haven't answered, and skips all-day entries. If automatic
+prep is on and there's no prep yet, Rebel starts in the 15 minutes before the meeting. Prep can start
+while your computer sleeps if **Cloud continuity** is on and your cloud is up to date. If you open
+Rebel late, it can prepare when the recording starts. Prep runs quietly without a notification or a
+sudden change of screen. A failed prep stays visible in the conversation for you to retry.
+
+Your own calendar entries with nobody else invited start with automatic prep off, even with a video
+link. So "Lunch with Sam" stays off if you never invited Sam. If you record one of these, Rebel can
+still prepare when the recording starts, unless you or Rebel turned prep off for it. If someone else
+set up the event, automatic prep starts on, even when the calendar doesn't show you the guests. You
+can switch either kind.
+
+To change it, open the meeting before it ends. Under its date you'll see **Automatic prep is on** or
+**Automatic prep is off**: choose **Turn off** or **Turn on**. If the meeting repeats, pick **This
+meeting** or **Entire series**. You can also ask Rebel, for one meeting or several: "Turn off prep for
+my gym sessions this week." Rebel tells you which meetings it changed. It only changes this when you
+ask, or when instructions you wrote ask, such as a weekly calendar clean-up. The last change wins,
+whether you or Rebel made it.
+
+With automatic prep off, Rebel also won't add a "Prep for …" reminder to your Actions, its to-do list
+for you. Prep that has already started will finish, and a reminder already on the list stays there.
+You can still ask for prep at any time: choose **Prep me** on the meeting and Rebel writes the
+briefing then, or ask in a conversation.
 
 ### How it went
 
