@@ -49,7 +49,7 @@ Look for `SKILL.md` reads or single-file skills at any depth under `skills/` (`s
 If several skills helped, ask which one with one AskUserQuestion single-select card listing their names.
 If none fits, ask which skill this should teach with one single-select card listing only the closest skills
 available in the Library and `Make a new skill for this`. If they named a skill you can't find, say you couldn't
-find a skill by that name, not that there is none. On that choice, draft the skill with write-skill
+find a skill by that name, not that there is none, in the question as well as its context. On that choice, draft the skill with write-skill
 (an ordinary Write of its `SKILL.md` under `<Chief-of-Staff>/skills/`, under the usual approval)
 and use it once that Write's result says it was written;
 a refused Write saves nothing. Read the chosen skill before continuing.
@@ -204,7 +204,7 @@ or a path. Find each file's skill from a list of every skill: Glob `**/SKILL.md`
 each Space's, such as `<Chief-of-Staff>/skills/`), asking for more if it says some were left out. Never search by a
 pattern made from the file's name: a skill is named by its folder or file, rarely by words the file uses. If no skill fits a file, say so **in Save** and name the proposed
 skill in plain words as shown below. Keep the Lessons question on that same card. If they named a skill you
-can't find, say you couldn't find a skill by that name, not that there is none, and ask which of the closest it is.
+can't find, say you couldn't find a skill by that name, not that there is none or that it isn't in their list, in the question as well as its context, and ask which of the closest it is.
 If a skill already has examples, give that file its own card with § 6's saved candidates and Replace options.
 
 Every card in this section goes without `sentence`. Repeat Lessons per file and adapt Save to the matches above.
@@ -221,7 +221,7 @@ Every card in this section goes without `sentence`. Repeat Lessons per file and 
 ```
 **Change a match for the same files.** Keep their chosen lessons. Ask which skill each file goes to
 on one card, one question per file. Offer the skill first named for that file, the next closest ones you found
-(the person's own first) and a new skill. Wait, then ask a fresh Save card with **one Save question per file**,
+(the person's own first) and a new skill. Wait, then ask a fresh Save card, without `sentence`, with **one Save question per file**,
 each naming just that file and its chosen skill. Use the same three options, Change a match included, unless the skill already
 has examples, when § 6 gives the Good options including Replace and Not yet.
 
