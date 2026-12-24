@@ -218,7 +218,9 @@ Call `rebel(...)` for `tools/call` and the `ui/` requests below. Use `tool(name,
 - Save each choice (account, filter, tab, sort) with `tool('app_state_set', { key, value })` and restore
   it on open with `tool('app_state_get', { key })`, which returns the JSON value directly or `null`.
   Remove it with `tool('app_state_delete', { key })`. Add `scope: 'shared'` for data everyone in a shared Space sees.
-- Read: `read_library_file` (`{ path }`), `rebel_search_files`, `rebel_search_sources`,
+- `read_library_file` (`{ path }`) returns `{ path, content, updatedAt }` directly, not wrapped in a
+  `content` array: `content` is the file's text as one string.
+- Read: `read_library_file`, `rebel_search_files`, `rebel_search_sources`,
   `rebel_conversations_list`, `rebel_conversations_search` and `rebel_conversations_get_summary`.
   These return their data itself and work wherever the app opens. `rebel_search_files` returns
   `{ success, results }`, each result `{ relativePath, score, snippet }` (open it with
