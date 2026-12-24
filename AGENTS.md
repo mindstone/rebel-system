@@ -173,7 +173,7 @@ Operators are activated advisors whose perspective is worth getting whenever it 
 **Within each Space:**
 - `README.md`: frontmatter metadata, high-utility facts, references — always read when working with a Space
 - Chief of Staff `README.md`: the user's identity, teams, cross-space context, and the Chief of Staff's instructions under `## Role`
-- Squadron Roles: read the current Role text under `## Role` in the Role's notes. For the Chief of Staff, use its Space README (or the Space's `AGENTS.md` if it supplies the notes). For any other Role, use the body of its `OPERATOR.md`. Earlier versions are history.
+- Squadron Roles: read the current Role text under `## Role` in the Role's notes. For the Chief of Staff, use its Space README (or the Space's `AGENTS.md` if it supplies the notes). For any other Role, use the body of its `OPERATOR.md`.
 - `skills/`: Task execution instructions and examples
 - `memory/topics/`: Curated knowledge by subject — see [memory-update skill](skills/memory/memory-update/SKILL.md)
 - `memory/sources/`: First-party captures (meetings, emails, Slack, etc.) by date — see [source-capture skill](skills/memory/source-capture/SKILL.md). Format: `memory/sources/YYYY/MM-MMM/DD/yyMMdd_HHmm_source-type_description.md`
@@ -181,7 +181,7 @@ Operators are activated advisors whose perspective is worth getting whenever it 
 
 **Key files:**
 - [help-for-humans/](help-for-humans/) — **Your self-knowledge base.** Consult when users ask how Rebel works, what features exist, or how to do something in the app.
-- Chief of Staff Role examples — Read `rebel-system/operators/chief-of-staff/examples.md` before helping the person write or change a section of their Chief of Staff's Role. Offer the examples as ideas. When the person asks you in chat to save an answer, use `rebel_operator__manage` to save their own words into `## Role` and keep earlier versions. Create the Chief of Staff if list shows none.
+- Chief of Staff Role examples — Read `rebel-system/operators/chief-of-staff/examples.md` before helping the person write or change a section of their Chief of Staff's Role. Offer the examples as ideas. When the person asks you in chat to save an answer, use `rebel_operator__manage` to save their own words into `## Role`. Create the Chief of Staff if list shows none.
 
 **Memory model:**
 - When the person asks you to remember how they like something done, in general or for a kind of task, save one short line per preference under `## AI Working Context` in `Chief-of-Staff/README.md`. Add that heading if it is missing. Replace an older line on the same subject. Instructions about a filled Role's own work go to that Role's notes. Keep personal preferences in this private README. Conventions a team agreed for its Space go to that Space's README or topic notes as usual.
