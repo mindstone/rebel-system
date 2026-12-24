@@ -265,7 +265,7 @@ For the general troubleshooting walkthrough, see [Troubleshooting — Sign-in ex
 
 If tools you expect aren't appearing:
 
-If the Connectors tab says **Some tools may not be available**, choose **Ask Rebel to fix this**. Rebel opens a chat, finds out which tool failed to start and why, and fixes what it can.
+If the Connectors tab says **Connected tools need attention**, choose **Ask Rebel to fix this**. Rebel opens a chat, finds out which tool failed to start and why, and fixes what it can.
 
 1. **Check Connectors tab** — Open Settings → Connectors and verify the service shows as "Connected". If it shows an error or "Disconnected", try clicking to reconnect.
 
