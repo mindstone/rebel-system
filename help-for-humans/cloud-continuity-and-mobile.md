@@ -1,6 +1,6 @@
 ---
 description: "How to set up cloud continuity so Rebel works on your phone, tablet, or browser — step-by-step setup, pairing, privacy, limitations, and troubleshooting"
-last_updated: "2026-12-19"
+last_updated: "2026-12-23"
 ---
 
 # Cloud Continuity: Use Rebel on Your Phone, Tablet, or Browser
@@ -252,6 +252,7 @@ Tablet setup is the same process. Just with a larger screen and, one hopes, bett
 | Voice input | Yes | Yes |
 | Full settings management | No | Yes |
 | Browse and search Library files | Yes | Yes |
+| Browse and add to your **Examples** of good and bad work | Yes | Yes |
 | Start and open projects | Yes | Yes |
 | Remove and restore Library files and folders | Yes | Yes (Spaces too) |
 | Read and post to a shared Space's board | Yes | Yes |
