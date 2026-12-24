@@ -175,14 +175,14 @@ show();
 addEventListener('rebel:hostcontextchange', show);
 ```
 
-Using Rebel from a code app: the app sends Rebel JSON-RPC messages through `window.parent`,
-and each answer carries the same `id`:
+Include this bridge in every code app so it opens on older versions of Rebel too.
 
 ```js
 let nextId = 0;
 const waiting = new Map();
 const later = new Map(); // requestId -> handler for the terminal result of a held call
-addEventListener('message', ({ data }) => {
+addEventListener('message', ({ source, data }) => {
+  if (source !== parent) return;
   if (data?.method === 'notifications/app-tool-result') {
     const { requestId, result } = data.params ?? {};
     const finish = later.get(requestId);
@@ -204,41 +204,50 @@ const rebel = (method, params) => new Promise((resolve, reject) => {
 const tool = (name, args = {}) => rebel('tools/call', { name, arguments: args });
 ```
 
-Call `rebel(...)` only with `tools/call` and the `ui/` requests below. Everything else (`use_tool`,
-`connector_accounts`, `app_state_*` and the reads) is a tool: `tool('connector_accounts', ...)`,
-never `rebel('connector_accounts', ...)`, which Rebel refuses.
+Call `rebel(...)` for `tools/call` and the `ui/` requests below. Use `tool(name, args)` for tool names.
 
-- Remember things: `tool('app_state_set', { key, value })`, `tool('app_state_get', { key })` and
-  `tool('app_state_delete', { key })`. Values are JSON. Add `scope: 'shared'` for data everyone in a
-  shared Space sees; otherwise it is the person's own. `app_state_get` returns the saved value
-  itself, or `null` when nothing is saved: read it as it comes. It is not a `use_tool` reply, so never
-  read it through `.structuredContent`.
-- An app reopens as the person left it: save every choice they make in it (a picked account, a
-  filter, a tab, a sort) with `app_state_set` when they make it, and read it back with
-  `app_state_get` when the app opens, as the example below does with its account picker.
+- Save each choice (account, filter, tab, sort) with `tool('app_state_set', { key, value })` and restore
+  it on open with `tool('app_state_get', { key })`, which returns the JSON value directly or `null`.
+  Remove it with `tool('app_state_delete', { key })`. Add `scope: 'shared'` for data everyone in a shared Space sees.
 - Read: `read_library_file` (`{ path }`), `rebel_search_files`, `rebel_search_sources`,
   `rebel_conversations_list`, `rebel_conversations_search` and `rebel_conversations_get_summary`.
   An app in a shared Space reads only that Space, and no conversations.
-- What Home shows the person now: `tool('rebel_live_read', { source, limit })`, where `source` is
-  `actions` (Act on), `updates` (Good to know), `day` (Your day), `recent` (Pick up) or `ideas`.
-  It returns `{ status, revision, at, items }`, the items Home would show (at most `limit`, up to
-  10), for whoever has the app open. `status` is `ready`, `loading`, `stale` (an older list kept) or
-  `failed` (with `error`): say so in the app rather than showing an empty list. Read again when the
-  app opens and when the person comes back to it; an unchanged `revision` means nothing changed.
-  For a plain list of these, a blocks app's `live` section is simpler: use code only for more.
-- Each person's own, or everyone's: an app that calls `rebel_live_read` is saved with
-  `data: { from: 'viewer' }` (rebel_save_app), "each person sees their own", in any Space, even
-  one only its person uses: Rebel refuses the read otherwise. Such an app can't save
-  `scope: 'shared'` data, since that would hand one person's Actions or meetings to the team, and
-  its saved data stays each person's own if the app is moved or shared later. Keep `space` (or leave
-  `data` out) for a team tracker that shows everyone the same.
-- For calendar and meeting Actions reads, save with `data: { from: 'viewer' }`. Call `tool('rebel_meetings_agenda', { start, end })` with ISO times no more than 32 days apart.
-  When `notLoaded` is nonempty, show which calendars are missing for these dates alongside any results.
-  For an App about a person, populate the attendee picker on open from agenda `meetings` using `participantEmails` and `participantNamesByEmail`.
-  Call `tool('rebel_meetings_person', { person })` with the selected address or an entered name or email. It returns `meetings` and `actions`.
-  Both reads return objects directly. Show the tool's error message and let the viewer retry or refine a missing or ambiguous match by full name or email.
-  For an App about a person, let Ask Rebel draft a question about the selection with `rebel('ui/sendMessage', { role: 'user', content })`.
-  Reread on `notifications/app-calendar-changed`. Use only returned data for people, meetings and Actions.
+- Save with `data: { from: 'viewer' }` for Home, Calendar, people or open Actions reads, even in a private Space.
+  Keep saved data in the viewer's own scope. Use `space` or omit `data` for a team tracker.
+- Home's lists use `tool('rebel_live_read', { source, limit })` or a blocks app's `live` section.
+  Sources are `actions` (Act on), `updates`, `day`, `recent` and `ideas`. The reply is
+  `{ source, status, revision, items, at, error? }`, with up to 10 items. Read again on open and return.
+  Show loading, stale and failed states. Act on rows are `{ kind: 'action', id, action, tier, reserved? }`
+  or `{ kind: 'run', id, run }`. Use `action.title`, `action.text`, `action.dueBy` or `run.name` by kind.
+  Other rows have `kind` and `id` with `update`, `meeting`, `suggestion`, `useCase`, `skill` or `insight`
+  data. Conversation rows have `title`, `updatedAt` and `running` directly.
+- For **my open Actions**, use `tool('rebel_actions_list_open')`. It returns all active and running Actions,
+  including future-due, meeting and snoozed Actions, as `{ actions: [{ id, title, dueBy?, snoozedUntil? }] }`.
+  Times are epoch milliseconds. Mark an Action snoozed while its `snoozedUntil` is in the future.
+  Sort Actions in the App, for example by `dueBy`, with undated Actions last.
+- `tool('rebel_meetings_agenda', { start, end })` takes inclusive start and exclusive end ISO times, up to 32 days apart.
+  Its sorted `meetings` have `id`, `title`, `startTime`, `endTime`, `allDay?`, `participants`,
+  `participantEmails?`, `participantNamesByEmail?` and `recordPath?`. Render all-day rows without a clock time.
+  For one chosen day, keep an all-day row only when `startTime.slice(0, 10) <= day && day < endTime.slice(0, 10)`.
+  Show `notLoadedMessage` alongside results, or in place of “No meetings” when there are no rows.
+  If you only get `notLoaded` objects (`{ calendarSource, id?, name? }`), say some dates still need to load.
+  Build today's `YYYY-MM-DD` from `getFullYear()`, `getMonth() + 1` and `getDate()`. `toISOString()` can give yesterday or tomorrow.
+  For a local date picked as `YYYY-MM-DD`, use local midnight through the next local midnight:
+
+  ```js
+  const start = new Date(day + 'T00:00:00');
+  const end = new Date(start);
+  end.setDate(end.getDate() + 1);
+  const agenda = await tool('rebel_meetings_agenda', { start: start.toISOString(), end: end.toISOString() });
+  ```
+
+- For a People App, build the picker on open from agenda attendees. Look up the selected email
+  or an entered name or email with `tool('rebel_meetings_person', { person })`. It returns
+  `{ email?, name?, meetings: [{ title, startTime, recordPath }], actions: [{ id, title, recordPath }] }`.
+  Let Ask Rebel draft a question about the selection with `rebel('ui/sendMessage', { role: 'user', content })`.
+  These reads return objects directly. Show read errors and let the viewer retry or refine the name.
+  On `notifications/app-calendar-changed`, re-read everything on screen, including the selected person.
+  Use only returned data for people, meetings and Actions.
 - Use a connector: `tool('use_tool', { family, tool, arguments })`, where `family` is the connector's
   name without an account, such as `GoogleWorkspace`. On open, show the last result and its time from
   `app_state_get`, call `use_tool`, then store the successful result and its update time with

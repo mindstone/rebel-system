@@ -43,7 +43,7 @@ In the Library, apps have a picture when Rebel can draw one. If an app says **Ne
 
 ## Keep it current
 
-An app set to show each person their own data can read their calendars, upcoming meetings, and open Actions from past meetings with a person.
+An app set to show each person their own data can read their calendars, meetings, and all open Actions, including snoozed ones. It can also find saved meetings and linked Actions for a person.
 
 An app built to read from a connected account, such as your email or calendar, fetches fresh data when you open it. Rebel may ask for your permission the first time. If the app has a previous result, it shows that first. The **Updated** time tells you when the data was last fetched. This runs directly, without starting an AI conversation. If the read fails, the app tells you and keeps any previous result it still has.
 
