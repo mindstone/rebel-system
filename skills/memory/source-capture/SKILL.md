@@ -108,7 +108,7 @@ Once you've decided to create a source file, determine whether to capture **full
 | **Web pages** | Summary | Core reference material, may go offline | Stable docs site, easily re-findable |
 | **Data exports** | Full | Snapshot-in-time evidence | N/A |
 
-**Raw content is always preserved:** Regardless of capture depth, the full/raw transcript or text must always be included as an Appendix at the end of the file (when available). Summary and Key Takeaways sit above it for quick scanning, but the raw content is the evidentiary backbone — it enables re-processing, different analyses, and direct citation of the original. For summary-depth captures, add `capture_depth: summary` to frontmatter, but still include the Appendix.
+**Raw content is always preserved:** Regardless of capture depth, the full/raw transcript or text must always be included as an Appendix at the end of the file (when available). (Adding another transcript to a meeting's existing note is different: step 5 says where it goes.) Summary and Key Takeaways sit above it for quick scanning, but the raw content is the evidentiary backbone — it enables re-processing, different analyses, and direct citation of the original. For summary-depth captures, add `capture_depth: summary` to frontmatter, but still include the Appendix.
 
 ### 3. Destination: Chief-of-Staff
 
@@ -156,7 +156,10 @@ Before writing a source file, search for existing sources with the same canonica
 
 Save each meeting transcript in a source note. Check the date and start time, title or meeting URL, and participants to match across recorders.
 
-- If a source note already holds the transcript for the same meeting occurrence and recording segment, leave it alone, even if the new transcript has more detail.
+- If a source note already holds the transcript for the same meeting occurrence and recording segment, what to do depends on who started the save:
+  - **The person asks you to save this transcript** (pasted, attached or pointed at), in any words: save it. Add all of it, word for word and with its own title, date and participant lines, at the very end of that note under a new `## Second transcript` heading, not in an Appendix. Keep every line that is already there, the first transcript included, even if the new one is more complete. List its source under `alternate_sources`, change nothing else, and tell the person which file it is in. If that exact transcript is already there, say so instead of adding it again. Mentioning another recorder, or saying "this one too", is not a request for a second file.
+  - **The person clearly asks for a separate file** ("as its own file", "keep it separate"): create a second source note with all of it, word for word from its first line to its last, and leave the first as it is. Both would get the same filename from step 4, so end the new one's description with `-2` (or the next free number); writing to the first note's path would erase it. So that it stays one meeting, give the second note the same `# ` title and `started_at` as the first, and list the first note's source under its `alternate_sources`.
+  - **You are capturing on your own or in bulk** (an automation, filling memory from connectors, "get all my meetings"): leave the note alone, even if the new transcript has more detail.
 - If an earlier summary-only source note has the same `source_system`, `source_account`, and `source_uid`, add the transcript to that note and keep what the person wrote.
 - Otherwise, create a source note for the transcript. Leave prep or agenda records (`type: meeting-prep`) and summary-only notes from other recorders alone.
 
@@ -200,7 +203,7 @@ Structure the source file content:
 
 **Key Takeaways section:** Extract 3-7 bullet points of the most important facts, decisions, or action items.
 
-**Appendix (raw content):** Always include the complete, unedited source content (transcript, document text, thread, etc.) as the final section of the file. This is the raw material — preserve it exactly as received so it can be re-interrogated, processed differently, or cited as evidence. The Summary and Key Takeaways above are derived from this; the Appendix is the canonical record.
+**Appendix (raw content):** In a new source file, always include the complete, unedited source content (transcript, document text, thread, etc.) as the final section of the file. This is the raw material — preserve it exactly as received so it can be re-interrogated, processed differently, or cited as evidence. The Summary and Key Takeaways above are derived from this; the Appendix is the canonical record.
 
 **Long raw content:** Don't retype it. Fetch it without raising `max_output_chars`, so a long output is saved under `.rebel/tool-outputs/` and you get its path. Then create the file in one Write: everything above the Appendix in `content`, ending with the `## Appendix: Raw Content` heading and a blank line, and `content_from_file` set to the saved path, which adds that file's exact text. A saved connector output starts with a short header naming the tool; leave it.
 
@@ -470,7 +473,7 @@ source_url: workspace://assets/diagrams/architecture-v2.png
 ## Important
 
 - **One-way linking only** — Sources do NOT backlink to topics. Topics cite sources for provenance.
-- **Always preserve raw content** — Every source file must include the full/raw transcript or text as an Appendix (when available). This is non-negotiable — raw materials enable re-processing, different analyses, and direct citation of the original as evidence.
+- **Always preserve raw content** — Every new source file must include the full/raw transcript or text as an Appendix (when available). This is non-negotiable — raw materials enable re-processing, different analyses, and direct citation of the original as evidence.
 - **Meetings** — Follow the [meeting capture rule](#5-check-for-existing-source-deduplication).
 - **Provenance is mandatory** — Every source must have `source_url` pointing to the canonical source.
 - **Use exact dates** — `occurred_at` is when the source happened, not when you captured it. `stored_at` is today.
