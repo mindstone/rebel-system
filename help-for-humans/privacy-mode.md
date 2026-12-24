@@ -29,7 +29,10 @@ The first time you turn it on, Rebel confirms: "Private mode on. Rebel uses its 
 
 ### You can still approve actions
 
-When Rebel asks, the approval card offers the usual choices: allow once, allow for this conversation, always allow, or Block. Always allow and Block are saved until you remove them in Settings → Privacy & Safety, exactly as in a normal chat, commands on your computer included.
+When Rebel asks to run a tool, the approval card offers the usual choices: allow once, allow for this conversation, always allow, or Block. Always allow and Block for tools are saved until you remove them in Settings → Privacy & Safety, exactly as in a normal chat, commands on your computer included.
+
+File saves follow the usual [memory approval rules](rebel://library/rebel-system%2Fhelp-for-humans%2Fmemory-folders-and-approvals.md), including the **Save** button that can delete a folder rule made with **Block**.
+If the change needs a manager's approval or **Save** sends a suggestion to a shared skill's author, the Block stays in place. The card shows no deletion notice.
 
 ## What it doesn't do
 

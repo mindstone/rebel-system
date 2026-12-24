@@ -112,7 +112,13 @@ Buttons you may see:
 - **Discard** — delete the waiting draft without saving it anywhere; this can't be undone
 - **Preview** — open the full diff before deciding
 
-In **Memory > Waiting to remember**, the same choices appear as **Allow once**, which saves the waiting draft like **Save**, and **Discard**, which removes it. When several are waiting, you may see **Allow all** and **Discard all**, which act on every draft in that list.
+If a draft is waiting because you blocked its folder with the **Block** button, the save card can say “If you save, this rule is deleted from your Safety Rules, so it won't block future saves to this folder.” Pressing **Save** on that card deletes the rule after the file is saved. A rule you wrote in your own words stays in place, and the card gives no deletion notice for it.
+
+If the change needs a manager's approval or **Save** sends a suggestion to a shared skill's author, the Block stays in place. The card shows no deletion notice.
+
+**Save all files**, **Allow all**, and buttons you press directly on a notification leave the Block in place. If Rebel saves the file and can't delete the rule, it says “File saved, but the rule blocking this folder is still in place. You can delete it in Settings, under Safety Rules.”
+
+In the Library under **Memory > Waiting to remember**, a row that shows the line about deleting the rule has a **Save** button. The usual button is **Allow once**, and **Discard** removes the draft. When several drafts are waiting, you may see **Allow all** and **Discard all**.
 
 In some shared Spaces, a Space manager has to approve a change before it's shared. If Rebel has already sent your change to a manager, **Discard** and **Keep private** first take that request back. If Rebel can't take it back, it keeps your draft and tells you why. The copy it sent may still be shared, or may have been shared already, and removing your draft doesn't undo that.
 

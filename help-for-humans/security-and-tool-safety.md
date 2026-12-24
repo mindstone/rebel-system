@@ -71,6 +71,8 @@ When a save to one of your Spaces needs your approval, it waits in the notificat
 | **Allow and remember…** | In the preview, when your Safety Rules paused the save: publish, and adjust the rule that flagged it. |
 | The file name | Click it to preview the content or changes before deciding. |
 
+When a save preview says that saving deletes a folder rule you made with **Block**, approving the save also deletes that rule. If the change needs a manager's approval or **Save** sends a suggestion to a shared skill's author, the Block stays in place. The card shows no deletion notice. See [Memory folders and approvals](rebel://library/rebel-system%2Fhelp-for-humans%2Fmemory-folders-and-approvals.md).
+
 ### Saves outside your Library
 
 A folder in your Library can be a link to a folder kept somewhere else on your computer. Saving through a link like that counts as saving to the folder it leads to. Your Safety Rules and any Allow or Block you saved for that folder apply, and if Rebel asks, the approval card names that folder. If the link leads to one of your Spaces, that Space's rules apply instead.
