@@ -38,7 +38,20 @@ A project opens as a page drawn from its file:
 
 On your computer and in the browser, choose **One column** or **Two columns** at the top of the page. Two columns puts the notes and views on the right. Rebel remembers your choice on that device. Narrow windows and the phone always show one column.
 
-To see or change the file itself, choose **Edit as text** on your computer, or **Show as text** in the browser. On your phone, choose **Edit as text** where you can edit the file, or **Show as text** where you can't. Choose **Project page** to go back. The page is drawn from the file, so whatever you change in the text shows up on the page.
+To see or change the file itself, choose **Edit as text** on your computer, or **Show as text** in the browser. On your phone, choose **Edit as text** where you can edit the file, or **Show as text** where you can't. Choose **Project page** to go back. The page is drawn from the file, so whatever you change in the text shows up on the page. In the text, each plan step is one line under **## Plan**, such as `- 2027-03-01 Book the movers`, or `- 2027-03-01 to 2027-03-05 Move the desks` for a step over several days.
+
+### Add to a project from its page
+
+Each section has its own button, on your computer, in the browser and on your phone. What you add is saved straight into the project file, so you never need to edit the text for it.
+
+- **Add note**: type at the top of Notes. Your note is saved first, with today's date and your name. Choose **Edit** on one of your own notes, or one your Rebel added, to change it.
+- **Add step**: give the step a name, the day it starts and, if you like, the day it ends. The page shows the dates in words.
+- **Add action**: give it a name and, if you like, a due date. Rebel adds it to your Inbox and links it from the project.
+- **Add meeting**: pick one from your calendar, or choose **Type it in**. If your calendar isn't connected yet, choose **Connect your calendar**.
+
+A page with nothing in it yet offers all four. A page missing a section offers to add it below the others.
+
+Escape closes a box you haven't typed in. Once you've typed something, Rebel keeps it until you save it or choose **Cancel**, even if you open another box or leave the page in the meantime. If something can't be saved, what you typed stays in the box: choose **Try again**. If you change a note on two devices at once, or your Rebel changes it at the same moment, Rebel combines the changes. If it can't, both versions are kept, the other one just below yours.
 
 ### Your own Actions are live
 
