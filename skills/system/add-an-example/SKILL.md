@@ -15,6 +15,10 @@ agent_type: main_agent
 
 Examples is the person's catalogue of what good and bad looks like in their work: an email, a deck, a picture, a recording, a page of text from this chat. Each one is a small Markdown file with the reason beside it. To teach a skill from a result that skill made, use `save-as-example` instead.
 
+## Changing what is there
+
+When they talk about an example or a category that is already saved, this section is the whole job: skip the four things and the save steps below. Read the file they mean, then change only that file and only what they asked for. Keep every other line of the header, and the piece itself, exactly as it is. A new reason replaces the one it corrects. An example that turns from good to bad, or back, needs a new reason from them: ask only if they gave none. `first:` in a header says when someone put that example first: leave it alone.
+
 ## 1. Know four things
 
 Use what the person already said. Ask for what is missing, on one `AskUserQuestion` card, and wait for the answer before you write any file.
@@ -57,13 +61,14 @@ file: deck.pdf
 The full text of the piece.
 ```
 
+- The text of an email or a message starts with its `To:`, `Channel:` or `Subject:` lines when you know them, then an empty line, then the words.
 - `description`: a short name for the piece, one line.
 - `type: counter-example`: only on a bad one. Leave the line out for a good one.
 - `lessons`: the reasons, each a full line. Quote a line that contains a colon.
 - `links`: only what belongs to this example and not to its whole category. Write `connector:`, `skill:`, `role:`, `person:`, `project:` or `space:` and then the name; a skill is its path. Leave it out when there is nothing.
 - `file`: only for something that isn't text, such as a picture, deck or recording. The file must sit in the same folder. If you can't put it there, say so and don't save a broken example. In the text below the header, link to it, so it opens from the note: `[deck.pdf](deck.pdf)`.
 
-Keep the piece as it is. Take out passwords and keys, and say that you did.
+Keep the piece as it is. Take out passwords and keys, and say so in your reply, not in the example.
 
 ## 4. Show it
 

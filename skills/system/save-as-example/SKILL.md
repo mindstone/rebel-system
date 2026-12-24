@@ -7,7 +7,7 @@ use_cases:
   - "Remember this version"
   - "Use this as a template next time"
 tags: [skills, examples, personalisation]
-last_updated: 2026-12-15
+last_updated: 2026-12-24
 tools_required: [Read, Write, LS, AskUserQuestion, save_skill_example, inspect_prior_turns, get_tool_call, rebel_operator__manage]
 agent_type: main_agent
 ---
@@ -27,6 +27,9 @@ chat text alone, **stop immediately** and give the reply below, even after a pre
   for that result. Use an earlier key only when continuing that same request, including after an answered
   card or on a retry the tool requests. Never invent a key or borrow one from another request.
   Read `rebel-system/skills/system/save-as-example/saving.md` and follow the keyed result steps.
+- For something already saved in their Examples, or text the person typed or pasted in the current
+  request to keep as good or bad, with no skill to teach, Read
+  `rebel-system/skills/system/add-an-example/SKILL.md` and follow that instead of this skill.
 - **Otherwise stop.** Ask nothing, write nothing (no new skill) and call no tools. Reply with only these
   three sentences, verbatim in English or translated into the person's language. Keep both button names
   unchanged.
