@@ -1,3 +1,8 @@
+---
+name: refresh-app
+description: "Refresh one saved App from its original sources, on whatever schedule the person chose for it."
+---
+
 # Refresh an app
 
 Refresh the app named in Your instructions from its original sources.

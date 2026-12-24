@@ -1,3 +1,8 @@
+---
+name: showrunner
+description: "Orchestrate a complex, multi-step piece of knowledge work: plan it, delegate parts to subagents, then combine and check the result."
+---
+
 # The Showrunner Workflow
 
 Instructions for orchestrating complex, multi-step knowledge work tasks by delegating to specialized subagents and synthesizing their outputs.

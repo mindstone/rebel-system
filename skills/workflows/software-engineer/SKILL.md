@@ -1,3 +1,8 @@
+---
+name: software-engineer
+description: "Orchestrate a structured coding task, such as building an MCP server, script or integration: research, staged plan, implementation by subagents, independent review."
+---
+
 # The Software Engineer Workflow
 
 Instructions for orchestrating coding tasks — building MCP servers, scripts, and integrations — by delegating to specialized subagents and synthesizing their outputs.
