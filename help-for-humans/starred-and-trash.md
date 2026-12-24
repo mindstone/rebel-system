@@ -1,6 +1,6 @@
 ---
 description: "How to star conversations, mark conversations as done, and recover deleted ones from Trash"
-last_updated: "2026-11-26"
+last_updated: "2026-12-22"
 ---
 
 # Starred and Trash
@@ -48,6 +48,8 @@ Click the delete option in the conversation menu. The conversation moves to Tras
 - it will not appear in search results
 - it is excluded from **Ctrl+Tab** navigation
 - it is hidden from your main conversation list
+
+Trash leaves your memory notes where they are: Rebel still remembers anything it learned in that conversation. To change or remove a note, open **Library → Memory**.
 
 **Note:** If a conversation is currently running, Rebel will ask you to stop it first before moving it to Trash.
 
