@@ -139,6 +139,8 @@ Click or tap a chart bar, point, slice or table row to see its value. Choose a s
 
 In a table in the conversation or in **Full screen**, on your computer or the web, drag the line between two headings to widen or narrow a column, or press **Tab** to reach that line and use the arrow keys. Double-click the line, or press **Home**, to put that column back to its normal width. Rebel remembers your widths for that table on that device. On your computer, the web and your phone, a long web address in a table shows as the site's name. Choose it to see the full address, then use **Copy** or **Open** when they appear.
 
+Wide answer tables with sorting and filtering scroll sideways in the conversation and when you open the view in **Full screen**. On a phone, the first column stays in view as you swipe. In the Rebel phone app with VoiceOver or TalkBack on, all columns scroll together.
+
 See [Amount flow views](rebel://library/rebel-system%2Fhelp-for-humans%2Famount-views.md) and [Maps and place lists](rebel://library/rebel-system%2Fhelp-for-humans%2Fmaps-and-place-lists.md) for other ways to explore data.
 
 ### Quick Capture
