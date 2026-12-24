@@ -48,7 +48,8 @@ Use `inspect_prior_turns`, first for the index, then with `turn_id` for the rele
 Look for `SKILL.md` reads or single-file skills at any depth under `skills/` (`skills/<name>.md` or `skills/<folders>/<name>.md`).
 If several skills helped, ask which one with one AskUserQuestion single-select card listing their names.
 If none fits, ask which skill this should teach with one single-select card listing only the closest skills
-available in the Library and `Make a new skill for this`. On that choice, draft the skill with write-skill
+available in the Library and `Make a new skill for this`. If they named a skill you can't find, say you couldn't
+find a skill by that name, not that there is none. On that choice, draft the skill with write-skill
 (an ordinary Write of its `SKILL.md` under `<Chief-of-Staff>/skills/`, under the usual approval)
 and use it once that Write's result says it was written;
 a refused Write saves nothing. Read the chosen skill before continuing.
@@ -196,14 +197,17 @@ A workspace file they named or pointed to is handled the same way, with its text
 
 Use one AskUserQuestion card for the files attached together. Ask one Lessons question per file, then
 one single Save question for all of them (two files make three questions), naming each file by its name and its skill (“Save <file name> as an example for <skill name>,
-and <file name> for <skill name>?”). Find each file's skill from a list of every skill: Glob `**/SKILL.md` and
+and <file name> for <skill name>?”). On every card here, name a skill by every word of its folder name, or a flat
+skill's file name without `.md` (`meeting-follow-up-drafting` is “Meeting follow-up drafting”), never a shorter form
+or a path. Find each file's skill from a list of every skill: Glob `**/SKILL.md` and
 `*.md`, with `maxResults` 500, in `rebel-system/skills/` and each `skills/` folder the person has (the workspace's and
 each Space's, such as `<Chief-of-Staff>/skills/`), asking for more if it says some were left out. Never search by a
 pattern made from the file's name: a skill is named by its folder or file, rarely by words the file uses. If no skill fits a file, say so **in Save** and name the proposed
-skill in plain words as shown below. Keep the Lessons question on that same card.
+skill in plain words as shown below. Keep the Lessons question on that same card. If they named a skill you
+can't find, say you couldn't find a skill by that name, not that there is none, and ask which of the closest it is.
 If a skill already has examples, give that file its own card with § 6's saved candidates and Replace options.
 
-Use this AskUserQuestion input without `sentence`. Repeat Lessons per file and adapt Save to the matches above.
+Every card in this section goes without `sentence`. Repeat Lessons per file and adapt Save to the matches above.
 ```jsonc
 { "questions": [
   { "header": "Lessons", "question": "What made <file name> good?", "multiSelect": true, "options": <lesson options> },
@@ -218,7 +222,7 @@ Use this AskUserQuestion input without `sentence`. Repeat Lessons per file and a
 **Change a match for the same files.** Keep their chosen lessons. Ask which skill each file goes to
 on one card, one question per file. Offer the skill first named for that file, the next closest ones you found
 (the person's own first) and a new skill. Wait, then ask a fresh Save card with **one Save question per file**,
-each naming just that file and its chosen skill. Use the same three options unless the skill already
+each naming just that file and its chosen skill. Use the same three options, Change a match included, unless the skill already
 has examples, when § 6 gives the Good options including Replace and Not yet.
 
 **Save only after Yes for that exact file and skill.** Skip or Not yet writes and saves nothing for that file.
@@ -227,7 +231,7 @@ approval. Wait for the Write of its `SKILL.md` to succeed. A refused Write saves
 Call `save_skill_example` once per confirmed file with its file name alone as `result_key` (for a workspace file,
 its workspace path as your Read or Write gave it), the chosen skill
 and its examples folder (§ 7). Omit `first_text`, `final_text` and lessons. Report which files were kept
-only as the results say, and which were left out. Don't ask again.
+only as the results say, and which were left out. Don't ask again, except the one retry a refusal asks for (§ 7).
 
 ## 8. Keep team examples suitable for sharing
 
