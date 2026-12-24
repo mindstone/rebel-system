@@ -49,6 +49,8 @@ From a card's **…** menu, **Add an App to Home…** lists the Apps in your Lib
 
 If Rebel can only check part of your Library, **Add an App to Home** says some Apps may be missing. You can still add an App from the list.
 
+You can also ask Rebel in a conversation to add, move, resize or remove a card. Try "Add my Reading List App to Home" or "Make Your day smaller".
+
 You can also add an App from its own page: open it and choose **Add to Home**. On Home, open an App with the expand button in the corner of its card. Your OK covers the version of an App you said yes to. After the App changes, Rebel may ask again before the new version uses your files, your conversations or the accounts you've connected, like email. That's routine: the new version could do something different with them, even if you only asked for a small change. Its card then says **Waiting for your OK** until you decide: choose **Review app access** to open the App full screen. The question below it lists what the App could do if you say yes; choose **Allow** or **Don't allow**. If you don't allow it, the App can't use your data and parts of it may not work. You can change your answer in **Settings → Privacy & Safety**.
 
 If an App can't be displayed, its card offers **Try again** and **Remove from Home**. Removing takes the card off the board; the App stays in your Library.

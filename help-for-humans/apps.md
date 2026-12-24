@@ -65,6 +65,8 @@ On your computer, dismissing an Action from a live **Act on** section gives you 
 
 An app saved in a Space (one of your Library's top-level folders) has a thin frame in that Space's colour, so you can tell where it lives at a glance.
 
+On your computer, an app can do whatever Rebel can do in a conversation: read and search your Library, use your Connectors and read your Home. It asks for your OK whenever Rebel would ask for the same thing, and the request names the app. An app in a shared Space stays inside that Space: it reads only that Space's files and sources. If it shows each person their own data, it can also read that person's own Rebel data: their Home, inbox, Actions, meetings, automations and past conversations, and use their Connectors. Files stay limited to the Space.
+
 If an update needs your OK, review the request in Rebel. If an update fails, the last saved data stays visible with a notice, and **Try again** shows the update running in its place. An update that finds nothing newer in the app's sources leaves the app as it is and counts as checked, not failed.
 
 A chart can mix kinds. Ask for what you want to see, such as "bars for each region side by side", "revenue as bars with margin as a line on its own axis" or "stacked bars with the total as a line on top", and Rebel draws it as one chart.
