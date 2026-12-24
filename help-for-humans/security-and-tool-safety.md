@@ -150,7 +150,7 @@ When Rebel is about to use a tool, a fast AI model checks the action against you
 
 ## Reviewing what Rebel can do
 
-[Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger) brings your choices into one table, with a status for each service. Open a service's details to see its saved choices and each action's level. You can change a whole service's status or an individual action's level there. Levels describe what an action could do; they are not permission to do it. Folder choices, automation choices and app access are in the same table.
+[Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger) brings your choices into one table, with a status for each service. Open a service's details to see its saved choices and each action's level. You can change a whole service's status or an individual action's level there. Levels describe what an action could do; they are not permission to do it. With [Cloud continuity](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md) on, Rebel can work in your own cloud while your computer is off. When your cloud receives a level you set or clear on your computer, the change applies to work in your cloud, including on your phone and the web. Until then, your cloud uses the settings it already has. Your computer and cloud can also share Rebel’s own rating for the same version of a tool. Folder choices, automation choices and app access are in the same table.
 
 ## Calendar Safety
 
