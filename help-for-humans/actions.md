@@ -50,6 +50,8 @@ When Rebel is less sure something needs you, it suggests it instead of adding it
 - **Add to Actions** — keep it as an ordinary Action for later.
 - **Dismiss** — Rebel won't suggest it again. **Not useful** or **Not an action** tells it why.
 
+On your phone or the web, you can add or dismiss suggestions from your connected computer. If Rebel loses the connection before it can confirm a change, check your Actions list before trying again.
+
 Changed your mind? A suggestion you dismissed stays under **Earlier suggestions** in your Active list for 30 days. **Use this suggestion** puts it back in Suggested.
 
 If a suggestion says **May be the same as** another Action, click the name to open that Action. If they aren't the same, choose **Not the same**: Rebel remembers your answer and stops linking the two.
