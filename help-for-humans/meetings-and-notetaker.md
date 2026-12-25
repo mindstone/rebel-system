@@ -554,7 +554,7 @@ Select your avatar in **Settings → Meetings**.
 | Possible Cause | Solution |
 |----------------|----------|
 | Calendar not connected | Go to **Settings → Connectors** and connect Google Workspace or Microsoft 365 |
-| Meeting has no video link | Only meetings with Zoom, Meet, or Teams links are detected |
+| Meeting has no video link | Rebel may notice that a meeting has opened, but it only sends the notetaker when it can confirm the Zoom, Meet, or Teams link. If you have the link, paste it into Rebel chat and ask Rebel to send the notetaker |
 | Meeting URL not recognised | Rebel recognises more link formats now, but the invite still needs a valid join URL — try pasting the link directly into the composer |
 | Join mode set to "Ask me first" | Check title bar — you may need to click "Join with Rebel" |
 | Auto-join on but no notetaker sent | Check the notetaker is on with Auto-join behaviour, your calendar is connected, and the invite has a recognised video link. If it keeps happening, send a bug report with diagnostics |
