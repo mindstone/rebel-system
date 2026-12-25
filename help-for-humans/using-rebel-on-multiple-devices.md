@@ -99,7 +99,7 @@ With **Enable cloud auto-update** turned on, Rebel can install its own updates i
 - Browse your **Examples**, what good and bad work look like to you, and add another
 - Open saved apps and read fresh data from your connected accounts. See [Apps](rebel://library/rebel-system%2Fhelp-for-humans%2Fapps.md#keep-it-current).
 - Respond to **approval requests** (tool safety, memory writes, "Ask Rebel a question" moments)
-- Answer Rebel's questions under **Questions** in **Needs you**, without opening each conversation. Each question shows its conversation's title; tap it to open the conversation. Once you answer, Rebel carries on.
+- Answer Rebel's questions under **Questions** in **Needs you**, without opening each conversation. Each question shows its conversation's title; tap it to open the conversation. Once you answer, Rebel carries on; if your answer starts a new conversation, such as picking which step of your plan to begin, Rebel opens it for you.
 - Use Rebel from a browser as well as the mobile app
 
 On desktop, web and phone, **Actions** has a **List / Board** switch. Your choice is remembered per device, so choosing Board in your browser leaves your computer's choice alone. Board has **Needs you**, **To do**, **Under way** and **Recently done** columns; Recently done shows the newest finished Actions with their **Activity**, and **See all in List** opens the full Done list. See [Actions](rebel://library/rebel-system%2Fhelp-for-humans%2Factions.md#viewing-and-executing).

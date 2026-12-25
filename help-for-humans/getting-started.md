@@ -41,6 +41,10 @@ Once the plan is agreed, a second conversation, **What I learned about you**, ap
 
 Your agreed plan appears as **My plan** in the top bar. Click it to see the plan or ask Rebel to change it. If you connected a writable calendar, Rebel can also add the sessions and check-in you agreed; it tells you if an entry could not be added.
 
+**What I learned about you** ends by asking which step of your plan to start with. Pick one and Rebel opens that step as a new conversation, ready to begin.
+
+Rebel also marks how far you have come, one level at a time: **Thought partner** when you agree your plan, **Team mate** the first time you approve something Rebel then does for real outside the chat, and **Operating system** when something you set up runs on its own and gets real work done across your tools. Each level shows once, as a small card in the conversation where you reached it, on whichever device that was. To see where you are, click the flame button in the top bar to open **Your Progress**.
+
 The wizard appears automatically on first launch. If you want to revisit it later, go to Settings → Advanced → Onboarding & Actions.
 
 ---
