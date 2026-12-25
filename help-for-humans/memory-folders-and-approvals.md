@@ -116,9 +116,9 @@ If a draft is waiting because you blocked its folder with the **Block** button, 
 
 If the change needs a manager's approval or **Save** sends a suggestion to a shared skill's author, the Block stays in place. The card shows no deletion notice.
 
-**Save all files**, **Allow all**, and buttons you press directly on a notification leave the Block in place. If Rebel saves the file and can't delete the rule, it says “File saved, but the rule blocking this folder is still in place. You can delete it in Settings, under Safety Rules.”
+Buttons that answer several requests at once (such as **Allow 3 requests** in the notification drawer, or **Save all** on your phone or the web), and buttons you press directly on a notification, leave the Block in place. If Rebel saves the file and can't delete the rule, it says “File saved, but the rule blocking this folder is still in place. You can delete it in Settings, under Safety Rules.”
 
-In the Library under **Memory > Waiting to remember**, a row that shows the line about deleting the rule has a **Save** button. The usual button is **Allow once**, and **Discard** removes the draft. When several drafts are waiting, you may see **Allow all** and **Discard all**.
+In the notification drawer, a card that shows the line about deleting the rule has a **Save** button. **Discard** removes the draft.
 
 In some shared Spaces, a Space manager has to approve a change before it's shared. If Rebel has already sent your change to a manager, **Discard** and **Keep private** first take that request back. If Rebel can't take it back, it keeps your draft and tells you why. The copy it sent may still be shared, or may have been shared already, and removing your draft doesn't undo that.
 
@@ -141,7 +141,7 @@ Buttons you may see:
 
 ## Where staged files live before you decide
 
-Review waiting drafts from the approval card or **Memory > Waiting to remember**. Rebel keeps them in a private working folder until you decide. That folder is not shown in **Files**; hiding it deletes nothing.
+Review waiting drafts in **Approvals**. Rebel keeps them in a private working folder until you decide. That folder is not shown in **Files**; hiding it deletes nothing.
 
 If the file changed after Rebel drafted its edit, Rebel first tries to combine the two. It only does this when your changes and its draft don't overlap, for example when only a "last checked" date moved. It still asks before saving when your settings say to. If it can't combine them, it shows you the conflict instead of quietly bulldozing it.
 

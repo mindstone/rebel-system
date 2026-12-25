@@ -61,7 +61,7 @@ Drag files into the composer or paste from clipboard.
 - **Library** — One place for four kinds of work: **Files**, **Skills**, **Apps**, and **Memory**. Choose a Space from the header and search within the section you're using.
 - **Skills** — **Worth your time** lists the skills you use most that could get better, with a next step for each, followed by **Ways to put me to work**. **By kind** holds the full list.
 - **Apps** — **Gallery** previews each app's own content; **List** shows its name, Space, update time and refresh schedule.
-- **Memory** — Memories waiting for your yes come first. The rest appear as rows **By date**, or **By space** when all Spaces are shown, with four memories per Space and **See all**.
+- **Memory** — Saved memories appear as rows **By date**, or **By space** when all Spaces are shown, with four memories per Space and **See all**. A memory waiting for your yes is in the notification drawer, with your other approvals.
 - **Files** — **Folders** keeps deep trees shallow and folds long breadcrumbs; **List** shows files newest first.
 - **Remove and restore** — On your computer, **Remove** takes an item out of the Library without deleting it. Use **Undo** immediately or **Library → Removed from Rebel → Restore** later. Linked and synced Spaces only disconnect. See [Remove and restore Library items](rebel://library/rebel-system%2Fhelp-for-humans%2Fremove-and-restore-library-items.md).
 - **Document Editor** — A unified editor for viewing and editing files inline without leaving Rebel. Files open in edit mode by default, with annotated markdown support and document actions. Seamlessly transitions between Library and conversation views.
