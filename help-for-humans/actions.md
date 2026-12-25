@@ -46,7 +46,7 @@ All three use the same judgement: does something personally need you to act? If 
 
 When Rebel is less sure something needs you, it suggests it instead of adding it. Suggestions sit in a **Suggested** group at the top of your Active list as Action cards. The newest one is open; past four, **Show all** lists the rest.
 
-- **Start a new conversation** — start it right there on the card. Anything you type in **Anything to add?** goes along with the details Rebel already gathered.
+- **Start this Action** — a new conversation starts right there on the card. Anything you type in **Anything to add?** goes along with the details Rebel already gathered.
 - **Add to Actions** — keep it as an ordinary Action for later.
 - **Dismiss** — Rebel won't suggest it again. **Not useful** or **Not an action** tells it why.
 
