@@ -31,6 +31,7 @@ Use keyboard shortcuts to work more efficiently with Mindstone Rebel.
 | ⌘/Ctrl+F | Find in page (search within conversations) |
 | ⌘/Ctrl+G | Find next match |
 | ⌘/Ctrl+Shift+G | Find previous match |
+| Option+Return (Mac) / Alt+Enter (Win/Linux) | Choose or open a person when the text cursor is on their name in a Library note |
 | ⌘/Ctrl+↑ | Edit last message (when composer empty) |
 | Ctrl+⌘+F (Mac) / F11 (Win/Linux) | Toggle fullscreen |
 | ⌘/Ctrl+Plus | Zoom in |
