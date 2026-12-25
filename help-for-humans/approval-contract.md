@@ -7,7 +7,7 @@ last_updated: "2026-12-19"
 
 When Rebel asks before an action, you are in charge: approve it or deny it. A denial destroys the waiting action rather than parking it for later. If it still matters after that, Rebel must start again with a new action.
 
-You can allow this action once or, when Rebel can safely enforce the reach, ask it to remember the decision: always, for this conversation, or for this automation. Deny uses the same once-or-remember model. Rebel only offers a remembered choice where it can actually honour it; a missing option is caution, not coyness.
+You can allow this action once or, when Rebel can safely enforce the reach, ask it to remember the decision: always, for this conversation, for this App (when an App asks), or for this automation. Deny uses the same once-or-remember model. Rebel only offers a remembered choice where it can actually honour it; a missing option is caution, not coyness.
 
 When an approved action is already waiting, what you approved is what runs: the same action with the same details, not an invitation for Rebel to improvise a sequel. There is no “approved, please retry” hand-off on that path.
 
