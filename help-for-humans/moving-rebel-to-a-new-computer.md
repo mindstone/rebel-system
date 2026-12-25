@@ -23,6 +23,8 @@ This brings back **conversations and conversation folders already on your cloud*
 
 Your old computer stays connected. The usual cloud management options remain available in **[Settings → Workspace → Cloud sync](rebel://settings/cloud)**. Which computer can change your Safety Rules and saved cloud keys stays the same.
 
+The **Safety Rules** saved in your cloud come back too, whether you choose **Reconnect my Mindstone Cloud** or **Start now**. If you've already edited the rules on this computer, Rebel keeps your edits. If the saved rules can't be loaded, the welcome screen says so and you can reconnect to try again.
+
 The reconnect itself does not send this computer's fresh default settings or saved keys to the cloud. Later saves and restarts on this computer use the usual cloud sync behaviour.
 
 When history is ready, Rebel opens **Conversations**. If your cloud is connected but the initial load takes too long, Rebel opens Conversations automatically and says that conversations and conversation folders are still loading. If some history could not load, choose **Try again**, or **Open Rebel anyway** to continue with what is available.
