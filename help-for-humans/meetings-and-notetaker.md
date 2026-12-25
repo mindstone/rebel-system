@@ -37,7 +37,7 @@ While a meeting is being recorded by the notetaker, your phone, your watch or an
 
 Both of these choices are on by default for a new profile and for an existing profile without a saved choice:
 
-- **Attendee recap emails** — after the call, Rebel can prepare recap email drafts for verified attendees it saw there. You review and edit each draft, then choose **Send**. Nothing is sent automatically.
+- **Recap emails** — choose **Don’t write them**, **Draft them for me** (the default) or **Send them for me**. Your Safety Rules still apply.
 - **Share live notes** — let the notetaker automatically show highlights to attendees on its video tile. Turn sharing off to clear those highlights while your private notes can still update in Rebel.
 
 Turning one choice off leaves the other unchanged. Rebel keeps both saved choices when you turn the notetaker off and back on. Once the Notetaker is on, these rows appear in **Settings → Meetings**. Change them there.
@@ -301,7 +301,9 @@ If you promised an email, the Action can include a prepared draft. Choose **Star
 
 ### Recaps for everyone who came
 
-When **Attendee recap emails** is on, after a meeting the notetaker joined, Rebel can prepare a recap email draft for each verified attendee it saw there: the outcome, what is theirs, what is still open and what changed since last time. A map image and link are included only when a meeting map is available. People who only appeared on the invite are excluded, and the meeting platform may not identify every attendee or recipient. The drafts wait together as one Action in **Needs you**. Choose **Start** to open the conversation that holds them, review and edit each draft, and choose **Send** from your own mailbox. Nothing is sent without you.
+After a meeting the notetaker joined, Rebel can prepare a recap email for each verified attendee it saw there. The email covers the outcome, what is theirs, what is still open and what changed since last time. A map image and link are included when a meeting map is available. Invitees who didn’t join are excluded, and the meeting platform may not identify every attendee.
+
+Open the recap Action to read, edit and send the emails from your mailbox. With **Send them for me**, Rebel sends when your Safety Rules allow it, asks when it needs your approval and leaves blocked emails unsent. The Action marks itself done after every send is confirmed.
 
 ### Your meeting, from prep to follow-up
 

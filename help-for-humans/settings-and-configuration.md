@@ -106,7 +106,7 @@ Use **Settings → Meetings** for:
 - **Join behavior** — choose **Ask me first**, **Auto-join**, or **Join only when I ask**. Turning the notetaker back on keeps your last join mode.
 - **Calendars the notetaker can join** — with ask first or auto-join, which calendars' meetings the notetaker may join
 - **Transcript storage** — where 1:1 and group meeting notes are saved
-- **Attendee recap emails** — whether the notetaker prepares recap drafts for attendees. You review and send them.
+- **Recap emails** — choose **Don’t write them**, **Draft them for me** (the default) or **Send them for me**. Your Safety Rules still apply.
 - **Share live notes** — let the notetaker automatically show highlights to attendees on its video tile. Your private notes can still update in Rebel when sharing is off.
 - **Trigger phrase and meeting-coach speech**
 - **Paste a meeting link** workflows
