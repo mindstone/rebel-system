@@ -270,6 +270,8 @@ When Rebel has prepared its email or message, **Send** sends it as shown, as on 
 
 **Summary of the work:** After an answer involving research or actions, a summary card shows what Rebel did and delivered, just as on your computer. Tap **See the work** to inspect the recorded steps. Where available, a step shows the model and thinking level Rebel sent. If Rebel tried more than once, open **Earlier requests** on that step in the browser, or tap the level on your phone, to see the earlier tries. Stopped work says **Work stopped** and keeps the steps so far; plain replies have no card.
 
+See [A failed step](rebel://library/rebel-system%2Fhelp-for-humans%2FRebel-interface.md#conversations) for where to find failed look-ups and steps that need your attention.
+
 **Exploring views:** In the browser, click or tap a chart bar, point, slice or table row to see its value, then choose a suggested question to ask Rebel about it. Amount flow views offer the same questions on phone and web. In a table you can change, clicking a row opens it for editing instead; use its **Ask Rebel** button to ask about it. Shared views let you inspect values only.
 
 **Stories:** A story Rebel made from your views pages the same way on your phone and in the browser as on your computer, and you can choose **Present** for full screen or **Show in meeting** to put the current step on screen in a call your notetaker has joined. Showing it in the call needs Rebel open and connected on your computer. See [Show a story in the meeting](rebel://library/rebel-system%2Fhelp-for-humans%2Fmeetings-and-notetaker.md#show-a-story-in-the-meeting).
