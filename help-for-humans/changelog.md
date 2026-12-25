@@ -237,7 +237,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - Rebel no longer pauses to reread every conversation with a waiting draft each time your conversations sync. It reads the ones that changed and leaves the rest in peace.
 
-- Reporting a problem now asks which conversation it was about, so the team stops getting the report-a-problem chat itself. Screenshots you paste in come along too, as they always should have.
+- Reporting a problem now asks which conversation it was about, so the Rebel team stops getting the report-a-problem chat itself. Screenshots you paste in come along too, as they always should have.
 
 - When Rebel can tell you missed a meeting, the transcript stays out of Your conversations. Rebel still takes the notes and files anything worth knowing. It just stops pretending you were there.
 
