@@ -1,7 +1,7 @@
 ---
 name: meeting-performance-review
 description: "Re-execute a strict, repeatable review of recent meetings: fetch transcripts, infer goals from email context, score performance, and surface recurring learnings."
-last_updated: 2025-11-07
+last_updated: 2026-12-25
 agent_type: main_agent
 ---
 
@@ -45,8 +45,14 @@ agent_type: main_agent
 - Deliver outputs
   - Post in chat as: Scores list → Learnings → Practice drills.
   - Optionally save the report under `memory/teams/Leadership/` (or relevant team) with frontmatter (see [OUTPUT]).
+- File it in the Inbox's Worth a look
+  - Once the review is finished, call `rebel_inbox_add` once with `kind: "update"` and `updateLevel: "worth-a-look"`.
+  - Title: the dates reviewed, what was reviewed and the one change that matters most (e.g., `Meeting review, 14–20 Dec: 4 calls — close with owners and dates`). The dates keep each week's review its own update.
+  - Text: the ratings, the top learnings and the practice drills, as posted in chat. Add the saved report's path if you saved one.
+  - Skip it when no meeting was rateable, or when the person asked to keep the review in chat.
 
 [IMPORTANT]
+- File exactly one Worth a look update per finished review, never one per meeting.
 - Be brief; prioritise high-signal actions over narration.
 - Do not over-index on niceties; be direct and constructive.
 - Keep ratings conservative unless transcript shows: hard closes, quantified probes, tight time control.

@@ -89,7 +89,7 @@ For a file you changed, the example can keep Rebel's first draft and your versio
 
 The skill's **How this skill grows** panel shows its examples, rated results and next improvement. Its stages are **Just started**, **Taking shape**, **Strong** and **Exceptional**. Exceptional needs recent results you have rated and your own **Sign off**; Rebel cannot award that last step by itself. **Take back** reverses your sign-off.
 
-On Home, **Improve a skill** cards can take you back to a skill's last result to rate it. In **Library → Skills → Worth your time**, look for skills worth improving.
+On Home, and under **Worth a look** in the Inbox, **Improve a skill** cards can take you back to a skill's last result to rate it. In **Library → Skills → Worth your time**, look for skills worth improving.
 
 ## Skill version history
 
