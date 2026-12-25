@@ -223,8 +223,9 @@ Call `rebel(...)` for `tools/call` and the `ui/` requests below. Use `tool(name,
 - Read: `read_library_file`, `rebel_search_files`, `rebel_search_sources`,
   `rebel_conversations_list`, `rebel_conversations_search` and `rebel_conversations_get_summary`.
   These return their data itself and work wherever the app opens. `rebel_search_files` returns
-  `{ success, results }`, each result `{ relativePath, score, snippet }` (open it with
-  `read_library_file`): `const { results } = await tool('rebel_search_files', { query })`. Your own
+  `{ success, results }`, each result `{ relativePath, title, score, snippet }` (open it with
+  `read_library_file`; show `title`, the file's name, in a list rather than the path):
+  `const { results } = await tool('rebel_search_files', { query })`. Your own
   `use_tool` call shows the same data inside `structuredContent`, but in the app these reads have no
   `structuredContent`: never read them through it.
 - Files, notes or documents the person asks an app to find are their own Rebel files: search them
