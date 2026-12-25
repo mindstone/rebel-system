@@ -1,6 +1,6 @@
 ---
 description: "How to use Rebel Actions to save tasks for later and have Rebel execute them on demand."
-last_updated: "2026-12-14"
+last_updated: "2026-12-25"
 ---
 
 # Rebel Actions
@@ -50,7 +50,7 @@ When Rebel is less sure something needs you, it suggests it instead of adding it
 - **Add to Actions** — keep it as an ordinary Action for later.
 - **Dismiss** — Rebel won't suggest it again. **Not useful** or **Not an action** tells it why.
 
-On your phone or the web, you can add or dismiss suggestions from your connected computer. If Rebel loses the connection before it can confirm a change, check your Actions list before trying again.
+On your phone or the web, you can add or dismiss suggestions from your connected computer, and see when one may be the same as an Action you already have. If Rebel loses the connection before it can confirm a change, check your Actions list before trying again.
 
 Changed your mind? A suggestion you dismissed stays under **Earlier suggestions** in your Active list for 30 days. **Use this suggestion** puts it back in Suggested.
 
