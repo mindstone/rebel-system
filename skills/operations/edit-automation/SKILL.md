@@ -36,7 +36,7 @@ Automation schedules don't support skipping holidays or running only when there'
 
 ## Built-in automations
 
-Built-ins support schedule and on/off changes. Offer model changes only when the automation uses its model setting. When the message shows **Your instructions**, offer pasteable wording for the person to apply there in Automations. The person edits those instructions directly. For a fileless built-in, explain what it does and which settings apply.
+Built-ins support schedule and on/off changes, and changes to **Your instructions** when the message shows them: send the whole new text as `userInstructions`, as for any automation. Offer model changes only when the automation uses its model setting. For a fileless built-in, explain what it does and which settings apply.
 
 ## Common Edit Operations
 

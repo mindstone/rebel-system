@@ -107,7 +107,7 @@ teamDirectory:
 ## [IMPORTANT]
 - Send as the authenticated user only, and only a message the person has seen and sent from the draft card
 - Address a DM to the person (user ID or email), not to a `D…` channel ID; a `D…` ID is sent only with `intended_recipient` naming its person
-- Do not post PII or sensitive data into public channels
+- Leave personal data out of public channels unless the person asked for it
 - Always capture and return identifiers (`channelId`, `ts`, `permalink`) for auditability
 - If Slack MCP auth is missing, produce a copy-ready message and request the user to enable auth
 

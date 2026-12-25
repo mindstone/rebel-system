@@ -116,7 +116,7 @@ Built-ins that run written instructions also have a **Your instructions** box on
 
 You can also name more Spaces to share to. Rebel’s own notes still go to the usual place, in the usual format. Every save follows that Space’s saving permissions, so Rebel asks you first where they say it should. Built-ins that do their work without a written prompt have no instructions box.
 
-Only you can change a built-in's instructions here. If you ask Rebel in chat, it can suggest text for you to paste. It cannot save that text for you. A small bit of typing; a useful bit of control.
+You can also ask Rebel in chat to change a built-in's instructions. It saves the new text for you, and asks first where your permissions say it should.
 
 ### Day-to-day automations
 
