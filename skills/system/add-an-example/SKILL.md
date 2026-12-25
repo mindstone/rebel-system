@@ -17,9 +17,9 @@ Examples is the person's catalogue of what good and bad looks like in their work
 
 ## Changing what is there
 
-When they talk about an example or a category that is already saved, this section is the whole job: skip the four things and the save steps below. Read the file they mean, then change only that file and only what they asked for. Keep every other line of the header, and the piece itself, exactly as it is. A new reason replaces the one it corrects. An example that turns from good to bad, or back, needs a new reason from them: ask only if they gave none. `first:` in a header says when someone put that example first: leave it alone.
+When they talk about an example or a category that is already saved, this section is the whole job: skip the five things and the save steps below. Read the file they mean, then change only that file and only what they asked for. Keep every other line of the header, and the piece itself, exactly as it is. A new reason replaces the one it corrects. An example that turns from good to bad, or back, needs a new reason from them: ask only if they gave none. `first:` in a header says when someone put that example first: leave it alone.
 
-## 1. Know four things
+## 1. Know five things
 
 Use what the person already said. Ask for what is missing, on one `AskUserQuestion` card, and wait for the answer before you write any file.
 
@@ -27,8 +27,30 @@ Use what the person already said. Ask for what is missing, on one `AskUserQuesti
 2. **Good or bad.** Never guess it.
 3. **Why.** At least one reason, and it has to come from them. "I like this one" is not a reason. If they gave none, always ask, even when the reason looks obvious to you: offer two or three you can see in the piece and let them pick or write their own. Save only what they said or picked, never a reason of your own.
 4. **The category**, which is the kind of work: "Client update", "Board deck". List the `examples` folders of their Spaces first and suggest one that fits. Make a new one only when none does.
+5. **Who will see it.** In a private Space that is only them: ask nothing. If the skill or folder in the message is in a Space other people can see, this is still missing, because a button may have put that folder there: ask, “Keep it in my own space (recommended)” or “Share with the team”.
 
 ## 2. Choose where it goes
+
+**For one skill**, when the message names a skill or its `examples` folder, the note goes straight into a folder of that skill: no category folder and no `category.md`. Which one depends on where the skill is:
+
+- **In a private Space:** the skill's own `examples` folder. Ask nothing about where.
+- **In a Space other people can see:** the skill's own `examples` folder only if they chose to share it with the team. Otherwise the person's own copy.
+- **In `rebel-system/`:** never there. Use the person's own copy, and ask nothing about where.
+
+Their own copy is `skills/<the same path after skills/>` in Chief of Staff, and the note goes in its `examples` folder. Chief of Staff can be shared too: if it is, or you can't tell, say who will see the example and ask where to put it, as for any shared place. Most people have no such copy yet, and that is no reason to stop: `Write` makes the folders. If it has no `SKILL.md`, write this one first, then the note:
+
+```markdown
+---
+name: "<the skill's name>"
+description: "The person's own version of <the skill's name>, with the examples they saved."
+extends: "<path of the skill it copies>"
+extension_type: overlay
+---
+
+Use the base skill and follow the examples saved here.
+```
+
+**For everything else:**
 
 If the person names a Space, use it. Otherwise save in Chief of Staff, but only when it is private. Go by the `sharing` shown for it in your list of Spaces, not by its README: the list also knows what the person set themselves. If it is shared, or you can't tell who sees the place you have in mind, ask where to put it before you save. A shared Space is always the person's choice, never yours; say who will be able to see the example before you save there. Never copy an example, or a reason taken from one, out of a private Space into a shared one unless they ask for that piece by name.
 
