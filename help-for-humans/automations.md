@@ -86,7 +86,7 @@ A few details matter:
 - Automations made in chat on web or phone run in your cloud. You can list, change, pause, delete or run them there. With Cloud continuity, changes sync between your connected computers and cloud, including paused automations. Reconnect your existing Mindstone Cloud on a new computer to bring them with you.
 - In a web or phone chat, state your time zone for wall-clock schedules (for example, “weekdays at 9am, Europe/Berlin”). Otherwise the cloud machine's time zone is used.
 - Before a scheduled run starts, Rebel asks your cloud whether it has already run, so one run doesn't happen in two places. That stops almost all repeats, but it can't promise every run succeeds or that an outside action, like a sent email, never repeats.
-- If this computer cannot reach its cloud, Computer first work can wait even when this computer is awake. That includes when you're signed out of your cloud or a network blocks it. Your cloud can run it only if it already has this computer's automations; otherwise the run may be skipped once it has waited too long. This computer won't run it without hearing from your cloud, in case your cloud already did. Computer only work never waits for your cloud.
+- If this computer cannot reach its cloud, Computer first work can wait even when this computer is awake. That includes when you're signed out of your cloud or a network blocks it. Your cloud can run it only if it already has this computer's automations; otherwise the run may be skipped once it has waited too long. This computer won't run it without hearing from your cloud, in case your cloud already did. The exception is an automation whose AI model runs only on this computer: your cloud can't run it, so it usually goes ahead. Computer only work never waits for your cloud.
 
 ## Start an automation from a form
 
@@ -261,11 +261,15 @@ Once you replace the key and a turn succeeds again, automations resume on their 
 
 ### A scheduled run was delayed by a connection hiccup
 
-If your cloud is not answering when a scheduled automation is due, Rebel waits and tries again. It runs when your cloud is back, if there is still time; after the allowed time it is skipped. This can affect Computer first automations too, but not Computer only ones, which run on this computer without waiting. The connection notice explains the wait.
+What happens depends on which connection dropped.
 
-If you were away while this happened (desktop closed, or mid-reconnect), the run still shows up in your history in [Automations](rebel://automations) once things reconnect — so you're not left wondering whether it actually ran.
+**Your computer has no internet.** If a scheduled automation needs an online AI model, Rebel doesn't start it, because it couldn't finish. This applies to Computer first automations (your cloud can step in) and Computer only ones (they never leave this computer). Rebel keeps checking and runs it when the internet is back, if there is still time. After the allowed time it is skipped. With [Cloud continuity](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md) on, which lets your cloud carry on while this computer can't, your cloud can run a Computer first automation in the meantime. An automation whose AI model runs on this computer can still run without internet.
 
-This is different from the **provider not ready** case above: a connection hiccup is temporary and safe to catch up automatically, so it does; a rejected AI provider key needs you to fix it first, so those runs are deliberately not replayed.
+**Your computer is online, but your cloud is not answering.** Rebel waits and tries again. The automation runs when your cloud is back, if there is still time; after the allowed time it is skipped. This can affect Computer first automations too, but not Computer only ones, which run on this computer without waiting. A notice in Rebel explains the wait.
+
+If the automation did run while you were away (desktop closed, or mid-reconnect), the run shows up in your history in [Automations](rebel://automations) once things reconnect — so you're not left wondering whether it actually ran.
+
+This is different from the **provider not ready** case above: a connection hiccup is temporary, so Rebel can catch up by itself if there's still time; a rejected AI provider key needs you to fix it first, so those runs are deliberately not replayed.
 
 ### Rebel stopped a run on its own
 
