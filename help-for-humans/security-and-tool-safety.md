@@ -33,16 +33,20 @@ When a tool action needs your OK, the approval card shows what Rebel wants to do
 
 | Option | What it means |
 |--------|--------------|
-| **Just this once** | Approves just this one action. Rebel will ask again next time. (In an automation, this reads **Allow this run only**.) |
+| **Just this once** | Approves just this one action. Rebel will ask again next time. (In an automation, this usually reads **Allow this run only**.) |
 | **This conversation** | Allows the tool for this conversation, within the limits shown on the card. |
-| **This tool** | Saves permission to use this tool on future tasks. Review the permission before confirming. |
+| **Always allow in every chat and automation…** | Saves permission to use this tool on future tasks. Review the permission before confirming. |
 | **Everything from [app]** | When available, saves permission for every action from that app, now or later. Blocks you've set still apply. |
 | **Don't allow** | Declines this action. |
 | **Block this tool** | Saves a block for the tool. Review or remove it in the service's details in [What Rebel can do](rebel://settings/safety#approvalAuthorityLedger). |
 
+For common actions, the buttons say what they do. When a command on your computer deletes or moves something and Rebel can tell what, the card names it. For a deletion, that's **Delete this file?**, with **Let Rebel delete it** and **Keep this file**. For other commands, it usually asks **Run a command on your computer?** and offers **Let Rebel run it** and **Don't run**. The menu beside each button holds the other choices, including **Block all commands**, which stops every command in any chat or automation.
+
+When an automation asks to run a command, the card on the **Automations** page is the same one you see everywhere else. The one-time button, usually **Allow this run only**, covers this one time. Where it's offered, **Always allow this command when [automation] runs…** covers that exact command, as long as the automation runs from the same workspace folder on the same kind of computer, and **Always allow any command when [automation] runs…** covers all of them. Both apply to that automation only.
+
 The reason and option descriptions use plain language — no technical jargon. You'll see clear explanations of what Rebel wants to do and why it's asking.
 
-Saves have their own buttons, covered in the two tables below. A save to one of your Spaces that needs your approval waits as a staged file. A save outside your Library asks on a card. Either kind of card can also offer **Allow writes here** for the rest of the conversation. A staged file that was paused by your Safety Rules can also show **Allow and remember…** in its preview.
+Saves have their own buttons, covered in the two tables below. A save to one of your Spaces that needs your approval waits as a staged file. A save outside your Library asks on a card. Either kind of card can also offer **Allow writes here** for the rest of the conversation. A staged file that was paused by your Safety Rules can also show **Make this a rule** in its preview.
 
 The choices depend on the action and why Rebel paused. Some requests only offer a one-time decision. Saved tool permissions do not add written Safety Rules, and other safety checks can still stop an action.
 
@@ -68,7 +72,7 @@ When a save to one of your Spaces needs your approval, it waits in the notificat
 |--------|--------------|
 | **Allow** | Publish to the target space. When your Safety Rules paused the save, the drawer says **Just this once** and the preview says **Allow once**. If a safety check couldn't finish, the drawer says **Do it once** and the preview says **Save it once**. |
 | **Cancel this** or **Deny** | Throw the draft away. To save a private copy instead, choose **Keep private** where it's offered. When your Safety Rules paused the save, this can read **Don't allow**. |
-| **Allow and remember…** | In the preview, when your Safety Rules paused the save: publish, and adjust the rule that flagged it. |
+| **Make this a rule** | In the preview, when your Safety Rules paused the save: choose **Allow future saves** or **Block future saves**, check the wording, then add it to your Safety Rules. |
 | The file name | Click it to preview the content or changes before deciding. |
 
 When a save preview says that saving deletes a folder rule you made with **Block**, approving the save also deletes that rule. If the change needs a manager's approval or **Save** sends a suggestion to a shared skill's author, the Block stays in place. The card shows no deletion notice. See [Memory folders and approvals](rebel://library/rebel-system%2Fhelp-for-humans%2Fmemory-folders-and-approvals.md).
@@ -273,7 +277,7 @@ Your Safety Rules are **yours** — your teammates never inherit them. With Clou
 
 ### Learning Rules from Approvals
 
-You can save a permission when Rebel asks about a tool action. Choose **This tool**, when offered, to allow that tool on future tasks, or **Everything from [app]** for the broader permission described on the card. Read the scope before confirming: allowing a tool is broader than allowing just one message, recipient, or channel.
+You can save a permission when Rebel asks about a tool action. Choose **Always allow in every chat and automation…**, when offered, to allow that tool on future tasks, or **Everything from [app]** for the broader permission described on the card. Read the scope before confirming: allowing a tool is broader than allowing just one message, recipient, or channel.
 
 These choices appear in the service's details in [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger). They do not write sentences into your Safety Rules. You can remove a permission there if you change your mind. **Block this tool** saves a block in the same details.
 
@@ -281,11 +285,11 @@ An Always you choose on your phone or the web also applies on your computer, for
 
 For a terminal command, **Always** can cover that command on your computers and your cloud with different options and files, in automations and Private mode too. You can choose it in a chat on your computer, in a cloud chat, or from your phone or the web. Read the confirmation: an older permission may still cover only its exact line. Remove it in **What Rebel can do** if you change your mind. When you approve a command, Rebel honours that approval even if it reads where connected apps keep settings or keys; the command's effects are part of what you are approving.
 
-Some file and memory approval screens still offer **Allow and remember…** to help you choose a written rule. You can also write or edit Safety Rules yourself in **[Settings → Privacy & Safety](rebel://settings/safety)**.
+Some file and memory approval screens offer **Make this a rule** to help you add a written rule. You can also write or edit Safety Rules yourself in **[Settings → Privacy & Safety](rebel://settings/safety)**.
 
 **Saying it in chat:**
 
-You can tell Rebel in the conversation that something is fine — for example, "you can always read from my Notion personal-projects database without asking." That can approve the action Rebel is about to take, subject to your safety rules and other checks. It doesn't save a rule, and Rebel doesn't suggest one from what you said. To save a tool permission, choose **This tool** when offered on an approval card, or write a Safety Rule yourself in **[Settings → Privacy & Safety](rebel://settings/safety)**.
+You can tell Rebel in the conversation that something is fine — for example, "you can always read from my Notion personal-projects database without asking." That can approve the action Rebel is about to take, subject to your safety rules and other checks. It doesn't save a rule, and Rebel doesn't suggest one from what you said. To save a tool permission, choose **Always allow in every chat and automation…** when offered on an approval card, or write a Safety Rule yourself in **[Settings → Privacy & Safety](rebel://settings/safety)**.
 
 
 ## What You Can Do
