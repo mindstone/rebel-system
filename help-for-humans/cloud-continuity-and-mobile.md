@@ -126,6 +126,8 @@ For the full Fly.io walkthrough — creating an account, adding billing, generat
 
 Rebel checks the connection as it goes and tells you what to fix if anything is off.
 
+On a second computer, enter the same Fly.io token. Before you choose a size, Rebel looks for the cloud you already have there and, once it has checked the cloud is yours, offers **Make this my main computer** or **Use Rebel on the web**, so you don't pay for a second cloud. Making this your main computer happens in one press; if moving your work across fails part-way, the cloud stays listed with **Reconnect** so you can finish. If it finds a cloud that is stopped, it asks before starting it to check, and if it turns out not to be yours, Rebel tries to stop it again and tells you when it may still be running. If it finds a cloud it couldn't check, it names it: try again first, and if that doesn't help, update that cloud from the computer that uses it, or choose **Set up a new cloud**.
+
 If your cloud already runs on your own server, you can move it to your own Fly.io account from **Settings → Workspace → Cloud sync** → **Move your cloud**. Rebel pauses the old cloud while it copies everything, checks the whole copy, switches this computer over and only then removes its software and data from the old server; if anything fails before the switch, it undoes the move and starts the old cloud again. See [Moving to your own Fly.io account](rebel://library/rebel-system%2Fhelp-for-humans%2Fown-server-cloud.md#moving-to-your-own-flyio-account).
 
 If you connect your own server by entering its address and token, add its **Repair key** to let Rebel run repair commands there. If someone else set up the server, ask them for its repair key. Leave the field blank if you use another setup or just want to connect and run checks.
@@ -590,7 +592,7 @@ When cloud continuity is active, Rebel keeps cloud copies so mobile and browser 
 - **Push notifications** — Mobile notifications can include limited preview text such as titles or status labels, but not full conversation content. If another device is actively connected (e.g. your laptop is open), mobile notifications are suppressed to avoid duplicate pings.
 - **Device permissions on mobile** — The app asks for microphone (voice), camera (for QR scanning and optional photo attachments), and photos/files (for attachments). You can revoke any of these at any time in your phone's settings.
 - **On-device data** — The mobile app stores your connection credentials in the phone's secure keystore (iOS Keychain / Android Keystore), and caches your ten most recent conversations and the calendar meetings you last viewed in app-private storage.
-- **If you disconnect** — Rebel returns to desktop-only local processing. Your desktop data remains untouched.
+- **If you choose Only this computer or Forget** — Rebel returns to desktop-only processing and keeps your desktop data. Your cloud may keep running, and hosting charges may continue. See [Disconnecting](#disconnecting) for how to reconnect or remove saved connection details.
 - **Retention** — The last synced cloud copy remains on your cloud instance until that instance is deleted. For Mindstone-managed instances, contact `hello@mindstone.com` for retention details. For self-managed instances, your own cloud provider's policies apply.
 
 For full details, see the [Privacy Policy](library://rebel-system/help-for-humans/Rebel-privacy-policy.md).
@@ -618,17 +620,15 @@ What offline mode **can't** do: start an agent turn (Rebel needs the cloud to th
 
 If you want to turn off cloud continuity:
 
-1. Go to **Settings → Workspace → Cloud sync**
-2. Switch back to **Only this computer**
-3. Confirm the change
+Go to **Settings → Workspace → Cloud sync** and choose **Only this computer**. You can also choose **Forget** and confirm it to clear the connection details from this computer.
 
-Your desktop data is unaffected. The cloud instance keeps the last synced copy until that instance is deleted, but it will stop receiving new updates.
+Your desktop data stays here, and your cloud keeps its last synced copy. **Forget** does not delete the cloud. The cloud may keep running, and hosting charges may continue.
 
-From then on this computer doesn't use the cloud at all: nothing syncs, and no chat or Action is sent there. If you connect the same cloud again later, it picks up where it left off.
+If you choose **Only this computer** or **Forget** during setup, a move, or the new cloud's first copy, Rebel keeps the new cloud's details here if setup succeeds. Choose **Reconnect** to turn continuity back on. Once the copy finishes, the cloud has the work you made while continuity was off. To clear the saved connection details instead, choose **Forget**, then **Confirm forget**.
 
 ### If the cloud can't confirm it removed your keys
 
-Turning cloud continuity off also tries to remove the saved service keys this computer shared with the cloud through Rebel, if it shared any. Other keys and sign-ins, like your AI provider key or your connectors' sign-ins, aren't removed this way. Your desktop always forgets the cloud straight away, whether or not the cloud answers. If the cloud can't confirm the removal (it's offline, or you're signed out), Rebel says so in a notice after forgetting:
+Turning cloud continuity off also tries to remove the saved service keys this computer shared with the cloud through Rebel, if it shared any. Other keys and sign-ins, like your AI provider key or your connectors' sign-ins, aren't removed this way. If the cloud can't confirm the removal (it's offline, or you're signed out), Rebel says so in a notice:
 
 - **Rebel keeps trying** — for Mindstone Cloud, when the removal was recorded, Rebel keeps asking the cloud to remove the keys in the background whenever you're signed in, until it confirms. You don't need to reconnect. The notice goes once the keys are removed.
 - **The keys may still be there** — otherwise (for example your own cloud), any keys or sign-ins this computer copied to that cloud can stay there. If you're done with the cloud and the data it holds, you can delete both. If someone else manages the cloud, ask them to do that. For Mindstone Cloud, sign in and choose **Destroy it** on the **Your Mindstone Cloud is still running** card. Confirming permanently deletes your Mindstone Cloud and everything on it, including any conversations or files that never reached this computer. You can't undo this.

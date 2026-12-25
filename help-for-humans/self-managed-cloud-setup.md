@@ -184,7 +184,7 @@ Sometimes the Fly machine starts but public networking takes a minute longer. Wa
 
 ### Setup failed halfway through
 
-Rebel tries to roll back partial resources automatically, but if it couldn't, check your [Fly dashboard](https://fly.io/dashboard) for a leftover app called `rebel-cloud-<something>` and delete it from there. Then retry setup in Rebel.
+Rebel tries to undo the setup automatically. If Rebel's cleanup message names an app, look for that exact name in your [Fly dashboard](https://fly.io/dashboard). Remove only that app if it's there, then retry setup in Rebel. If the cleanup message gives no app name, leave your Fly apps in place. One of them may be your working cloud.
 
 ### Rebel says my organisation isn't right
 
@@ -240,9 +240,9 @@ The cloud service is designed to degrade gracefully. If you're happy with the fe
 
 To fully stop using BYOK:
 
-1. In Rebel: **Settings → Workspace → Cloud sync → Only this computer**. This stops syncing.
-2. In the [Fly dashboard](https://fly.io/dashboard): find the `rebel-cloud-<something>` app and **Destroy** it. This removes the machine, the volume, and all associated resources.
-3. Double-check the **Volumes** section of your Fly dashboard is empty — Fly charges for volumes as long as they exist, even if the machine is stopped.
+1. Before turning off cloud sync, note the exact app name from your cloud address. For example, if the address is `https://rebel-cloud-1234abcd.fly.dev`, the app name is `rebel-cloud-1234abcd`.
+2. In Rebel, choose **Settings → Workspace → Cloud sync → Only this computer** to stop syncing.
+3. In the [Fly dashboard](https://fly.io/dashboard), choose **Destroy** on the app with that exact name. This removes its machine, volume, and related resources. Leave other apps and volumes in place.
 
 Your desktop Rebel is untouched. All local conversations, spaces, and settings stay on your computer as before.
 
@@ -292,7 +292,7 @@ No. Your cloud instance lives in your Fly account, under your billing, on your v
 
 ### Can I move from BYOK to Mindstone Cloud later (or vice versa)?
 
-Yes. You can switch modes from **Settings → Workspace → Cloud sync**. Conversations and most workspace files transfer, though individual files above **~7 MB** (and anything excluded by workspace-size limits — roughly **~50 MB** per file) may need to re-sync from your desktop after the switch rather than travelling via the cloud. Give your desktop a minute to finish the resync once the new mode is healthy.
+Yes. You can switch modes from **Settings → Workspace → Cloud sync**. Conversations and most workspace files transfer, though individual files above **~7 MB** (and anything excluded by workspace-size limits — roughly **~50 MB** per file) may need to re-sync from your desktop after the switch rather than travelling via the cloud. Give your desktop a minute to finish the resync once the new mode is healthy. If you're moving off your own Fly cloud, note its app name (the `rebel-cloud-…` part of its address) before you switch.
 
 Rebel keeps your previous cloud after the switch, in case anything didn't make the move. Until you remove it, it may keep costing you money and its scheduled automations may run twice. Once you've checked your conversations and files arrived, delete the old Fly app as in [Stopping and Cleaning Up](#stopping-and-cleaning-up). If the old one was Mindstone Cloud, **Settings → Workspace → Cloud sync** shows both clouds and lets you choose which to keep.
 
