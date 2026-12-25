@@ -484,6 +484,8 @@ If the connection says "Authentication failed":
 3. Repair the access token
 4. If Rebel warns about replacing the existing token, continue only if you're happy to re-pair any other devices afterward
 
+If you connected Rebel to a server yourself, with an address and an access token, the page says **Access token refused** instead. Ask the person who runs the server for a new token, enter it there, and choose **Connect**.
+
 ### Connection drops or reconnects frequently
 
 This is usually temporary. Rebel automatically reconnects when the connection drops. If it keeps happening:
