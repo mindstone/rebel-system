@@ -5,7 +5,7 @@ last_updated: "2026-11-11"
 
 # How Rebel Works
 
-Rebel is your AI assistant for getting work done. Think of it as a capable colleague who can access your files, tools, and knowledge—while always asking before doing anything risky.
+Rebel is your AI assistant for getting work done. Think of it as a capable colleague who can access your files, tools, and knowledge. Before anything risky that you haven't already allowed or blocked, it checks your Safety Rules, and asks you when they say to, or when something looks off.
 
 Under the hood, Rebel runs on **Rebel Core** — the app's built-in, in-process runtime. It talks directly to your chosen AI provider and your connectors, rather than handing the job off to a separate subprocess SDK in the background.
 
@@ -59,7 +59,7 @@ What Rebel learns about you over time—your preferences, ongoing projects, key 
 
 ## Safety
 
-Rebel asks permission before doing anything potentially risky. You write Safety Rules — natural language rules that tell Rebel what needs your approval. Rebel checks higher-risk tool actions and memory writes against your rules; everyday low-risk actions, such as reading files, run without that check ([details](library://rebel-system/help-for-humans/security-and-tool-safety.md#when-your-safety-rules-are-checked)). Privacy Mode gives you even more control when needed.
+You write Safety Rules in plain language, to tell Rebel what needs your approval. Unless you've already allowed or blocked an action, Rebel checks the riskier ones against your rules, and asks you when they say to, or when something looks off. Everyday low-risk actions, such as reading files, run without that check ([details](library://rebel-system/help-for-humans/security-and-tool-safety.md#when-your-safety-rules-are-checked)). Privacy Mode gives you even more control when needed.
 
 **See also:** [Permissions](library://rebel-system/help-for-humans/permissions.md) | [Privacy Mode](library://rebel-system/help-for-humans/privacy-mode.md)
 
