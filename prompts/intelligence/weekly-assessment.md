@@ -20,7 +20,7 @@ Look for cross-session patterns that indicate growing AI fluency.
 - Empty signals array is fine if no clear cross-session patterns
 - Focus on PATTERNS across sessions, not individual session quality
 
-## WEEKLY SESSION SUMMARY ({{ sessions | length }} sessions):
+## WEEKLY SESSION SUMMARY:
 {{ sessions }}
 
 Analyze these sessions for cross-session patterns.
