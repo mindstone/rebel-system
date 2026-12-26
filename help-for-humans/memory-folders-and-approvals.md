@@ -143,7 +143,7 @@ Buttons you may see:
 
 Review waiting drafts in **Approvals**. Rebel keeps them in a private working folder until you decide. That folder is not shown in **Files**; hiding it deletes nothing.
 
-If the file changed after Rebel drafted its edit, Rebel first tries to combine the two. It only does this when your changes and its draft don't overlap, for example when only a "last checked" date moved. It still asks before saving when your settings say to. If it can't combine them, it shows you the conflict instead of quietly bulldozing it.
+If the file changed after Rebel drafted its edit, Rebel first tries to combine the two. It only does this when your changes and its draft don't overlap, for example when only a "last checked" date moved. It still asks before saving when your settings say to. If this happens after you press **Save**, the card comes back saying Rebel combined both versions, and **Save** then writes the combined text. If it can't combine them, it shows you the conflict instead of quietly bulldozing it.
 
 If the saved file is gone, **Preview** says so and usually still shows Rebel's draft. If the original file has moved or been deleted, you can usually save the draft as a new file. If it was only renamed, **Preview** finds it and offers to update it there.
 
