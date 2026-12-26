@@ -160,9 +160,9 @@ Each account you connect becomes a **separate connector instance**. For example:
 - Connect your work Google account → creates `GoogleWorkspace-you-work-com`
 - Connect your personal Google account → creates `GoogleWorkspace-you-gmail-com`
 
-Each instance is tied to exactly one email account (or one Slack workspace). They appear as separate entries in Connectors, have their own connection status, and can be managed independently.
+Each connection has its own status in Connectors and can be managed independently. For hosted connectors that use a sign-in email, two accounts can share that email. Give the second account a name so you can tell them apart.
 
-This means when you use tools, Rebel knows exactly which account is being accessed—no ambiguity between work and personal data.
+When Rebel asks you to approve an action, check which account it will use on the approval card.
 
 ### Why multiple accounts?
 
@@ -177,7 +177,7 @@ This means when you use tools, Rebel knows exactly which account is being access
 3. Click **"Add account"** next to the existing connection
 4. Sign in with your additional account
 
-You'll see a new connector instance appear with that account's email in the name.
+The new account appears as its own row in Connectors.
 
 ### Linking accounts to Spaces
 

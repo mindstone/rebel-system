@@ -189,7 +189,7 @@ When adding a connector that supports multiple accounts, **ask for the account i
 
 **When email is provided:**
 - Include it in the tool call: `{ "email": "user@example.com", ... }`
-- The server name will automatically include the email for disambiguation (e.g., "GoogleWorkspace-user-example-com")
+- Use the returned `serverName` as the connection ID. It may not contain the email. If the result asks for a name, ask which account the person means. Use `accountName` for the label of a new account or the exact connection ID of an existing account.
 
 ### Workspace-based connectors (Linear)
 
@@ -217,7 +217,10 @@ When adding a connector that supports multiple accounts, **ask for the account i
 - Manual server names with email slugs (these are auto-generated from email)
 - Technical configuration details they shouldn't need to know (transport type, env vars, etc.)
 
-**Catalog connectors that need an API key**: ask the user for it and pass it in `setupFields`, keyed by the field ids the search or get result lists. The same form is also in Settings → Connectors. Share the catalog's `setupUrl` so the user knows where to get the key. To change the key of a connector already added, call again with the same account (its `email`, or the setup field that names the account, such as a Zendesk agent email or a Workday tenant); the result says `updated`. A different account on the same connector is refused until the old one is removed.
+**Catalog connectors that need an API key**: ask the user for it and pass it in `setupFields`, keyed by the field ids the search or get result lists. The same form is also in Settings → Connectors. Share the catalog's `setupUrl` so the user knows where to get the key.
+
+- For hosted connectors identified by email, add a second account separately with its sign-in email and a new label in `accountName`. To replace a saved key, pass the exact connection ID in `accountName`. A sole unnamed account can also be updated by its saved email.
+- For connectors that keep one account in an entry, give the same account identity to update the key, such as a Zendesk agent email or a Workday tenant. A different account on the same connector is refused until the old one is removed.
 
 **For OAuth connectors** (Notion, Linear, Fireflies, etc.), initiate authentication directly in chat using `authenticate(package_id: "server-name")`. This returns an OAuth URL for the user to click - no need to visit Settings.
 
@@ -461,5 +464,5 @@ Note: You can only remove servers directly configured in Rebel's router. Servers
 - **Check existing config**: Call `rebel_mcp_list_servers` to see what's already configured
 - **Ask for identity, not technical details**: When the user wants to add a connector, ask for email or workspace name (check catalog's `accountIdentity` field) - NOT for OAuth tokens or manual server names; an API key goes in `setupFields`
 - **OAuth connectors handle auth in chat**: For services like Notion, Linear, Fireflies - use `authenticate(package_id: "<server-name>")` (use the `serverName` from the add response, NOT the catalog ID)
-- **Instance names are auto-generated**: When email/workspace is provided, the server name automatically includes a slugified version (e.g., "GoogleWorkspace-user-example-com", "Linear-acme-corp") - don't ask users to construct these manually
+- **Instance IDs are auto-generated**: Use the ID Rebel returns for the chosen connection. The account name is for display.
 - **Custom MCPs only as fallback**: The user can add custom servers via Settings → Connectors → "+" button → "Custom MCP Server" tab, but prefer catalog connectors when available

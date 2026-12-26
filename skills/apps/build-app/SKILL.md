@@ -304,7 +304,7 @@ Call `rebel(...)` for `tools/call` and the `ui/` requests below. Use `tool(name,
   name without an account, such as `GoogleWorkspace`. On open, show the last result and its time from
   `app_state_get`, call `use_tool`, then store the successful result and its update time with
   `app_state_set` in `scope: 'mine'`. Keep the last result visible if the read fails. The viewer may
-  have several accounts: `tool('connector_accounts', { family })` returns their `{ accounts }`.
+  have several accounts: `tool('connector_accounts', { family })` returns `{ accounts, accountLabels? }`. Display `accountLabels?.[account] ?? account`, and save and pass the original `account` value. Naming an account leaves its value unchanged. If a saved value is missing from `accounts`, ask the person to choose again.
   With more than one, pass `account` on each call: read every account and show them together, or let
   the person pick, and remember the pick with `app_state_set`. Each viewer's own accounts are used,
   so sharing an app never shares its author's. If the viewer hasn't connected the connector,
@@ -338,13 +338,20 @@ async function useConnector(family, account, name, args, onApproved) {
   if (res.isError) throw new Error(res.content[0].text);
   return res.structuredContent; // the connector's answer: an object or array, or text
 }
-let accounts = [], picked = null, saved = {};
+let accounts = [], accountLabels = {}, picked = null, saved = {};
 async function start() { // a plain <script> has no top-level await, so the app starts here
-  // The last results and their times first, so the app opens on data even if what follows fails.
-  saved = await tool('app_state_get', { key: 'last' }).catch(() => null) ?? {}; // { [account]: { data, at } }
-  for (const [account, last] of Object.entries(saved)) showAccount(account, last.data, last.at);
-  try { ({ accounts } = await tool('connector_accounts', { family: 'GoogleWorkspace' })); }
-  catch (error) { // not connected, or no permission yet: say so beside what is shown
+  // Load saved results and their labels first, so the app can draw them offline.
+  const last = await tool('app_state_get', { key: 'last' }).catch(() => null) ?? {};
+  saved = last.results ?? last; // { [account]: { data, at } }
+  accountLabels = last.accountLabels ?? {};
+  for (const [account, result] of Object.entries(saved)) {
+    showAccount(account, result.data, result.at, accountLabels[account] ?? account);
+  }
+  try {
+    const current = await tool('connector_accounts', { family: 'GoogleWorkspace' });
+    accounts = current.accounts;
+    Object.assign(accountLabels, current.accountLabels);
+  } catch (error) { // not connected, or no permission yet: say so beside what is shown
     document.querySelector('#status').textContent = error.message; // Rebel's message says what to do
     return;
   }
@@ -353,11 +360,15 @@ async function start() { // a plain <script> has no top-level await, so the app 
 }
 async function save(account, data) { // every result, now or after their OK, is drawn and kept here
   saved[account] = { data, at: Date.now() };
-  showAccount(account, data, saved[account].at);
-  await tool('app_state_set', { key: 'last', value: saved, scope: 'mine' });
+  showAccount(account, data, saved[account].at, accountLabels[account] ?? account);
+  await tool('app_state_set', { key: 'last', value: { results: saved, accountLabels }, scope: 'mine' });
 }
 async function show() {
-  const shown = accounts.includes(picked) ? [picked] : accounts; // all, unless they picked one still connected
+  if (picked !== null && !accounts.includes(picked)) {
+    document.querySelector('#status').textContent = 'That account is no longer connected. Choose another account.';
+    return; // the picker is still available, and no other account is read
+  }
+  const shown = picked === null ? accounts : [picked];
   const perAccount = await Promise.allSettled(shown.map(async account => {
     const answer = await useConnector('GoogleWorkspace', account, 'search_workspace_emails', { query: 'is:unread' },
       result => result.isError // after their answer: a refusal or failure keeps the saved result on screen
@@ -368,7 +379,7 @@ async function show() {
   }));
   // Show each account in perAccount that is waiting or failed with its waiting note or error message
   // beside its saved result (showAccountError), and only the picked account's section when there is one. Add a picker:
-  // "All" plus each account, calling pick().
+  // "All" plus each account, displaying accountLabels[account] ?? account and calling pick() with its value.
 }
 async function pick(account) { // null for "All"
   picked = account;
