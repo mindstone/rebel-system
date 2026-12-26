@@ -44,14 +44,14 @@ To see or change the file itself, choose **Edit as text** on your computer, or *
 
 Each section has its own button, on your computer, in the browser and on your phone. What you add is saved straight into the project file, so you never need to edit the text for it.
 
-- **Add note**: type at the top of Notes. Your note is saved first, with today's date and your name. Choose **Edit** on one of your own notes, or one your Rebel added, to change it.
+- **Add note**: type at the top of Notes. Your note is saved first, with today's date and your name. For now, you can't change a saved note on the page itself. Ask Rebel to change it, or choose **Edit as text** on your computer or phone.
 - **Add step**: give the step a name, the day it starts and, if you like, the day it ends. The page shows the dates in words.
 - **Add action**: give it a name and, if you like, a due date. Rebel adds it to your Inbox and links it from the project.
 - **Add meeting**: pick one from your calendar, or choose **Type it in**. If your calendar isn't connected yet, choose **Connect your calendar**.
 
 A page with nothing in it yet offers all four. A page missing a section offers to add it below the others.
 
-Escape closes a box you haven't typed in. Once you've typed something, Rebel keeps it until you save it or choose **Cancel**, even if you open another box or leave the page in the meantime. If something can't be saved, what you typed stays in the box: choose **Try again**. If you change a note on two devices at once, or your Rebel changes it at the same moment, Rebel combines the changes. If it can't, both versions are kept, the other one just below yours.
+Escape closes a box you haven't typed in. Once you've typed something, Rebel keeps it until you save it or choose **Cancel**, even if you open another box or leave the page in the meantime. If something can't be saved, what you typed stays in the box: choose **Try again**.
 
 ### Your own Actions are live
 
