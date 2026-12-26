@@ -101,11 +101,13 @@ See [Remove and restore Library items](rebel://library/rebel-system%2Fhelp-for-h
 
 ## Change an app's saved access
 
-If an app asks for access while open full screen from Home, choosing **Allow** reloads it and keeps the full-screen view open.
+Rebel asks whether an app may use your data only when the app needs it. An app that uses none of your data, such as a clock, never asks. An app that runs its own code opens first, and the question appears when it first tries to use your data; an app built to read from a connected account may ask as soon as you open it. While an app is waiting for your answer, it gets none of the data it asked for.
 
-Open [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger) and find the app under **Apps**. Choose **Ask again** to remove its saved answer, whether you previously allowed or declined access. Rebel will ask when you next open the app.
+Choosing **Allow** reloads the app, and keeps the full-screen view open if you opened it from Home. If an app updates itself while you're deciding, your answer usually covers the newer version too. If anything else changed it, or Rebel can't tell, Rebel says the app changed and asks again. That can happen on the web and your phone when your computer is the one updating the app.
 
-Once you allow an app, Rebel keeps your answer when you ask it to change that app. If a colleague changes it, Rebel asks you again.
+Open [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger) and find the app under **Apps**. Choose **Ask again** to remove its saved answer, whether you previously allowed or declined access. Rebel will ask the next time the app needs your data.
+
+Once you allow an app, Rebel keeps your answer when you ask it to change that app, and when the app updates itself. If a colleague changes it, Rebel asks you again.
 
 ## Your earlier apps
 
