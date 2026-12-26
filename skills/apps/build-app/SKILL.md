@@ -390,7 +390,8 @@ start();
   controls that are safe to try, and fix what is wrong before you hand it over. An empty list or a
   placeholder name (such as "Untitled") where the person has data means the code reads the wrong
   field: compare it with that read's own result and fix it. A press is real: leave controls that
-  send, book, delete or change real data alone unless the person asked for that action.
+  send, book, delete or change real data alone unless the person asked for that action, and tell
+  the person which of those you haven't tried, rather than saying they work.
   A press counts as the app's own input, so its calls still follow the person's permissions; check
   the returned view before reporting, since an action may still be running or waiting for their OK.
   Elsewhere `rebel_app` says it isn't available: say you couldn't try it.
