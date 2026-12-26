@@ -11,7 +11,7 @@ An app is a page, dashboard or small tool you keep in Rebel. Ask for a weekly re
 
 Try “Make me a dashboard of this week's meetings” or “Build a checklist that remembers what I've ticked.” Rebel checks for an existing app first, so asking to change your dashboard updates that dashboard.
 
-Not sure where to start? While you have no apps, **Library → Apps** shows a few ideas, including **People** for recent meetings and open Actions with someone. Choose one and Rebel opens a new conversation with the request written for you: change anything you like, then send it.
+Not sure where to start? While you have only the apps that came with Rebel, **Library → Apps** shows a few ideas, including **People** for recent meetings and open Actions with someone. Choose one and Rebel opens a new conversation with the request written for you: change anything you like, then send it.
 
 To browse an app before opening it, press **Cmd+K** on Mac or **Ctrl+K** on Windows and Linux to open [Find](rebel://library/rebel-system%2Fhelp-for-humans%2Fquick-open.md), then select the app for its live preview. Choose **Open app** to use it. Previewing an app does not run an update scheduled for when you open it.
 
@@ -43,7 +43,7 @@ In the Library, apps have a picture when Rebel can draw one. If an app says **Ne
 
 ## Keep it current
 
-An app set to show each person their own data can read their calendars, meetings, and all open Actions, including snoozed ones. It can also find saved meetings and linked Actions for a person.
+An app set to show each person their own data can read their calendars, meetings, and all open Actions, including snoozed ones. It can also find saved meetings and linked Actions for a person. Even if you haven’t met, it can show open Actions whose titles mention their full name or email address.
 
 An app built to read from a connected account, such as your email or calendar, fetches fresh data when you open it. Rebel may ask for your permission the first time. If the app has a previous result, it shows that first. The **Updated** time tells you when the data was last fetched. This runs directly, without starting an AI conversation. If the read fails, the app tells you and keeps any previous result it still has.
 

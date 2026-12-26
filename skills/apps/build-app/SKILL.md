@@ -215,6 +215,8 @@ const tool = (name, args = {}) => rebel('tools/call', { name, arguments: args })
 
 Call `rebel(...)` for `tools/call` and the `ui/` requests below. Use `tool(name, args)` for tool names.
 
+- A day App opens on today in the viewer’s time zone. Keep the date in memory only, even when
+  saving other choices, unless the person asks to reopen the last day shown.
 - Save each choice (account, filter, tab, sort) with `tool('app_state_set', { key, value })` and restore
   it on open with `tool('app_state_get', { key })`, which returns the JSON value directly or `null`.
   Remove it with `tool('app_state_delete', { key })`. Add `scope: 'shared'` for data everyone in a shared Space sees.
@@ -284,7 +286,10 @@ Call `rebel(...)` for `tools/call` and the `ui/` requests below. Use `tool(name,
 
 - For a People App, build the picker on open from agenda attendees. Look up the selected email
   or an entered name or email with `tool('rebel_meetings_person', { person })`. It returns
-  `{ email?, name?, meetings: [{ title, startTime, recordPath }], actions: [{ id, title, recordPath }] }`.
+  `{ email?, name?, meetings: [{ title, startTime, recordPath }], actions: [{ id, title, recordPath?, mentionsName? }] }`.
+  For an empty meetings list show “No meetings with <name>” and still list the Actions.
+  A linked Action has a recordPath. Label mentionsName as “Mentions <name>” because an exact
+  full name or email in an open Action title is only a mention. A failed read means “could not load”.
   Let Ask Rebel draft a question about the selection with `rebel('ui/sendMessage', { role: 'user', content })`.
   These reads return objects directly. Show read errors and let the viewer retry or refine the name.
   On `notifications/app-calendar-changed`, re-read everything on screen, including the selected person.
@@ -392,6 +397,8 @@ start();
   field: compare it with that read's own result and fix it. A press is real: leave controls that
   send, book, delete or change real data alone unless the person asked for that action, and tell
   the person which of those you haven't tried, rather than saying they work.
+  Before trying controls, note the current choices and saved state. Afterwards put back anything
+  you changed, including the selected day. Read again to check. Skip any trial you cannot undo.
   A press counts as the app's own input, so its calls still follow the person's permissions; check
   the returned view before reporting, since an action may still be running or waiting for their OK.
   Elsewhere `rebel_app` says it isn't available: say you couldn't try it.
