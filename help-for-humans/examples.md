@@ -1,6 +1,6 @@
 ---
 description: "How to show Rebel what good and bad work looks like to you: adding, correcting, linking and sharing examples."
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 ---
 
 # Examples
@@ -26,6 +26,10 @@ Or just ask, in any conversation: "Keep this email as a good example of a client
 
 ## Finding and correcting them
 
+Use the search bar at the top to find an example or narrow the list. Click it to pick good or bad, a Space, or a skill, connector, Role, person or project, and combine as many as you like. Each pick shows as a label; its × takes it off. You can sort there too: by last updated or by name, and on your computer by the skills you use most.
+
+A short note on the page says what would help Rebel most, such as a line on why something is good, or a first bad example. It goes once that's done.
+
 Open a category to see its good and bad examples side by side. Open an example to see the whole piece and the reason. A file Rebel can't preview shows its name instead. There you can:
 
 - change good to bad, or the other way round
@@ -37,7 +41,7 @@ Most of these offer **Undo** straight afterwards. An example that belongs to a s
 
 ## What an example goes with
 
-An example or a category can be linked to a skill (saved instructions for a task), a connector (an app Rebel is connected to, such as Slack), a Role (a job you have given Rebel), a person or a project. The links are shown on its page. Click one to see everything that goes with it, or the small × on it to take it off. A link without an × comes from the category above it, where you can take it off, or from the skill the example belongs to, where it stays. To add one, ask Rebel: "Link this example to the weekly report skill."
+An example or a category can be linked to a skill (saved instructions for a task), a connector (an app Rebel is connected to, such as Slack), a Role (a job you have given Rebel), a person or a project. The links are shown on its page. Click one to see everything that goes with it, or the small × on it to take it off. A link without an × comes from the category above it, where you can take it off, or from the skill the example belongs to, where it stays. To add one to a category, open it and choose **Link a skill or connector**. Or ask Rebel: "Link this example to the weekly report skill."
 
 ## Who can see them
 
