@@ -455,7 +455,7 @@ Transcripts are routed to your spaces based on meeting type:
 
 Configure routing in **Settings → Meetings → Transcript storage**.
 
-The meeting file in **Library → Private Space** links to the transcript. If you recorded the same call twice, the one meeting file links to both transcripts once both are saved and the times and what was said show it was the same call. An imported transcript or in-person recording that matches no calendar event and no meeting Rebel already has gets its own meeting file, with the same notes and meeting map as your other meetings. A second sync still leaves you with one meeting. A transcript you paste into a conversation gets all of this too, once you ask Rebel to save it as a meeting note. If that meeting already has a transcript, Rebel adds yours to the end of that transcript's file and tells you where. Prefer them apart? Ask for its own file, and it stays one meeting.
+The meeting file in **Library → Private Space** links to the transcript. If you recorded the same call twice, the one meeting file links to both transcripts once both are saved and the times or what was said show it was the same call. An imported transcript or in-person recording that matches no calendar event and no meeting Rebel already has gets its own meeting file, with the same notes and meeting map as your other meetings. A second sync still leaves you with one meeting. A transcript you paste into a conversation gets all of this too, once you ask Rebel to save it as a meeting note. If that meeting already has a transcript, Rebel adds yours to the end of that transcript's file and tells you where. Prefer them apart? Ask for its own file, and it stays one meeting.
 
 
 ## Recording In-Person Meetings
