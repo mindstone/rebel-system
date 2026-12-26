@@ -67,6 +67,10 @@ Click **Join with Rebel** to send the notetaker immediately.
 
 On an upcoming video meeting, the notetaker’s status shows what will happen, and clicking it changes that date. Click **Will join** to skip that date; it then reads **Skipping this meeting**. Click it again to ask Rebel to join. If you see **Join requested**, Rebel has your request. Your computer books the notetaker from 24 hours before the meeting while Rebel is open and online there, so a request made days ahead stays **Join requested** until then. For a meeting 15 minutes or less away, Rebel tries to join at the start instead.
 
+If Rebel knows a colleague has already booked a notetaker for the meeting, the card says **Colleague’s notetaker**. Skipping the date or series only affects your own notetaker: your colleague’s still joins. If you choose to join again, the card shows **Colleague’s notetaker** while theirs is still booked. Your default coach (the one that gives you tips during a call) won’t start by itself on a colleague’s notetaker, but you can still pick a coach for this meeting.
+
+If the organiser updates the meeting link, Rebel can move your notetaker to the new link, even while your computer is closed if you use [Rebel’s cloud](cloud-continuity-and-mobile.md). If the link changes just before the meeting, the notetaker may still have the old link.
+
 If the card says **Not booked yet**, Rebel is still trying to book the notetaker. If it says **Won’t join**, Rebel has stopped trying for that meeting. The card shows the reason when one is available.
 
 For a recurring meeting, open its details and choose **Skip series**. Want notes just this Tuesday? Click **Series skipped** on Tuesday’s meeting. The rest of the series stays skipped. Choose **Allow this series again** to go back to your usual settings.
