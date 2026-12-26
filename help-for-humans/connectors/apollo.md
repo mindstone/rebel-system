@@ -30,7 +30,7 @@ No API key needed — Apollo handles sign-in through your browser.
 
 - **Targeted prospecting**: "Find VPs of Marketing at Series B SaaS companies in the US"
 - **Enrich and engage**: "Enrich this contact, then add them to my outbound sequence"
-- **Heads up on credits**: actions that spend Apollo credits (enrichment, sequence enrollment) ask for your approval first.
+- **Heads up on credits**: some actions spend Apollo credits (enrichment, sequence enrollment). Rebel follows your Safety Rules and the choices you've saved, so it may not ask you each time.
 
 
 ## See Also

@@ -87,7 +87,7 @@ Download IB Gateway from [Interactive Brokers](https://www.interactivebrokers.co
 - **Local connection only** — Rebel connects to IB Gateway running on your computer. No brokerage credentials are shared with Rebel or Mindstone.
 - **Your credentials stay with IB** — You log in to IB Gateway directly with Interactive Brokers. Rebel never sees or stores your brokerage username or password.
 - **Paper mode by default** — The connector defaults to paper trading so you can explore without risk.
-- **Order confirmations** — Destructive actions (cancel all orders, exercise options) require explicit confirmation through Rebel's safety system.
+- **Orders follow your Safety Rules** — For actions like cancelling all orders or exercising options, Rebel follows your Safety Rules and the choices you've saved, so it may not ask you each time.
 
 
 ## Troubleshooting

@@ -131,9 +131,9 @@ If your organization uses Rebel's admin controls, workspace admins can disable s
 Admin-disabled tools are configured centrally by your organization. You can see which tools are disabled in **Settings → Connectors** — they show a shield icon and a "Disabled" badge. See [Admin-disabled tools](library://rebel-system/help-for-humans/mcp-connectors-tools-and-integrations.md#admin-disabled-tools) for details.
 
 
-## What Requires Approval by Default
+## What Rebel Is More Likely to Ask About
 
-By default, these actions trigger an approval prompt — but your Safety Rules are the final authority. If you've written a rule that permits an action, Rebel follows your rules.
+Rebel is more careful with these actions. What you asked for, your Safety Rules and the choices you've saved decide whether it asks, so something you clearly asked for can go ahead without a prompt.
 
 - **Sending emails or messages** — Outbound communication to others
 - **Deleting files or data** — Especially bulk deletions
@@ -150,17 +150,17 @@ When Rebel is about to use a tool, a fast AI model checks the action against you
 
 **Automations cannot borrow permission from an earlier chat.** When Rebel is working unattended, your messages are useful context but not standing permission. The tool's safety rating, any permission you saved, and your Safety Rules decide what happens instead. Tools at the first two levels can run without separate review; higher levels keep the checks described below. (See [Automations](library://rebel-system/help-for-humans/automations.md).)
 
-**Consequences raise the safety level.** Routine, reversible, read-only work stays at the low end so lookups do not interrupt you. Sending, posting, deleting, paying, or changing something out in the world pushes a tool higher. At **Acts for you**, Rebel checks every request and may ask first; at **Needs extra care**, it asks unless your Safety Rules allow the action or you already said yes: for the current conversation (which lasts only until it ends), or with an Always. When Rebel is working unattended, it pauses the action for your approval instead of asking. Changing a rating doesn't remove an Always you already saved; to be asked again, remove it in Settings.
+**Consequences raise the safety level.** Routine, reversible, read-only work stays at the low end so lookups do not interrupt you. Sending, posting, deleting, paying, or changing something out in the world pushes a tool higher. At **Acts for you**, Rebel checks every request and may ask first. At **Needs extra care**, unless an action is already allowed or blocked, it checks your Safety Rules, and asks you when they say to, or when something looks off. You can allow an action for the current conversation (which lasts only until it ends), or with an Always. When Rebel is working unattended, it pauses the action for your approval instead of asking. Changing a rating doesn't remove an Always you already saved; to be asked again, remove it in Settings.
 
 ## Reviewing what Rebel can do
 
-[Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger) brings your choices into one table, with a status for each service. Open a service's details to see its saved choices and each action's level. You can change a whole service's status or an individual action's level there. Levels describe what an action could do; they are not permission to do it. With [Cloud continuity](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md) on, Rebel can work in your own cloud while your computer is off. When your cloud receives a level you set or clear on your computer, the change applies to work in your cloud, including on your phone and the web. Until then, your cloud uses the settings it already has. Your computer and cloud can also share Rebel’s own rating for the same version of a tool. Folder choices, automation choices and app access are in the same table.
+[Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger) brings your choices into one table, with a status for each service. Open a service's details to see its saved choices and each action's level. You can change a whole service's status or an individual action's level there. Levels describe what an action could do; they are not permission to do it. After a tool is updated, your own **Acts for you** or **Needs extra care** applies at once; a more relaxed level waits until Rebel has rated the tool again. With [Cloud continuity](rebel://library/rebel-system%2Fhelp-for-humans%2Fcloud-continuity-and-mobile.md) on, Rebel can work in your own cloud while your computer is off. When your cloud receives a level you set or clear on your computer, the change applies to work in your cloud, including on your phone and the web. Until then, your cloud uses the settings it already has. Your computer and cloud can also share Rebel’s own rating for the same version of a tool. Folder choices, automation choices and app access are in the same table.
 
 ## Calendar Safety
 
 **A calendar tool's safety rating decides when Rebel asks.** Calendar and scheduling tools follow the same four levels as other tools. At either of the first two levels, Rebel can be allowed to change an event without a separate approval; that includes when an automation uses the tool on your behalf.
 
-At **Acts for you**, Rebel checks every request and may ask first; if you choose **Any time**, it still checks every request for obvious mistakes. At **Needs extra care**, Rebel asks unless your Safety Rules or a saved choice cover the change. You can review or change an action's level in a service's details in [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger), and your Safety Rules can add narrower limits — for example, requiring approval for invitations with external attendees.
+At **Acts for you**, Rebel checks every request and may ask first; if you choose **Any time**, it still checks every request for obvious mistakes. At **Needs extra care**, unless an action is already allowed or blocked, Rebel checks your Safety Rules, and asks you when they say to, or when something looks off. You can review or change an action's level in a service's details in [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger), and your Safety Rules can add narrower limits — for example, requiring approval for invitations with external attendees.
 
 
 ## App Settings and Configuration
