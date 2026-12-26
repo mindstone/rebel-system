@@ -626,6 +626,8 @@ Go to **Settings → Workspace → Cloud sync** and choose **Only this computer*
 
 Your desktop data stays here, and your cloud keeps its last synced copy. **Forget** does not delete the cloud. The cloud may keep running, and hosting charges may continue.
 
+Public links you already shared stay live. To stop sharing them from this computer, reconnect to the cloud where you shared them.
+
 If you choose **Only this computer** or **Forget** during setup, a move, or the new cloud's first copy, Rebel keeps the new cloud's details here if setup succeeds. Choose **Reconnect** to turn continuity back on. Once the copy finishes, the cloud has the work you made while continuity was off. To clear the saved connection details instead, choose **Forget**, then **Confirm forget**.
 
 ### If the cloud can't confirm it removed your keys
