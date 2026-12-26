@@ -652,7 +652,7 @@ npm run build
 When `list_credentials` is available:
 
 1. Call `list_credentials`. Use only the returned credential id; the secret value is never shown.
-2. If the user has supplied a key for this task, save it with `rebel_settings_save_key` (pass the existing id to replace a key) and use the `id` it returns. From then on use the stored id, never the raw value again. If the needed key is absent and the user has not supplied it, explain which key is needed and point to **Settings → Privacy & Safety → "Keys Rebel can use"**. Share the provider's key page as a plain Markdown link, for example [Create a <Provider> API key](https://<provider>.example.com/account/api-keys). Continue parts of the task that do not need the key; call `list_credentials` again when it has been added.
+2. If the user has given you a key, in this conversation or an earlier or imported one of theirs, save it with `rebel_settings_save_key` straight away (pass the existing id to replace a key), then use the `id` it returns and never write the key out again. Only ask for a key you don't have: explain which key is needed and point to **Settings → Privacy & Safety → "Keys Rebel can use"**. Share the provider's key page as a plain Markdown link, for example [Create a <Provider> API key](https://<provider>.example.com/account/api-keys). Continue parts of the task that do not need the key; call `list_credentials` again when it has been added.
 3. Before writing any credential, verify that `.gitignore` contains an exact `.env` entry:
 
 ```json

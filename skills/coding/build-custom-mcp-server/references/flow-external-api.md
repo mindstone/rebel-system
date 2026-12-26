@@ -59,11 +59,11 @@ is the single most common cause of broken contributed connectors.
 1. **Set up a test API key securely** (sandbox/free tier preferred).
    Follow the credential-store recipe in
    [SKILL.md § 6.2 "Set Up Credentials"](../SKILL.md#62-set-up-credentials):
-   call `list_credentials`. If the user has supplied a key for this task,
-   save it with `rebel_settings_save_key` and use the `id` it returns.
-   From then on use that id through Bash's `credentials`
-   injection, never the raw value again. If the key is absent and the user
-   has not supplied it, explain which key is needed and point to
+   call `list_credentials`. If the user has given you a key, in this
+   conversation or an earlier or imported one of theirs, save it with
+   `rebel_settings_save_key` straight away, then use the `id` it returns
+   through Bash's `credentials` injection and never write the key out again.
+   Only ask for a key you don't have: explain which key is needed and point to
    Settings → Privacy & Safety → "Keys Rebel can use". Share the provider's key page as a plain
    Markdown link.
    If the user has not yet obtained one, help them through the auth section
