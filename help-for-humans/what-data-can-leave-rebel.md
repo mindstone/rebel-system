@@ -138,7 +138,7 @@ That's the lot: numbers, dates and those fixed category names. No conversation t
 
 When you ask Rebel something, your message — along with any files, documents or search results it pulls in to answer — goes to the AI provider you've chosen (Anthropic, OpenAI, Google, or another you've configured). That isn't telemetry; that's the product doing its job. There's no way to have an AI assistant read your document without the document reaching the AI.
 
-What you *do* control is which provider, and what you put in front of it. See the [privacy policy](rebel://library/rebel-system%2Fhelp-for-humans%2FRebel-privacy-policy.md) for the providers' own data-handling terms — the mainstream API providers state that API data isn't used to train their models, but that's their commitment, not ours to make.
+What you *do* control is which provider, and what you put in front of it. See the [privacy policy](rebel://library/rebel-system%2Fhelp-for-humans%2FRebel-privacy-policy.md). Rebel never trains on your data. The accounts you connect have their own terms.
 
 ### Connectors you've enabled
 

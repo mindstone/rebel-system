@@ -590,7 +590,7 @@ When cloud continuity is active, Rebel keeps cloud copies so mobile and browser 
 - **Your own provider** — The content and credential copy is on a machine 100% under your control. Mindstone does not get it.
 - **Mindstone Cloud** — Mindstone holds the content and credential copy and never looks at it.
 - **Manual connection** — Rebel cannot verify who operates a manually configured machine, so only connect one you trust.
-- **Training** — Mindstone does not use your data to train models, and Rebel's default AI providers say API data is not used for model training.
+- **Training** — Rebel never trains on your data. The accounts you connect have their own terms.
 - **Push notifications** — Mobile notifications can include limited preview text such as titles or status labels, but not full conversation content. If another device is actively connected (e.g. your laptop is open), mobile notifications are suppressed to avoid duplicate pings.
 - **Device permissions on mobile** — The app asks for microphone (voice), camera (for QR scanning and optional photo attachments), and photos/files (for attachments). You can revoke any of these at any time in your phone's settings.
 - **On-device data** — The mobile app stores your connection credentials in the phone's secure keystore (iOS Keychain / Android Keystore), and caches your ten most recent conversations and the calendar meetings you last viewed in app-private storage.
