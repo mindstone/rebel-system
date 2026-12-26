@@ -294,6 +294,8 @@ See [A failed step](rebel://library/rebel-system%2Fhelp-for-humans%2FRebel-inter
 
 **Meeting coach:** In the browser, Calendar lets you choose a live coach for an upcoming meeting, as on your computer. Coaching itself runs while Rebel is open on your computer. See [Choose a coach for a meeting](meetings-and-notetaker.md#choose-a-coach-for-a-meeting).
 
+**Word, Excel and PowerPoint files:** Open one in **Files** to read it and add comments. Your own comments appear on your computer, phone and the browser. See [Word, Excel and PowerPoint files](library://rebel-system/help-for-humans/reply-comment-annotations.md#word-excel-and-powerpoint-files).
+
 **Removing files:** Choose **Remove** on a file or folder in **Files**. The message offers **Undo**, and **Removed from Rebel** lists what you can restore. Your computer's Library follows. Spaces are removed on your computer. See [Remove and restore Library items](rebel://library/rebel-system%2Fhelp-for-humans%2Fremove-and-restore-library-items.md).
 
 **Space boards:** Open **Board** at the top of a shared Space's files to read what everyone has posted, reply in threads, add pictures and see your Rebel's private catch-up. See [The Space board](spaces.md#the-space-board).

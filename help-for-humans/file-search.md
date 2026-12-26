@@ -69,6 +69,10 @@ Rebel offers two distinct search experiences:
 
 Once you’ve found the right file, Rebel can usually show it in the **document preview drawer**.
 
+### Word, Excel and PowerPoint files
+
+Read `.docx`, `.xlsx` and `.pptx` files in the preview and leave comments for Rebel. To edit one, open it in its usual app from the button at the top. See [Word, Excel and PowerPoint files](library://rebel-system/help-for-humans/reply-comment-annotations.md#word-excel-and-powerpoint-files).
+
 ### HTML files (new)
 
 Dashboards and reports Rebel builds show properly in the preview. It runs in a **sandboxed** view,

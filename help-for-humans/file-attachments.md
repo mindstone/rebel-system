@@ -94,6 +94,8 @@ This is usually enough for summarizing, answering questions, or extracting key i
 
 ## Deeper Document Analysis
 
+To read a Word, Excel or PowerPoint file yourself and comment on it, open it from your Library. See [Word, Excel and PowerPoint files](library://rebel-system/help-for-humans/reply-comment-annotations.md#word-excel-and-powerpoint-files).
+
 The quick extraction above works well for most tasks. But if you need more from a document—like speaker notes from a PowerPoint, or you want Rebel to create a new presentation based on content—you can ask Rebel to use its full document skills.
 
 **How to do it:**
