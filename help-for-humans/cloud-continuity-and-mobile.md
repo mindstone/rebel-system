@@ -620,7 +620,7 @@ What offline mode **can't** do: start an agent turn (Rebel needs the cloud to th
 
 If you want to turn off cloud continuity:
 
-Go to **Settings → Workspace → Cloud sync** and choose **Only this computer**. You can also choose **Forget** and confirm it to clear the connection details from this computer.
+Go to **Settings → Workspace → Cloud sync** and choose **Only this computer**. If you connected your own cloud, Rebel keeps its connection details on this computer, so **Reconnect** turns continuity back on. Choose **Forget** and confirm it to clear those details from this computer, including from Rebel's own backups of its settings.
 
 Your desktop data stays here, and your cloud keeps its last synced copy. **Forget** does not delete the cloud. The cloud may keep running, and hosting charges may continue.
 
