@@ -1,6 +1,6 @@
 ---
 description: "Overview of Model Context Protocol (MCP) tools and external knowledge sources, including built-in connectors, community connectors, smart tool management, and manual configuration"
-last_updated: "2026-12-16"
+last_updated: "2026-12-26"
 ---
 
 # MCPs, Tools & External Knowledge Sources
@@ -160,7 +160,7 @@ Each account you connect becomes a **separate connector instance**. For example:
 - Connect your work Google account → creates `GoogleWorkspace-you-work-com`
 - Connect your personal Google account → creates `GoogleWorkspace-you-gmail-com`
 
-Each connection has its own status in Connectors and can be managed independently. For hosted connectors that use a sign-in email, two accounts can share that email. Give the second account a name so you can tell them apart.
+Each connection has its own status in Connectors and can be managed independently. For hosted connectors that use a sign-in email, two accounts can share that email. Give the second account a name so you can tell them apart. Two HubSpot accounts can share an email too, and there Rebel labels them for you, with HubSpot's name for the account or its account number.
 
 When Rebel asks you to approve an action, check which account it will use on the approval card.
 

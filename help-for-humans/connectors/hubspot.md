@@ -1,6 +1,6 @@
 ---
 description: "Connect HubSpot CRM to search contacts, companies, deals, tickets, products, forms, conversations, Knowledge Base articles, and more"
-last_updated: "2026-06-26"
+last_updated: "2026-12-26"
 ---
 
 # HubSpot
@@ -44,6 +44,8 @@ Access your full HubSpot CRM: search and manage contacts, companies, deals, tick
 2. Find **HubSpot** and click **Set up with Rebel**
 3. Sign in to your HubSpot account
 4. Authorize Rebel to access your CRM
+
+**More than one HubSpot account?** Add the next one from the same place and choose that account when HubSpot asks. Both stay connected, even if they share a sign-in email. Rebel labels each with HubSpot's name for the account or its account number, so check the label when you approve something.
 
 > **Free HubSpot accounts**: Rebel automatically enables read-only mode for free accounts. To create or update records, upgrade to a paid HubSpot plan.
 
