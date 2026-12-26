@@ -16,9 +16,9 @@ use_cases:
 
 The person's Rebel cloud is the server Rebel runs on for them, not file storage such as OneDrive, Dropbox or Google Drive.
 
-When troubleshooting a cloud problem, start with `rebel_cloud_check` (band 1). It needs no arguments and changes nothing. Explain what the check found and which parts couldn't be checked. Keep all non-secret evidence when reasoning.
+When troubleshooting a cloud problem, start with `rebel_cloud_check` (band 1). It needs no arguments and changes nothing. Explain what the check found and which parts couldn't be checked. Keep all non-secret evidence when reasoning. If this check or the repair below returns `no-cloud`, say this computer has no cloud connected and stop troubleshooting the cloud.
 
-For a pending cloud update, a cloud service that needs a restart, or a problem using already saved keys, use `rebel_cloud_fix` (band 3) on this computer under the usual Safety Rules, then check again. It takes no arguments, may update or restart the cloud and repair its access to keys already saved in Rebel. It never enables automatic updates. Use the normal tool approval path. If the tool can't run the repair, follow its reply and point to **Check and fix my cloud** in Settings → Workspace → Cloud continuity.
+For a pending cloud update, a cloud service that needs a restart, or a problem using already saved keys, use `rebel_cloud_fix` (band 3) on this computer under the usual Safety Rules, then check again. It takes no arguments, may update or restart the cloud and repair its access to keys already saved in Rebel. It never enables automatic updates. Use the normal tool approval path. If the tool can't run the repair, follow its reply and, unless that reply is `no-cloud`, point to **Check and fix my cloud** in Settings → Workspace → Cloud continuity.
 
 If the fix returns `update-applying`, tell the person the update is applying. Wait about a minute, then use the read-only `rebel_cloud_check`. Do not run `rebel_cloud_fix` again for that update.
 
