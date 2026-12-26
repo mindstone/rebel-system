@@ -39,7 +39,7 @@ When you finish setup, Rebel opens a **Getting started** conversation. It asks w
 
 Once the plan is agreed, a second conversation, **What I learned about you**, appears in your conversation list. In it, Rebel reads what you connected and writes down what it thinks it knows about your work; it keeps going while you carry on in the first one. Open it to check those notes: tell Rebel what is wrong and it corrects every copy of that fact. Until you first open it, the conversation list points it out, and on your phone the Conversations tab shows a small dot.
 
-Your agreed plan appears as **My plan** in the top bar. Click it to see the plan or ask Rebel to change it. If you connected a writable calendar, Rebel can also add the sessions and check-in you agreed; it tells you if an entry could not be added.
+Your agreed plan appears as **My plan** in the top bar. Click it to see the plan or ask Rebel to change it. On Home it shows instead as the **Your plan** card, next to **Where you are**, your level ([Homepage](library://rebel-system/help-for-humans/homepage.md)). If you connected a writable calendar, Rebel can also add the sessions and check-in you agreed; it tells you if an entry could not be added.
 
 **What I learned about you** ends by asking which step of your plan to start with. Pick one and Rebel opens that step as a new conversation, ready to begin.
 

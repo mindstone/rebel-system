@@ -35,6 +35,11 @@ The board starts with five of Rebel's own Apps:
 - **Pick up**: conversations that are running or that you were recently in.
 - **Ideas from Rebel**: Rebel's daily recommendations, insights from your recent conversations, use cases worth trying and skills worth rating.
 
+Once you agree a plan with Rebel, two more join them at the top:
+
+- **Your plan**: your experiment, how many steps are done, and the step you are on, with **Start** to begin it. While it shows, **My plan** leaves the top bar on Home; it is still there everywhere else. When the plan is finished or dropped, the card leaves Home by itself.
+- **Where you are**: how far you have come with Rebel, from **Thought partner** when you agree your plan to **Operating system**, and what your level means. [Getting started](library://rebel-system/help-for-humans/getting-started.md#2-walk-through-the-setup-wizard) lists the levels.
+
 The line under your greeting counts the Actions that need you today. The board refreshes while Homepage is visible, including when a Role starts an Action already on the board.
 
 ### Arranging the board
@@ -45,7 +50,7 @@ On your computer, open a card's **…** menu and choose **Arrange Home** to chan
 - choose a size with **Resize**. The board packs the other cards around it. An App with no layout for that size shows its ordinary view, which may be cut off; open it full screen to see the rest. To ask for a layout for that size, choose **Make this size**, then **Ask Rebel**. You can describe what you'd like to see. Rebel works on it in a conversation, and the card keeps its place meanwhile. The result may not fit the card perfectly; the whole App is still there full screen. If Rebel needs your input, choose **Answer** to open the conversation. If the attempt fails, choose **Try again**.
 - remove it from Home. **Removed from Home** appears with **Undo**; removing a card doesn't delete the App, which stays in your Library.
 
-From a card's **…** menu, **Add an App to Home…** lists the Apps in your Library that aren't on the board, Rebel's own included, so you can put back one you removed. Copies of the same App (synced or duplicated files) appear once, as the newest. Search by name or Space (each App shows the Space it is in), pick one to see a preview, and choose its size on Home before you add it; it starts at the size the App was made for. At a size it has no layout for, **Ask Rebel** adds it and asks for one, as in Arrange. Once the App is added, the window closes and Home moves to its new card. An empty board shows **Add an App to Home** and **Reset Home**; while arranging, the floating bar has **Undo**, **Reset** and **Done**. **Reset Home** puts the board back to Rebel's five Apps at their usual sizes.
+From a card's **…** menu, **Add an App to Home…** lists the Apps in your Library that aren't on the board, Rebel's own included, so you can put back one you removed. Copies of the same App (synced or duplicated files) appear once, as the newest. Search by name or Space (each App shows the Space it is in), pick one to see a preview, and choose its size on Home before you add it; it starts at the size the App was made for. At a size it has no layout for, **Ask Rebel** adds it and asks for one, as in Arrange. Once the App is added, the window closes and Home moves to its new card. An empty board shows **Add an App to Home** and **Reset Home**; while arranging, the floating bar has **Undo**, **Reset** and **Done**. **Reset Home** puts the board back to Rebel's own Apps at their usual sizes.
 
 If Rebel can only check part of your Library, **Add an App to Home** says some Apps may be missing. You can still add an App from the list.
 
