@@ -67,7 +67,7 @@ Then there's nothing to set up. When you sign in to Rebel on another computer, i
 
 This happens only on a computer that has never made a choice here. If you picked **Only this computer** on it, it stays that way. Rebel never creates a cloud for you, and a cloud you run yourself is never connected automatically.
 
-If your company turns off cloud continuity for you, Rebel tells you so in your Inbox and keeps working on this computer, as if you had picked **Only this computer**. Nothing on this computer is lost. Cloud settings then says your company turned it off; if your company lets you use it again, **Turn it on** there. If your own plan no longer includes cloud continuity, Rebel does the same and says cloud continuity is off for this account. A cloud that is simply off, and that you can still use, just says it's turned off. When you turn your cloud back on, this computer becomes your main computer, unless another of your computers saved to the cloud in the meantime.
+If your company turns off cloud continuity for you, Rebel tells you so in your Inbox and keeps working on this computer, as if you had picked **Only this computer**. Nothing on this computer is lost. In Cloud settings, **Cloud continuity** shows **Off**. Choose **Cloud continuity** there to see why; if your company lets you use it again, the card shows **Turn on Mindstone Cloud**. If your own plan no longer includes cloud continuity, Rebel does the same and says cloud continuity is off for this account. A cloud that is simply off, and that you can still use, just says it's turned off. When you turn your cloud back on, this computer becomes your main computer, unless another of your computers saved to the cloud in the meantime.
 
 ### Switching your main computer
 
