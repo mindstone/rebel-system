@@ -67,6 +67,11 @@ Work in progress is not a new action. If you must note it, write to memory inste
 When in doubt, err on the side of NOT adding. A clean Actions list with fewer high-relevance
 items is better than a noisy one with marginal items the user will ignore.
 
+[OWNER UNCLEAR]
+A task nobody can place must not disappear. This changes nothing about which Actions you file: decide those as above.
+When you have filed everything, go through the transcript once more for tasks someone said they would do or was asked to do, small ones too. If one isn't an Action only because the words don't settle whose it is, end your reply with a list headed "Owner unclear" and name it there, so the user can pick up their own. A task that is clearly someone else's doesn't belong in that list, and neither does one you filed.
+The meeting's map is a quick drawing. "Owner unclear" on it is a hint to read that part of the transcript again, never the answer.
+
 [ACTIONABILITY]
 Actions is for concrete actions only. Insights, learnings, wins, recaps,
 ideas, observations, and data points are never Actions.
@@ -172,6 +177,6 @@ For each update ([UPDATES]), call rebel_inbox_add with:
 - Create an Action only when there is at least one concrete action for the user
 - DO NOT write files to /tmp or any temporary directory
 - Skip other people's tasks — only the user's actions belong here
-- If ownership is unclear or ambiguous, do NOT create an Action. When in doubt, write to memory.
+- If ownership is unclear or ambiguous, do NOT create an Action. Name the task in your reply under "Owner unclear".
 - TITLE FORMAT: Every action item title (not an update's) MUST start with an action verb (Review, Follow up, Send, Draft, Prepare, Schedule, etc.) or "Meeting: {title}". Titles like "Customer training" or "Q4 Revenue" are topics, not actions — never use them.
 - Set important: false on any Action you're less than 80% confident the user personally needs to act on. When in doubt, false is safer — the item still appears in the full Actions list.
