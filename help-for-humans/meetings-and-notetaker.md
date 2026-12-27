@@ -525,6 +525,8 @@ When a new meeting note is saved from any recorder (Fireflies, Fathom, Plaud or 
 
 If a transcript import is interrupted — for example, by closing Rebel mid-sync or a temporary network issue — it won't stay blocked. The next time Rebel starts or you click **Sync now**, any incomplete imports are automatically retried. You don't need to do anything special to recover; just restart and sync again.
 
+Meeting notes usually don't need that button. If you close Rebel, or your computer goes to sleep, while Rebel is still writing them, open Rebel on that computer again, or wake it, within a week and it tries to finish them by itself. If the notes still don't come and the meeting is listed under **Automations → Runs**, choose **Retry** there.
+
 **General tips:**
 
 - **Check your Inbox:** Once Rebel has reviewed the transcript, check for follow-up Actions and, for meetings you missed, **For you to know** updates.
