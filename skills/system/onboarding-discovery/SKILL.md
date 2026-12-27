@@ -206,15 +206,6 @@ rebel_inbox_add({
 - Better to have fewer well-classified items than many poorly-classified ones
 
 
-### 7) Output completion marker
-
-End with this exact marker so the UI knows discovery is complete:
-
-```
-[ONBOARDING_DISCOVERY_COMPLETE]
-```
-
-
 ## Important
 
 - Launch subagents in parallel (except Slack - sequence due to rate limits)
