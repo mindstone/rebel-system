@@ -101,11 +101,11 @@ The user-facing wording you'll most often see is:
 
 - **When transcripts arrive** — any meeting transcript
 
-Under the hood, Rebel can also be more specific:
+Rebel can also be more specific:
 
-- **Rebel Notetaker transcripts only**
-- **External transcripts only** (for example imported transcripts)
-- **Transcript ready for distribution to spaces** — after the transcript has reached final quality
+- **When Rebel Notetaker transcripts arrive** — only those
+- **When transcripts arrive from outside Rebel Notetaker** — for example imported transcripts
+- **When a transcript is ready for your spaces** — after the transcript has reached final quality
 
 These are especially useful if you want Rebel to react automatically after meetings.
 
