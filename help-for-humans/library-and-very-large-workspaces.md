@@ -7,6 +7,12 @@ last_updated: "2026-12-23"
 
 Some workspaces are enormous. Rebel copes with that — and won't get stuck on cloud folders forever either.
 
+## Favourites
+
+Star an item from its view to keep it on **Favourites**. Open a card to work with the original item. An App and one of its saved views can have their own stars. Use the Type and Space filters to narrow the board. To remove a card, open it and select **Remove favourite** on desktop, or its filled star on phone and web.
+
+Use **Arrange** on desktop to move or resize cards. Your paired phone and web companion show the saved board. Use **Back** from an item to return to the board.
+
 ## People and companies
 
 Open a file from the Library, where Rebel shows the files in your Spaces. Select a person's or company's name if it appears as a link at the top. On their page, **Mentioned in** lists related files. Select one to open it. If a file is missing from this list, try looking it up by name in [File Search](file-search.md).

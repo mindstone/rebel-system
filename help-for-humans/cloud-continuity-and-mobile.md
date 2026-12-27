@@ -258,6 +258,7 @@ Tablet setup is the same process. Just with a larger screen and, one hopes, bett
 | Start and open projects | Yes | Yes |
 | Remove and restore Library files and folders | Yes | Yes (Spaces too) |
 | Read and post to a shared Space's board | Yes | Yes |
+| Open and unstar your **Favourites** | Yes | Yes (arrange too) |
 | Carry on a shared conversation and send back a reply | Yes | Yes |
 
 **Actions:** Desktop, web and phone offer a **List / Board** switch, remembered on each device. Board shows **Needs you**, **To do** (your **Up Next** queue first), **Under way** and **Recently done** Actions, with their **Activity** kept. Choose **See all in List** for the full Done list. On web and phone, **Needs you** also lists every question Rebel is waiting on, under **Questions**: answer it there and Rebel carries on, or tap the conversation's title to open it. See [Actions](rebel://library/rebel-system%2Fhelp-for-humans%2Factions.md#viewing-and-executing). To change what goes in your Actions and **For you to know**, choose **Your guidance** at the top, see the first lines and type what to change: Rebel starts a chat, suggests the change and saves it once you agree ([What goes in your Actions](rebel://library/rebel-system%2Fhelp-for-humans%2Factions.md#what-goes-in-your-actions)).
