@@ -189,7 +189,7 @@ When adding a connector that supports multiple accounts, **ask for the account i
 
 **When email is provided:**
 - Include it in the tool call: `{ "email": "user@example.com", ... }`
-- Use the returned `serverName` as the connection ID. It may not contain the email. If the result asks for a name, ask which account the person means. Use `accountName` for the label of a new account or the exact connection ID of an existing account.
+- Use the returned `serverName` as the connection ID. It may not contain the email. If the result asks for a name, ask which account the person means. Use `accountName` only for the name of a new account, and `connectionId` for the exact connection ID of an existing one.
 
 ### Workspace-based connectors (Linear)
 
@@ -219,7 +219,7 @@ When adding a connector that supports multiple accounts, **ask for the account i
 
 **Catalog connectors that need an API key**: ask the user for it and pass it in `setupFields`, keyed by the field ids the search or get result lists. The same form is also in Settings → Connectors. Share the catalog's `setupUrl` so the user knows where to get the key.
 
-- For hosted connectors identified by email, add a second account separately with its sign-in email and a new label in `accountName`. To replace a saved key, pass the exact connection ID in `accountName`. A sole unnamed account can also be updated by its saved email.
+- For hosted connectors identified by email, add a second account separately with its sign-in email and a new label in `accountName`. To replace a saved key, pass the exact connection ID in `connectionId`.
 - For connectors that keep one account in an entry, give the same account identity to update the key, such as a Zendesk agent email or a Workday tenant. A different account on the same connector is refused until the old one is removed.
 
 **For OAuth connectors** (Notion, Linear, Fireflies, etc.), initiate authentication directly in chat using `authenticate(package_id: "server-name")`. This returns an OAuth URL for the user to click - no need to visit Settings.

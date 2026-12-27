@@ -160,7 +160,9 @@ Each account you connect becomes a **separate connector instance**. For example:
 - Connect your work Google account → creates `GoogleWorkspace-you-work-com`
 - Connect your personal Google account → creates `GoogleWorkspace-you-gmail-com`
 
-Each connection has its own status in Connectors and can be managed independently. For hosted connectors that use a sign-in email, two accounts can share that email. Give the second account a name so you can tell them apart. Two HubSpot accounts can share an email too, and there Rebel labels them for you, with HubSpot's name for the account or its account number.
+Each connection has its own status in Connectors and can be managed independently. Two accounts can also share one email, for tools you sign in to in the browser with an email (such as HubSpot or Stripe) and for tools you connect with their own key, password or address (such as Gamma, Looker or Framer). If Rebel asks for an account name, use the name the service shows, or one you'll recognise. Some services label the account for you: HubSpot uses its own name for the account, or its account number. Basecamp and Salesforce are exceptions: each uses one sign-in at a time.
+
+Got a new key for an account you've already connected? Don't add a second account. Open that connection in Settings → Connectors and choose **Update key** (or **Update details**).
 
 When Rebel asks you to approve an action, check which account it will use on the approval card.
 
