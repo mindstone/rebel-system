@@ -208,10 +208,12 @@ If you see a disabled mic button with a tooltip about API keys:
 - Add problematic terms to Custom Vocabulary
 - Try OpenAI Whisper if using another provider
 
-**Transcription returns empty**
-- Recording may have been too short—try speaking a bit longer
+**"No sound was recorded…"**
 - Check microphone permissions in system settings
-- Ensure your microphone is working (test in another app)
+- Ensure your microphone is on and working (test in another app)
+
+**"Couldn't make out any words…"**
+- Rebel found no words in the recording—move closer to the microphone and try again
 
 **Voice button is disabled**
 - Check that your API key is entered correctly

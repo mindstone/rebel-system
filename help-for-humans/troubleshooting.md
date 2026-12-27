@@ -203,7 +203,9 @@ Pending audio files are stored locally and can be retried later when connectivit
 
 **Custom vocabulary:** If Rebel consistently misrecognizes specific terms (company names, technical jargon), add them to the custom vocabulary in **Settings → Agent & Voice → Voice & Audio → Custom vocabulary**. This only works with the OpenAI Whisper provider.
 
-**Transcription is empty:** The recording was too short or the audio was too quiet. Speak for at least a second or two.
+**"No sound was recorded…":** Your microphone may be off, or Rebel may not be allowed to use it. See [Microphone Not Working](#microphone-not-working), then record again.
+
+**"Couldn't make out any words…":** Rebel found no words in the recording. Move closer to the microphone and record again.
 
 
 ### Voice Output Not Working
