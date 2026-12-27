@@ -1199,7 +1199,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - **Your part, privately** — Below How it went, the meeting card shows one strength and one next step for your own contribution, with six checks and their evidence a tap away. No personal score, no colleague league table. If Rebel cannot tell which words were yours, it says Not enough data. This feedback stays out of shared meetings and agendas.
 
-- **A timely nudge** — With your cloud on, Rebel and Chief of Staff can send a short notice to your phone when something can’t wait. Tap it to open the conversation. Each Role’s page now shows what it can use; phone notices are off for Roles unless you turn them on. Your pocket needn’t hear from everyone. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261205-choose-who-can-buzz-your-phone.mp4)
+- **A timely nudge** — With your cloud on, Rebel and Chief of Staff can send a short notice to your phone when something can’t wait. Tap it to open the conversation. Each Role’s page now shows what it can use; phone notices are off for Roles unless you turn them on. Your pocket needn’t hear from everyone.
 
 - **A presentation from your conversation** — Ask Rebel to turn several charts, tables or other views into slides or a walk-through, then page through them full screen or show them in your meeting. Slide software can take the afternoon off.
 
@@ -1533,7 +1533,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - Changing a shared Space file from `Notes.md` to `notes.md` and back leaves one file. Capitals are a matter of taste again.
 
-- Edits to shared apps you created could land in your own copy, where your team couldn’t see them. They now go to the shared app, and Rebel tells you where each change was saved. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261207-shared-app-edits.mp4)
+- Edits to shared apps you created could land in your own copy, where your team couldn’t see them. They now go to the shared app, and Rebel tells you where each change was saved.
 
 - Ask Spark and the other menus are no longer see-through, so the page behind a menu stays behind it.
 
@@ -1751,7 +1751,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - When something fails, Rebel now says what went wrong in plain words, not raw technical error text. The technical detail stays in the log, where it belongs.
 
-- Automations that tidy your Actions (your to-do list in Rebel) now archive finished ones, which you can still find in Actions under Handled for you, even when they were waiting on you or held a draft, instead of tripping over them. And if one still won't budge, the run says so in its summary rather than pinging you that it didn't finish. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261204-actions-cleanup-archives-held-actions.mp4)
+- Automations that tidy your Actions (your to-do list in Rebel) now archive finished ones, which you can still find in Actions under Handled for you, even when they were waiting on you or held a draft, instead of tripping over them. And if one still won't budge, the run says so in its summary rather than pinging you that it didn't finish.
 
 - If your computer can't read its saved company AI key, Rebel now swaps in a fresh one as soon as your company has it ready.
 
@@ -1907,7 +1907,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - **A closer look** — Open an image and pinch, Ctrl+scroll or use + and − to zoom. Fit takes you back. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261125-zoom-into-images.mp4)
 
-- **A first conversation that ends with a plan** — Setup now leads straight into Getting started, where Rebel asks what you doubt it can do, helps you pick one experiment worth a few weeks, and agrees a weekly plan with you. With a calendar linked, the plan's sessions go in it, and they stay in step when you change the plan. The plan sits in the top bar; click it to see or change it. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261123-a-first-conversation-with-a-plan.mp4)
+- **A first conversation that ends with a plan** — Setup now leads straight into Getting started, where Rebel asks what you doubt it can do, helps you pick one experiment worth a few weeks, and agrees a weekly plan with you. With a calendar linked, the plan's sessions go in it, and they stay in step when you change the plan. The plan sits in the top bar; click it to see or change it.
 
 - **Skills learn from finished work** — When Rebel finishes a file or draft for a skill, choose “Good as it is” or “Teach” to show it what good looks like. You can review your saved examples before replacing one, and each skill shows how it grows, up to “Exceptional”, which only you can approve with “Sign off”. Automation results in Actions now open the conversation that made them. Skills, it turns out, improve with experience too. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261123-skills-learn-from-finished-work.mp4)
 
@@ -1989,7 +1989,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - Edit the cards and ideas on live boards, mind maps, grids and graphs from your phone. If a change can't be saved, it stays on screen so you can try again.
 
-- The conversation menu is now seven plain choices. Share… says it makes a link other people can open, Export holds both ways to copy or save the text, and View says which view you are using. Everything else is one click away under Organise or Help. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261125-clearer-conversation-menu.mp4)
+- The conversation menu is now seven plain choices. Share… says it makes a link other people can open, Export holds both ways to copy or save the text, and View says which view you are using. Everything else is one click away under Organise or Help.
 
 - Edit meeting board notes from your phone or browser. With Rebel running on your computer, you can also choose a board type, share it or show it in the call. Less reaching for the laptop. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261125-meeting-board-owner-notes.mp4)
 
