@@ -1,6 +1,6 @@
 ---
 description: "How to schedule recurring or event-triggered work in Rebel, including built-in automations, transcript triggers, meeting and calendar automations, and run status meanings"
-last_updated: "2026-12-23"
+last_updated: "2026-12-25"
 ---
 
 # Automations
@@ -8,6 +8,13 @@ last_updated: "2026-12-23"
 Automations are scheduled or event-triggered tasks Rebel runs in the background.
 
 Open [Automations](rebel://automations) to create them, pause them, run them now, or review what happened afterwards.
+
+On your computer, the page has four tabs:
+
+- **Now** — what's running, and what's coming up today and tomorrow
+- **Repeating** — everything that runs again and again, with how this week went. Click one to open it and change it. **Comes with Rebel**, at the bottom, lists what Rebel does by itself, each with its own switch where it has one
+- **Just once** — things planned for one moment, including dates Rebel set in your conversations and Actions you put aside
+- **History** — what already ran
 
 The app's own summary for this feature is nicely blunt: **Rebel works while you don't.**
 
@@ -47,9 +54,9 @@ Your usual Safety Rules apply. If the trial needs approval, Rebel asks in Notifi
 
 ## Changing an automation
 
-On your computer, use the star on an automation card to add it to your favourites. Click the star again to remove it.
+On your computer, open an automation and use its star to add it to your favourites. Click the star again to remove it.
 
-Choose **Edit with Rebel** on the automation's card. Rebel opens a chat with its current settings filled in. Add what you want to change and send it.
+Open the automation and choose **Edit with Rebel**. Rebel opens a chat with its current settings filled in. Add what you want to change and send it.
 
 On an automation you created, **Open instructions** opens its instructions file in Library when it has one. On a built-in that runs written instructions, use the pencil beside **Your instructions** to add your own guidance.
 
@@ -113,7 +120,7 @@ These are especially useful if you want Rebel to react automatically after meeti
 
 Rebel includes system automations out of the box. You can usually enable or disable them, but they aren't regular user-created automations.
 
-Built-ins that run written instructions also have a **Your instructions** box on their card in desktop [Automations](rebel://automations). Use it to choose what Rebel should focus on or skip each time. For example, in Source Capture: “Save emails, but leave topic files alone.” Save applies your text to future runs; Clear returns to the built-in defaults.
+Built-ins that run written instructions also have a **Your instructions** box. In desktop [Automations](rebel://automations), open **Repeating**, then **Comes with Rebel**, and click the built-in to find it. Use it to choose what Rebel should focus on or skip each time. For example, in Source Capture: “Save emails, but leave topic files alone.” Save applies your text to future runs; Clear returns to the built-in defaults.
 
 You can also name more Spaces to share to. Rebel’s own notes still go to the usual place, in the usual format. Every save follows that Space’s saving permissions, so Rebel asks you first where they say it should. Built-ins that do their work without a written prompt have no instructions box.
 
@@ -162,23 +169,26 @@ These are the current status labels to know:
 | **Didn't finish** | Stopped before the end, for example after an error; open the conversation for the reason |
 | **Not sure it finished** | Rebel lost track of it part-way, for example because Rebel quit or the computer went to sleep, so some of its work may have happened. Ask Rebel to check what it did |
 | **Blocked by security** | Stopped because approvals or safety rules blocked it |
-| **Cancelled** | Stopped before completion |
+| **You stopped it** | You stopped it yourself, so it isn't counted as a problem. Your phone says **Cancelled** |
+| **Cancelled** | It was stopped before it finished, or Rebel couldn't go ahead with it. The run says why when Rebel knows |
 
-If an automation has never run, the card simply shows **Not yet run**.
+If an automation has never run, it simply shows **Not yet run**.
 
 ## Results and history
 
 Each run creates a conversation you can open later.
 
-In Rebel on your computer, open [Automations](rebel://automations) and choose **Runs** to see what your automations did, newest first. Use the menus to narrow the list to one automation or to the automations assigned to a [Role such as Chief of Staff](#automations-that-work-for-a-role). Above the list, choose **Needs a look** to show only runs that need your attention. To see a day's successful runs, expand the row marked **completed** beside that day's count.
+In Rebel on your computer, open [Automations](rebel://automations) and choose **History** to see what your automations did, newest first. To narrow the list, click the search bar at the top of the page and pick one or more filters: an automation, a time, a Space, a [Role such as Chief of Staff](#automations-that-work-for-a-role), or **Needs a look** to show only runs that need your attention. A run you stopped yourself isn't one of them. To see a day's successful runs, expand the row marked **completed** beside that day's count.
 
-When a repeating automation or a Role's scheduled run leaves work unfinished for the same reason again, Rebel tells you once. The **Runs** tab still shows each run, why it couldn't finish, and when that problem first came up. If the reason changes, Rebel tells you about the new problem. A finished run clears the sequence. **Run now** and **Retry** follow the same rule, and approval requests and questions still appear as usual.
+To find a run, type part of the automation's name or of its result in the same search bar while you're on **History**. It looks through the runs listed so far; choose **Show earlier runs** to look further back. When a run is waiting for your approval, choose **Review** beside it to open that automation with its requests. The same requests are in Notifications, and answering in either place clears both.
 
-Select a run to see its status, Rebel's closing message, and any notification sent, when available. If something went wrong, the run explains what happened and offers a next step. **Not sure it finished** means Rebel lost track of the run. Choose **Ask Rebel to check** before retrying so it can check for work that may already be done, such as a message the run sent.
+When a repeating automation or a Role's scheduled run leaves work unfinished for the same reason again, Rebel tells you once. The **History** tab still shows each run, why it couldn't finish, and when that problem first came up. If the reason changes, Rebel tells you about the new problem. A finished run clears the sequence. **Run now** and **Retry** follow the same rule, and approval requests and questions still appear as usual.
+
+Select a run to see its status, Rebel's closing message, and any notification sent, when available. If something went wrong, the run explains what happened and offers a next step or **Open conversation**. **Not sure it finished** means Rebel lost track of the run. Choose **Ask Rebel to check** before retrying so it can check for work that may already be done, such as a message the run sent.
 
 A recurring automation can build on a note left by its previous run, including when that run happened on your computer and the next one runs in your cloud. If a run leaves work unfinished, the next run can pick up where it left off.
 
-If Rebel sends a notification about a run to your computer, click it to open that run in **Automations → Runs**. When the run left items in your Inbox, choose one under **Left in your Inbox** to open it. If you already finished the item and it’s still in your Inbox under **Done**, the link opens its record there.
+If Rebel sends a notification about a run to your computer, click it to open that run in **Automations → History**. When the run left items in your Inbox, choose one under **Left in your Inbox** to open it. If you already finished the item and it’s still in your Inbox under **Done**, the link opens its record there.
 
 From the Automations area, you can:
 
@@ -196,8 +206,8 @@ To see automation runs in the conversation list, open the filter and choose **Sh
 An automation can belong to a Role: one of your [Operators](library://rebel-system/help-for-humans/operators.md), such as a Customer Success Operator that reviews your accounts every Monday. To give an automation a Role, ask Rebel: "Make the weekly account review work for Customer Success". To take it away again, ask Rebel to remove the Role. [Built-in automations](#built-in-automations), the ones Rebel comes with, can't have a Role.
 
 - In [Automations](rebel://automations), the automation shows **Works for <Role>**. Click it to open that Role on your [Team page](rebel://team), where your Operators live.
-- The **Role** filter shows only one Role's automations.
-- On a Role's page, choose **See runs** in the **Automations** section to open the Runs tab for that Role.
+- To see only the automations of one or more Roles, pick those Roles in the search bar at the top of **Automations**.
+- On a Role's page, choose **See runs** in the **Automations** section to open the History tab for that Role.
 - The Role's card on your Team page shows up to three of its automations; any that need attention come first. If there are more, choose **See all** for the full list. Open one to go straight to it, with its run history open, including runs from before it had the Role. **Back** returns you to the Role.
 - When a Role's automation suggests Actions (to-dos Rebel puts on your Actions list for you to accept), each one shows the Role and the automation it came from, for example "Customer Success · Weekly account review".
 
