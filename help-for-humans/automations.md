@@ -100,6 +100,8 @@ A few details matter:
 
 Share an app that has a form in it, and choose which automation the form starts. It runs in your cloud, so an automation set to **Computer only** can’t be used. To find the runs a form started, open the conversation list’s filter and choose **Show → Automations**. See **Share apps** in [Rebel interface](library://rebel-system/help-for-humans/Rebel-interface.md).
 
+If the automation works for a [Role](#automations-that-work-for-a-role), runs started by a form use only the tools that Role allows. If you’ve blocked the folder the Role is in, under **Settings → Privacy & Safety → What Rebel can do**, the form still accepts and keeps answers, but the run waits. Rebel tells you why in a conversation. If the automation’s instructions are in that folder too, the form closes instead and takes no answers until you remove the block. Once you remove the block, a waiting run starts by itself, even if your cloud restarted in the meantime. The exception is a run that already had its own conversation when your cloud restarted: a message there says it won’t start on its own, and what to do instead.
+
 ## Transcript event triggers
 
 For event-triggered automations, the meeting-related options are the important ones.
