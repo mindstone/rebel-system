@@ -399,7 +399,7 @@ During the meeting, Rebel builds a structured understanding of the conversation 
 
 While the Notetaker is joining, the meeting bar may offer **Record locally instead**. If joining fails, times out or is rejected, the same option is labelled **Plan B** when available. Choose the option to start recording from your computer and grant any permissions Rebel asks for. Check the meeting bar for the local recording indicator and its Stop button before relying on the recording.
 
-If the Notetaker stops before local recording starts, you may miss audio in between. If local recording fails to start, Rebel shows a message explaining what happened. Local capture records on your computer. Rebel still uses cloud services to transcribe the audio and saves the transcript in your workspace.
+If the Notetaker stops before local recording starts, you may miss audio in between. If local recording fails to start, Rebel shows a message explaining what happened. Local capture records on your computer. Rebel still uses cloud services to transcribe the audio and saves the transcript in your workspace. If the meeting bar says **No words found**, the transcription finished without finding any words. Rebel has no **Show file** for this kind of recording. For a record of the meeting, use your own notes or another transcript.
 
 
 ## How the Notetaker Works Behind the Scenes
@@ -459,7 +459,7 @@ Transcripts are routed to your spaces based on meeting type:
 
 Configure routing in **Settings → Meetings → Transcript storage**.
 
-The meeting file in **Library → Private Space** links to the transcript. If you recorded the same call twice, the one meeting file links to both transcripts once both are saved and the times or what was said show it was the same call. An imported transcript or in-person recording that matches no calendar event and no meeting Rebel already has gets its own meeting file, with the same notes and meeting map as your other meetings. A second sync still leaves you with one meeting. A transcript you paste into a conversation gets all of this too, once you ask Rebel to save it as a meeting note. If that meeting already has a transcript, Rebel adds yours to the end of that transcript's file and tells you where. Prefer them apart? Ask for its own file, and it stays one meeting.
+The meeting file in **Library → Private Space** links to the transcript. If you recorded the same call twice, the one meeting file links to both transcripts once both are saved and the times or what was said show it was the same call. An imported transcript, or an in-person recording that gave a transcript, gets its own meeting file if it matches no calendar event and no meeting Rebel already has, with the same notes and meeting map as your other meetings. A second sync still leaves you with one meeting. A transcript you paste into a conversation gets all of this too, once you ask Rebel to save it as a meeting note. If that meeting already has a transcript, Rebel adds yours to the end of that transcript's file and tells you where. Prefer them apart? Ask for its own file, and it stays one meeting.
 
 
 ## Recording In-Person Meetings
@@ -476,7 +476,7 @@ If a transcript is missing, let Plaud finish it in the Plaud app. Rebel checks a
 
 Open the Notetaker menu at the top of Rebel and choose **Record from mic**. Quick Capture records a voice note with the current Voice provider—including your Rebel plan or OpenRouter—and shows progress while long recordings are transcribed in several pieces.
 
-On success, the transcript and audio are filed in your meeting destination. If transcription fails, Rebel keeps the WAV and offers **Show file** in the error. The provider may have had a bad day; your only copy of the recording needn't join it.
+On success, the transcript and audio are filed in your meeting destination. If transcription fails, Rebel keeps the WAV. If **Show file** is there, choose it to find the recording. The provider may have had a bad day; your only copy of the recording needn't join it.
 
 For setup and troubleshooting, see [Voice Recorders](rebel://library/rebel-system%2Fhelp-for-humans%2Fvoice-recorders.md).
 

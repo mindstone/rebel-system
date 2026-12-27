@@ -44,7 +44,9 @@ Quick Capture uses whichever Voice provider you configured in Rebel. That includ
 
 On success, Rebel saves the transcript in your configured meeting transcript destination and keeps the audio beside it.
 
-If transcription fails, Rebel keeps the original WAV instead of throwing away the only copy. The error includes **Show file**; choose it to reveal the recording on your computer. You can preserve or transcribe it elsewhere while you sort out the Voice setting or provider error.
+If transcription fails, Rebel keeps the original WAV instead of throwing away the only copy. If **Show file** is there, choose it to reveal the recording on your computer. You can preserve or transcribe it elsewhere while you sort out the Voice setting or provider error.
+
+If a recording has no sound, or Rebel can't make out any words in it, Rebel tells you which. It doesn't save an empty transcript or add a meeting to your Calendar. If **Show file** is there, your recording is kept and the button takes you to it. If Rebel can't confirm the recording was kept, the message says so and there is no **Show file**. A recording with no sound isn't sent for transcription.
 
 If you selected an on-device provider and it fails, Rebel tells you. It does not silently send that recording through a managed cloud key. You can choose a different provider in **Settings → Agent & Voice → Voice & Audio** and make a new recording when you are ready.
 
@@ -53,7 +55,9 @@ If you selected an on-device provider and it fails, Rebel tells you. It does not
 | Problem | What to do |
 |---------|------------|
 | **Record from mic** cannot start | Check microphone permission, then try again |
-| Transcription failed | Choose **Show file** first so you know where the kept WAV is, then check **Settings → Agent & Voice → Voice & Audio** |
+| Transcription failed | If **Show file** is there, choose it first so you know where the kept WAV is. Then check **Settings → Agent & Voice → Voice & Audio** |
+| "No sound was recorded…", or **No sound recorded** in the meeting bar | Check that your microphone is on and that your computer's settings allow Rebel to use it, then record again |
+| "Couldn't make out any words…", or **No words found** in the meeting bar | If **Show file** is there, choose it and play the recording to check it. Then move closer to the microphone and record again |
 | On-device model is not ready | Download or repair it in **Settings → Agent & Voice → Voice & Audio**, or explicitly choose another provider |
 | A long recording seems busy | Leave Rebel open; the progress count shows completed pieces |
 
