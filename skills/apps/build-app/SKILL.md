@@ -126,7 +126,7 @@ if the CDN library is unavailable too, the HTML table still works.
 A code app is one HTML document. Look for an existing app with the same purpose first
 (Glob **/*.rebelapp), then save it with `rebel_save_app`: `mode: 'create'`, a `name`, and the
 document as `html`. To change one, read it and pass `htmlEdits`: exact replacements, each `old_str`
-copied from the html Read shows, with the `baseContentSha256` from that Read, so nothing is retyped.
+copied from the html Read shows, so nothing is retyped. Rebel checks them against the version that Read showed.
 To rebuild it, pass the whole new document as `html`.
 When the person says an app shows nothing or an error, read it. It may send a tool's name to
 `rebel(...)`, such as `rebel('connector_accounts', ...)`, or call `use_tool` without `account` when
