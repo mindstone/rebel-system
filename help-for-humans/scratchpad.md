@@ -1,6 +1,6 @@
 ---
 description: "How to use the Scratchpad for quick capture of thoughts, tasks, and AI-powered note organization"
-last_updated: "2026-04-16"
+last_updated: "2026-12-28"
 ---
 
 # Scratchpad
@@ -60,6 +60,7 @@ The right side is for tasks that need a home.
 - **Quick add** — type a task and press Enter or click **Add**
 - **Optional due date** — add one if timing matters
 - **Local tasks work out of the box** — you can use the panel without connecting anything
+- **The same tasks on each of your computers** — with **Cloud continuity** on, a task you add, change or delete on one computer changes on the others too
 - **Todoist support** — if you connect Todoist, the panel shows your Todoist tasks instead
 
 The goal is simple: capture the task now, organise your life later.

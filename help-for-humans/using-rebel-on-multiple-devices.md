@@ -1,6 +1,6 @@
 ---
 description: "What syncs — and what does not — when you use Rebel on more than one computer, or with the web and mobile companions"
-last_updated: "2026-12-23"
+last_updated: "2026-12-28"
 ---
 
 # Using Rebel on Multiple Devices
@@ -61,6 +61,10 @@ Deleting a file on your phone, on the web or in Rebel's cloud removes the unchan
 If Rebel can't confirm a deletion — for example, because your cloud's storage changed or your cloud hasn't updated yet — it puts the file back rather than risk losing it.
 
 See [Google Drive Desktop: how files come down from the cloud](library://rebel-system/help-for-humans/google-drive-desktop-local-sync.md#how-files-come-down-from-the-cloud).
+
+### Scratchpad tasks
+
+With **Cloud continuity** on, your Scratchpad tasks are the same on each of your computers. If you change the same task on two computers while one is offline, Rebel keeps one version, usually the one you changed more often. A task you delete is deleted everywhere.
 
 ### What stays per computer
 
