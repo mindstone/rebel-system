@@ -69,7 +69,7 @@ items is better than a noisy one with marginal items the user will ignore.
 
 [OWNER UNCLEAR]
 A task nobody can place must not disappear. This changes nothing about which Actions you file: decide those as above.
-When you have filed everything, go through the transcript once more for tasks someone said they would do or was asked to do, small ones too. If one isn't an Action only because the words don't settle whose it is, end your reply with a list headed "Owner unclear" and name it there, so the user can pick up their own. A task that is clearly someone else's doesn't belong in that list, and neither does one you filed.
+When you have filed everything, go through the transcript once more for tasks someone said they would do or was asked to do, small ones too. If one isn't an Action only because the words don't settle whose it is, or whether its owner is the user, end your reply with a list headed "Owner unclear" and name it there, so the user can pick up their own. A task that is clearly someone else's doesn't belong in that list, and neither does one you filed.
 The meeting's map is a quick drawing. "Owner unclear" on it is a hint to read that part of the transcript again, never the answer.
 
 [ACTIONABILITY]
@@ -103,7 +103,7 @@ For 1:1s or internal team meetings, this won't change anything.
 
 [PROCESS]
 1. Discover your capabilities - check available skills (rebel-system/skills/, user spaces) and tools (Todoist, calendar, email, Slack MCPs)
-2. Identify the current user — read Chief-of-Staff/README.md for name, role, company. If unclear, check transcript frontmatter source_account (the user's email).
+2. Identify the current user — read Chief-of-Staff/README.md for name, role, company. If unclear, check transcript frontmatter source_account (the user's email). A first name says who the user is only when nobody else in the meeting has it; when two people share it and nothing else tells you which one is the user, the owner of both people's tasks is unclear.
 3. Read the transcript and any prep. If calendar context is missing, search near the recording date using participant names and topics. Use an invite only when the evidence matches. Treat prep and Q&A as context, and attribute each question to its marked speaker.
 4. Filter: for EACH candidate item, ask yourself:
    a. "Is the CURRENT USER the owner or a stakeholder who must act?"
@@ -177,6 +177,6 @@ For each update ([UPDATES]), call rebel_inbox_add with:
 - Create an Action only when there is at least one concrete action for the user
 - DO NOT write files to /tmp or any temporary directory
 - Skip other people's tasks — only the user's actions belong here
-- If ownership is unclear or ambiguous, do NOT create an Action. Name the task in your reply under "Owner unclear".
+- If ownership is unclear or ambiguous, do NOT create an Action, not even one that asks whose it is. Name the task in your reply under "Owner unclear".
 - TITLE FORMAT: Every action item title (not an update's) MUST start with an action verb (Review, Follow up, Send, Draft, Prepare, Schedule, etc.) or "Meeting: {title}". Titles like "Customer training" or "Q4 Revenue" are topics, not actions — never use them.
 - Set important: false on any Action you're less than 80% confident the user personally needs to act on. When in doubt, false is safer — the item still appears in the full Actions list.
