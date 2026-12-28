@@ -187,25 +187,27 @@ If Rebel can't confirm a deletion — for example, because your cloud's storage 
 
 Files written in your cloud reach Google Drive-backed Spaces within about a minute in normal conditions. A link to a file still arriving says so. If you need to check a long list, **Sync details** scrolls to show every file and **Apply removals**.
 
-## Grouping spaces by organisation
+## Seeing a company’s Spaces together
 
-You can tag work spaces with an **organisation** — for example, the company or client they belong to. Rebel uses this to group your spaces in Settings → Workspace → Spaces, and to show the agent which spaces are related.
+In [Settings → Workspace → Spaces](rebel://settings/spaces), every company has a heading of its own. If you give a personal Space and a work Space the same company name, you’ll find both under that name. Chief of Staff keeps its own card at the top.
 
-### What it looks like
+Spaces without a company appear under **Personal**, **Work** or **Other**. If Rebel can’t read a folder, it keeps the Space under the last company it saw.
 
-In Settings → Workspace → Spaces, spaces with the same organisation tag are grouped under a heading like **Mindstone** or **Acme Corp**. If a space has no organisation set, it appears under **No organisation set** — you can add one using the "Set organisation" option on each card.
+### Set or change a company
 
-### How to set one
+Click **Set company** on a Space’s card, choose a name or type a new one, then click **Save**. When adding or editing a Space, you’ll find **Company** on the About step. When adding, wait for the folder check before entering a name. If you then choose a different folder, or another way to connect Google Drive, enter the company again. To change a name, click it on the card. To clear it, leave the field blank and save.
 
-When adding or editing a space, the About step has an optional **Organisation** field. Rebel will suggest an organisation based on any sibling spaces you already have — so if you're adding `work/Acme/ProjectX` and already have `work/Acme/General`, it will suggest `Acme` as the default.
+If a Space sits under a company but its card shows neither the name nor **Set company**, Rebel is using a name it saved earlier in your own settings. To replace it, click **Edit Space** on the card, fill in **Company** on the About step and save. If the folder is unavailable, wait until Rebel can read it again. Saving a blank field won’t remove that earlier name.
 
-Onboarding also sets the organisation on your first work space automatically, based on the company name you entered during setup.
+Rebel treats **Lemon Brothers** and **lemon brothers** as one heading. It keeps **Tin & Tide** separate.
 
-### What the agent sees
+Anyone who shares the folder can see the company name in its README. Rebel fills in a suggested company only when it creates a README for a private Space. If a README or an older `AGENTS.md` file is already there when you save, Rebel keeps its company unless you changed it yourself. In setup, if you enter your company later, Rebel can fill it in for one Space it created that is still private and unnamed.
 
-The agent groups spaces by organisation in its system prompt (`<spaces_available>`). If you have three Mindstone spaces, the agent sees them grouped together. This helps it keep your work contexts separate — writing to `Mindstone/General` does not leak into `Mindstone/Exec`.
+When you add a Space straight from Google Drive, the name stays in your own settings until you set it on the Space’s card in **Settings → Workspace → Spaces**.
 
-The agent cannot change a space's organisation — only you can, via Settings or the Add/Edit Space wizard.
+### What Rebel sees
+
+The company tells Rebel which Spaces are related. Rebel can read the name but can’t change it.
 
 ## If a space looks broken
 
