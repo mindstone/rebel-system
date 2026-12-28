@@ -61,6 +61,7 @@ Salesforce requires you to create an External Client App in your Salesforce org 
 - **Natural language queries**: Ask "show opportunities closing this quarter" or "find contacts at Acme"
 - **Complex filters**: Rebel handles sophisticated queries naturally — just describe what you need
 - **Sandbox testing**: Connect a sandbox instance to test workflows before running them against production
+- **More than one org**: Rebel works with one Salesforce org at a time, the one you signed in to last. Sign in to a different org and Rebel tells you which one it now uses. To switch back, sign in to that one again
 
 
 ## See Also
