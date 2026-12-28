@@ -29,6 +29,8 @@ Choose **Ask Rebel about this** from the three dots on a Home card or while the 
 
 To give an app the whole window, choose **Full screen** on its page or use the expand button in the corner of its Home card. The same app page and controls open from Home, Library and Your apps in the sidebar. Use the zoom buttons at the top, **Ctrl/Cmd +**, **Ctrl/Cmd −** or **Ctrl/Cmd 0**, a Ctrl-wheel or pinch gesture, or the desktop **View** menu's **Zoom In**, **Zoom Out** and **Actual Size**. Press Esc or **Close full screen** to go back. Anything you typed in the app is still there.
 
+If an app gets an ordinary update while you're typing in it, the version you're using stays open with what you typed, and a note says a newer version is available. Until you choose **Show new version**, Rebel can't press anything in the app and may not see what's on your screen. Showing it discards anything you haven't saved in the app. An app you haven't typed in updates by itself. Choosing **Allow** when an app asks to use your data also reloads it, and anything you haven't saved in it goes.
+
 Some apps also have a widget that shows just what matters at a glance. On such an app, **Show as** switches between **Full** and the sizes the app offers. Ask Rebel to give an app a widget or to change which sizes it offers. On Home, use a card's **Resize** to ask Rebel to make a layout for the size you choose. See [Homepage](library://rebel-system/help-for-humans/homepage.md).
 
 You can also show a Rebel App on your phone's home screen: see the steps for [iPhone](cloud-continuity-and-mobile.md#show-a-rebel-app-on-your-iphone-home-screen) and [Android](cloud-continuity-and-mobile.md#show-a-rebel-app-on-your-android-home-screen).
@@ -103,7 +105,7 @@ See [Remove and restore Library items](rebel://library/rebel-system%2Fhelp-for-h
 
 Rebel asks whether an app may use your data only when the app needs it. An app that uses none of your data, such as a clock, never asks. An app that runs its own code opens first, and the question appears when it first tries to use your data; an app built to read from a connected account may ask as soon as you open it. While an app is waiting for your answer, it gets none of the data it asked for.
 
-Choosing **Allow** reloads the app, and keeps the full-screen view open if you opened it from Home. If an app updates itself while you're deciding, your answer usually covers the newer version too. If anything else changed it, or Rebel can't tell, Rebel says the app changed and asks again. That can happen on the web and your phone when your computer is the one updating the app.
+Choosing **Allow** reloads the app, so anything you typed and haven't saved in it goes. The full-screen view stays open if you opened it from Home. If an app updates itself while you're deciding, your answer usually covers the newer version too. If anything else changed it, or Rebel can't tell, Rebel says the app changed and asks again. That can happen on the web and your phone when your computer is the one updating the app.
 
 Open [Settings → Privacy & Safety → What Rebel can do](rebel://settings/safety#approvalAuthorityLedger) and find the app under **Apps**. Choose **Ask again** to remove its saved answer, whether you previously allowed or declined access. Rebel will ask the next time the app needs your data.
 
