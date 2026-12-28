@@ -34,6 +34,12 @@ Clicking a card's button approves that one action. Requests a card makes in the 
 
 The separate **Connector permissions** panel has retired. See [Connectors and trust](rebel://library/rebel-system%2Fhelp-for-humans%2Fconnectors-and-trust.md) for what happens when a card hands a request to approvals.
 
+## When a colleague asks in Slack
+
+When someone else in your Slack workspace asks Rebel for something, Rebel checks the request against your Safety Rules. If the check raises a concern, the request waits on a card until you answer it; otherwise it runs. A colleague's request to send or post something is always checked, unless you've chosen the Always below for that tool.
+
+On a colleague's card you can let their requests in that thread follow the same permissions as your own requests. For a tool at the two lowest safety levels, such as a search or a read, the card also offers **Always allow, for you and anyone in your Slack workspace…** (each action's level is listed in [What Rebel can do](rebel://settings/safety#approvalAuthorityLedger)). After that, Rebel uses that tool whenever anyone in your workspace asks, without asking you or checking your Safety Rules, so routine lookups don't wait for you. They get whatever that tool can reach for you, your private messages included, and the card asks you to confirm before it saves the choice. Each time, Rebel asks Slack whether the person is still a full member of your workspace: guests, people from other companies and people who have left are never covered. Nothing runs this way in a conversation in [Privacy Mode](library://rebel-system/help-for-humans/privacy-mode.md). A tool you've blocked stays blocked, and your organisation's admin settings still apply. Remove the choice any time in What Rebel can do.
+
 ## Managing Safety Rules, Saved Permissions, and Memory Permissions
 
 Go to **Settings → Privacy & Safety** to manage all three:
