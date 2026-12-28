@@ -27,7 +27,9 @@ Homepage has, from top to bottom:
 
 ## Your Home board
 
-The board starts with five of Rebel's own Apps:
+On your computer, **Your goals** shows your first goal for the long term, this quarter and this week. Select a goal to change, move or remove it. Select **Add a goal** when the weekly slot is empty, or **Add another goal** in a goal’s editor. Open **1 more** (or however many more you have) to see the rest. Goals marked **End after this week** appear there after Sunday, so you can renew or remove them.
+
+The board also starts with five of Rebel's own Apps:
 
 - **Act on**: Actions that need you, with their due dates. Start, finish or hide one right on the card. On your computer, Act on also shows how many approvals are waiting and how long the oldest has waited. Choose **Review** to open Notifications. Open the card and choose **Dismiss** on an Action to see the option to [teach Rebel what to file](library://rebel-system/help-for-humans/actions.md#what-goes-in-your-actions).
 - **Good to know**: updates from your Inbox that need nothing from you, with a short summary at the top of what the newest ones add up to, once Rebel has written one. If Rebel couldn't update the summary, it keeps the last one and says so. **Archive** puts one away; it stays in your Inbox with your finished items.
@@ -66,7 +68,7 @@ Open an App and choose **Ask Rebel about this** to start a conversation that alr
 
 ### On your phone and on the web
 
-Your phone and Rebel on the web show the same board, in the same order and at the same sizes, each App in the layout made for its size if it has one, once your cloud has the latest update. A phone is narrower, so it lays the cards out two across, and each card shows what fits; tap the expand button in a card's corner to open the App full screen. An App with its own code appears there as a picture of what it shows right now; until that picture is ready, its card shows the App's description. Arrange it on your desktop; the change appears on your other devices.
+Your phone and Rebel on the web show the same board, in the same order and at the same sizes, each App in the layout made for its size if it has one, once your cloud has the latest update. The exception is **Your goals**, which shows only on your computer for now. A phone is narrower, so it lays the cards out two across, and each card shows what fits; tap the expand button in a card's corner to open the App full screen. An App with its own code appears there as a picture of what it shows right now; until that picture is ready, its card shows the App's description. Arrange it on your desktop; the change appears on your other devices.
 
 If the board can't be loaded, Home says so: it keeps the board you already see, or shows Rebel's usual layout if nothing has loaded yet. If none of the cards you saved can be read, Home shows an empty board and says it couldn't refresh your layout.
 

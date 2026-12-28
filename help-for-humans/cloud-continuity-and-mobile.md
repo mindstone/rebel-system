@@ -307,7 +307,7 @@ See [A failed step](rebel://library/rebel-system%2Fhelp-for-humans%2FRebel-inter
 
 On Home, **Act on** can show how many approvals are waiting and when the oldest started waiting. Choose **Review** to see the requests. If **Act on** can't show the summary, look below the board.
 
-**Apps on Home:** Home on your phone and in the browser shows the same Apps as your computer. An App with its own code appears there as a picture of what it shows right now; until that picture is ready, its card shows the App's description. Open it full screen to use it. See [On your phone and on the web](homepage.md#on-your-phone-and-on-the-web).
+**Apps on Home:** Home on your phone and in the browser shows the same Apps as your computer, except **Your goals**, which shows only on your computer for now. An App with its own code appears there as a picture of what it shows right now; until that picture is ready, its card shows the App's description. Open it full screen to use it. See [On your phone and on the web](homepage.md#on-your-phone-and-on-the-web).
 
 **iOS voice widget:** Add the Rebel widget to your iPhone home screen to start voice recordings with a single tap, without opening the app first.
 
