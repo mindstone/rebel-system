@@ -80,6 +80,8 @@ If the board can't be loaded, Home says so: it keeps the board you already see, 
 
 Insights from your conversations expire after 2 days, and Rebel favours the kinds of suggestions you actually act on.
 
+With Rebel's cloud connected, the recommendations your computer makes also appear on your phone and on the web, and one you use on any of them isn't offered again. Recommendations based on a conversation you keep off the cloud stay on your computer.
+
 ### Improving a skill
 
 Home can suggest a skill you've used but haven't rated yet. Choose **Rate its last result** to open the conversation where you last used it and show Rebel what worked or what needed changing.
