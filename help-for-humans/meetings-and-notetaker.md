@@ -77,6 +77,8 @@ For a recurring meeting, open its details and choose **Skip series**. Want notes
 
 With **Ask me first** or **Auto-join**, open **Settings → Meetings → Calendars the notetaker can join** on your computer. All calendars start on. After you pick some, any calendar you add later starts switched off; switch it on in the same list. You’ll still see meetings on calendars you turn off, and you can click **Calendar off** to ask Rebel to join just that date.
 
+Once your notetaker reaches the meeting, the status shows where it is. **Waiting to be let in** means someone in the call needs to admit it. **In the meeting** means it’s there. **Not in the meeting** means it isn’t in the call now.
+
 After a meeting, **Joined** or **Didn’t join** appears when Rebel can confirm what happened. Otherwise the status stays blank.
 
 #### Choose a coach for a meeting
