@@ -20,6 +20,7 @@ When you start typing a message in any conversation and navigate away before sen
 
 - Drafts persist when you switch conversations
 - Drafts persist when you close and reopen Rebel
+- If Rebel crashes while you type, what you typed is back in the message box when Rebel starts again; at most the last moment is missing. There are two exceptions. A text you have already sent in that conversation counts as sent, so it does not come back. And if a different draft arrived from another device while you were typing, that draft stays. In Private mode no such safety copy is kept: a crash can lose what you typed since the draft was last saved, which happens when you pause, switch conversations or close the window
 - Drafts persist when you set a finish line or use other in-conversation cards — your unsent message stays put
 - Each conversation can have one draft at a time
 - Sending a message successfully clears the draft. If Rebel cannot accept the message, it keeps the draft so you can retry.
