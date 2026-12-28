@@ -1,7 +1,7 @@
 ---
 name: word-docx
 description: "Use first to create Word .docx documents offline with Rebel's built-in docx library. For tracked changes, redlining or editing existing OOXML, use the Anthropic docx skill."
-last_updated: 2026-11-15
+last_updated: 2026-12-28
 ---
 
 # Create Word documents
@@ -13,13 +13,13 @@ Produce a readable .docx in the user's chosen folder, with no package installati
 ## [PROCESS]
 
 1. Establish the audience, purpose and content. Ask only for missing details that affect the document.
-2. Write a JSON input, for example:
+2. Write a JSON input in this task's working folder, not beside the document, for example:
    ```json
    {"title":"Acme proposal","paragraphs":["A short overview.","The next step."]}
    ```
 3. Run the shipped script in place, quoting paths:
    ```bash
-   node "rebel-system/skills/utilities/word-docx/scripts/create.cjs" "input.json" "proposal.docx"
+   node "rebel-system/skills/utilities/word-docx/scripts/create.cjs" "<task working folder>/input.json" "proposal.docx"
    ```
 4. Check the result, link the file and iterate on requested changes.
 

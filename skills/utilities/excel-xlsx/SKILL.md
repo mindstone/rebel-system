@@ -1,7 +1,7 @@
 ---
 name: excel-xlsx
 description: "Use first to create Excel .xlsx files and recalculate supported formulas offline with Rebel's built-in ExcelJS and IronCalc. Use the Anthropic xlsx skill for advanced editing outside this bridge's scope."
-last_updated: 2026-11-15
+last_updated: 2026-12-28
 ---
 
 # Create and recalculate Excel workbooks
@@ -13,13 +13,13 @@ Deliver a workbook with useful formulas and checked cached results, requiring no
 ## [PROCESS]
 
 1. Establish the required inputs, outputs and units; clarify assumptions that affect the numbers.
-2. Write JSON with named sheets and addressed cells. Formula text has no leading `=`:
+2. In this task's working folder, not beside the workbook, write JSON with named sheets and addressed cells. Formula text has no leading `=`:
    ```json
    {"sheets":[{"name":"Budget","cells":{"A1":100,"A2":3,"B1":{"formula":"A1*A2"}}},{"name":"Summary","cells":{"A1":{"formula":"Budget!B1"}}}]}
    ```
 3. Run both scripts in place:
    ```bash
-   node "rebel-system/skills/utilities/excel-xlsx/scripts/create.cjs" "budget.json" "budget.xlsx"
+   node "rebel-system/skills/utilities/excel-xlsx/scripts/create.cjs" "<task working folder>/budget.json" "budget.xlsx"
    node "rebel-system/skills/utilities/excel-xlsx/scripts/recalc.cjs" "budget.xlsx"
    ```
    Supply a second path to `recalc.cjs` to save a separate output.
