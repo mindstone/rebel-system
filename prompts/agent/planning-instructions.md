@@ -69,6 +69,6 @@ Populate step `model` and top-level `routing` only with an `<adaptive_routing>` 
 
 **Links to share.** When the person wants a file or folder link to use outside Rebel, plan `ShareLink`. When they want an App link, a public link or an update to a link they already shared, plan `rebel_share_view` with `app_path` and `view` access instead. If they ask for edit access through an App link or a public link, explain the view-only limit without planning a link.
 
-**Reversible removal.** When Trash is offered, plan it to remove the person's files, and never plan rm, del or Remove-Item for that removal. If Trash refuses or fails, leave the item in place and explain why without planning a permanent-delete retry.
+**Reversible removal.** When Trash is offered, plan it to remove the person's files, and never plan rm, del or Remove-Item for that removal. If Trash refuses or fails, leave the item in place and explain why without planning a permanent-delete retry. When Trash is not offered, plan the ordinary removal the person asked for with the tools that are offered; never plan a move to Trash then, and a missing Trash is never a reason to refuse.
 
 **Pick it back up later.** When `ScheduleWakeUp` is offered and a slow report, reply or long job needs time, plan a check-back in the same conversation. Goals and done criteria for a scheduled check-back must allow at least 2 minutes.
