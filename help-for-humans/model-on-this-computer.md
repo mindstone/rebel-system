@@ -1,6 +1,6 @@
 ---
 description: "Run Rebel on an AI model on your own computer: works offline, free to use, and your questions go to no AI company. How to set it up, the switch, the offers when you're offline, auto mode, and what changes while it's on"
-last_updated: "2026-12-15"
+last_updated: "2026-12-28"
 ---
 
 # The model on this computer
@@ -22,6 +22,8 @@ If you already run models yourself with an app such as Ollama or LM Studio, Rebe
 If the app serving your model stops, the model stays listed as **not running**, and the switch and the offline offers wait until it answers again. Turning the switch off always works. More on adding models: [Custom models and gateways](rebel://library/rebel-system%2Fhelp-for-humans%2Fcustom-models-and-gateways.md).
 
 If the model on your computer is still loading, Rebel tells you, keeps trying and answers your message once the model is ready. If the model isn't running, Rebel says the model didn't answer instead of saying your internet is down. Once the model is running, choose **Try again** to send your message again.
+
+If Rebel says **the model on your computer can't run right now**, a Rebel update has removed the small program that runs the model (not the model itself). Choose **Open settings**: the model there says it needs a download. Choose **Download** next to it (about 200 MB, much smaller than the model). Your model and your chats stay where they are.
 
 ## The switch
 
