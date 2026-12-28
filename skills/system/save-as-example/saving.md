@@ -111,7 +111,7 @@ For **both Good and Teach**, LS the destination examples folder, including this 
 **Good** up to two, the oldest and the newest; **Teach** up to three, every example if there are three or fewer, else the oldest and two newest.
 A question holds four options, so with three Teach candidates offer `Add as new` and the three Replace options, without Not yet
 (the card's own Skip saves nothing). Its **title is its `description` word for word**; only a file without one uses its file name without `.md`.
-The **Save question's `context`** contains only the **saved candidate files'** title, date, saved lessons
+The **Save question's `exactContent`** (omit it with no candidates) contains only the **saved candidate files'** title, date, saved lessons
 and complete Final version. Copy these from each candidate file, not the new result.
 Do not repeat or summarise the new result or put lesson placeholders there. Put the blocks on **Save**, not Lessons.
 Repeat the block and Replace option per candidate; omit both with none. Keep the **single quotes**
@@ -129,7 +129,8 @@ Never promise every future result will follow an example.
   { "header": "Lessons", "question": "What made this result good?", "multiSelect": true,
     "options": <lesson options> },
   { "header": "Save", "question": "Save it as an example of excellence?", "multiSelect": false,
-    "context": "Saved example: <candidate title> — <candidate date>\nSaved lessons: <all candidate's saved lessons>\n\nSaved final version:\n<candidate's complete saved Final version>\n\nRebel uses saved examples to guide future work. Save one you'd be happy to receive again.",
+    "context": "Rebel uses saved examples to guide future work. Save one you'd be happy to receive again.",
+    "exactContent": "Saved example: <candidate title> — <candidate date>\nSaved lessons: <all candidate's saved lessons>\n\nSaved final version:\n<candidate's complete saved Final version>",
     "options": [
       { "label": "Yes, save as a new example", "description": "Keeps the existing examples too" },
       { "label": "Yes, replace '<candidate title>'", "description": "Replaces its saved text and lessons" },
@@ -145,7 +146,8 @@ omit the second question; otherwise copy:
   { "header": "Lessons", "question": "What should this skill remember?", "multiSelect": true,
     "options": <lesson options> },
   { "header": "Save", "question": "Add this as a new example, or replace one?", "multiSelect": false,
-    "context": "Saved example: <candidate title> — <candidate date>\nSaved lessons: <all candidate's saved lessons>\n\nSaved final version:\n<candidate's complete saved Final version>",
+    "context": "These are saved examples for this skill. Replacing one removes its text and lessons.",
+    "exactContent": "Saved example: <candidate title> — <candidate date>\nSaved lessons: <all candidate's saved lessons>\n\nSaved final version:\n<candidate's complete saved Final version>",
     "options": [
       { "label": "Add as new", "description": "Keeps the existing examples too" },
       { "label": "Replace '<candidate title>'", "description": "Replaces its saved text and lessons" },
