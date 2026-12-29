@@ -1,6 +1,6 @@
 ---
 description: "How to schedule recurring or event-triggered work in Rebel, including built-in automations, transcript triggers, meeting and calendar automations, and run status meanings"
-last_updated: "2026-12-25"
+last_updated: "2026-12-27"
 ---
 
 # Automations
@@ -190,7 +190,7 @@ Select a run to see its status, Rebel's closing message, and any notification se
 
 A recurring automation can build on a note left by its previous run, including when that run happened on your computer and the next one runs in your cloud. If a run leaves work unfinished, the next run can pick up where it left off.
 
-If Rebel sends a notification about a run to your computer, click it to open that run in **Automations → History**. When the run left items in your Inbox, choose one under **Left in your Inbox** to open it. If you already finished the item and it’s still in your Inbox under **Done**, the link opens its record there.
+If Rebel sends a notification about a run to your computer, click it to open that run in **Automations → History**. When the run left items in Base's **List**, choose one under **Left in Base** to open it. If you already finished the item and it’s still in **List** under **Done**, the link opens its record there.
 
 From the Automations area, you can:
 
@@ -207,10 +207,10 @@ To see automation runs in the conversation list, open the filter and choose **Sh
 
 An automation can belong to a Role: one of your [Operators](library://rebel-system/help-for-humans/operators.md), such as a Customer Success Operator that reviews your accounts every Monday. To give an automation a Role, ask Rebel: "Make the weekly account review work for Customer Success". To take it away again, ask Rebel to remove the Role. [Built-in automations](#built-in-automations), the ones Rebel comes with, can't have a Role.
 
-- In [Automations](rebel://automations), the automation shows **Works for <Role>**. Click it to open that Role on your [Team page](rebel://team), where your Operators live.
+- In [Automations](rebel://automations), the automation shows **Works for <Role>**. Click it to open that Role in [Squadron](rebel://team), inside Base, where your Operators live.
 - To see only the automations of one or more Roles, pick those Roles in the search bar at the top of **Automations**.
 - On a Role's page, choose **See runs** in the **Automations** section to open the History tab for that Role.
-- The Role's card on your Team page shows up to three of its automations; any that need attention come first. If there are more, choose **See all** for the full list. Open one to go straight to it, with its run history open, including runs from before it had the Role. **Back** returns you to the Role.
+- The Role's card in Squadron shows up to three of its automations; any that need attention come first. If there are more, choose **See all** for the full list. Open one to go straight to it, with its run history open, including runs from before it had the Role. **Back** returns you to the Role.
 - When a Role's automation suggests Actions (to-dos Rebel puts on your Actions list for you to accept), each one shows the Role and the automation it came from, for example "Customer Success · Weekly account review".
 
 ## Approvals still apply

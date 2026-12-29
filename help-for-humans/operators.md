@@ -30,7 +30,7 @@ If you want Rebel's own take only, say "skip the advisors" or "just your view".
 
 ## The Operators panel
 
-Open [Squadron](rebel://team) from the sidebar — the Users icon, tooltip "Chief of Staff and the Roles that look after your work".
+Open **Base** from the sidebar and choose [Squadron](rebel://team) at the top.
 
 The page is called **Squadron**, and has two tabs:
 

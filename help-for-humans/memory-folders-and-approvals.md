@@ -1,6 +1,6 @@
 ---
 description: "User-facing guide to where memory belongs, how sensitivity markers work, and what approval buttons mean when Rebel wants to save something"
-last_updated: "2026-11-30"
+last_updated: "2026-12-27"
 ---
 
 # Memory Folders and Approvals
@@ -87,7 +87,7 @@ When Rebel spots something specific, the approval card says **what** it is worri
 
 There is no separate built-in check for passwords and keys: a save that contains one is decided by your Space's settings and your Safety Rules, like any other save.
 
-A later change to the same file from the same conversation replaces the draft waiting for review. If you press **Save** and see “Rebel updated this draft after you opened it,” your answer wasn't used. Open the latest draft from the list of files waiting for approval in your Inbox and review it before saving.
+A later change to the same file from the same conversation replaces the draft waiting for review. If you press **Save** and see “Rebel updated this draft after you opened it,” your answer wasn't used. Open the latest draft from the list of files waiting for approval in Base's **List** and review it before saving.
 
 A save from another conversation gets its own card, so the two wait side by side. This includes drafts from conversations on your phone or the web. Approve one, and Rebel shows you how the other differs from what just landed before you decide on it.
 

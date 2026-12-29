@@ -34,7 +34,7 @@ Goals help Rebel choose what matters: it reads them before it starts work, so it
 The board also starts with five of Rebel's own Apps:
 
 - **Act on**: Actions that need you, with their due dates. Start, finish or hide one right on the card. On your computer, Act on also shows how many approvals are waiting and how long the oldest has waited. Choose **Review** to open Notifications. Open the card and choose **Dismiss** on an Action to see the option to [teach Rebel what to file](library://rebel-system/help-for-humans/actions.md#what-goes-in-your-actions).
-- **Good to know**: updates from your Inbox that need nothing from you, with a short summary at the top of what the newest ones add up to, once Rebel has written one. If Rebel couldn't update the summary, it keeps the last one and says so. **Archive** puts one away; it stays in your Inbox with your finished items.
+- **Good to know**: updates from Base's **List** that need nothing from you, with a short summary at the top of what the newest ones add up to, once Rebel has written one. If Rebel couldn't update the summary, it keeps the last one and says so. **Archive** puts one away; it stays in **List** with your finished items.
 - **Your day**: your upcoming meetings. Choose **Prep me** to open a meeting's prep conversation. If you haven't connected a calendar, it offers to connect one.
 - **Pick up**: conversations that are running or that you were recently in.
 - **Ideas from Rebel**: Rebel's daily recommendations, insights from your recent conversations (Private ones left out), use cases worth trying and skills worth rating.
@@ -105,6 +105,6 @@ From 1 December to 31 January, a slim line at the top of Home offers your year w
 
 ## Customization
 
-Homepage adapts as you use Rebel: its cards change with your meetings, Actions, Inbox and conversations, and **Ideas from Rebel** becomes more relevant as Rebel learns which suggestions you act on. You decide what's on the board and where.
+Homepage adapts as you use Rebel: its cards change with your meetings, Actions, updates and conversations, and **Ideas from Rebel** becomes more relevant as Rebel learns which suggestions you act on. You decide what's on the board and where.
 
 So yes, it gets better with use. Annoyingly sensible.

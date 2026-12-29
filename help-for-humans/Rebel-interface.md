@@ -181,7 +181,7 @@ A sidebar widget shows recent updates and features. The badge clears automatical
 
 **Ideas** is a tab in the **Feedback** window (the **Feedback** button at the top of the window, or **Feedback & bugs** in the Help menu). It's a shared board of what people want Rebel to do next. Anyone signed in to Rebel can see it, and the name you use in Rebel shows on every idea, vote and comment you add: nothing on the board is anonymous.
 
-- **Vote** — press up or down on an idea. Voting up switches on **Tell me when it's available**, so a note reaches your Inbox when the idea is built and ready for you to use. You can switch it off, or on without voting.
+- **Vote** — press up or down on an idea. Voting up switches on **Tell me when it's available**, so a note reaches your Actions list when the idea is built and ready for you to use. You can switch it off, or on without voting.
 - **Suggest an idea** — opens a conversation called "Idea for Rebel". Rebel helps you put the idea into words and checks the board for a similar one first, so you can add your vote and reasons to that instead. It may ask a question or two first; to skip them, press **Post it now**. It then shows you exactly what would be posted. Nothing goes on the board until you press **Post**.
 - **Comment** — open an idea to read its comments and add your own. You can edit or delete what you wrote.
 
@@ -209,7 +209,8 @@ Use `rebel://` links in conversations to direct users to specific parts of the a
 | `rebel://settings/cloud` | Settings → Workspace → Cloud sync |
 | `rebel://automations` | Automations panel |
 | `rebel://usecases` | Library › Skills (Ways to put me to work) |
-| `rebel://tasks` | Actions |
+| `rebel://tasks` | Base, on List (your Actions) |
+| `rebel://team` | Base, on Squadron (your Roles) |
 | `rebel://feedback/bug` | A new conversation to report a problem |
 | `rebel://feedback/improvement` | Ideas board, to suggest an idea |
 | `rebel://feedback/ideas` | Ideas board |

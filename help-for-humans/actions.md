@@ -1,26 +1,36 @@
 ---
 description: "How to use Rebel Actions to save tasks for later and have Rebel execute them on demand."
-last_updated: "2026-12-25"
+last_updated: "2026-12-27"
 ---
 
 # Rebel Actions
 
-*Formerly known as Inbox.*
+*Formerly known as Inbox. On your computer, your Actions live in **Base**, under **List**.*
 
 Rebel Actions is your "later list" — a place to save actionable items and have Rebel execute them when you're ready. Only the good stuff makes it in.
 
 ## See Also
 
-- [Scratchpad](library://rebel-system/help-for-humans/scratchpad.md) — Quick-capture notes (lives in the Actions tab)
+- [Scratchpad](library://rebel-system/help-for-humans/scratchpad.md) — Quick-capture notes (on your computer, there's a button for it in Base's List)
 - [Keyboard shortcuts](library://rebel-system/help-for-humans/keyboard-shortcuts-and-hotkeys.md) — Quick access with ⌘/Ctrl+I; Enter sends even while Rebel is working
 
 ## How It Works
 
 Ask Rebel to save something for later, and it appears in your Actions list. When you're ready, click an item and hit the action button to have Rebel run it as a new conversation.
 
-**To open:** Click the **Actions** tab in the main navigation, or press **⌘/Ctrl+I**.
+**To open:** On your computer, choose **Base** in the main navigation, then **List** at the top. **⌘/Ctrl+I** takes you straight there. On your phone or the web, open the **Actions** tab.
 
-The Actions tab also includes the **Scratchpad** for quick note capture — switch between them using the tab bar at the top.
+On your computer, **List** also has a button that opens the **Scratchpad** for quick note capture.
+
+### The three views in Base
+
+On your computer, Base shows what needs you and what Rebel is working on. Switch views at the top:
+
+- **Town**: a small drawn town. Each [Space](library://rebel-system/help-for-humans/spaces.md) is a neighbourhood and each Role is a house. Whoever needs you stands outside. Press them to open what they're waiting for. To go back out, press **Escape** or the button at the top.
+- **Squadron**: [your Roles](library://rebel-system/help-for-humans/operators.md), and where you add new ones.
+- **List**: your Actions, drafts and updates, with filters, a board and what's done. The rest of this page is about List.
+
+Base opens on Town the first time, then on the view you used last. The number on Base counts what needs you: anything waiting for your answer or approval, high-priority Actions that are due, and drafts ready to send. If Rebel couldn't check everything, the number counts what it does know, and Base says at the top that something may be missing.
 
 
 ## Adding Items
@@ -88,17 +98,17 @@ This filtering works both for new items and retroactively: when Rebel's filterin
 
 Choose **Go through my Actions with Rebel** at the top of Actions. You can approve cleanup, accept, edit or skip proposed dates (and priority changes, if you don't use Squadron), and review replies before you **Send**. A deadline says when work is due. A snooze sets it aside until it’s worth checking again.
 
-On desktop, the web and your phone, use the **List / Board** switch to choose how Actions are laid out. Rebel remembers your choice on each device.
+On desktop, the web and your phone, use the **List / Board** switch to choose how Actions are laid out. Rebel remembers your choice on each device. On your computer, the switch is inside Base's **List** view.
 
 **Board** has four columns: **Needs you**, **To do**, **Under way** and **Recently done**. On desktop, **Needs you** and **Under way** hold the same Actions as the List views of those names. While you search or filter, a column shows only the matches, and its count says so ("1 of 2"). **To do** starts with the **Up Next** queue, then your other open Actions; a queued Action that needs your answer sits in **Needs you**, and one Rebel is already working on sits in **Under way**. The first three keep the same Action controls as List. **Recently done** shows the newest finished Actions with their **Activity**; choose **See all in List** to open the full Done list with your filters kept (apart from **Due today**, which finished Actions don't have). A shortlist, with somewhere for the long list to live.
 
-**The Inbox overview (desktop).** The Inbox opens on an overview: **Act on** on one side, **For you to know** on the other, and **Done today** underneath. **All** on either side opens that list with the sidebar; **Overview** in the sidebar brings you back. **For you to know** holds updates Rebel thinks are worth your while, under **FYI** and **Worth a look**. Read one? **Archive** it. **Worth a look** can also list **Improve a skill** suggestions, the same ones Home shows: choose **Rate its last result**, **It works well** to sign the skill off, or **Hide suggestion** (the X) to clear it from both places. You can also **Archive** an update while it's open, and the **Archived** notice offers **Undo** to bring it back. Archived updates wait in **Done**: turn on **Include For you to know** there to see them, with **Restore** to bring one back.
+**The overview (desktop).** Base's **List** opens on an overview: **Act on** on one side, **For you to know** on the other, and **Done today** underneath. **All** on either side opens that list with the sidebar; **Overview** in the sidebar brings you back. **For you to know** holds updates Rebel thinks are worth your while, under **FYI** and **Worth a look**. Read one? **Archive** it. **Worth a look** can also list **Improve a skill** suggestions, the same ones Home shows: choose **Rate its last result**, **It works well** to sign the skill off, or **Hide suggestion** (the X) to clear it from both places. You can also **Archive** an update while it's open, and the **Archived** notice offers **Undo** to bring it back. Archived updates wait in **Done**: turn on **Include For you to know** there to see them, with **Restore** to bring one back.
 
 To check how a scheduled task went, open [Automations](rebel://automations) and choose **Runs**. The run can show what went wrong, what Rebel reported when it finished, and what you can do next.
 
 On desktop Home, **Act on** shows how many approvals are waiting and how long the oldest has waited, with **Review** to open the Notifications drawer.
 
-**Ready to go.** Drafts Rebel wrote for you in a conversation, and that you haven't sent yet, wait under **Ready to go** on desktop. The Inbox overview includes them in its Ready to go count. On the web and your phone, Ready to go has its own section after the items that need you. While a meeting recap Action is open, its drafts wait on the Action itself. Choose **Drafts** to review one draft at a time. Edit the draft and press **Send**. Only a confirmed send advances to the next draft. A draft stays in **Drafts** when sending needs your approval or fails. If Rebel says it may already have been sent, check the original app before trying again. Each unsent draft counts once under **Ready to go**. The **Act on** count is for your tasks. A confirmed send leaves a **Sent** notice with the draft’s title, which stays until you leave this view, including after the last draft is sent. **Open conversation** opens the draft's conversation. Don't want a draft? **Remove** takes it out of Drafts without sending it, and **Undo** brings it back exactly as you left it. It stays in its conversation, marked removed there too, and you can also ask Rebel to remove a draft or bring it back. If Rebel sends a different message to the same person or chat, the draft steps aside: its card says it wasn't sent, and **Undo** brings it back. On desktop, **Search** in Ready to go finds drafts as well as tasks.
+**Ready to go.** Drafts Rebel wrote for you in a conversation, and that you haven't sent yet, wait under **Ready to go** on desktop. The line at the top of Base counts them among what needs you, for example “3 need you: 2 due, 1 ready to go”. On the web and your phone, Ready to go has its own section after the items that need you. While a meeting recap Action is open, its drafts wait on the Action itself. Choose **Drafts** to review one draft at a time. Edit the draft and press **Send**. Only a confirmed send advances to the next draft. A draft stays in **Drafts** when sending needs your approval or fails. If Rebel says it may already have been sent, check the original app before trying again. Each unsent draft counts once under **Ready to go**. The **Act on** count is for your tasks. A confirmed send leaves a **Sent** notice with the draft’s title, which stays until you leave this view, including after the last draft is sent. **Open conversation** opens the draft's conversation. Don't want a draft? **Remove** takes it out of Drafts without sending it, and **Undo** brings it back exactly as you left it. It stays in its conversation, marked removed there too, and you can also ask Rebel to remove a draft or bring it back. If Rebel sends a different message to the same person or chat, the draft steps aside: its card says it wasn't sent, and **Undo** brings it back. On desktop, **Search** in Ready to go finds drafts as well as tasks.
 
 On desktop, **List** has a sidebar down the left that lets you switch between views:
 

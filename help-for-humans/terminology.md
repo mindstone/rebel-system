@@ -1,6 +1,6 @@
 ---
 description: "Friendly glossary of key concepts and terms in Mindstone Rebel, including definitions for spaces, skills, memory, MCPs, wikilinks, and other core terminology"
-last_updated: "2026-11-15"
+last_updated: "2026-12-27"
 ---
 
 # Mindstone Rebel Terminology
@@ -55,6 +55,9 @@ Soft-deleted conversations you can restore or permanently remove. When you delet
 
 ### Actions
 Your "save for later" list. When you come across something you want Rebel to help with but don't have time right now, you can add it to your Actions. Later, you can review these items and ask Rebel to execute them as tasks. (Previously called "Inbox", and before that "Task Queue" in earlier versions.) ([Using Actions](actions.md))
+
+### Base
+The page on your computer that shows what needs you and what Rebel is working on. It has three views: **Town**, **Squadron** (your Roles) and **List** (your Actions). ([The three views](actions.md#the-three-views-in-base))
 
 ### Automations
 Scheduled tasks that Rebel runs automatically in the background. You can set up recurring workflows (hourly, daily, weekly, or monthly) using skill files, and Rebel will execute them without you needing to be present. Great for things like daily briefings, weekly reports, or regular data syncs. ([Setting up Automations](automations.md))
@@ -161,7 +164,7 @@ Some terms have changed over time. If you see these in older documentation or co
 | Zone | Space | Renamed in v3 |
 | Playbook | Skill | Renamed in v2 |
 | Task Queue | Actions | Renamed Dec 2025 (to Inbox), Apr 2026 (to Actions) |
-| Inbox | Actions | Renamed Apr 2026 |
+| Inbox | Actions | Renamed Apr 2026. On your computer, Actions are in Base, under List, since Dec 2026 |
 | Session | Conversation | UI terminology change Dec 2025 |
 | Workspace panel | Library | UI panel renamed in v0.3.4; workspace folder unchanged |
 | ABOUTME.md | README.md | Profile info now lives in space README.md files |

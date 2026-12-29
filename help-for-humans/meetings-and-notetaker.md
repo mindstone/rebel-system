@@ -1,6 +1,6 @@
 ---
 description: "How Rebel captures online and in-person meetings, including Plaud transcript imports, Quick Capture recovery, meeting prep, and follow-up"
-last_updated: "2026-12-18"
+last_updated: "2026-12-27"
 ---
 
 # Meetings and Notetaker
@@ -10,7 +10,7 @@ Rebel can join your video meetings as a notetaker, capturing transcripts and gen
 
 ## See Also
 
-- [Actions](rebel://library/rebel-system%2Fhelp-for-humans%2Factions.md) — Find meeting follow-up in your Inbox
+- [Actions](rebel://library/rebel-system%2Fhelp-for-humans%2Factions.md) — Find meeting follow-up in your Actions
 - [Spaces](rebel://library/rebel-system%2Fhelp-for-humans%2Fspaces.md) — Where transcripts are stored
 - [Settings and Configuration](rebel://library/rebel-system%2Fhelp-for-humans%2Fsettings-and-configuration.md) — Customize meeting behaviour in Settings
 - [Automations](rebel://library/rebel-system%2Fhelp-for-humans%2Fautomations.md) — Trigger workflows automatically when transcripts arrive
@@ -530,7 +530,7 @@ Meeting notes usually don't need that button. If you close Rebel, or your comput
 
 **General tips:**
 
-- **Check your Inbox:** Once Rebel has reviewed the transcript, check for follow-up Actions and, for meetings you missed, **For you to know** updates.
+- **Check your Actions:** Once Rebel has reviewed the transcript, check for follow-up Actions and, for meetings you missed, **For you to know** updates.
 - **Provider limits:** Some providers limit how many transcripts you can fetch per time period
 
 

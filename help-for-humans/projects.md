@@ -8,7 +8,7 @@ A project is one ordinary Markdown file in a Space's **Projects** folder. You ca
 
 ## Start a project
 
-On **Inbox** or **Calendar**, on your computer, in the browser or on your phone, choose **New project**. Rebel opens a conversation and asks what you want to accomplish, if it doesn't already know.
+Choose **New project** on **Calendar** or with your Actions: in **List** in Base on your computer, or on **Actions** in the browser or on your phone. Rebel opens a conversation and asks what you want to accomplish, if it doesn't already know.
 
 Rebel then shows a draft in the conversation: a title, the plan in Markdown, and the Space it would go in. Anything still unsure is marked in the draft. Nothing is saved yet.
 
@@ -18,11 +18,11 @@ Rebel then shows a draft in the conversation: a title, the plan in Markdown, and
 
 Once the file is saved, Rebel links to it in the conversation.
 
-The project's open Actions go into your Inbox as the file is saved, each linked to its line in the project. Tick one on the project page and it's done in your Inbox too; tick it in your Inbox and the project shows it done for you. If you skip the save, nothing is added.
+The project's open Actions go into your Actions list as the file is saved, each linked to its line in the project. Tick one on the project page and it's done in your Actions list too; tick it in your list and the project shows it done for you. If you skip the save, nothing is added.
 
 ## Open a project
 
-Choose **Open project** on Inbox or Calendar to see your projects, then pick one to open it. You can also open the file from Library. If you have none yet, the list says **No projects yet.**
+Choose **Open project** in the same places to see your projects, then pick one to open it. You can also open the file from Library. If you have none yet, the list says **No projects yet.**
 
 If a project was renamed, moved or removed since you last opened it, Rebel says so and offers **Open Library**, where you can find the file. If there is more than one copy of a project, Rebel asks you to check the files in Library.
 
@@ -46,7 +46,7 @@ Each section has its own button, on your computer, in the browser and on your ph
 
 - **Add note**: type at the top of Notes. Your note is saved first, with today's date and your name. For now, you can't change a saved note on the page itself. Ask Rebel to change it, or choose **Edit as text** on your computer or phone.
 - **Add step**: give the step a name, the day it starts and, if you like, the day it ends. The page shows the dates in words.
-- **Add action**: give it a name and, if you like, a due date. Rebel adds it to your Inbox and links it from the project.
+- **Add action**: give it a name and, if you like, a due date. Rebel adds it to your Actions list and links it from the project.
 - **Add meeting**: pick one from your calendar, or choose **Type it in**. If your calendar isn't connected yet, choose **Connect your calendar**.
 
 A page with nothing in it yet offers all four. A page missing a section offers to add it below the others.
@@ -55,11 +55,11 @@ Escape closes a box you haven't typed in. Once you've typed something, Rebel kee
 
 ### Your own Actions are live
 
-An Action in the project that is yours shows what your Inbox knows: whether it's still open, and when it's due. Choose the circle beside it to mark it done. Rebel marks it done in your Inbox and ticks it in the project file, so everyone reading the project sees it. If you choose **Undo** in the notice that follows, the box in the file goes back too.
+An Action in the project that is yours shows what your Actions list knows: whether it's still open, and when it's due. Choose the circle beside it to mark it done. Rebel marks it done in your Actions list and ticks it in the project file, so everyone reading the project sees it. If you choose **Undo** in the notice that follows, the box in the file goes back too.
 
 Other people's Actions show as the file has them. Only their owner can mark them done.
 
-If you can't change the project file, for example in a Space someone else shares with you, your tick is sent to its owner as a suggestion. The file stays as it is until they accept it. If Rebel couldn't update the file, the page says so; the Action is still done in your Inbox.
+If you can't change the project file, for example in a Space someone else shares with you, your tick is sent to its owner as a suggestion. The file stays as it is until they accept it. If Rebel couldn't update the file, the page says so; the Action is still done in your Actions list.
 
 If part of the file can't be drawn, for example a view that was cut off, the page shows that part's text instead, so nothing in the file is hidden.
 
