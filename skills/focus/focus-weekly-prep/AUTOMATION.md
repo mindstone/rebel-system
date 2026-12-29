@@ -28,6 +28,8 @@ You SHOULD still use tools to:
 
 ## Produce the Briefing
 
+In the briefing, ask whether to repeat or drop goals labelled “Weekly goal to review” and whether to keep, change or drop goals labelled “Quarterly goal to review”. Ask only about goals with those labels. If a quarter goal changes, ask whether the long-term goal still fits. Keep unanswered goals as saved.
+
 **Lead with what matters.** The user is busy. Open with the 2-3 things that need their attention, decision, or protection this week. Then provide the evidence.
 
 Do NOT use section headers like "## The Shape of Your Week" or "## Goal Alignment." This is a briefing, not a report. Write it as a flowing narrative — a conversation with structure but no template feel.

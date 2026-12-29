@@ -153,10 +153,15 @@ personal_goals:
   one_year:
     - goal: "This year's focus"
       why: "How this supports 5-year"
+  this_week:
+    - goal: "Send the draft to the editors"
+      until: "2026-12-31"
   this_quarter:
     - goal: "Concrete quarterly goal"
       why: "How this moves the needle"
 ```
+
+Ask whether a weekly goal repeats. For one week only, set `until` to its last local day as a quoted date. Omit it for a repeating goal. Keep unanswered goals.
 
 **IMPORTANT**: The `personal_goals_last_reviewed` field MUST be at the top level of frontmatter (not nested inside `personal_goals`). This is what the UI reads for staleness detection.
 

@@ -29,6 +29,8 @@ Homepage has, from top to bottom:
 
 On your computer, **Your goals** shows your first goal for the long term, this quarter and this week. Select a goal to change, move or remove it. Select **Add a goal** when the weekly slot is empty, or **Add another goal** in a goal’s editor. Open **1 more** (or however many more you have) to see the rest. Goals marked **End after this week** appear there after Sunday, so you can renew or remove them.
 
+Goals help Rebel choose what matters: it reads them before it starts work, so its suggestions fit what you're trying to get done. It reads yours when you work with [Chief of Staff](library://rebel-system/help-for-humans/operators.md), a Role's when that Role does the work, and a [Space](library://rebel-system/help-for-humans/spaces.md)'s when the work is in that Space (a folder of notes, often shared with your team). When a goal for one week has ended, your weekly briefing asks once whether to repeat or drop it; until you answer, it stays saved. If a shared drive is slow to answer, Rebel starts without the Space's goals rather than keep you waiting.
+
 The board also starts with five of Rebel's own Apps:
 
 - **Act on**: Actions that need you, with their due dates. Start, finish or hide one right on the card. On your computer, Act on also shows how many approvals are waiting and how long the oldest has waited. Choose **Review** to open Notifications. Open the card and choose **Dismiss** on an Action to see the option to [teach Rebel what to file](library://rebel-system/help-for-humans/actions.md#what-goes-in-your-actions).
