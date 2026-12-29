@@ -70,12 +70,20 @@ With **Cloud continuity** on, your Scratchpad tasks are the same on each of your
 
 With **Cloud continuity** on, your streak, badges, level and first-weeks journey are the same on each of your computers. A day counts if you finished a conversation on any of them. If both computers already had chat counts before they first shared them, Rebel keeps the higher count rather than adding them up. Conversations on your phone or the web don't count towards these yet.
 
+### The tools you use most
+
+With **Cloud continuity** on, Rebel can suggest your usual connector tools in new chats on your computers and in your cloud. It uses tools connected where the chat runs and shares that list with supported models only when Rebel can verify who receives the request. Custom gateways don’t get the shared list.
+
+The shared list starts with new uses Rebel can link to your account. Old local counts stay on that computer. Tool use in **Private** mode stays out of the shared ranking. **Remove from cloud** separately controls whether the conversation stays in your cloud.
+
+Settings shows usage on this computer, including Private use here. Resetting while signed in to the account that owns the shared statistics clears both local and shared counts up to the reset. Other computers keep their own Settings counts. If you’re signed out or using another account, you clear only this computer’s counts.
+
 ### What stays per computer
 
 These are local to each desktop installation:
 
-- Conversation history
-- App settings and preferences
+- Conversations kept off the cloud
+- Computer-specific settings and preferences
 - Connector sign-ins
 - Device permissions
 
