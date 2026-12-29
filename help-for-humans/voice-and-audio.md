@@ -127,7 +127,7 @@ The audio stays inside Rebel the whole time. You can pause or stop it at any poi
 
 **Built-in** is Rebel's on-device option on desktop (macOS and Windows). Your audio stays on your computer — no API key and no cloud upload for transcription. Rebel picks it automatically when no cloud connection fits your setup, unless you chose something else yourself.
 
-**OpenRouter / Mindstone** is the simplest path if you already power Rebel through OpenRouter or a Mindstone plan — transcription rides on the same connection, including on mobile. It covers turning speech into text only; Live and read-aloud use their own supported speech connections.
+**OpenRouter / Mindstone** is the simplest path if you already power Rebel through OpenRouter or a Mindstone plan — transcription rides on the same connection, including on mobile. It covers turning speech into text and gives the meeting notetaker its voice; Live and read-aloud still use their own supported speech connections.
 
 **OpenAI Whisper** is recommended if you need the highest accuracy. It handles accents, technical terms, and background noise better than alternatives.
 

@@ -165,7 +165,7 @@ Three different things happen under the word "voice", and they don't have the sa
 
 **Dictation** — speaking instead of typing — can stay entirely on your machine: pick one of the built-in on-device models in Settings and your audio never leaves. Pick a cloud provider instead and your audio goes to them.
 
-**Read-aloud** — Rebel speaking a passage back to you — never runs on your machine. The on-device models transcribe; they don't speak, so there is no local voice to pick. One setting covers both directions, which means your dictation choice decides this one too: with an on-device model chosen, read-aloud isn't available at all — Rebel asks you to choose a voice instead, and nothing is sent. With a cloud provider chosen, the passage you asked for goes to them.
+**Read-aloud** — Rebel speaking a passage back to you — never runs on your machine. The on-device models transcribe; they don't speak, so there is no local voice to pick. One setting covers both directions, which means your dictation choice decides this one too: with an on-device model or OpenRouter / Mindstone chosen, read-aloud isn't available at all — Rebel asks you to choose a voice instead, and nothing is sent. With a cloud provider chosen, the passage you asked for goes to them.
 
 **Live mode** — the spoken back-and-forth you enter from the composer — streams audio continuously in both directions to a cloud realtime voice provider for as long as you're in it. It is the largest amount of audio Rebel ever sends anywhere, and it starts and stops with you entering and leaving the mode.
 
@@ -174,6 +174,8 @@ See [voice and audio](rebel://library/rebel-system%2Fhelp-for-humans%2Fvoice-and
 ### Meetings and transcription
 
 If you use the meeting notetaker, meeting audio goes to a transcription service, and the transcript comes back into your workspace. In the Mindstone-managed app that path runs through Mindstone's meeting backend and Recall.ai. If you've connected a different meeting tool — Fireflies, Fathom, or a hardware recorder — your meetings go to that provider, on your account, under their terms.
+
+When the notetaker speaks in a meeting, the words it is about to say go to your voice provider to be turned into speech. If that is OpenRouter / Mindstone, Rebel uses ElevenLabs through OpenRouter. If you've added your own OpenAI key, OpenAI may answer spoken questions instead, using what was said in the meeting.
 
 None of this happens unless you set the notetaker up. See [meetings and notetaker](rebel://library/rebel-system%2Fhelp-for-humans%2Fmeetings-and-notetaker.md).
 
