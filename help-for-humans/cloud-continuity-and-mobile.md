@@ -305,7 +305,7 @@ See [A failed step](rebel://library/rebel-system%2Fhelp-for-humans%2FRebel-inter
 
 **Approvals:** Tool, file and memory requests can be answered from your phone or browser. For work still running on your computer, the answer goes back there; if it is asleep, it waits. A phone notification for a waiting save can offer **Save** and **Skip** without opening the app. Actions Rebel asks about together, from one step that checks several sources, arrive as one card there too. The one exception is posting an idea to Rebel's Ideas board: you press **Post** or **Not now** in Rebel on your computer, and the card on your phone or in the browser says so.
 
-On Home, **Act on** can show how many approvals are waiting and when the oldest started waiting. Choose **Review** to see the requests. If **Act on** can't show the summary, look below the board.
+On Home, **Act on** can show how many approvals are waiting and when the oldest started waiting. Choose **Review** to see the requests. For a request to edit text, the card strikes through the words Rebel would remove and underlines the words it would add. If **Act on** can't show the summary, look below the board.
 
 **Apps on Home:** Home on your phone and in the browser shows the same Apps as your computer, except **Your goals**, which shows only on your computer for now. An App with its own code appears there as a picture of what it shows right now; until that picture is ready, its card shows the App's description. Open it full screen to use it. See [On your phone and on the web](homepage.md#on-your-phone-and-on-the-web).
 
