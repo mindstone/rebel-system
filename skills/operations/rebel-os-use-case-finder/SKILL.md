@@ -39,68 +39,6 @@ Any wording that keeps theirs is final: “Your call, and yours it is.” Keep t
 
 ## Mindstone Rebel: Comprehensive Guide for AI Coaches
 
-### Executive Summary (For Non-Technical Context)
-
-Rebel is a voice-first desktop application that makes AI assistance accessible and immediately productive for non-technical employees. It transforms "AI-curious but confused" into "actually using AI every day" in a single afternoon by combining:
-
-1. **Natural voice interaction** (speak your request, get results)
-2. **Company-specific knowledge** (knows your documentation, processes, people)
-3. **Pre-configured workflows** (meeting prep, email drafting, research work out of the box)
-4. **All-in-one integration** (connects Gmail, Slack, Notion, Linear, Google Drive, etc.)
-
-#### Three Ways to Explain Rebel (Rated 100/100 Impact)
-
-##### #1: The Transformation Story
-"Remember how you felt when you first heard about AI—excited but completely overwhelmed? Rebel fixes that. In a single afternoon, you go from 'I should probably use AI' to actually using it every day: prepping for meetings, drafting emails, getting answers about your company instantly. Just talk to it like a colleague, and it does the work. No coding, no complexity, just results."
-
-**Best for:** First conversation, broad audiences, decision-makers who need the "why now"
-
-##### #2: The Daily Reality
-"Imagine asking out loud 'What's on my plate today?' and getting a full briefing pulled from your email, Slack, calendar, and project tools—all in one answer. Or saying 'Prep me for the 3pm with Acme Corp' and having all the context, history, and talking points ready in 60 seconds. That's Rebel. It's like having the most organised, knowledgeable assistant on your team, who already knows your company inside and out, and you just talk to them."
-
-**Best for:** Demos, trial conversations, people who need to see concrete use cases
-
-##### #3: The Problem-Solution Punch
-"You know how ChatGPT gives you generic answers, and you have to jump between Gmail, Slack, Notion, and five other tools to actually get your work done? Rebel fixes both. It connects everything you use, knows your company's information, and you just talk to it—no typing, no training, no technical skills. One afternoon to set up, and suddenly you're saving hours every week on the stuff that used to take forever: meeting prep, finding information, drafting documents, connecting the dots."
-
-**Best for:** People already using ChatGPT, busy professionals sceptical of "another tool," ROI-focused conversations
-
----
-
-### Technical Architecture Overview
-
-#### What Rebel Actually Is
-
-**Core technology stack:**
-- **Electron desktop app** (cross-platform: macOS, Windows, Linux planned)
-- **Claude Agent SDK** as the agentic backbone
-- **Model Context Protocol (MCP)** for external integrations
-- **Mindstone Rebel** as the underlying prompt library and skill system
-- **Workspace-based file system** for company context and memory
-
-```
-User speaks → Rebel UI (Electron)
-                ↓
-         Claude Agent SDK (agentic execution)
-                ↓
-         Mindstone Rebel (skills + memory + company context)
-                ↓
-         MCPs (Gmail, Slack, Notion, Linear, Drive, etc.)
-```
-
-#### How It Differs From Other AI Tools
-
-| Feature | ChatGPT/Copilot | Cursor/Claude Code | Rebel |
-|---------|-----------------|-------------------|-------|
-| **Interface** | Chat/text | IDE/code editor | Voice + visual UI |
-| **Target user** | General/technical | Developers | Non-technical professionals |
-| **Company context** | Limited (upload each time) | Project-specific | Full company knowledge base |
-| **Integrations** | Basic plugins | Development tools | Full business stack (MCPs) |
-| **Pre-built skills** | None | Code templates | Work-ready workflows |
-| **Complexity** | Simple but generic | Powerful but technical | Graduated (simple → advanced) |
-
----
-
 ### What Rebel CAN Do: Capabilities Breakdown
 
 #### 1. Voice-First Interaction
@@ -178,10 +116,9 @@ workspace/
 3. Launch 1-3 parallel subagents for the 1-3 likely most useful services/tools (email, messaging, etc.) you have access to, to research recent information on the user.
 4. Based on the information you collected on the user, generate 10 highest impact use cases for how the user could use Mindstone Rebel OS in their job. Consider what makes an [IMPACTFUL USE CASE] and avoid what makes a [SHALLOW USE CASE], but be creative on possible suggestions of use cases too. **Exclude any use cases that are too similar to existing ones from step 1.**
 5. Rate each use case using the [QUALITY RUBRIC] below.
-6. Explain why the use cases don't rate 100/100
-7. Improve the use cases so they rate as high as possible
-8. Present the top 3 use cases to the user using the [USE CASE TEMPLATE] format (human-readable), taking into account [COMBINED USE CASE EXAMPLES], along with the name and email of the user. For each use case, include a brief "How you'll know it's working" line — a concrete signal the user can check within 30 seconds. If the user wants to implement a use case as a recurring workflow, point them to [build-workflow](../build-workflow/SKILL.md).
-9. Save the use cases to the library using the `rebel_usecases_add` tool with the [OUTPUT FORMAT] JSON schema:
+6. Push each idea one step further: from a summary, to something finished, to contacting the people needed, to running by itself and learning.
+7. Present the top 3 use cases to the user using the [USE CASE TEMPLATE] format (human-readable), taking into account [COMBINED USE CASE EXAMPLES], along with the name and email of the user. For each use case, include a brief "How you'll know it's working" line — a concrete signal the user can check within 30 seconds. If the user wants to implement a use case as a recurring workflow, point them to [build-workflow](../build-workflow/SKILL.md).
+8. Save the use cases to the library using the `rebel_usecases_add` tool with the [OUTPUT FORMAT] JSON schema:
    - Convert each use case to the JSON format: title, description, prompt, icon, qualityRating
    - Call `rebel_usecases_add` with the array of use cases
    - If the tool is unavailable (e.g., RebelSettings MCP not connected), inform the user they can save use cases later via Library › Skills’ "Regenerate" button.
@@ -230,6 +167,10 @@ Rate each use case from 0 to 100 using this rubric. Impact = value x frequency �
 Additional quality signals:
 - **Pain removal**: Does this remove something the user actively dislikes? Pain removal beats efficiency gain for adoption.
 - **Evaluable outcome**: Can the user tell within 30 seconds if the output is good? Prefer tangible, immediately-verifiable deliverables.
+
+- Good: compare three suppliers from their websites. Great: find who could cut this bill, email them for quotes, compare the replies and say if switching is worth it.
+- Good: write a post from this article. Great: turn it into a post, a video and an image for every channel I use, in my voice, and learn from my ratings.
+- Good: list leads that fit. Great: every week, find who engaged with my posts, check the CRM and who could introduce me, and draft only where there's a real reason to write.
 
 [IMPACTFUL USE CASE]
 These examples set the bar for what great looks like. Each demonstrates a different dimension of impact — different roles, connector combinations, frequencies, and types of value. The AI should extrapolate from these to any role or industry:
