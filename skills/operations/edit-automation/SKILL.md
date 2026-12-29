@@ -58,6 +58,8 @@ Built-ins support schedule and on/off changes, and changes to **Your instruction
 
 **User**: Keep the 9 AM run and add a 5 PM run every day.
 
+When changing a schedule, include the full current `userInstructions` if present. Rewrite any references to the old schedule in those instructions, the name and the description. If the instructions still fit, send them unchanged.
+
 For daily schedules with additional times:
 ```json
 {
@@ -102,6 +104,21 @@ Each run receives only the skill file and `userInstructions`, never `description
 {
   "id": "<automation-id>",
   "userInstructions": "Summarize my week and list what to prepare for next week. Also save the summary as a draft email to me."
+}
+```
+
+When the task is written in the automation's own file (its `filePath`), change that file only through `instructionsFile` in the same update, never with file tools: a file tool saves before the person sees the approval, so Don't allow would leave the file changed. Read the file first and copy each `old_str` exactly. When the name changes, edit the file's title line too.
+```json
+{
+  "id": "<automation-id>",
+  "name": "Receipt email alert",
+  "instructionsFile": {
+    "path": "skills/invoice-alert.md",
+    "edits": [
+      { "old_str": "# Invoice email alert", "new_str": "# Receipt email alert" },
+      { "old_str": "contains \"invoice\"", "new_str": "contains \"receipt\"" }
+    ]
+  }
 }
 ```
 
