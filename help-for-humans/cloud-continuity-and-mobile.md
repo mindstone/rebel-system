@@ -179,10 +179,8 @@ If you connected Rebel to a cloud running on your own server, the section may sa
 Once cloud continuity is connected on desktop:
 
 1. Go to **Settings → Workspace → Cloud sync**
-2. Scroll to **Continue on mobile**
-3. Copy the **Server URL** shown below the QR code
-4. Open that address in any web browser
-5. If the page asks for a token, paste the same token shown on that screen
+2. Scroll to **Continue on web**
+3. Choose **Copy link** and open the link in the browser you want to use. Anyone with this link can sign in as you. Keep it private.
 
 You should see your synced conversations and Actions. You can also [review conflicting file copies](#file-conflict-resolution) from **Actions**. With Squadron on, Chief of Staff's weekly review of your Actions appears there too, under **This week's review**. Use the desktop app for workspace setup and Space management.
 
@@ -193,17 +191,14 @@ If the page loads but shows nothing, refresh once and give desktop a moment to f
 
 ## Getting the Mobile App
 
-The Rebel mobile app is currently in **closed beta**. There's no public App Store or Google Play listing yet.
+The Rebel mobile app is currently in **beta**. There's no public App Store or Google Play listing yet.
 
 To get it on your phone:
 
-1. Contact Mindstone at **hello@mindstone.com** and ask to join the mobile beta
-2. You'll be invited to **TestFlight** (iPhone / iPad) or **Google Play Internal testing** (Android)
-3. Follow the email invitation to install the app
+- **iPhone / iPad:** Tap **Get the app** on the pairing page, or choose **iOS (TestFlight)** under **Continue on mobile** in desktop Settings. Follow the TestFlight invitation to install Rebel.
+- **Android:** Contact Mindstone at **hello@mindstone.com** to join Google Play Internal testing, then follow the email invitation.
 
 Once it's installed, the in-app setup screen walks you through pairing (covered in the next section).
-
-There's no public App Store or Google Play listing yet, so beta access currently happens by invite. This process is expected to simplify once the app exits beta.
 
 ### Platform Requirements
 
@@ -227,13 +222,13 @@ Once cloud continuity is active on your desktop, you can pair the Rebel mobile a
 
 ### Manual Setup
 
-If scanning doesn't work (or you prefer typing):
+If you already have your server URL and access token, you can enter them manually.
 
-1. On your desktop, go to **Settings → Workspace → Cloud sync** → **Continue on mobile**
-2. Copy the **Server URL** and **Token** shown below the QR code
-3. On your phone or tablet, open the Rebel app and choose **Manual setup**
-4. Paste the URL and token
-5. Tap **Connect**
+1. On your phone or tablet, open the Rebel app and choose **Enter details manually**
+2. Paste your server URL into **Address** and your token into **Access token**
+3. Tap **Connect**
+
+To connect from desktop Settings, find the pairing code under **Settings → Workspace → Continue on mobile** and scan it as described above.
 
 Tablet setup is the same process. Just with a larger screen and, one hopes, better posture.
 
