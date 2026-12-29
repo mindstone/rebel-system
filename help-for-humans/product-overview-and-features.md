@@ -258,7 +258,7 @@ Pages, dashboards and small tools you keep in Rebel. Describe what you need, and
 Full shortcut set for power users:
 
 - **⌘/Ctrl+N** — New conversation
-- **⌘/Ctrl+K** or **⌘/Ctrl+O** — Find (fast file access and previews)
+- **⌘/Ctrl+K** or **⌘/Ctrl+O** — Find (files, skills, apps and conversations, with previews)
 - **Ctrl+Tab** — Cycle through conversations with drafts
 - **⌘/Ctrl+Shift+N** — Scratchpad
 - **Global hotkey** — Configurable voice activation

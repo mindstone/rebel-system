@@ -13,7 +13,7 @@ Use keyboard shortcuts to work more efficiently with Mindstone Rebel.
 | Shortcut | Action |
 |----------|--------|
 | ⌘/Ctrl+N | New chat |
-| ⌘/Ctrl+K or ⌘/Ctrl+O | Find files, skills, memories and apps |
+| ⌘/Ctrl+K or ⌘/Ctrl+O | Find files, skills, memories, apps and conversations |
 | ⌘/Ctrl+E | Edit the selected file in Find, when it's editable |
 | ⌘/Ctrl+D | Toggle the star on the selected item in Find |
 | Ctrl+Tab | Next active session |

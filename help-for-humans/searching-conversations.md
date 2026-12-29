@@ -11,6 +11,8 @@ Can't remember which conversation had that great insight? Rebel makes it easy to
 
 Click the **search icon** in the sidebar (or use the search field at the top of your conversation history) to search across all your past conversations.
 
+On desktop, [Find](quick-open.md) (**Cmd+K** or **Ctrl+K**) uses the same search and shows conversations next to your files.
+
 ### Search by Topic
 
 Just type what you're looking for:
