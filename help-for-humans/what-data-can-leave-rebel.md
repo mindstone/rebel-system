@@ -1,6 +1,6 @@
 ---
 description: "Every point where data can leave Rebel — usage analytics, crash reports, AI providers, connectors, meetings, updates, sign-in, cloud sync and, if your company asked for it, its time-saved report, tips and success stories — which of them you can switch off, and exactly what the Privacy & Data toggles do and don't cover"
-last_updated: "2026-12-28"
+last_updated: "2026-12-29"
 ---
 
 # What Data Can Leave Rebel
@@ -46,7 +46,7 @@ The toggles live in **[Settings → Privacy & Safety](rebel://settings/safety)**
 
 They do include results Rebel works out from a conversation: the hours it estimates it saved you, the kind of work (such as writing or research), how much it mattered, a rating of how you worked with AI, how sure Rebel is, and a few counts and yes/no facts. They carry conversation and message IDs. A daily summary adds up the hours. Conversations in [Private mode](privacy-mode.md) aren't estimated or rated.
 
-Error messages can break the "no conversation text" rule: when a rating fails, the event can include up to 200 characters of what the AI service said went wrong. That is normally something like "too many requests", but we can't rule out that a message quotes your conversation.
+When a rating fails, the event names the kind of failure, such as "too many requests". It doesn't include the AI service's own message.
 
 **Connected app use.** When **Share usage analytics** is on, the Mindstone-managed app sends daily counts of how often Rebel used apps you connected, such as Slack. These counts help your company see which tools its people use with Rebel. They cover work in the desktop app, browser, phone and automations, outside Private Mode (the setting for sensitive conversations). Apps you added by hand are grouped as **custom**. The report links to your Rebel account and contains only the app names or the label **custom**, and the daily counts.
 
@@ -60,7 +60,7 @@ If your company uses Mindstone’s reporting dashboard, its leaders see your dai
 
 **What it is.** Automatic reports when Rebel crashes or hits an error it didn't expect. A report contains the technical trace of what broke (the chain of code that failed, file paths inside the app, and on some crashes a memory snapshot from the moment it died), plus context about the state of the app — app version, operating system, recent activity in the app, and your account identity so the report can be matched to the person who hit it.
 
-Rebel filters crash reports to remove conversation text, file contents, calendar entries and messages. When a rating fails, a report can include up to 200 characters of the AI service's error message. When a time estimate fails, up to 200 characters of the AI service's error can go with a later crash report if **Share crash & error reports** is on. The filter looks for patterns and can leave ordinary prose intact, including a quote from a conversation. Background estimates now leave out conversations that are Private when the job checks them.
+Rebel filters crash reports to remove conversation text, file contents, calendar entries and messages. When a rating fails, its report names the kind of failure, not the AI service's own message. A crash report can also carry recent lines from Rebel's log, and those can include an AI service's error message. The filter looks for patterns and can leave ordinary prose intact, including a quote from a conversation. Background estimates now leave out conversations that are Private when the job checks them.
 
 **Why it exists.** Most crashes are never reported by anybody. Without automatic reports, a bug that hits one in fifty people is invisible until it hits enough of them to generate complaints.
 
