@@ -66,6 +66,10 @@ See [Google Drive Desktop: how files come down from the cloud](library://rebel-s
 
 With **Cloud continuity** on, your Scratchpad tasks are the same on each of your computers. If you change the same task on two computers while one is offline, Rebel keeps one version, usually the one you changed more often. A task you delete is deleted everywhere.
 
+### Streak, badges and level
+
+With **Cloud continuity** on, your streak, badges, level and first-weeks journey are the same on each of your computers. A day counts if you finished a conversation on any of them. If both computers already had chat counts before they first shared them, Rebel keeps the higher count rather than adding them up. Conversations on your phone or the web don't count towards these yet.
+
 ### What stays per computer
 
 These are local to each desktop installation:
