@@ -25,7 +25,7 @@ It's most useful when the default "this feels complete" judgment isn't precise e
 
 The criterion becomes the dominant stop signal in Rebel's decision-making. When Rebel believes the Finish line is met, it stops — without asking for confirmation.
 
-If it has not reached the Finish line, Rebel can keep working for up to three more tries, or ten in Unleashed mode. If it still stops short, it says so and asks whether to carry on.
+If it has not reached the Finish line, Rebel can keep working for up to three more tries. If it still stops short, it says so and asks whether to carry on.
 
 > **Note:** There's no "Crossed the finish line" message yet. Rebel simply stops when the criterion is met. This is expected to improve in a future release.
 
@@ -35,7 +35,7 @@ If it has not reached the Finish line, Rebel can keep working for up to three mo
 
 When a Squadron Role (any Role other than your Chief of Staff) makes a plan for a bigger piece of work, the plan says what "done" looks like. If you haven't set a Finish line of your own, Rebel uses those points instead: once it has an answer, it quietly checks the answer, and any text files it wrote along the way, against each point. It takes as long as that check needs.
 
-If something is not done yet and Rebel can still fix it, it has another go, within the same number of tries as any other reply (three, or ten in Unleashed mode). If a point really can't be done, the reply says so in a plain sentence: what is missing and why. There's no checklist under the reply, and a check that couldn't run is never shown to you.
+If Rebel finds something it can still fix, it has another go, up to three more tries. If it can't finish something, the reply says what is missing and why. Rebel keeps the check in the background.
 
 If Rebel can't confirm every point is met, a conversation you sent with **Send & done** stays visible instead of being filed away, so the gap doesn't slip out of sight. Your own Finish line always wins: when you've set one, Rebel works to that instead of the plan's points.
 

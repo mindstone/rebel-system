@@ -224,7 +224,6 @@ The four labels you'll see around the app:
 
 For extended autonomous work:
 
-- **Unleashed mode** — Up to 10 auto-continues for complex tasks
 - **Auto-archive** — Fire-and-forget delegation. Rebel evaluates whether work completed before archiving
 - **Multiple simultaneous conversations** — Run several tasks in parallel
 

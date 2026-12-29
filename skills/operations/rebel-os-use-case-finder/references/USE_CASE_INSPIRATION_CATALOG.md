@@ -120,12 +120,12 @@ Reference document for the `rebel-os-use-case-finder` skill. Provides a comprehe
 - **Cross-project pattern finder** — Search for a concept across multiple project folders to find how similar problems were solved before.
 - **Source finder for claims** — When drafting a document, search the workspace for supporting evidence, data, or prior decisions to cite.
 
-### Big Jobs (Unleashed + Auto-Archive)
+### Big Jobs (Finish Line + Auto-Archive)
 
 - **Parallel research sprint** — Fire off 5 separate research conversations simultaneously (each with auto-archive), covering different aspects of a market analysis. Review all completed work later.
-- **Document generation pipeline** — Unleash Rebel on creating a comprehensive report: research → outline → draft → self-review → revision → final, all in one extended session.
+- **Document generation pipeline** — Ask Rebel to create a comprehensive report and set a Finish line for the final draft: research → outline → draft → self-review → revision → final, all in one extended session.
 - **Bulk content creation** — Create a content batch: 10 social posts, 3 blog outlines, and 5 email templates, all running as parallel auto-archived conversations.
-- **Due diligence package** — For an investment or partnership, unleash Rebel to research the company across web, CRM, email history, and public filings, producing a comprehensive due diligence report.
+- **Due diligence package** — For an investment or partnership, ask Rebel to research the company across web, CRM, email history, and public filings, producing a comprehensive due diligence report.
 
 ### Spaces
 

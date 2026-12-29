@@ -38,28 +38,13 @@ Include:
 When Rebel knows what "done" means, it can work toward that goal without stopping to ask for clarification.
 
 
-## The Unleashed Keyword
+## Set a Finish line
 
-For extended autonomous work, add `//unleashed` anywhere in your message:
+In the message box, click the Finish line flag beside Send. Describe what you want Rebel to check before it stops. For example, “The report lists each launch date, the decision behind it and what we learned.” Rebel can try up to three more times. If it needs your input, it asks and waits for your reply.
 
-```
-//unleashed Research all our Q3 product launches and create a summary document with timeline, key decisions, and lessons learned.
-```
+[How the Finish line works](rebel://library/rebel-system%2Fhelp-for-humans%2Ffinish-line.md)
 
-**What it does:**
-- Tells Rebel to keep working unless explicitly complete
-- Increases tolerance for continuation (10 auto-continues vs the normal 3)
-- Only recognizes strict completion signals, not polite "let me know if you need anything" exits
-
-**When to use it:**
-- Multi-step research spanning many files
-- Document creation that requires iteration
-- Tasks where you want Rebel to figure out the approach
-
-This is sometimes called the "Ralph Wiggum technique"—named after the Simpsons character—a pattern popularized in AI coding circles for letting agents work autonomously through a list of tasks.
-
-**Safety note:** Rebel's safety guardrails remain fully active. `//unleashed` affects *continuation behavior*, not permissions. Tool approvals still apply.
-
+---
 
 ## Auto-Done (Fire & Forget)
 
