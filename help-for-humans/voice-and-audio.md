@@ -96,7 +96,7 @@ Ordinary conversations stay quiet and reply in writing. When you want Rebel to s
 - **Meeting coach** speech during a meeting, when you have enabled a speaking coach
 
 For read-aloud and other configured speech, choose a voice in **Settings → Agent & Voice → Voice & Audio**. Options depend on your provider:
-- **OpenAI** — Alloy, Echo, Fable, Onyx, Nova, Shimmer
+- **OpenAI** — Marin, Cedar, Alloy, Ash, Ballad, Coral, Echo, Sage, Shimmer, Verse. Marin is the default voice. OpenAI is retiring Nova, Onyx and Fable (they stop on 6 January 2027). If you saved one, Rebel uses a similar current voice instead: Marin for Nova, Echo for Onyx, Ash for Fable. Settings shows the voice you'll hear, your saved choice is kept, and you don't need to change anything. The new voices cost about 1.8 times as much, roughly 2.5 cents a minute, and this applies only if you use OpenAI voices with your own OpenAI key, where OpenAI bills you directly.
 - **ElevenLabs** — Rachel, Bella, Elli, Josh, Arnold, Adam, Sam (plus custom voices)
 
 **Voice preview** — Click the play button next to any voice to hear a sample before selecting it. Try before you commit.
