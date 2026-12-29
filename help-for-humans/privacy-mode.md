@@ -34,6 +34,26 @@ When Rebel asks to run a tool, the approval card offers the usual choices: allow
 File saves follow the usual [memory approval rules](rebel://library/rebel-system%2Fhelp-for-humans%2Fmemory-folders-and-approvals.md), including the **Save** button that can delete a folder rule made with **Block**.
 If the change needs a manager's approval or **Save** sends a suggestion to a shared skill's author, the Block stays in place. The card shows no deletion notice.
 
+## What Rebel does in the background
+
+Rebel does some work by itself, after a reply or later, such as estimating the hours it saved you. These jobs skip a conversation that is Private when they check, so Rebel doesn't use it to:
+
+- save memories
+- estimate the hours it saved you, or rate how you work with AI
+- make suggestions on Home, including [Daily Spark](daily-spark.md), the small morning note
+- collect insights, tips or stories, for you or for your company
+
+A few things to know:
+
+- **Conversation tools.** Rebel doesn't list, search, summarise or export Private conversations through its conversation tools in chats or automations. You can still ask Rebel to use a Private conversation in that chat itself.
+- **Pictures of Rebel's window.** Another chat or an automation can take a picture of Rebel's own window, for example when you ask what's on a page. It can show a Private conversation or its title.
+- **The conversation's own helpers still run.** Some small jobs serve only this conversation: its title and summary, the line saying what Rebel is doing, a suggested next step, a guess at how long a task will take, a check that the work is finished, and the safety check before riskier actions. Rebel still does these, using the AI model it uses for background work, which can differ from the one you chat with.
+- **Meetings.** Rebel still prepares for a meeting and goes over it afterwards. It leaves out the chat beside the meeting if that chat is Private. If you turn Private mode on while Rebel is using that chat, the next check stops that part of the work. You can retry the notes after the meeting without the chat. The preparation may be missing. If live coaching (tips during a meeting) is on for that meeting, including through your default coach, the coach does see that chat, because it works in it.
+- **What counts is the switch as it is now.** Turn Private mode on and jobs that start after that leave out the whole conversation, earlier messages included. Turn it off and Rebel's background work can use the whole conversation again, including what you wrote while it was on. If Rebel has finished rating old conversations, it can rate this one the next time you use it. Some companies [get a report on time saved, tips and success stories](what-data-can-leave-rebel.md); those still leave out the messages you sent while it was on.
+- **Rebel can't call back what has already gone.** Turning Private mode on doesn't stop every job already under way, and it doesn't undo what Rebel made or sent earlier, such as a memory or a suggestion.
+- **Hours are hidden, not erased.** While a conversation is Private, your totals leave out any hours already estimated for it. Your yearly recap leaves those hours out too, but can still count the conversation in its other numbers. If you delete the conversation permanently, its earlier hours can reappear in your own total, because the setting is deleted with it. Your yearly recap then drops the conversation.
+- **On another device, the switch counts once it has synced,** that is, once that device has received the change.
+
 ## What it doesn't do
 
 Privacy Mode doesn't change what Rebel can *see*. It controls what Rebel can *do*.
@@ -47,7 +67,7 @@ So Rebel still sees your client data in a Private chat; what changes is what it 
 
 ## When to turn it off
 
-Once you're done with the sensitive work, turn Privacy Mode off to go back to your normal settings.
+Leave Private mode on for as long as you want the conversation kept out of those background jobs. If you turn it off, they can use the whole conversation. For other work, start a new chat.
 
 ---
 

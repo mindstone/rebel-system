@@ -1,6 +1,6 @@
 ---
 description: "Overview of the Rebel desktop app interface: layout, unified voice mic buttons, Homepage, file attachments, and workspace integration"
-last_updated: "2026-12-23"
+last_updated: "2026-12-28"
 ---
 
 # Rebel Interface (Mindstone Rebel desktop app)
@@ -81,7 +81,7 @@ Drag files into the composer or paste from clipboard.
 - **Reply & Comment** — Select text in Rebel's responses to copy, ask a follow-up question, or add inline comments. Collect multiple comments and send them all at once. See [Reply, Comment & Annotations](library://rebel-system/help-for-humans/reply-comment-annotations.md).
 - **Sidebar tabs & folders**: switch between **Active**, **Starred** (the star), **Done**, and **All**. Your **Show** choice applies in each tab, so choose **Show → Automations** to include automation runs or **Show → All conversations** to include every source. You can group related conversations into folders, and mark finished ones **done** to clear them out of Active without deleting them. See [Organising your conversations](rebel://library/rebel-system%2Fhelp-for-humans%2Forganising-conversations.md).
 - **Context menus** — Right-click in the conversation area for cut/copy/paste options. Right-click conversations in the sidebar for quick actions like mark as done, star, move to folder, or delete.
-- **Privacy Mode toggle** — Flip **Private mode** on from the session settings menu in the message box: Rebel won't learn from the chat automatically, and riskier actions ask whenever the safety check can't give a clear answer. See [Privacy Mode](library://rebel-system/help-for-humans/privacy-mode.md) and [Session Modes](library://rebel-system/help-for-humans/session-modes.md).
+- **Privacy Mode toggle** — Flip **Private mode** on from the session settings menu in the message box: Rebel won't learn from the chat automatically, background jobs such as time estimates and suggestions leave the chat out, and riskier actions ask whenever the safety check can't give a clear answer. See [Privacy Mode](library://rebel-system/help-for-humans/privacy-mode.md) and [Session Modes](library://rebel-system/help-for-humans/session-modes.md).
 - **Composer settings** — Click the settings menu in the composer to adjust model, thinking effort, and context settings per session. A file indicator button shows attached files at a glance.
 - **Model on this computer** — Once you've set one up, the composer's settings menu has **Use the model on this computer**. While it's on, an **On this computer** pill sits above the message box (click it to go back to online models) and a short note in the conversation says Rebel is working on your computer. See [The model on this computer](rebel://library/rebel-system%2Fhelp-for-humans%2Fmodel-on-this-computer.md).
 - **Model switcher** — A toggle button in the top-right corner opens the conversation's model controls. The Working and Thinking model menus list every model. Models you can't use are greyed out under a heading that says what to connect or set up. See [AI models](rebel://library/rebel-system%2Fhelp-for-humans%2FAI-models.md) for the choices.
@@ -154,7 +154,7 @@ The Homepage is your landing surface — the screen you see when you open Rebel,
 
 - **Today** — Surfaces what needs your attention right now: calendar events, upcoming meetings, and actionable items from your connected tools. Context fields on Today and Actions cards auto-expand for longer notes, so you can add detailed context without cramping. Each card has the same mic button as everywhere else in Rebel — greyed out while another recording is in progress. Refreshes automatically while visible.
 - **Chat** — Shows your recent conversations so you can pick up where you left off. The Home chat input includes a mic button; **double-tap while recording** to send your message straight away.
-- **Coach** — A carousel of insights and suggestions based on your previous conversations and connected tools, including a hero card highlighting what to work on next. Insights expire after 3 days and prioritise by how often you act on them.
+- **Coach** — A carousel of insights and suggestions based on your previous conversations (Private ones left out) and connected tools, including a hero card highlighting what to work on next. Insights expire after 3 days and prioritise by how often you act on them.
 
 At the bottom, find quick links to "What's New", the community, and help. See [Homepage](library://rebel-system/help-for-humans/homepage.md) for the full guide.
 
@@ -236,7 +236,7 @@ When users tell you in a conversation that they want to report a problem with Re
 
 - **Actions** — Save actionable items for later and execute them when ready (see [actions](actions.md))
 - **Automations** — Schedule recurring tasks like daily briefings ([Automations](rebel://automations))
-- **Time Saved** — Track how much time Rebel saves you. Weekly stats show in the header; click for detailed breakdowns including all-time totals. Toggle in Settings → Account & Preferences → Appearance.
+- **Time Saved** — Track how much time Rebel saves you. Private conversations aren't counted. Weekly stats show in the header; click for detailed breakdowns including all-time totals. Toggle in Settings → Account & Preferences → Appearance.
 - **Usage & Insights** — View your API usage, costs, and session statistics in Settings → Usage
 
 

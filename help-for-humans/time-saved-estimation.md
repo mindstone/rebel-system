@@ -4,21 +4,21 @@ description: "How Rebel estimates the time it saves you, including impact rating
 
 # Time Saved
 
-After each conversation, Rebel quietly estimates how long the same work would have taken you to do manually. Not how long *Rebel* took -- how long *you* would have spent gathering context, drafting, researching, and iterating.
+After a reply that took some work, Rebel quietly estimates how long the same work would have taken you to do manually. Not how long *Rebel* took -- how long *you* would have spent gathering context, drafting, researching, and iterating.
 
 These estimates are deliberately conservative. Rebel would rather undersell than overclaim.
 
 
 ## Where You'll See It
 
-- **After conversations** -- A small time estimate appears below Rebel's final response (e.g., "~15 min saved")
+- **After conversations** -- A small time estimate appears below Rebel's final response (e.g., "~15 min saved"). If you make the conversation Private later, the estimate stays under the reply and your totals leave it out.
 - **Header indicator** -- Your weekly total shows in the top bar, with a trend arrow (up = ahead of your usual pace, sideways = on track)
 - **Time Saved dashboard** -- Click the header indicator to open the full breakdown: this week, last week, and all-time totals. Click any day to filter your conversation list to that day's work.
 
 
 ## How It Works
 
-When a conversation finishes, Rebel sends a summary of what was asked and what was delivered to a separate AI model. That model acts as a skeptical productivity consultant, estimating manual effort based on:
+To make the estimate, which it only does outside Private mode, Rebel makes a separate request to an AI model with what you asked, the start of its answer and how many times it used tools. It can be the same model you chat with. For this request, the model acts as a skeptical productivity consultant, estimating manual effort based on:
 
 - What you asked for and what was actually delivered
 - The type of work (research, writing, analysis, coordination, etc.)
@@ -52,6 +52,7 @@ These ratings also adjust the time-saved numbers: high-impact work gets a modest
 - Turns lasting more than 30 seconds
 
 **Not estimated:**
+- Conversations in [Private mode](privacy-mode.md). Switch it on and the conversation's hours come out of your totals. Switch it off and they count again. Rebel may also estimate earlier replies for the first time, including replies from when Private mode was on.
 - Very short interactions (under 30 seconds)
 - Conversations about configuring Rebel itself (setting up integrations, adjusting preferences)
 - Failed or incomplete attempts

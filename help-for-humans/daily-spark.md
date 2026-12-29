@@ -1,6 +1,6 @@
 ---
 description: "Daily Spark — the small personal note Rebel can show on Home each morning"
-last_updated: "2026-05-22"
+last_updated: "2026-12-28"
 ---
 
 # Daily Spark
@@ -28,7 +28,7 @@ One note reveals each day. Heavy weeks automatically shift toward softer formats
 
 ## Privacy
 
-To write the notes, Rebel sends its AI model parts of your recent conversations, along with your calendar, goals, skills, workflows and past recommendations. The notes are shown only to you, on Home.
+To write the notes, Rebel sends its AI model parts of your recent conversations, along with your calendar, goals, skills, workflows and past recommendations. It skips conversations that are Private when it checks. The notes are shown only to you, on Home.
 
 It works from the shape of your own week, not a horoscope. Small mercies.
 

@@ -1,6 +1,6 @@
 ---
 description: "Guide to the Homepage — Rebel's landing surface with a board of Apps for staying on top of your day"
-last_updated: "2026-12-08"
+last_updated: "2026-12-28"
 ---
 
 # Homepage
@@ -35,7 +35,7 @@ The board also starts with five of Rebel's own Apps:
 - **Good to know**: updates from your Inbox that need nothing from you, with a short summary at the top of what the newest ones add up to, once Rebel has written one. If Rebel couldn't update the summary, it keeps the last one and says so. **Archive** puts one away; it stays in your Inbox with your finished items.
 - **Your day**: your upcoming meetings. Choose **Prep me** to open a meeting's prep conversation. If you haven't connected a calendar, it offers to connect one.
 - **Pick up**: conversations that are running or that you were recently in.
-- **Ideas from Rebel**: Rebel's daily recommendations, insights from your recent conversations, use cases worth trying and skills worth rating.
+- **Ideas from Rebel**: Rebel's daily recommendations, insights from your recent conversations (Private ones left out), use cases worth trying and skills worth rating.
 
 Once you agree a plan with Rebel, two more join them at the top:
 
@@ -74,7 +74,7 @@ If the board can't be loaded, Home says so: it keeps the board you already see, 
 
 ### Daily recommendations
 
-**Ideas from Rebel** can show Rebel's take on your priorities: a short ranked set of recommendations based on your recent conversations, meetings and goals, each with a concrete next step. **Daily recommendations** in **Settings → Agent & Voice** controls them:
+**Ideas from Rebel** can show Rebel's take on your priorities: a short ranked set of recommendations based on your recent conversations (Private ones left out), meetings and goals, each with a concrete next step. **Daily recommendations** in **Settings → Agent & Voice** controls them:
 
 - **Ask me each time**: the card offers to generate them when you want
 - **Run automatically**: Rebel generates them for you
@@ -96,7 +96,7 @@ See [Teaching a skill from its results](rebel://library/rebel-system%2Fhelp-for-
 
 From 1 December to 31 January, a slim line at the top of Home offers your year with Rebel as a short story: how many conversations you had, the time Rebel estimates it saved you, your busiest day, your favourite hour, the app it used most for you, what the year was about, and a working style to finish.
 
-- Choose **Watch** to step through the cards. Rebel works the numbers out from what it already keeps; nothing new is sent anywhere to build them.
+- Choose **Watch** to step through the cards. Rebel works the numbers out from what it already keeps; nothing new is sent anywhere to build them. Hours from Private conversations aren't counted; the other cards still count those conversations.
 - **Copy picture** on a card copies an image of it, ready to paste into a post or a chat. Its menu also offers **Save picture**, and **Post on LinkedIn** or **Post on X**, which copy the picture and open that site's post page for you to paste it in. On your phone, **Share** sends the picture wherever you choose. Cards that show your conversation titles or automation names have no share button, so a shared picture never shows them.
 - **Share your year** on the last card lets you pick up to four cards and shares them as one picture.
 - **Remove from Home** (the **×**) takes it off Home for the rest of that season, on every device you use Rebel on. **Undo** in the toast brings it straight back.
