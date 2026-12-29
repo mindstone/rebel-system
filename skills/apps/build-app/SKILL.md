@@ -394,9 +394,10 @@ start();
 - Open a link: `rebel('ui/open-external-link', { url })`; `rebel://` links open inside Rebel.
   Copy: `rebel('ui/clipboard/write', { text })`. Both work only while the person is using the app.
 - Before an app uses the person's data, Rebel may ask whether it may. An update the person set
-  up keeps their answer; other people's changes ask again. Until they allow it, and after a no,
-  these calls fail with an error: show the app's own
-  content and a short note, never a blank screen.
+  up keeps their answer; other people's changes ask again. While the question is open, reads and
+  `app_state_get` wait for the answer; saves and connector calls fail with an error, and so does
+  everything after a no. Never wait for a read before drawing: show the app's own content and a
+  short note, never a blank screen.
 
 [AFTER SAVING]
 - Try any saved app, code or blocks, before saying it works. On the computer, `rebel_app` opens it
