@@ -213,6 +213,14 @@ The company tells Rebel which Spaces are related. Rebel can read the name but ca
 
 If a space is missing its key setup file or something has gone sideways, Rebel will usually flag it and offer to help repair it. If needed, go to [Settings → Workspace → Spaces](rebel://settings/spaces) or ask Rebel to help fix the space.
 
+### Rebel can't read a Space's README settings
+
+If Rebel shows this message when you save, the file stays as it was and your changes stay in **Edit Space**. Copy what you typed before closing that form so you can enter it again later.
+
+In [Settings → Workspace → Spaces](rebel://settings/spaces), find the Space's card and choose **Open folder**. Open `README.md` in a text editor. The settings block is at the start of the file, between two lines that each contain `---`. A setting has a name and a value, such as `organisation_name: Acme`. Keep the other settings, goals and notes in place.
+
+If the first `---` is meant as a divider in the document and an ordinary label like `Agenda: Workshop` follows on the next line, add a blank line after the divider. If the whole settings block is in braces on one line, or you aren't sure what needs editing, ask the person who owns the folder or maintains its README to check it against a known good copy. Once the file is fixed, reopen **Edit Space**, enter your change and click **Save Changes**.
+
 ### Can't find this folder
 
 If the folder behind a Space has been **permanently deleted** (or the Google Drive / Dropbox / iCloud shortcut is gone for good), Rebel shows **Not found**, rather than **Reconnecting**. You can remove it from Library or Settings.
