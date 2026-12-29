@@ -202,30 +202,29 @@ During a meeting, Rebel joins as the notetaker, and its displayed name is the na
 
 ### Ask in the meeting chat
 
-Start your message with the name shown for the notetaker in the meeting and a comma, for example, "Spark, what did we decide?" (Spark is a fictional example.) You can also put "@" before that displayed name, such as "@Spark …". This chat prefix is separate from the spoken trigger word: say "Rebel" by default, or your configured trigger word, to ask aloud (see below). Replies appear in the meeting chat for everyone. The notetaker introduces itself once after it joins and is ready. Silent and local recording modes are record-only and do not answer.
+Start your message with the name shown for the notetaker and a comma. If the name is Spark, type “Spark, what did we decide?” or “@Spark, what did we decide?” Everyone in the meeting can see the reply if Rebel is still allowed to post when it sends. The notetaker introduces itself once after it joins and is ready. Silent and local recording modes are record-only and do not answer.
 
 You can ask follow-up questions in the same meeting; Rebel does not limit how many questions you can ask.
 
 ### Ask aloud
 
-**To get Rebel's attention:**
-- Say "Rebel" (or your configured trigger word) to interrupt or get a response
-- When Rebel has something to say, the avatar shows a "ready to speak" animation
-- Say "go ahead" to let Rebel speak, or it will wait for you
+By default, the meeting owner can say “Hey” or “Hi” followed by their first name and “Rebel.” For a short answer, try “Hey Sam's Rebel, in one sentence, what did we decide?” If the owner set a custom trigger phrase such as Spark, try “Hey Spark, in one sentence, what did we decide?”
+
+If the avatar is waiting for you to let it speak, say “Hey Sam's Rebel, go ahead” or “Hey Spark, go ahead.” To stop speech, say “Stop Sam's Rebel” or “Stop Spark.”
 
 **Visual cues:**
 - **Static avatar:** Rebel is listening
 - **Pulsing animation:** Rebel is thinking about a response
-- **Slow rotation:** Rebel has a response ready — say "go ahead"
+- **Slow rotation** means Rebel has a response ready. Use the greeting and “go ahead” as shown above.
 - **Active animation:** Rebel is speaking
 
-**Long responses:** Rebel chunks long answers for natural delivery. You can interrupt between chunks by saying the trigger word again.
+Spoken answers can use the captions Rebel has from this meeting, including earlier decisions. After a reconnect, Rebel can use captions it kept or received again.
 
-**No more getting cut off:** Rebel waits for natural pauses before responding, so you won't be interrupted mid-sentence. No more "wait, I wasn't fin—" moments.
+In [Settings → Meetings](rebel://settings/meetings), the owner can set the **Trigger phrase**. For standard desktop replies to spoken questions, turning off **Speak responses aloud** sends replies to meeting chat when Rebel is allowed to post.
 
-Configure the trigger word and response mode (voice or chat) in **Settings → Meetings**.
+With your own OpenAI key and a compatible avatar, Rebel can still answer aloud even when **Speak responses aloud** is off. The first answer can take longer. Add your key in [Settings → Agent & Voice](rebel://settings/agents).
 
-With your own OpenAI key added, spoken meeting answers use a faster voice path: simple questions can be answered aloud in about two seconds. They use the meeting and, when you permit it, your wider sources. Without that key, your existing meeting answers keep working as before. Add keys in [Settings → Agent & Voice](rebel://settings/agents).
+If the voice connection fails before you hear anything, Rebel on desktop can answer in its usual voice. When Rebel's cloud is handling the meeting, check the shared meeting chat if you hear no answer or Rebel is still waiting for captions after joining or reconnecting. The cloud may reply there if it is still allowed to post when it sends.
 
 
 ### Knowledge Q&A Toggle
@@ -246,13 +245,13 @@ During a meeting, the brain button (🧠) in the recording indicator at the top 
 1. When Rebel is recording, click the brain button in the recording indicator at the top of Rebel's title bar
 2. When enabled, the icon highlights to show Knowledge Q&A is active
 3. Meeting participants can ask questions like "Spark, what was the budget we discussed last month?"
-4. Rebel searches the enabled sources and speaks (or chats) the answer
+4. Rebel searches the enabled sources.
 
 The brain choice is for this meeting only. It survives a connection recovery and an app restart. To change the saved default for new meetings, use **Also answer from my notes and Connectors** in **Settings → Meetings**; changing that saved default during a meeting affects new meetings, not the one already under way.
 
 **Privacy consideration:** Answers that use wider context are checked against your Safety Rules before they are shared with everyone in the meeting — either spoken aloud or posted in the meeting chat. You can review those rules in [Settings → Privacy & Safety](rebel://settings/safety#safetyRules). Only enable this when you're comfortable sharing information from your notes, past meetings or Connectors with the current participants.
 
-Meeting questions look things up, including when you ask aloud. If an answer is withheld, the notetaker directs the question back to its owner.
+Meeting questions look things up, including when you ask aloud. If Rebel is allowed to post in the meeting chat but can’t share an answer, it may ask you to follow up with the meeting owner. If posting is turned off before Rebel sends its reply, the chat gets no answer or handoff message.
 
 Anyone in the meeting can ask Rebel to do work, such as drafting a follow-up. Rebel passes what they asked to the meeting owner’s Rebel app, and never takes it as the owner asking. Private work, such as notes and drafts, goes ahead under the same [permission settings](permissions.md) as the owner’s own requests. Before anything is sent, shared or deleted, Rebel is quicker to stop and ask the owner, who can say no. Any approval request appears in the owner’s Rebel, where the owner can read the full request, the meeting and the name the participant gave, which is unverified. Choosing **This conversation** there applies to this meeting. Results stay private in the owner’s Rebel and aren’t posted back to the meeting automatically; if someone in the meeting explicitly asks for a send or share, the owner is asked in the same way.
 
