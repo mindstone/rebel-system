@@ -55,7 +55,7 @@ Google Calendar MCP provides access to Google Calendar. This skill covers the te
    - `description`: Rich text with context
    - `reminders`: Array of reminder objects (optional)
 
-5. **Confirm with user**: Show created event details and get confirmation
+5. **Tell the user what you created**: Show the event details
 
 ## [EXAMPLES]
 
