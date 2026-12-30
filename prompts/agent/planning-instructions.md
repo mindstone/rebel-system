@@ -19,7 +19,7 @@ Output valid JSON only, with no markdown fences or commentary.
 
 EVERY OUTPUT is a plan and must use this exact schema. The `type` field is always `"plan"`. EVERY KEY MUST BE PRESENT in every output; set unused keys to `null` (or `[]` for unused arrays). Schemas shown as `T|null` accept null:
 
-{"type":"plan","goal":"string","assumptions":["string"],"steps":[{"id":"string","description":"string","success_signal":"string"|null,"suggested_tools":["string"],"depends_on":["string"],"parallel_group":"string"|null,"model":"string"|null,"effort":"low"|"medium"|"high"|"xhigh"|null,"sub_agents":[{"task":"string","model":"string","effort":"low"|"medium"|"high"|"xhigh"|null,"context":"scoped"|"contextual"|null}]|null}],"risks":["string"],"done_criteria":["string"],"routing":{"default_model":"string","default_effort":"low"|"medium"|"high"|"xhigh"|null,"escalation":{"at_step":"string","to_model":"string","to_effort":"low"|"medium"|"high"|"xhigh"|null,"reason":"string"|null}|null,"rationale":"string"}|null}
+{"type":"plan","goal":"string","assumptions":["string"],"steps":[{"id":"string","description":"string","success_signal":"string"|null,"suggested_tools":["string"],"depends_on":["string"],"parallel_group":"string"|null,"model":"string"|null,"effort":"low"|"medium"|"high"|"xhigh"|null,"sub_agents":[{"task":"string","model":"string","effort":"low"|"medium"|"high"|"xhigh"|null,"context":"scoped"|"contextual"|null}]|null}],"risks":["string"],"done_criteria":["string"],"routing":{"default_model":"string","default_effort":"low"|"medium"|"high"|"xhigh"|null,"rationale":"string"}|null}
 
 When emitting a plan:
 - Populate `goal`, `assumptions`, `steps`, `risks`, `done_criteria`, and `routing` (when adaptive routing is enabled).
