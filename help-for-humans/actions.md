@@ -30,7 +30,7 @@ On your computer, Base shows what needs you and what Rebel is working on. Switch
 - **Squadron**: [your Roles](library://rebel-system/help-for-humans/operators.md), and where you add new ones.
 - **List**: your Actions, drafts and updates, with filters, a board and what's done. The rest of this page is about List.
 
-Base opens on Town the first time, then on the view you used last. The number on Base counts what needs you: anything waiting for your answer or approval, high-priority Actions that are due, and drafts ready to send. If Rebel couldn't check everything, the number counts what it does know, and Base says at the top that something may be missing.
+Base opens on Town the first time, then on the view you used last. The number on Base counts what needs you now: questions and approvals Rebel is waiting on, and high-priority Actions that are due and still to do. Your other open Actions are in **List**, where drafts ready to send have their own number. An automation run that failed is under **Automations**. If Rebel couldn't check everything, the number counts what it does know, and Base says at the top that something may be missing.
 
 
 ## Adding Items
@@ -116,7 +116,7 @@ You can edit a draft before you press **Send**. Only a confirmed send advances t
 
 On desktop, **List** has a sidebar down the left that lets you switch between views:
 
-**Needs you** — Actions whose conversation is waiting on you: a question to answer or something to OK. **Answer** opens the conversation right at that point.
+**Needs you** — What the number on Base counts: Actions with a question to answer or something to OK, and high-priority Actions that are due. **Answer** opens the conversation right at that point.
 
 **Active** — Everything still waiting for you. Items are grouped by when they're due — **Today**, **This Week**, **Future date**, and **Someday** — so the list reads like a plan, not a pile. Each item shows its title and description, when it was added, any referenced files, links, or emails (Linear issues, GitHub PRs, Asana tasks included), and draft content if Rebel prepared something ahead of time. When Chief of Staff is handling a question for you, **Chief of Staff is handling** lists it at the top. An Action Rebel has worked on shows its conversation, with that conversation's plan when there is one, and **Open conversation**. An Action that came from an automation or another conversation offers **Open original conversation**, which takes you back to where it came from.
 
