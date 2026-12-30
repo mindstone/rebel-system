@@ -58,7 +58,7 @@ On your computer, open an automation and use its star to add it to your favourit
 
 Open the automation and choose **Edit with Rebel**. Rebel opens a chat with its current settings filled in. Add what you want to change and send it.
 
-On an automation you created, **Open instructions** opens its instructions file in Library when it has one. On a built-in that runs written instructions, use the pencil beside **Your instructions** to add your own guidance.
+On an automation you created, choose **Open instructions** to edit its instructions file while keeping the automation open. On a built-in that runs written instructions, use the pencil beside **Your instructions** to add your own guidance.
 
 ## Schedule types
 
