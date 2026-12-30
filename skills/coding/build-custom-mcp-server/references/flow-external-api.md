@@ -62,7 +62,8 @@ is the single most common cause of broken contributed connectors.
    call `list_credentials`. If the user has given you a key, in this
    conversation or an earlier or imported one of theirs, save it with
    `rebel_settings_save_key` straight away, then use the `id` it returns
-   through Bash's `credentials` injection and never write the key out again.
+   through Bash's `credentials` injection and never write the key out again
+   unless the user asks for the key itself to go somewhere.
    Only ask for a key you don't have: explain which key is needed and point to
    Settings → Privacy & Safety → "Keys Rebel can use". Share the provider's key page as a plain
    Markdown link.
