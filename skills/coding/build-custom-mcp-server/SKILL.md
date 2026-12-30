@@ -621,7 +621,7 @@ Key checks for MCP servers:
 
 ### OSS Security (for connectors being contributed back)
 
-If this connector will be contributed to the `mcp-servers` repository, run the additional OSS security checks in [contribute-connector.md § OSS Security Review](references/contribute-connector.md#oss-security-review). These cover internal reference stripping, bridge pattern removal, host-neutral error messages, and license/documentation requirements.
+If this connector will be contributed to the `mcp-servers` repository, run the additional OSS security checks in [contribute-connector.md § OSS Security Review](references/contribute-connector.md#oss-security-review). These cover internal-reference clearance, review of bridge code and its callers, host-neutral error messages, and license/documentation requirements.
 
 ## Phase 6: Testing & Configuration
 
@@ -897,7 +897,7 @@ Before moving to community submission, review this checklist. Each item represen
 
 ### OSS readiness (if contributing back)
 
-- Passes [OSS Security Review](references/contribute-connector.md#oss-security-review) — no internal references, no bridge code, host-neutral errors
+- Passes [OSS Security Review](references/contribute-connector.md#oss-security-review) — internal references removed or independently cleared, bridge code and callers reviewed, host-neutral errors
 - LICENSE file present with full license text
 - `package.json` has a `"license"` field (e.g. `"FSL-1.1-MIT"`) matching the LICENSE file
 - README.md present with security disclosures

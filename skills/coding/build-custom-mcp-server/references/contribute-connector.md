@@ -98,7 +98,7 @@ If the in-app flow isn't available (e.g., running the skill outside a seeded con
 **Before invoking it, confirm:**
 
 - Phase 7 quality review has passed.
-- The [OSS Security Review](#oss-security-review) above has passed — internal-reference scan, bridge-pattern check, host/domain validation, license/docs, test fixture hygiene all clean.
+- The [OSS Security Review](#oss-security-review) above has passed — all internal-reference matches resolved, bridge code and callers reviewed, host/domain validation, license/docs and test fixture checks passed.
 - The [PR description template](#pr-description-template) has been filled in as `prBody`, and `prTitle` matches the format `feat: add <service-name> connector`.
 - `files` is a source→destination list enumerating every connector file (see the [Connector File Structure](#connector-file-structure) above — include `package.json`, `tsconfig.json`, `src/`, `test/`, `docs/build-plan.md`, `README.md`, `.env.example`, `LICENSE`). Nothing under `dist/` or `node_modules/`. No `.env` with real credentials.
 - `pathAllowlistPrefix` is set to `connectors/<service-name>/` so the skill rejects anything outside that scope.
@@ -266,21 +266,24 @@ Run this from the connector root:
 rg -i 'mindstone|rebel|nspr' --glob '!LICENSE' --glob '!package.json' --glob '!node_modules' src/ test/
 ```
 
-**Expected result: zero matches.** If any are found:
+Remove each match outside LICENSE and `package.json` author/scope or obtain independent clearance. A second AI model from a different company than the author’s must find the match harmless. Record the model and its reason for each retained match in the security review.
+
 - Error messages referencing "Mindstone" or "Rebel" → Replace with host-neutral language ("your MCP host's settings")
 - Product-host-specific User-Agent strings → Replace with connector name and version
 - Environment variables like REBEL_WORKSPACE_PATH → Replace with connector-specific names
-- Imports or references to bridge code → Remove entirely (see below)
+- Bridge references → Check the bridge and its callers below
 
 ### Bridge Pattern Check
 
-The bridge pattern (MINDSTONE_REBEL_BRIDGE_STATE, bridge.ts, localhost bridge calls) is internal host plumbing that must NOT be in open-source connectors.
+Scan for bridge code and inspect the files that call it, including callers that contain none of these strings.
 
 ```bash
 rg -l 'MINDSTONE_REBEL_BRIDGE_STATE|bridge\.ts|127\.0\.0\.1.*bundled' src/ test/
 ```
 
-**Expected result: zero matches.** If found, the connector still has internal host coupling that must be removed before publishing.
+Review bridge changes and new or changed callers through the same security review as other connector changes. Follow the clearance rule above for each internal reference. A changed file alone requires no separate owner approval. Keep all submission checks in force.
+
+Maintainers still need explicit authorization for first publication and changes such as new access scopes, new credentials or changes to secret handling. Hold permissions and dependent actions that need provider approval until it arrives.
 
 ### Host/Domain Validation Check
 

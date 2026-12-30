@@ -349,7 +349,7 @@ Assemble the following brief to hand off to the Software Engineer workflow:
 - Follow the connector's existing patterns — do not introduce new conventions
 - Use the same service prefix as other tools in the connector (e.g., `zendesk_search_macros`, not `search_macros`)
 - Set tool annotations correctly (`readOnlyHint`, `destructiveHint`) — any tool that spawns a subprocess, runs shell/AppleScript, or triggers a host-visible side effect **must** set `destructiveHint: true`
-- All code in `mcp-servers` is open source — no internal references ("Mindstone", "Rebel") in code or error messages; use host-neutral error messages
+- All code in `mcp-servers` is open source — use host-neutral error messages. Scan for internal references ("Mindstone", "Rebel") and remove or independently clear each match. Review bridge code and changed or new callers under the [OSS security review](../build-custom-mcp-server/references/contribute-connector.md#oss-security-review).
 - Validate any user-supplied hostnames before using them in URLs
 - Never commit `dist/`, no personal absolute paths (`/Users/<name>/...`, `/home/<name>/...`) in README or error messages, and ensure `package.json` has a `"license"` field matching the connector's LICENSE
 - Tests must import the real Zod schemas from `src/` — never redefine `z.object(...)` inline in test files, since parallel copies silently diverge

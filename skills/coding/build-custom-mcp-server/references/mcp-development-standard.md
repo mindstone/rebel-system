@@ -400,15 +400,15 @@ Before considering an MCP server ready to ship:
 - [ ] Smoke test: `node dist/index.js` starts without errors
 
 ### OSS readiness (for connectors published to npm)
-- [ ] No internal references in source/test code (run the grep check below)
-- [ ] No bridge pattern code (`bridge.ts`, `MINDSTONE_REBEL_BRIDGE_STATE`, localhost bridge calls)
+- [ ] Scan source and tests below and remove or independently clear every match outside the allowlist
+- [ ] Review bridge code and its callers (`bridge.ts`, `MINDSTONE_REBEL_BRIDGE_STATE`, localhost bridge calls)
 - [ ] Error messages and resolution hints are host-neutral
 - [ ] User-Agent strings use connector name, not host app branding
 - [ ] Host/domain inputs validated before credential transmission (see Host/Domain Validation above)
 - [ ] LICENSE file present with full license text
 - [ ] README.md present with setup, tool reference, and security disclosures
 - [ ] Mock credentials in tests do not resemble real key patterns (avoid `sk_`, `key_real_`, etc.)
-- [ ] No internal environment variables (e.g., REBEL_WORKSPACE_PATH, MINDSTONE_REBEL_BRIDGE_STATE)
+- [ ] Remove internal environment variables outside bridge code and record clearance for bridge uses
 - [ ] `npm audit` clean — no Critical or High vulnerabilities
 - [ ] No hardcoded secrets anywhere in source or test fixtures
 
@@ -454,22 +454,22 @@ export function validateServiceHost(host: string, allowedPattern: RegExp, servic
 
 **Why this matters:** Without validation, attackers can craft hostnames that redirect API requests (with credentials in `Authorization` headers) to attacker-controlled servers.
 
-### Internal Reference Stripping (OSS connectors)
+### Internal Reference Review (OSS connectors)
 
-Connectors published as open-source packages must not contain internal references:
+Scan for internal references before publishing. Remove each match outside LICENSE and package.json author/scope or record independent clearance under the OSS security review in [the contribution guide](contribute-connector.md#oss-security-review). Review bridge code and its callers even when the scan finds no matches. A change to either alone requires no separate owner approval.
 
 | What to check | Allowed | Not allowed |
 |---|---|---|
 | Error messages | "Reconnect in your MCP host's settings" | "Reconnect in Rebel's Settings → Connectors" |
 | User-Agent | "mcp-server-zendesk/0.2.0" | Product-host-specific User-Agent strings |
-| Environment variables | Service-specific (`ZENDESK_API_TOKEN`) | `REBEL_WORKSPACE_PATH`, `MINDSTONE_REBEL_BRIDGE_STATE` |
-| Bridge code | Not present | `src/bridge.ts`, localhost bridge calls |
+| Environment variables | Service-specific (`ZENDESK_API_TOKEN`), cleared bridge uses of `MINDSTONE_REBEL_BRIDGE_STATE` | `REBEL_WORKSPACE_PATH`, uncleared bridge variables |
+| Bridge code | Reviewed bridge code and callers | Unreviewed `src/bridge.ts` or localhost bridge calls |
 | Package metadata | `@mindstone` scope (intentional public npm scope) | Internal repo URLs if not public |
 
 Pre-publish grep check:
 
 ```bash
-# Run from connector root — should return zero matches (excluding LICENSE, package.json author/scope)
+# Run from the connector root and check each match against the review record.
 rg -i 'mindstone|rebel|nspr' --glob '!LICENSE' --glob '!package.json' --glob '!node_modules' src/ test/
 ```
 
