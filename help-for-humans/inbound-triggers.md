@@ -31,7 +31,7 @@ When you @-mention Rebel in Slack, it picks up your message, opens a new convers
 
 - **Only your mentions are detected** — Rebel monitors messages where *you* @-mention it. Other people's mentions of Rebel are ignored entirely.
 - **Public channel protection** — Rebel applies additional safety checks when responding to messages in public channels to avoid exposing sensitive information.
-- **Your Slack messages stay yours** — Only the text of messages where you @-mention Rebel is sent to the AI model. Rebel doesn't read other messages.
+- **Your Slack messages stay yours** — Rebel sends the AI model the messages that call it and the thread around them. If you turn on answers to mentions of you, that includes those messages and their threads.
 
 
 ## Setting It Up
@@ -58,6 +58,7 @@ The panel shows the current status: connected and monitoring, number of mentions
 - **Your full toolkit is available** — Rebel responds with access to all your connected tools and files, just like a regular conversation.
 - **Colleagues can ask too** — When someone else in your workspace asks Rebel in a thread, look-ups run straight away, anything else is checked against your Safety Rules, and Rebel's answer in the thread always waits for your OK: see [When a colleague asks in Slack](library://rebel-system/help-for-humans/permissions.md#when-a-colleague-asks-in-slack).
 - **You can say how Rebel answers** — Type it in **How Rebel should answer**, on the Slack card in Settings: see [What Rebel does in your threads](library://rebel-system/help-for-humans/talking-to-rebel-from-slack.md#what-rebel-does-in-your-threads).
+- **It can answer mentions of you too** — With your own Rebel Slack app, Rebel can answer when a colleague mentions you: see [Answer when someone mentions you](library://rebel-system/help-for-humans/talking-to-rebel-from-slack.md#answer-when-someone-mentions-you).
 
 
 ## Troubleshooting

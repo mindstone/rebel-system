@@ -32,6 +32,16 @@ Rebel keeps the conversation tied to that Slack thread, so follow-up questions s
 
 If you mention Rebel in a thread that's already been going, it pre-fetches the thread history so it can see what was said before you showed up. No need to paste context in manually.
 
+## Answer when someone mentions you
+
+Rebel can also answer a colleague who mentions *you*, not Rebel. Open the Slack card in Settings and tick **Also answer when someone mentions me**. It's off until you do.
+
+- **What it needs:** your own Rebel Slack app, added to the channel. With the shared Mindstone app, the card tells you to set up your own first. Direct messages to you aren't covered yet.
+- **What you see:** each mention opens a conversation in Rebel, such as "Sam asked in #launch", with the message and a link to Slack. You can write in it like any other.
+- **Who it answers as:** Rebel replies in the thread from its own Slack account, not yours.
+- **What it sends:** Rebel answers what is obvious and isn't sensitive, and asks you first about anything else. Say more in **How Rebel should answer**, for example "Anything financial, ask me first." Your permissions and Safety Rules decide whether a reply goes out or waits on a card with the exact text.
+- **When it stays quiet:** if there is nothing to answer, or Rebel can't find the answer, nothing appears in Slack.
+
 ## Ask a teammate's Rebel
 
 Your Rebel can ask a teammate's Rebel a question in Slack, and bring the answer back to you. If you share a Space with them, Rebel can ask through the Space instead ([how that works](spaces.md#ask-teammates-rebels)); the rest of this section applies to both. This works from Rebel on desktop, web or phone. In chat, try: “Ask Alice's Rebel in Slack what her biggest launch risk is.” Name her Rebel by its Slack app name, as it appears in Slack; ask her if you're not sure. You don't need your own app's name.
