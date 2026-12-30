@@ -10,7 +10,7 @@ last_updated: 2026-10-29
 tools_required:
   - rebel_bridge_prepare_install
   - rebel_bridge_diagnose
-  - rebel_browser_status
+  - rebel_browser_tabs
 agent_type: main_agent
 ---
 
@@ -18,7 +18,7 @@ agent_type: main_agent
 
 [GOAL]
 
-Install the Rebel extension into the user's Chromium-based browser using the deterministic setup tool. A successful setup ends with `rebel_browser_status({})` reporting the extension connected, and with the user seeing one concrete example of what they can now do.
+Install the Rebel extension into the user's Chromium-based browser using the deterministic setup tool. A successful setup ends with `rebel_browser_tabs({})` returning tab lines or “No Rebel tabs are open.”, and with the user seeing one concrete example of what they can now do.
 
 [PRIMARY PATH]
 
@@ -30,9 +30,9 @@ Install the Rebel extension into the user's Chromium-based browser using the det
    - load or reload the revealed Rebel extension folder;
    - reply once the Rebel icon appears or if something looks wrong.
 5. If the tool returns `ok: false`, read `userMessage`, offer `instructions`, and stop unless the user asks to retry.
-6. After the user says it is loaded, call `rebel_browser_status({})` once.
-7. On success, say it is connected and offer one useful example: summarise the current page, fill a form, or extract key details. It can also open pages in background tabs in the Rebel tab group inside the user's browser, type, choose from drop-downs, wait for pages and take screenshots.
-8. On failure, call `rebel_bridge_diagnose` with the browser id and install session alias if `prepare_install` returned one, then translate the result into one plain next step.
+6. After the user says it is loaded, call `rebel_browser_tabs({})` once.
+7. If it returns tab lines or “No Rebel tabs are open.”, say it is connected and offer one useful example: summarise the current page, fill a form, or extract key details. It can also open pages in background tabs in the Rebel tab group inside the user's browser, choose from drop-downs, drag controls and take screenshots of its own tabs.
+8. If it returns an error, call `rebel_bridge_diagnose` with the browser id and install session alias if `prepare_install` returned one, then translate the result into one plain next step.
 
 [IMPORTANT]
 

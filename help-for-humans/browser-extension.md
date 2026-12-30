@@ -1,6 +1,6 @@
 ---
 description: "What Your Browser is, how to install it, what it can see, and what to try when the pairing flow gets temperamental."
-last_updated: "2026-12-07"
+last_updated: "2026-12-28"
 ---
 
 # Your Browser
@@ -13,8 +13,9 @@ Rebel works in tabs it opens inside your browser, grouped under **Rebel** at the
 
 - Open pages, and list, use and close the tabs it opens in your browser.
 - Read the page you're looking at, or one of the tabs it opened, and quote what you've selected.
-- Type, pick from drop-downs, press keys, hover, click and fill in forms.
-- Wait for a page or a part of it to load.
+- Type, press keys, hover, click and fill in forms, including drop-downs, date fields and sliders.
+- Drag things, such as a card on a board.
+- Wait for a page to load, and tell you what changed after each step.
 - Take a screenshot of one of its tabs. If you're using that browser window at the time, Rebel reads the page's text instead, so it never switches tabs under you. It can take the picture once you've moved to another window.
 
 When it needs you, for example to sign in, it asks in the conversation and waits until you choose **Done** there. If you click or type in one of its tabs while it works, it waits until you stop and reads the page again before carrying on.
@@ -24,6 +25,7 @@ Loading the extension gives Rebel access to all websites, so it doesn't ask site
 ### What it can't do
 
 - A few sites only respond to typing and clicks made by a person. On those, Rebel tells you which step to do yourself, or you can use **Rebel's Browser**.
+- Some controls still beat it: menus that only open under your mouse, drawing areas, some boards while their tab is in the background, and drags where the card and its new spot don't fit on screen together.
 - It can't read records of the page's behind-the-scenes activity or errors, save pages as PDFs, or upload files from your computer. **Rebel's Browser** can save PDFs and upload files.
 
 Rebel only acts in your browser when a task needs it.
