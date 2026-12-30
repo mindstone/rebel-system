@@ -4,26 +4,31 @@ description: "How Rebel estimates the time it saves you, including impact rating
 
 # Time Saved
 
-After a reply that took some work, Rebel quietly estimates how long the same work would have taken you to do manually. Not how long *Rebel* took -- how long *you* would have spent gathering context, drafting, researching, and iterating.
+After a reply that took some work, or an automation run that produced something, Rebel quietly estimates how long the same work would have taken you to do manually. Not how long *Rebel* took -- how long *you* would have spent gathering context, drafting, researching, and iterating.
 
 These estimates are deliberately conservative. Rebel would rather undersell than overclaim.
 
 
 ## Where You'll See It
 
-- **After conversations** -- A small time estimate appears below Rebel's final response (e.g., "~15 min saved"). If you make the conversation Private later, the estimate stays under the reply and your totals leave it out.
-- **Header indicator** -- Your weekly total shows in the top bar, with a trend arrow (up = ahead of your usual pace, sideways = on track)
-- **Time Saved dashboard** -- Click the header indicator to open the full breakdown: this week, last week, and all-time totals. Click any day to filter your conversation list to that day's work.
+- **After conversations** -- A qualifying estimate appears in Rebel's reply header (e.g., "Est. 15 min saved"). If you make the conversation Private later, the estimate stays with the reply and your totals leave it out.
+- **After automation runs** -- Open the run and choose **Open conversation** to see a qualifying estimate in the conversation.
+- **Today** -- Click the estimated saved-time figure to open **Your Progress → Time Saved**. It supports **This Week** and **All Time**, with day filtering in the weekly view.
+
+The totals in the desktop app cover work done on that computer; work done in your Rebel cloud isn't added to them.
 
 
 ## How It Works
 
-To make the estimate, which it only does outside Private mode, Rebel makes a separate request to an AI model with what you asked, the start of its answer and how many times it used tools. It can be the same model you chat with. For this request, the model acts as a skeptical productivity consultant, estimating manual effort based on:
+To make the estimate, which it only does outside Private mode, Rebel makes a separate request to an AI model. For a conversation, it sends what you asked, Rebel's whole answer, how many times it used tools, and short excerpts from earlier requests and results in that conversation with the minutes already counted. For an automation, it sends the task, the whole result, and short excerpts from that automation's earlier counted runs that day. If the earlier work is long, Rebel leaves out the oldest parts. It can be the same model you chat with. For this request, the model acts as a skeptical productivity consultant, estimating manual effort based on:
 
 - What you asked for and what was actually delivered
 - The type of work (research, writing, analysis, coordination, etc.)
 - Whether the output was complete and useful
-- Realistic human pace, including the time you'd spend gathering context, getting interrupted, and iterating
+- Realistic human pace, including the time you'd spend gathering context and iterating
+- Each finished piece of a batch, with shared setup counted once
+
+Reworking the same thing earns credit only for what is new, and time you visibly spent reviewing or correcting is taken off.
 
 The estimate represents the **value of the final output**, not how busy Rebel was. Ten tool calls to find one fact still counts as "finding one fact."
 
@@ -49,13 +54,16 @@ These ratings also adjust the time-saved numbers: high-impact work gets a modest
 
 **Estimated:**
 - Conversations where Rebel produced a useful deliverable
-- Turns lasting more than 30 seconds
+- Automation runs where Rebel found or changed something useful, including usable work from a run that ended early
+- Conversation replies that took more than 30 seconds
+
+Rebel can still ask an AI model to estimate a run that reports no changes. If the estimate is zero, it adds no time to your total.
 
 **Not estimated:**
 - Conversations in [Private mode](privacy-mode.md). Switch it on and the conversation's hours come out of your totals. Switch it off and they count again. Rebel may also estimate earlier replies for the first time, including replies from when Private mode was on.
-- Very short interactions (under 30 seconds)
+- Very short conversation replies (under 30 seconds). Automation runs do not have this minimum.
 - Conversations about configuring Rebel itself (setting up integrations, adjusting preferences)
-- Failed or incomplete attempts
+- Attempts that left nothing you can use
 - Estimates under 5 minutes are tracked but not displayed -- "you saved 2 minutes" isn't worth mentioning
 
 **AI-only overhead** is excluded: if you spent time teaching Rebel your preferences or troubleshooting a connection, that's time you wouldn't have spent without AI, so it doesn't count as "saved."
@@ -68,9 +76,9 @@ As your cumulative time saved grows, Rebel will occasionally note when you cross
 
 ## Turning It Off
 
-Go to **Settings → Account & Preferences → Appearance** and uncheck **"Estimate time saved after conversations."**
+Go to **Settings → Account & Preferences → Appearance** and uncheck **"Estimate time saved after conversations."** The same switch also stops estimates for automation runs.
 
-When disabled, no estimation calls are made after conversations and the header indicator hides. Your existing historical data is preserved -- turning it back on picks up right where you left off.
+When disabled, no estimation calls are made after conversations or automation runs, so no new estimates are added. Your existing estimates are kept. The weekly figure still starts fresh each week, and making a conversation Private still takes its time out. Turn it back on and new estimates start again.
 
 
 ## If your company uses results reporting
