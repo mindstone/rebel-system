@@ -1,6 +1,6 @@
 ---
 description: "How to power Rebel's AI — a flat-fee Mindstone plan or bring your own (ChatGPT Pro, OpenRouter, Anthropic) — then choose Everyday work, Planning, and Behind the scenes models, why one task can use several models, and how your plan tier affects model choices"
-last_updated: "2026-12-11"
+last_updated: "2026-12-30"
 ---
 
 # AI models
@@ -36,7 +36,11 @@ In **Settings → Agent & Voice**, **AI for everyday work** shows sign-ins, plan
 
 A Mindstone plan is **in use** when its row in **Settings → Agent & Voice** says **In use**; having a subscription alone is not enough. While it is in use, Rebel can cover paid models from your other accounts and API keys with your plan's allowance, then use their own paid connection when the allowance runs out. Models supplied by the plan use its allowance. Local services stay on your computer, work that runs through your ChatGPT subscription uses your ChatGPT allowance, and company-managed models stay company-paid. An organisation's OpenRouter connection isn't used while the plan is in use.
 
-If the Working model picker says **Uses your OpenRouter credits**, choosing that row lets Rebel use those credits for that model when you send a message and no connected subscription serves the model. Pick it in **Settings → Agent & Voice** for new conversations, or in one conversation before its first message. **Save as default** applies the paid choice to new conversations when it names your credits. Choose the paid row again after changing the connected key. For a conversation that already has messages and its own Working choice, start a new conversation and pick the model there. Automations, background work and automatic retries don't use this permission.
+Your Working model handles everyday replies. OpenRouter lets you choose a model your connected subscriptions don't include. If the Working model picker says **Uses your OpenRouter credits for new messages you send**, choosing that row allows charges to your personal OpenRouter account when you send a new message and none of your connected subscriptions offers that model. OpenRouter is a separate AI account with its own charges. Before choosing the paid row, check the selected model's rates and your available credit in [OpenRouter](https://openrouter.ai/). The cost varies with the model and how much work each message requires.
+
+Pick the model in **Settings → Agent & Voice** for new conversations, or in one conversation before its first message. **Global** uses your Settings choice. **Save as default · your OpenRouter credits for new messages** applies the paid choice to new conversations. To stop using that choice for future conversations, select a model your plan includes in Settings. Choose the paid row again after replacing the access key that connects Rebel to your OpenRouter account. For a conversation that already has messages and its own Working choice, start a new conversation and pick the model there.
+
+If Rebel starts a separate reply after you answer its question or approve a tool, it uses your plan when available. The picker names the plan model when Rebel knows which one it can use. An answer or approval that Rebel handles within a response already in progress stays part of that response. Automations (scheduled work), background work and automatic retries don't use this permission.
 
 ## Backup connections
 
