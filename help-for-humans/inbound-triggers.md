@@ -57,6 +57,7 @@ The panel shows the current status: connected and monitoring, number of mentions
 - **Conversations appear in the sidebar** — Each triggered conversation shows a clean summary of the Slack message that started it.
 - **Your full toolkit is available** — Rebel responds with access to all your connected tools and files, just like a regular conversation.
 - **Colleagues can ask too** — When someone else in your workspace asks Rebel in a thread, look-ups run straight away, anything else is checked against your Safety Rules, and Rebel's answer in the thread always waits for your OK: see [When a colleague asks in Slack](library://rebel-system/help-for-humans/permissions.md#when-a-colleague-asks-in-slack).
+- **You can say how Rebel answers** — Type it in **How Rebel should answer**, on the Slack card in Settings: see [What Rebel does in your threads](library://rebel-system/help-for-humans/talking-to-rebel-from-slack.md#what-rebel-does-in-your-threads).
 
 
 ## Troubleshooting

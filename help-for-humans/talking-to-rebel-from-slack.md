@@ -17,6 +17,8 @@ Rebel replies in the thread where you mentioned it. If your setup uses Rebel Clo
 
 ## What Rebel does in your threads
 
+To guide how Rebel replies in Slack, to you or your colleagues, open the Slack card in Settings and type in **How Rebel should answer**. For example, “Lead with the answer and keep it to two sentences” or “Ask before sharing numbers that aren’t public.” Settings saves automatically after you pause typing, when you close Settings or when you quit Rebel. Your words can change how Rebel writes, or have it ask first or leave something out. Colleagues don’t see the box, and Rebel is told not to repeat what’s in it. When something needs your approval, such as sending an email, Rebel still asks you first. Clear the box to go back to the usual replies.
+
 When you mention Rebel, it reads the message you sent and the relevant thread context so it can answer sensibly. It may use your connected tools, if they are available, to help with the request.
 
 Good uses:
