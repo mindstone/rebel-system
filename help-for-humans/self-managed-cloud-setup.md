@@ -298,7 +298,7 @@ Rebel keeps your previous cloud after the switch, in case anything didn't make t
 
 ### What happens to paired mobile devices if I rebuild my cloud?
 
-They'll need to be re-paired — the server URL and token change. Scan the new QR code from **Cloud Sync → Continue on mobile** on each device. The same can be true after you use **Reconnect this computer** to fix a key mismatch.
+They'll need to be re-paired — the server URL and token change. Scan the new QR code from **Use Rebel on your other devices** in **Settings → Workspace** by choosing **Show code and link** on each device. The same can be true after you use **Reconnect this computer** to fix a key mismatch.
 
 ### Where can I see what Rebel is doing on my Fly account?
 

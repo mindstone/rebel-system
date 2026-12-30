@@ -74,7 +74,7 @@ When your cloud already runs on your own server and you move it to another, Rebe
 
 Once setup is ready, Rebel pauses your old cloud to copy and check your data. You can keep chatting on this computer. Keep Rebel open during the move. If you reopen Rebel while setup is still waiting for repair, the move card returns to that stop. If a check fails after the old cloud has paused, Rebel tries to undo the move and start the old cloud again. The card tells you if Rebel can't confirm it's running again.
 
-After the move, **pair your phone again** so it can reach the new address. Choose **Pair phone** on the move card. You can also find the pairing code under **Continue on mobile** in **Settings → Workspace → Cloud sync**.
+After the move, **pair your phone again** so it can reach the new address. Choose **Pair phone** on the move card. You can also find the pairing code under **Use Rebel on your other devices** in **Settings → Workspace** by choosing **Show code and link**.
 
 ### Starting from Mindstone Cloud
 
