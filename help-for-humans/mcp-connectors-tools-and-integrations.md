@@ -1,6 +1,6 @@
 ---
 description: "Overview of Model Context Protocol (MCP) tools and external knowledge sources, including built-in connectors, community connectors, smart tool management, and manual configuration"
-last_updated: "2026-12-26"
+last_updated: "2026-12-30"
 ---
 
 # MCPs, Tools & External Knowledge Sources
@@ -54,7 +54,7 @@ The catalog includes 90+ integrations across several categories. To see the full
 - [Microsoft 365](library://rebel-system/help-for-humans/connectors/microsoft-365.md) – Outlook, Calendar, OneDrive, Teams
 - [Email (iCloud, Yahoo & Custom IMAP)](library://rebel-system/help-for-humans/connectors/email.md) – Search, read, send, and manage iCloud, Yahoo, or any IMAP/SMTP email
 - [Alibaba Mail](library://rebel-system/help-for-humans/connectors/alibaba-mail.md) – Search, read, send, and manage Alibaba Mail business and @aliyun.com email
-- [HubSpot](library://rebel-system/help-for-humans/connectors/hubspot.md) – CRM, contacts, deals, tickets (free accounts: read-only)
+- [HubSpot](library://rebel-system/help-for-humans/connectors/hubspot.md) – CRM, contacts, deals, tickets (access depends on your HubSpot plan and permissions)
 - [Salesforce](library://rebel-system/help-for-humans/connectors/salesforce.md) – CRM queries and record management
 - [Zendesk](library://rebel-system/help-for-humans/connectors/zendesk.md) – Support tickets, views, macros, and Help Center (Beta; needs a Zendesk admin to set up)
 - [Figma](library://rebel-system/help-for-humans/connectors/figma.md) – Design files, components, variables, and screenshots via official Desktop MCP

@@ -1,6 +1,6 @@
 ---
 description: "Connect HubSpot CRM to search contacts, companies, deals, tickets, products, forms, conversations, Knowledge Base articles, and more"
-last_updated: "2026-12-26"
+last_updated: "2026-12-30"
 ---
 
 # HubSpot
@@ -47,7 +47,7 @@ Access your full HubSpot CRM: search and manage contacts, companies, deals, tick
 
 **More than one HubSpot account?** Add the next one from the same place and choose that account when HubSpot asks. Both stay connected, even if they share a sign-in email. Rebel labels each with HubSpot's name for the account or its account number, so check the label when you approve something.
 
-> **Free HubSpot accounts**: Rebel automatically enables read-only mode for free accounts. To create or update records, upgrade to a paid HubSpot plan.
+> **Access level**: Choose read-only or full access in Rebel. HubSpot offers the same available permissions when you connect either mode. You can skip new optional permissions, and Rebel keeps read-only connections read-only. Reconnect once if your older connection lacks newly available permissions.
 
 > **Marketing features**: Analytics and marketing email tools require Marketing Hub Professional or Enterprise. They'll show a clear error on accounts without this subscription.
 
