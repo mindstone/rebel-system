@@ -1659,9 +1659,9 @@ What's new in Rebel. We ship fast, so there's always something.
 
 ### Highlights
 
-- **Meeting recaps for everyone who came** — After a meeting Rebel's notetaker joined, Rebel drafts a recap email for each person it saw there: the outcome, what's theirs and what's still open, under a picture of the meeting map. They wait in Needs you; read them, change anything, then send from your own mailbox. Nobody who skipped the meeting gets one, which is either kind or pointed.
+- **Meeting recaps for everyone who came** — After a meeting Rebel's notetaker joined, Rebel drafts a recap email for each person it saw there: the outcome, what's theirs and what's still open, under a picture of the meeting map. They wait in Needs you; read them, change anything, then send from your own mailbox. Nobody who skipped the meeting gets one, which is either kind or pointed. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261215-meeting-recaps-for-everyone-who-came.mp4)
 
-- **Answers with their workings** — After research or work with files, Rebel ends its answer with a summary card; choose “See the work” to inspect the files read and actions taken. The same on your computer, web and phone—one less mystery. Stop an answer and it now says “Interrupted” instead of “Done”. Credit where it's due.
+- **Answers with their workings** — After research or work with files, Rebel ends its answer with a summary card; choose “See the work” to inspect the files read and actions taken. The same on your computer, web and phone—one less mystery. Stop an answer and it now says “Interrupted” instead of “Done”. Credit where it's due. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261215-answers-with-their-workings.mp4)
 
 - **A board for every shared Space** — Post updates, pictures and files where everyone and their Rebels can read them. Keep replies in a thread, catch up with your Rebel's summaries, or take a post into a new conversation. The meeting about the update can remain cancelled. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261130-a-board-for-every-shared-space.mp4)
 
