@@ -1907,7 +1907,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - **A closer look** — Open an image and pinch, Ctrl+scroll or use + and − to zoom. Fit takes you back. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261125-zoom-into-images.mp4)
 
-- **A first conversation that ends with a plan** — Setup now leads straight into Getting started, where Rebel asks what you doubt it can do, helps you pick one experiment worth a few weeks, and agrees a weekly plan with you. With a calendar linked, the plan's sessions go in it, and they stay in step when you change the plan. The plan sits in the top bar; click it to see or change it.
+- **A first conversation that ends with a plan** — Setup now leads straight into Getting started, where Rebel asks what you doubt it can do, helps you pick one experiment worth a few weeks, and agrees a weekly plan with you. With a calendar linked, the plan's sessions go in it, and they stay in step when you change the plan. The plan sits in the top bar; click it to see or change it. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261123-a-first-conversation-with-a-plan.mp4)
 
 - **Skills learn from finished work** — When Rebel finishes a file or draft for a skill, choose “Good as it is” or “Teach” to show it what good looks like. You can review your saved examples before replacing one, and each skill shows how it grows, up to “Exceptional”, which only you can approve with “Sign off”. Automation results in Actions now open the conversation that made them. Skills, it turns out, improve with experience too. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261123-skills-learn-from-finished-work.mp4)
 
