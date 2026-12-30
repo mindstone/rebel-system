@@ -36,6 +36,8 @@ In **Settings → Agent & Voice**, **AI for everyday work** shows sign-ins, plan
 
 A Mindstone plan is **in use** when its row in **Settings → Agent & Voice** says **In use**; having a subscription alone is not enough. While it is in use, Rebel can cover paid models from your other accounts and API keys with your plan's allowance, then use their own paid connection when the allowance runs out. Models supplied by the plan use its allowance. Local services stay on your computer, work that runs through your ChatGPT subscription uses your ChatGPT allowance, and company-managed models stay company-paid. An organisation's OpenRouter connection isn't used while the plan is in use.
 
+If the Working model picker says **Uses your OpenRouter credits**, choosing that row lets Rebel use those credits for that model when you send a message and no connected subscription serves the model. Pick it in **Settings → Agent & Voice** for new conversations, or in one conversation before its first message. **Save as default** applies the paid choice to new conversations when it names your credits. Choose the paid row again after changing the connected key. For a conversation that already has messages and its own Working choice, start a new conversation and pick the model there. Automations, background work and automatic retries don't use this permission.
+
 ## Backup connections
 
 In **[Settings → Agent & Voice](rebel://settings/agents#backupConnections)**, choose **Use as Backup** for an account, then put your Backups in the order you want Rebel to try them. If your main account is busy or hits its limit, Rebel automatically switches to the next Backup. There is one Backup list in the everyday card; the separate keys card has none.
