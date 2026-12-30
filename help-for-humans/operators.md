@@ -80,7 +80,7 @@ From the Operators panel you can **rename** an Operator (display name), **duplic
 
 You can also just ask Rebel: it can create, activate, edit and remove Operators, and tidy up duplicates. When Rebel removes one, it moves the Operator's folder to your computer's Trash, so you can restore it; Remove in the panel deletes the file. In a Space synced from Google Drive or another shared store, the deletion reaches everyone once you import the deleted Operator file in Settings, Spaces. Each change asks first if your permission settings say it should.
 
-To start an Action with a Role straight away, pick it under **Who does this** and choose **Start**. See [Rebel Actions](library://rebel-system/help-for-humans/actions.md#to-execute-a-task).
+To start an Action with a Role straight away, turn on its **Can act** switch, pick it under **Who does this** and choose **Start**. See [Rebel Actions](library://rebel-system/help-for-humans/actions.md#to-execute-a-task).
 
 An Operator can also do work on its own, on a schedule: give it an automation and it becomes that automation's Role. Its card then shows up to three of its **Automations**; open one to see what each run found, or choose **See all** when there are more. On the Role’s page, choose **See runs** in **Automations** to see all its runs together. See [Automations that work for a Role](library://rebel-system/help-for-humans/automations.md#automations-that-work-for-a-role).
 
