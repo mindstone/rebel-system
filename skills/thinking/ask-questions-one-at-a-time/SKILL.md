@@ -9,7 +9,7 @@ dependencies: []
 
 # Ask Questions One at a Time
 
-**Preferred tool: `AskUserQuestion`** — when you need information from the user, use this built-in tool to present structured multiple-choice questions. It renders clickable option cards inline in the conversation that the user can answer with a single tap — much faster and easier than typing. Supports 1-4 questions per batch, 2-4 options each, with an automatic "Something else" free-text option. Use it for clarification, preferences, decisions, or any structured input.
+**Preferred tool: `AskUserQuestion`** — when you need information from the user, use this built-in tool to present structured multiple-choice questions. It renders clickable option cards inline in the conversation that the user can answer with a single tap — much faster and easier than typing. Supports 1-4 questions per batch, 2-4 options each; the card also takes typed answers. Use it for clarification, preferences, decisions, or any structured input.
 
 When gathering information from users:
 
