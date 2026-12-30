@@ -5,31 +5,36 @@ last_updated: "2026-12-30"
 
 # HubSpot
 
-Access your full HubSpot CRM: search and manage contacts, companies, deals, tickets, products, forms, and conversations. Log calls and meetings. View marketing email stats and website analytics. Create and manage Knowledge Base articles.
+Access your full HubSpot CRM: search and manage contacts, companies, deals, tickets, products, forms, and conversations. Log calls and meetings. View marketing email stats and website analytics. Read and search Knowledge Base articles.
 
 
 ## What You Can Do
 
 **CRM Data**
 - **Search** contacts, companies, deals, tickets, tasks, products, and line items
-- **Read** detailed records, associations, and engagement history
+- **Read** detailed records, associations, engagement history and how a record’s fields changed
 - **Create** and **update** records across all object types
 - **Log** calls and meetings linked to contacts and deals
 - **Trace** line items back to their deals, so revenue details don't wander off unsupervised
 
-**Conversations Inbox**
-- **Read** HubSpot Conversations Inbox threads
-- **Review** customer messages alongside the CRM records they relate to
+**Support conversations**
+- **Read** Inbox and Help Desk threads alongside related CRM records
+- **Reply** by email in a conversation in your HubSpot Inbox
+- **Add private notes** to the Inbox thread or its associated Help Desk ticket
+- **Manage** supported conversation status and assignments
+- Help Desk replies require Service Hub Professional or Enterprise and the signed-in person’s Service or Sales access. We haven’t yet seen a Help Desk reply go through on an account with that plan. If HubSpot denies permission to send a reply, Rebel shows the unsent draft to copy and offers the associated ticket link when available.
 
 **Knowledge Base (requires Service Hub Professional or Enterprise)**
 - **Browse** your Knowledge Bases to see what's published and what's in draft
 - **Search** articles by keyword or phrase
 - **Read** the full content of any article
 
-**Marketing (requires Marketing Hub)**
+**Marketing (availability depends on your HubSpot plan and permissions)**
 - **Forms**: View form configurations and recent submissions
 - **Analytics**: Get website traffic reports by source, location, or campaign
 - **Email stats**: Review marketing email performance (opens, clicks, bounces)
+- **Email drafts**: Draft and edit unsent marketing emails
+- **List campaigns**: Ask Rebel to send a campaign you’ve reviewed to the lists you choose, if your HubSpot plan and permissions allow it. Paid campaign delivery has yet to be verified.
 
 **Sales Operations**
 - **Products**: Manage your product catalog (name, SKU, pricing)
@@ -49,7 +54,7 @@ Access your full HubSpot CRM: search and manage contacts, companies, deals, tick
 
 > **Access level**: Choose read-only or full access in Rebel. HubSpot offers the same available permissions when you connect either mode. You can skip new optional permissions, and Rebel keeps read-only connections read-only. Reconnect once if your older connection lacks newly available permissions.
 
-> **Marketing features**: Analytics and marketing email tools require Marketing Hub Professional or Enterprise. They'll show a clear error on accounts without this subscription.
+> **Marketing features**: Some capabilities require a paid Marketing Hub plan. HubSpot may permit draft work on accounts that cannot send campaigns.
 
 > **Knowledge Base features**: Knowledge Base tools require Service Hub Professional or Enterprise. If your account doesn't include this, you'll see a clear message explaining what's needed.
 
@@ -66,7 +71,7 @@ Access your full HubSpot CRM: search and manage contacts, companies, deals, tick
 
 ## Troubleshooting
 
-- If HubSpot denies access to a capability (**support tickets** is the common one), reconnecting won't add it — a HubSpot administrator needs to enable that access, or your HubSpot plan may need to include it. Everything else stays connected and working.
+- If HubSpot denies an action, check whether you granted the relevant permission during setup. An older connection may need one reconnect if that permission is now available. If it is already granted, check your account plan and ask your administrator whether the signed-in user and app have access to that action.
 
 
 ## See Also
