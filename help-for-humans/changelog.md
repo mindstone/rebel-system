@@ -1989,7 +1989,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - Edit the cards and ideas on live boards, mind maps, grids and graphs from your phone. If a change can't be saved, it stays on screen so you can try again.
 
-- The conversation menu is now seven plain choices. Share… says it makes a link other people can open, Export holds both ways to copy or save the text, and View says which view you are using. Everything else is one click away under Organise or Help.
+- The conversation menu is now seven plain choices. Share… says it makes a link other people can open, Export holds both ways to copy or save the text, and View says which view you are using. Everything else is one click away under Organise or Help. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261125-clearer-conversation-menu.mp4)
 
 - Edit meeting board notes from your phone or browser. With Rebel running on your computer, you can also choose a board type, share it or show it in the call. Less reaching for the laptop. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261125-meeting-board-owner-notes.mp4)
 
