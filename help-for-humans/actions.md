@@ -62,7 +62,7 @@ When Rebel is less sure something needs you, it suggests it instead of adding it
 
 On your phone or the web, you can add or dismiss suggestions from your connected computer, and see when one may be the same as an Action you already have. If Rebel loses the connection before it can confirm a change, check your Actions list before trying again.
 
-Changed your mind? A suggestion you dismissed stays under **Earlier suggestions** in your Active list for 30 days. **Use this suggestion** puts it back in Suggested.
+Changed your mind? A suggestion you dismissed waits in **Dismissed** for 30 days. **Use this suggestion** puts it back in Suggested.
 
 If a suggestion says **May be the same as** another Action, click the name to open that Action. If they aren't the same, choose **Not the same**: Rebel remembers your answer and stops linking the two.
 
