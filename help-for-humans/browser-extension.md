@@ -1,6 +1,6 @@
 ---
 description: "What Your Browser is, how to install it, what it can see, and what to try when the pairing flow gets temperamental."
-last_updated: "2026-12-28"
+last_updated: "2026-12-30"
 ---
 
 # Your Browser
@@ -18,14 +18,14 @@ Rebel works in tabs it opens inside your browser, grouped under **Rebel** at the
 - Wait for a page to load, and tell you what changed after each step.
 - Take a screenshot of one of its tabs. If you're using that browser window at the time, Rebel reads the page's text instead, so it never switches tabs under you. It can take the picture once you've moved to another window.
 
-When it needs you, for example to sign in, it asks in the conversation and waits until you choose **Done** there. If you click or type in one of its tabs while it works, it waits until you stop and reads the page again before carrying on.
+When it needs you, for example to sign in, it asks in the conversation and waits until you choose **Done** there. If a menu only opens under your mouse, or a drop-down stays open over another field, Rebel finishes what else it can and tells you which control needs your help. Follow the requested steps, then choose **Done** so Rebel can read the page and carry on. If you click or type in one of its tabs while it works, it waits until you stop and reads the page again before carrying on.
 
 Loading the extension gives Rebel access to all websites, so it doesn't ask site by site. Your [Safety Rules](rebel://settings/safety#safetyRules) still decide what it may do on each one. If you limit Rebel's site access in your browser's extension settings, your browser asks you when Rebel needs a site, and you can allow it there.
 
 ### What it can't do
 
 - A few sites only respond to typing and clicks made by a person. On those, Rebel tells you which step to do yourself, or you can use **Rebel's Browser**.
-- Some controls still beat it: menus that only open under your mouse, drawing areas, some boards while their tab is in the background, and drags where the card and its new spot don't fit on screen together.
+- Some controls still beat it: drawing areas, some boards while their tab is in the background, and drags where the card and its new spot don't fit on screen together.
 - It can't read records of the page's behind-the-scenes activity or errors, save pages as PDFs, or upload files from your computer. **Rebel's Browser** can save PDFs and upload files.
 
 Rebel only acts in your browser when a task needs it.
