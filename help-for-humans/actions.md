@@ -26,7 +26,7 @@ On your computer, **List** also has a button that opens the **Scratchpad** for q
 
 On your computer, Base shows what needs you and what Rebel is working on. Switch views at the top:
 
-- **Town**: a small drawn town. Each [Space](library://rebel-system/help-for-humans/spaces.md) is a neighbourhood and each Role is a house. Whoever needs you stands outside. Press them to open what they're waiting for. To go back out, press **Escape** or the button at the top.
+- **Town**: a small drawn town. Each [Space](library://rebel-system/help-for-humans/spaces.md) is a neighbourhood and each Role is a house. Whoever needs you stands outside. Press them to open what they're waiting for. To go back out, press **Escape** or the button at the top. The filter button beside **List** shows one project: houses with nothing in it turn grey. **More filters** has Role, Space, Status, Due, Priority, Label and From. The cross shows everything again.
 - **Squadron**: [your Roles](library://rebel-system/help-for-humans/operators.md), and where you add new ones.
 - **List**: your Actions, drafts and updates, with filters, a board and what's done. The rest of this page is about List.
 
