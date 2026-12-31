@@ -12,13 +12,19 @@ What's new in Rebel. We ship fast, so there's always something.
 
 ### Improvements
 
+- If an automation’s latest scheduled run on this computer missed work because a connector needed sign-in, the bell links to what happened. When that run leaves History, the link opens the automation.
+
+- Automation History now shows one current wait for repeated unfinished work, with earlier runs tucked into their own days.
+
+- Meeting preparation uses names and email addresses verified against your meeting records and linked transcripts, while respecting the folders you have blocked Rebel from reading.
+
 - The town in Base has a filter. Pick a project and the houses with nothing in it go grey, so you can see where the work is. Role, due date and the rest are under **More filters**. The grey houses aren't sulking; the cross brings them back.
 
 - **Find your Private conversations by what was said** — Search now looks inside your Private conversations too, so forgetting the title no longer means losing the chat. Only you can search them: Rebel's own searches, in chats and automations, still leave them out.
 
 - The number on Base now counts only what needs you now: a question, an approval, or a high-priority Action that's due. Your other open Actions are still in List, and drafts ready to send have their own number there. The town's signs no longer say what "can wait". Nobody had actually checked.
 
-- Overlapping conversation list visits on phone and web now share the same refresh when they need the same list.
+- On phone and web, opening your conversation list from two places at once now loads it once instead of twice.
 
 - Reply to HubSpot Inbox emails, leave private notes and see how record fields changed. Already connected? Reconnect HubSpot once if replies aren’t yet available. Help Desk replies need Service Hub Professional or Enterprise and Service or Sales access. We haven’t yet seen one go through on that plan. If HubSpot denies permission to send, Rebel gives you the text back, unsent.
 
@@ -27,6 +33,36 @@ What's new in Rebel. We ship fast, so there's always something.
 - When you pick a Role for an Action, you can now see its nearest goal on your computer, phone and the web. A little context before handing over the work.
 
 ### Fixes
+
+- Voice messages work again if you chose a less common language, such as Punjabi or Khmer. OpenAI and OpenRouter were refusing the whole recording.
+
+- Live calls are better at writing in the language you chose. Choose Urdu and your words now appear in Urdu, not in Hindi letters.
+
+- Words you dictate on the web are no longer lost when a save conflict stops them being sent. They wait in the message box.
+
+- **Long replies no longer plan their ending on every step.** While a reply was still running, Rebel kept working out the summary that belongs at the end, then threw it away. Now it waits until there's an ending to write.
+
+- On a model running on your own computer, your message now goes first. Rebel's own small jobs step aside until you have your answer, as they should have all along.
+
+- **Long replies that read a lot of team files stay lighter.** To name the shared files behind an answer, Rebel went back over every file it had read each time it took another step. Now it looks at each one once.
+
+- Changing a saved App no longer produces an error just because the App is closed.
+
+- **Text that looks like Rebel's own bookkeeping now shows as you wrote it.** Mention something like `__CODE_BLOCK_0__` next to a bit of code and you'll read exactly that, not the word "undefined". A rare one, but your words are your words.
+
+- **Voice says what actually went wrong.** In the browser, a missing or blocked microphone now gets named, with what to do about it, and in a conversation the message leaves once you send something. On your computer, a firewall no longer gets blamed on your voice provider, a billing or usage limit is named, and a failed voice download during setup says why.
+
+- Saving Actions with a deadline from chat no longer fails over a time zone nobody asked you about. And if someone is waiting on you, Rebel now puts their name in the title, where you can't miss it.
+
+- Role settings and Instructions now save together when they change different parts of the file. If you keep the external version after a conflict, Undo brings back your typing while the editor is open.
+
+- Rename a Space and your Actions filter follows it, with the same Actions under the new name. On your phone, open an Action or expand a finished Action’s Activity to see its Space.
+
+- Start typing the moment you click a conversation. Your words now go to the one you clicked, after any draft you had saved there, even while it is still opening. They used to stay behind or vanish.
+
+- Rebel no longer gives an Action a deadline nobody set. Dates people state still count, and Actions without one stay easy to find. Invented urgency was never our best work.
+
+- Cloud replies catch up in the conversation you left open when your computer wakes.
 
 - **Long replies stay lighter as they grow.** Each time a running reply redrew, Rebel worked out its whole progress again from the first step, even when nothing had changed. Now it only does that when there's something new to show.
 
@@ -113,6 +149,10 @@ What's new in Rebel. We ship fast, so there's always something.
 - If Rebel thinks a lower-risk automation step needs your approval but can’t point to the rule, the step runs and leaves you a note.
 
 - Teammates’ new posts appear automatically while you read a Space board. When you send a post, the ones you haven’t read stay marked as new. You can also send a picture on its own, in a post or reply.
+
+- When you answer a question while Rebel is still working, only what you picked or typed counts as your say-so. Options you didn't choose, and text Rebel quoted back at you, are no longer mistaken for your instructions.
+
+- Actions that need a safety check start sooner: Rebel no longer makes an extra guess about whether you asked before checking your Safety Rules. Long instructions no longer leave higher-risk actions held without being read.
 
 ## v0.4.115 — Dec 30, 2026
 
