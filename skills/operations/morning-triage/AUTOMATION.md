@@ -90,8 +90,16 @@ For past meeting items (relevantDate past, meeting-action category):
 For items with Linear/GitHub/Asana references:
 - Check tool status (closed/merged/completed → archive)
 
-### 5. Summary
-Log: N new items created, M items enriched, K items archived. Be brief.
+### 5. Put what hangs together under one Decision
+
+Reread the open Actions, including the ones the person typed. The rules for Decisions and links are in the description of `rebel_inbox_add`; apply them here to what was filed without them:
+
+- An Action that can't go on until an open Decision or Action is settled, and isn't linked yet: link it with `rebel_inbox_update` and `waitsOnId`.
+- Two or more open Actions that wait on the same choice, with no open Decision for it: file that Decision with `answers`, using this automation's `source`, then link them to it.
+- Never file a choice the person has already made or turned down, and never make one up to group Actions that only share a subject. Most mornings there is nothing to file here.
+
+### 6. Summary
+Log: N new items created, M items enriched, K items archived, L items linked. Be brief.
 
 ## Rules
 - **If a source fails, process the others and say what you skipped.** If reading the inbox or calendar returned an error and no backup read it, also end with the `Incomplete:` line naming it. If there is no tool for one, it isn't connected: say so, without that line.
