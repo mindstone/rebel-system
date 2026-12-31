@@ -24,7 +24,7 @@ The project's open Actions go into your Actions list as the file is saved, each 
 
 Choose **Open project** in the same places to see your projects, then pick one to open it. You can also open the file from Library. If you have none yet, the list says **No projects yet.**
 
-If a project was renamed, moved or removed since you last opened it, Rebel says so and offers **Open Library**, where you can find the file. If there is more than one copy of a project, Rebel asks you to check the files in Library.
+If you follow a link to a project and Rebel finishes looking through your Spaces without finding it, it tells you and offers **Open Library**, the place where all your files are. If the same project is in more than one file, Rebel asks you to check those files in Library.
 
 ## How a project looks
 
