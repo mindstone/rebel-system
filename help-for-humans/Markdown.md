@@ -128,12 +128,12 @@ You can add images to a Markdown file in a few ways:
 
 ### Write-conflict detection
 
-If Rebel or another device edits a file you currently have open, you'll see a **conflict notice** banner at the top of the editor:
+Rebel saves both edits when it can combine them safely. If edits overlap, for example when two people change the same line in different ways, you'll see a **conflict notice** banner at the top of the editor.
 
 - The banner explains that the file was changed elsewhere
-- You'll be given two options: **Keep my version** (your edits win, the incoming change is discarded) or **Keep external version** (**Keep Rebel's version** when Rebel made the change; the incoming change wins, your unsaved edits are dropped)
+- When a choice is needed, **Keep my version** chooses your draft for the conflict. **Keep external version** uses the other version. When Rebel made the change, this is labelled **Keep Rebel's version**.
 
-This keeps you in control when cloud sync or an agent update touches something you are working on. Choose the option that fits — no work is silently overwritten.
+This keeps you in control when cloud sync or an agent update touches something you are working on. Choosing the external version shows it in the editor. Before closing the editor, **Undo** can recover your replaced draft.
 
 
 ## Appendix: Detailed Syntax Examples
