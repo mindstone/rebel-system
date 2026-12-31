@@ -239,7 +239,7 @@ If they want changes, update the plan; otherwise proceed to Phase 3.
 > e. **Tool annotations match reality** — any tool that runs a subprocess, shells out, executes AppleScript, or triggers a host-visible side effect must set `destructiveHint: true`, regardless of what the underlying binary "usually" does.
 > f. **CLI flag semantics honoured** — when a tool wraps a binary, its flags are used as documented (e.g. `--input-path` / `--input-file` expects a filesystem path, not raw text).
 > g. **Tests import real schemas from `src/`** — test files must not redefine `z.object(...)` inline; parallel copies silently diverge from the implementation.
-> h. **Scan source and tests** for `mindstone`, `rebel` and `nspr`. Remove each match unless a second AI model from a different company than the author’s finds it harmless and the review records the model and its reason. Review bridge code and its callers like other connector code. Any secret scan match blocks publication. Docs can reference the source org in PR metadata only.
+> h. **Scan source and tests** for `mindstone`, `rebel` and `nspr`. Remove each match unless a second AI model from a different company than the author’s finds it harmless and the review records the model and its reason. Review bridge code and its callers like other connector code. Any uncleared secret scan match blocks publication. Docs can reference the source org in PR metadata only.
 >
 > ### Required Output
 > - Confidence (0-100%)
