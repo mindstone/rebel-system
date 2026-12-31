@@ -108,7 +108,7 @@ To check how a scheduled task went, open [Automations](rebel://automations) and 
 
 On desktop Home, **Act on** shows how many approvals are waiting and how long the oldest has waited, with **Review** to open the Notifications drawer.
 
-**Ready to go.** On your computer, open Base's **List**, then choose **Ready to go** to find drafts Rebel has ready for you. Each ready draft counts once, including a draft linked to an Action. The line at the top of Base includes this count, for example **2 due · 1 ready to go**. An Action with a question or approval still appears under **Needs you** while its draft is ready. On the web and your phone, choose **Drafts** in the **Ready to go** section after the items that need you. While a meeting recap Action is open, its drafts wait on the Action itself.
+**Ready to go.** On your computer, open Base's **List**, then choose **Ready to go** to find drafts Rebel has ready for you. Each ready draft counts once, including a draft linked to an Action. An Action with a question or approval still appears under **Needs you** while its draft is ready. On the web and your phone, choose **Drafts** in the **Ready to go** section after the items that need you. While a meeting recap Action is open, its drafts wait on the Action itself.
 
 On your computer, **Ready to go** opens the first conversation draft when one is available. You can see where it will go beside **Send** when Rebel knows the destination. Close the draft to see the list, then select any row to open it. The rows show where each draft will go and when it was written, where known. **Search** in **Ready to go** finds drafts as well as Actions.
 
