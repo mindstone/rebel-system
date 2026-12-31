@@ -30,7 +30,7 @@ On your computer, Base shows what needs you and what Rebel is working on. Switch
 - **Squadron**: [your Roles](library://rebel-system/help-for-humans/operators.md), and where you add new ones.
 - **List**: your Actions, drafts and updates, with filters, a board and what's done. The rest of this page is about List.
 
-Base opens on Town the first time, then on the view you used last. The number on Base counts what needs you now: questions and approvals Rebel is waiting on, and high-priority Actions that are due and still to do. Your other open Actions are in **List**, where drafts ready to send have their own number. An automation run that failed is under **Automations**. If Rebel couldn't check everything, the number counts what it does know, and Base says at the top that something may be missing.
+Base opens on Town the first time, then on the view you used last. The number on Base counts what needs you now: questions and approvals Rebel is waiting on, questions written on an Action, and high-priority Actions that are due and still to do. Your other open Actions are in **List**, where drafts ready to send have their own number. An automation run that failed is under **Automations**. If Rebel couldn't check everything, the number counts what it does know, and Base says at the top that something may be missing. The **Actions** tab on your phone and the web shows the same number, or a dot while Rebel can't confirm it.
 
 
 ## Adding Items
