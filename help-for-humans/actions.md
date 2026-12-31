@@ -205,7 +205,7 @@ When you execute or archive an item, it moves immediately with a smooth animatio
 
 Your Active list groups items by **Today**, **This Week**, **Future date**, and **Someday** — so when you'll get to something is baked into where it sits.
 
-When Rebel finds a new Action in your email, chats or meetings and no deadline was stated, it gives it one: two days if someone asked you for it, otherwise a week. Move it if that's wrong. Other Actions can stay undated, such as a meeting follow-up Rebel couldn't match to a calendar event. **Go through my Actions with Rebel** (at the top of Actions) can offer a date when there’s a reason for one, such as a date in the email.
+When Rebel finds a new Action in your email, chats or meetings, it keeps any deadline somebody stated. If nobody stated a deadline, the Action has no date until you give it one. If someone is waiting on you, the title says who. Preparation for a meeting is due when the meeting starts. **Go through my Actions with Rebel** (at the top of Actions) can offer a date when there’s a reason for one, such as a date in the email.
 
 **Ways to schedule:**
 - **Presets** — Click the schedule control on any item and pick **Today**, **Tomorrow**, **This Week**, or **Later**

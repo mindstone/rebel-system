@@ -271,7 +271,6 @@ If any space's decision is **ask**, file exactly one Action for this transcript 
 - `clarifyingQuestion`: one question asking whether to share it, naming each unsure space, for example "Share this summary with Product Team and Sales Team?".
 - `actions: [{type: "execute"}]`, so starting the Action shares the draft once the person has answered, and only to the spaces they said yes to.
 - `references: [{ kind: "workspace", path: "<workspace-relative path to the original>" }]`.
-- `dueBy` one week from now, as epoch milliseconds.
 - `source: { kind: "automation", automationId: "system-transcript-distribution", automationName: "Distribute Transcript to Spaces" }`.
 
 The person's approval is a later, explicit share: it goes through the normal write safety for each space, like any share they ask for.

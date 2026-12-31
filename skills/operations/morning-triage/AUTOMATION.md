@@ -28,7 +28,7 @@ Apply the Actions guidance to all activity loaded in step 1 since the last run, 
 
 For each existing Action (updates under For you to know need no enrichment):
 
-a. **Calendar match** — If the item relates to a meeting today, fill an unset `relevantDate` with today. For a meeting still ahead, fill an unset `dueBy` with the meeting's start time.
+a. **Calendar match** — Only for an item that prepares for a meeting still ahead: fill an unset `relevantDate` and an unset `dueBy` with the meeting's start time.
 
 b. **Missing tags** — If no tags but the topic is clear, add 1-3 relevant tags
 

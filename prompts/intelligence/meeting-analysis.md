@@ -159,8 +159,8 @@ For the user's actions, call rebel_inbox_add with:
 - priority: "p2"
 - category: "meeting-action"
 - clarifyingQuestion: A short, specific question asking the user what Rebel needs to know before acting. Focus on preferences, priorities, or missing context. Example: "Should I include enterprise pricing?" Include only when the user genuinely needs to decide something before you can act. Omit if the action is clear and self-contained. Never ask about the tone or wording of a draft: the user adjusts those on the draft.
-- relevantDate: Epoch ms — the date when this item is most relevant/time-sensitive. For meeting follow-ups: set to the next business day after the meeting (the natural "act on it" day). For event-related items: the event date. Items surface in Today when relevantDate is today. Items are auto-archived when relevantDate is 3+ days in the past without action signals.
-- dueBy: Epoch ms — target completion date. Set when evidence exists: for follow-up emails, 48h after meeting; for prep tasks, before the next related meeting; for items with explicit deadlines mentioned in the meeting, use that date. If no deadline is stated or inferable, omit — a missing dueBy is better than a guessed one.
+- relevantDate: Epoch ms — the start of an upcoming event this item prepares for. Omit it for anything else, including meeting follow-ups. Items surface in Today when relevantDate is today. Items are auto-archived when relevantDate is 3+ days in the past without action signals.
+- dueBy: Epoch ms — a deadline stated in the meeting or, for prep, the related meeting's start time. Otherwise, omit it.
 
 For each update ([UPDATES]), call rebel_inbox_add with:
 - kind: "update"
