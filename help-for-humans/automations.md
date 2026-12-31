@@ -192,6 +192,8 @@ A recurring automation can build on a note left by its previous run, including w
 
 If Rebel sends a notification about a run to your computer, click it to open that run in **Automations → History**. When the run left items in Base's **List**, choose one under **Left in Base** to open it. If you already finished the item and it’s still in **List** under **Done**, the link opens its record there.
 
+If the bell reports a missed scheduled run that needed a connector sign-in, choose **View History** to open the run, then **Connectors** to check the connection. If that run has left History, Rebel opens the automation.
+
 From the Automations area, you can:
 
 - open the finished conversation

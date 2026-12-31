@@ -104,7 +104,7 @@ On desktop, the web and your phone, use the **List / Board** switch to choose ho
 
 **The overview (desktop).** Base's **List** opens on an overview: **Act on** on one side, **For you to know** on the other, and **Done today** underneath. **All** on either side opens that list with the sidebar; **Overview** in the sidebar brings you back. **For you to know** holds updates Rebel thinks are worth your while, under **FYI** and **Worth a look**. Read one? **Archive** it. **Worth a look** can also list **Improve a skill** suggestions, the same ones Home shows: choose **Rate its last result**, **It works well** to sign the skill off, or **Hide suggestion** (the X) to clear it from both places. You can also **Archive** an update while it's open, and the **Archived** notice offers **Undo** to bring it back. Archived updates wait in **Done**: turn on **Include For you to know** there to see them, with **Restore** to bring one back.
 
-To check how a scheduled task went, open [Automations](rebel://automations) and choose **Runs**. The run can show what went wrong, what Rebel reported when it finished, and what you can do next.
+To check how a scheduled task went, open [Automations](rebel://automations) and choose **History**. The run can show what went wrong, what Rebel reported when it finished, and what you can do next. If a scheduled run on this computer left work unfinished and needed a connector sign-in, look for it under the Notifications bell.
 
 On desktop Home, **Act on** shows how many approvals are waiting and how long the oldest has waited, with **Review** to open the Notifications drawer.
 
