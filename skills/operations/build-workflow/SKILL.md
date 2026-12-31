@@ -42,8 +42,8 @@ Choose based on frequency and whether the user wants hands-on or fire-and-forget
    - **Repeatable, wants consistency** → create a skill
    - **Weekly+ recurring** → create a skill, then an automation
    - **Produces items for review** → skill + automation + explain Actions flow
-3. **Create the skill** (if needed). Follow [write-skill](../../documentation/write-skill/SKILL.md). Keep it focused on a single task.
-4. **Create the automation** (if needed). Follow [create-automation](../create-automation/SKILL.md). Confirm the saved schedule. For a repeating schedule, leave the optional **Run trial now** action in the save confirmation for the person to choose.
+3. **Create the skill** (if needed). Follow [write-skill](../../documentation/write-skill/SKILL.md). Keep it focused on a single task. When it is new and made for an automation, don't save it yet: it goes in with the automation in step 4.
+4. **Create the automation** (if needed). Follow [create-automation](../create-automation/SKILL.md). Send a new skill's text as `instructionsFile`, so one approval saves both, or neither. Confirm the saved schedule. For a repeating schedule, leave the optional **Run trial now** action in the save confirmation for the person to choose.
 5. **Explain the Actions flow** (if relevant). If the automation produces items for the user to review (e.g., client briefs, weekly summaries), explain that these will appear in their Actions. Point them to [Actions (help)](../../../help-for-humans/actions.md) if they're unfamiliar.
 6. **Confirm it's working.** Give the user a concrete way to verify: "You'll see [specific output] in your Actions by [time]. Check that it caught [specific thing] — if not, we can adjust."
 
@@ -61,6 +61,6 @@ Choose based on frequency and whether the user wants hands-on or fire-and-forget
 ## [IMPORTANT]
 
 - Match delivery mechanism to frequency — don't over-engineer one-off tasks into automations
-- Always create the skill first, then the automation that uses it
+- Write the skill first, then save it together with the automation that uses it
 - Setup ends with the save. Use the ordinary Run now tool only when the person separately and explicitly asks to run that automation now.
 - If the user's use case is vague, ask what success looks like before building anything

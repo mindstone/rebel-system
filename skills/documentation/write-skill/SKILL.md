@@ -247,7 +247,7 @@ Use exactly these section names in square brackets:
 - Human-facing tutorials/guides (not AI-facing skills) → `help-for-humans/` in the relevant space
 - **NEVER save to `rebel-system/`** — it is read-only and ships with the app. Writes will be blocked. To personalize built-in skills, use [customise-and-extend-skill](../system/customise-and-extend-skill/SKILL.md). Even if a directory already exists under `rebel-system/skills/`, save new skills to your own space instead.
 
-**Creating a new skill**:
+**Creating a new skill**: (one made for a new automation isn't saved here: it goes in with the automation, see [create-automation](../../operations/create-automation/SKILL.md))
 1. Create folder: `skills/<category>/<skill-name>/`
 2. Create `SKILL.md` inside with required frontmatter (`name`, `description`)
 3. Add optional subdirectories (`scripts/`, `references/`, `assets/`) as needed

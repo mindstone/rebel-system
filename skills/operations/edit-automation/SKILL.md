@@ -107,7 +107,7 @@ Each run receives only the skill file and `userInstructions`, never `description
 }
 ```
 
-When the task is written in the automation's own file (its `filePath`), change that file only through `instructionsFile` in the same update, never with file tools: a file tool saves before the person sees the approval, so Don't allow would leave the file changed. Read the file first and copy each `old_str` exactly. When the name changes, edit the file's title line too.
+When the task is written in the automation's own file (its `filePath`), and anything else about the automation changes too, change that file through `instructionsFile` in the same update: a file tool saves before the person sees the approval, so Don't allow would leave the file changed. When only the text of that file changes, edit the file itself. Read the file first and copy each `old_str` exactly. When the name changes, edit the file's title line too.
 ```json
 {
   "id": "<automation-id>",
@@ -140,7 +140,7 @@ Cloud runs 24/7 on the user's Rebel Cloud (timezone is captured automatically). 
 
 **User**: Pause this automation for now
 
-Use `rebel_automations_toggle`:
+Use `rebel_automations_toggle`. When something else changes too, send `enabled` with it in one `rebel_automations_update` instead:
 ```json
 {
   "id": "<automation-id>",
