@@ -45,6 +45,7 @@ Rebel does some work by itself, after a reply or later, such as estimating the h
 
 A few things to know:
 
+- **Your own search.** You can find a Private conversation by its title or its messages, like any other. Only you can search it.
 - **Conversation tools.** Rebel doesn't list, search, summarise or export Private conversations through its conversation tools in chats or automations. You can still ask Rebel to use a Private conversation in that chat itself.
 - **Pictures of Rebel's window.** Another chat or an automation can take a picture of Rebel's own window, for example when you ask what's on a page. It can show a Private conversation or its title.
 - **The conversation's own helpers still run.** Some small jobs serve only this conversation: its title and summary, the line saying what Rebel is doing, a suggested next step, a guess at how long a task will take, a check that the work is finished, and the safety check before riskier actions. Rebel still does these, using the AI model it uses for background work, which can differ from the one you chat with.

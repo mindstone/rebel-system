@@ -41,7 +41,7 @@ There's also a **Filter by space** selector: pick **All spaces** to search every
 
 ## Conversations
 
-Find uses the same conversation search as the sidebar, so it looks at titles and at what was said. A conversation with [Private mode](privacy-mode.md) on can be found by its title, never by its messages. Conversations you deleted, which wait in the [Trash](starred-and-trash.md), stay out, unless you paste a conversation's link or ID. See [searching-conversations.md](searching-conversations.md).
+Find uses the same conversation search as the sidebar, so it looks at titles and at what was said. You can find a conversation with [Private mode](privacy-mode.md) on by its title or its messages. Only you can search it. Conversations you deleted, which wait in the [Trash](starred-and-trash.md), stay out, unless you paste a conversation's link or ID. See [searching-conversations.md](searching-conversations.md).
 
 ## Blocked items
 
