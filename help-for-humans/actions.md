@@ -120,7 +120,7 @@ On desktop, **List** has a sidebar down the left that lets you switch between vi
 
 **Needs you** — What the number on Base counts: Actions with a question to answer or something to OK, and high-priority Actions that are due. **Answer** opens the conversation right at that point.
 
-**Active** — Everything still waiting for you. Items are grouped by when they're due — **Today**, **This Week**, **Future date**, and **Someday** — so the list reads like a plan, not a pile. Each item shows its title and description, when it was added, any referenced files, links, or emails (Linear issues, GitHub PRs, Asana tasks included), and draft content if Rebel prepared something ahead of time. When Chief of Staff is handling a question for you, **Chief of Staff is handling** lists it at the top. An Action Rebel has worked on shows its conversation, with that conversation's plan when there is one, and **Open conversation**. An Action that came from an automation or another conversation offers **Open original conversation**, which takes you back to where it came from.
+**Active** — Everything still waiting for you. The desktop **Smart** list uses **Now**, **Next**, and **Later**. Each item shows its title and description, when it was added, any referenced files, links, or emails (Linear issues, GitHub PRs, Asana tasks included), and draft content if Rebel prepared something ahead of time. When Chief of Staff is handling a question for you, **Chief of Staff is handling** lists it at the top. An Action Rebel has worked on shows its conversation, with that conversation's plan when there is one, and **Open conversation**. An Action that came from an automation or another conversation offers **Open original conversation**, which takes you back to where it came from.
 
 **Chief of Staff's weekly review** — With Squadron on, Chief of Staff's scheduled tidy also goes through your open Actions. It looks for work with no real change in three weeks, tasks that already look done, questions that are stuck, likely duplicates and priorities that seem off. Where you've given Chief of Staff permission to manage those Actions, it can change priorities, merge duplicates and clear stale or finished Actions. Anything newer you've done to an Action wins. Its findings sit under **This week's review** in **Chief of Staff is handling**, on your computer, phone and the web, with a short line when a review is overdue or didn't finish. With Squadron off there's no weekly review and nothing under **This week's review**; turning Squadron back on picks it up again. A merged or cleared Action says Chief of Staff did it, and **Restore** brings it back, and Chief of Staff won't propose that same change again. Actions you already had start counting their three weeks from their next change, so stale ones show up gradually.
 
@@ -203,14 +203,14 @@ When you execute or archive an item, it moves immediately with a smooth animatio
 
 ## Scheduling
 
-Your Active list groups items by **Today**, **This Week**, **Future date**, and **Someday** — so when you'll get to something is baked into where it sits.
+On the web and your phone, your Active list groups items by **Today**, **This Week**, and **Future date**, with **Someday** Actions under **Future date**. **Today** and **This Week** can include Actions without a deadline, so check the Action for a due date.
 
 When Rebel finds a new Action in your email, chats or meetings, it keeps any deadline somebody stated. If nobody stated a deadline, the Action has no date until you give it one. If someone is waiting on you, the title says who. Preparation for a meeting is due when the meeting starts. **Go through my Actions with Rebel** (at the top of Actions) can offer a date when there’s a reason for one, such as a date in the email.
 
 **Ways to schedule:**
 - **Presets** — Click the schedule control on any item and pick **Today**, **Tomorrow**, **This Week**, or **Later**
 - **Pick a date** — Choose "Pick a date…" for a specific day
-- **Someday** — For things you'll get to eventually, with no deadline pressure. They tuck into their own group at the bottom, out of the way but not forgotten.
+- **Someday** — For things you'll get to eventually, with no deadline pressure. They wait near the end of the list, out of the way but not forgotten.
 - **Keyboard shortcut** — Press **S** with an item selected to open the schedule picker
 
 **Batch it.** Select several items to schedule, set priority, mark done or dismiss them together.
