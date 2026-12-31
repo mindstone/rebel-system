@@ -214,16 +214,13 @@ Once cloud continuity is active on your desktop, you can pair the Rebel mobile a
 
 ### Using the QR Code (Easiest)
 
-1. On your desktop, go to **Settings → Workspace → Cloud sync**
-2. Under **Use Rebel on your other devices**, choose **Show code and link** if the code is hidden. Older versions of the phone app call this **Continue on mobile**.
-3. Open the **Rebel app** on your phone or tablet
-4. Tap **Scan QR code** in the app's setup screen
-5. Point your camera at the QR code on screen
-6. Your device connects automatically
+1. On your computer, go straight to **Settings → Workspace → Use Rebel on your other devices**. Older computers show **Continue on mobile**, and older phones may still use that name.
+2. Choose **Show code and link** if the QR code is hidden.
+3. Open Rebel on the phone and point it at the code on the computer. Allow camera access if prompted.
 
 ### Manual Setup
 
-If your phone app predates 22 August 2026, update it or enter the details manually. You can also use manual entry if your cloud predates 22 August 2026. On your computer, open **Advanced troubleshooting** in Workspace and use **Copy URL** and **Copy token**. Keep the token private.
+If your phone app predates 22 August 2026, update it or enter the details manually. You can also use manual entry if your cloud predates 22 August 2026. On current desktop, **Copy URL** and **Copy token** are under **Advanced troubleshooting** in Workspace; on older desktop, they are near the old QR code in the legacy **Continue on mobile** section. Keep the token private.
 
 1. On your phone or tablet, open the Rebel app and choose **Enter details manually**
 2. Paste your server URL into **Address** and your token into **Access token**
