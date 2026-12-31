@@ -67,7 +67,7 @@ Use **Settings → Agent & Voice → Voice & Audio** for:
 
 - **Voice provider** — Local (Moonshine), OpenAI Whisper, ElevenLabs Scribe, or a custom OpenAI-compatible provider
 - **Text-to-speech voice** — choose the voice Rebel uses for read-aloud and supported speaking features
-- **Voice input language** — Auto or a specific spoken language
+- **Voice input language** — the language you speak, or Auto to detect it. It works best in Live calls; voice messages may still come out in another alphabet
 - **Custom vocabulary** — names, acronyms, and domain terms that speech recognition often gets wrong
 - **Global voice activation hotkey** — launch voice input from anywhere
 
