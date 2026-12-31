@@ -169,7 +169,7 @@ When a saved app on Home reads from a connected account, it asks for access if i
 - **Open a meeting** — one click (or tap) anywhere on a meeting opens its meeting file
 - **Your own events** — add, move or resize them right on the Calendar; rename or delete one in its meeting file's header, with Undo for a moment after deleting. Other people's meetings stay theirs
 - **Notetaker** — choose whether the notetaker joins each meeting
-- **Hide a calendar** — press the eye beside it in the list; bring it back from **Hidden calendars** at the end of the list
+- **Hide a calendar** — open **Calendars** in the top bar and press the eye beside it in the list; bring it back from **Hidden calendars** at the end of the list
 - **Briefings and goals** — in Week, a weekly and monthly briefing sit next to your goals, so you can see how your time lines up with what you said mattered
 - **How it went** — the morning after a meeting, Rebel adds a private note to its meeting file
 
