@@ -154,7 +154,9 @@ If you use Rebel heavily for meetings, these are the ones doing the clever backg
 
 Scheduled automations try not to stomp on your live conversation.
 
-If one becomes due while you're actively chatting, Rebel waits briefly for a natural gap, then continues. If you use a model on your computer and it is answering you, a scheduled run that needs that model waits until the reply ends. Manual **Run now** actions and event-triggered runs start immediately.
+If one becomes due while you're actively chatting, Rebel waits briefly for a natural gap, then continues. If you use a model on your computer and it is answering you, a scheduled run that needs that model waits until the reply ends. Manual **Run now** actions and event-triggered runs don't wait for that gap.
+
+If more automations are due than your computer or cloud has room for, the rest wait in line and start as room frees up. Waiting isn't a failure, so you won't get a notification about it, and what you type goes first.
 
 ## Run status names
 
