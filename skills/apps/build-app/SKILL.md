@@ -413,7 +413,7 @@ start();
   you changed, including the selected day. Read again to check. Skip any trial you cannot undo.
   A press counts as the app's own input, so its calls still follow the person's permissions; check
   the returned view before reporting, since an action may still be running or waiting for their OK.
-  Elsewhere `rebel_app` says it isn't available: say you couldn't try it.
+  Where `rebel_app` is not offered, read the saved App file for its last captured view and give the date and time of the capture. Say which controls you couldn't try.
 - To put an app on Home, use `rebel_home_board` with `op: 'add'`, the app as `{ libraryPath }`
   and the size the person asked for or the app's own default; without `size` it is `2x1`. For a card
   already on Home, reuse the `app` reference the board result gives. `move` takes a zero-based
