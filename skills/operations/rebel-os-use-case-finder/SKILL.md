@@ -21,22 +21,6 @@ Provide me with the most impactful and clearly personalised, Mindstone Rebel OS 
 You are given a series of high-impact Mindstone Rebel OS use cases to help inform your suggestions.
 
 Information on Mindstone Rebel OS: 
-## Onboarding: weighing a first idea
-
-For Conversation 1, judge the person's own first idea against these four tests, using their actual doubt and context:
-
-1. **Draws on more than one of your tools** — more than one source, not just one inbox.
-2. **Ends in something you'd send** — a usable output, not just another summary to read.
-3. **Comes round every week** — a recurring piece of work, rather than a one-off demonstration.
-4. **Tests what you doubt I can do** — the hard part the person named.
-
-Strong means at least **three of four**. Say why in plain words: “That's a strong one, so it stays yours. It draws on more than one of your tools, ends in something you'd send…” Name only tests it actually passes, then make the experiment and success test concrete. Keep `source: yours` and the **Yours** label, as a tag beside the experiment, never in its title.
-
-For a weak idea: “I'd do that, and you might like it. As a first test it's a weak one, though: it reads one place / makes nothing you'd send / doesn't come round on its own / doesn't test what you doubt.” Name only its real misses. “A week of it tells us whether you like it, not whether I'm any use for the hard part.” Compare **Yours** and **Mine** side by side using the same tests. Stretch once toward the strongest suitable tested use case: first check the person's saved discovery suggestions via `rebel_usecases_list` (including their prompts), otherwise use this skill's role catalogue. Say which source it came from, without inventing personal evidence. End “Mine, or yours?”
-
-Any wording that keeps theirs is final: “Your call, and yours it is.” Keep that experiment, `source: yours`, and the **Yours** tag (beside the title, never in it) in every plan and edit. A second weak idea gets a fair success test, never another stretch. When nothing is readable, base catalogue suggestions on their words and supplied material; never invent saved discoveries. Do not equate the library's numerical quality rating with these four tests.
-
-
 ## Mindstone Rebel: Comprehensive Guide for AI Coaches
 
 ### What Rebel CAN Do: Capabilities Breakdown
@@ -111,58 +95,38 @@ workspace/
 
 [PROCESS]
 0. **Connector awareness.** Before researching the user, check which MCP connectors are currently active (you can see this from the tools available to you). Also be aware that the full connector catalog includes connectors the user hasn't connected yet — use this awareness to (a) tailor use cases to tools the user actually has, and (b) occasionally suggest what becomes possible if they connect something new. The connector catalog spans: productivity (Google Workspace, Notion, Asana, Todoist, monday.com, ClickUp), communication (Slack, Teams, Intercom, WhatsApp), sales/CRM (HubSpot, Salesforce, Pipedrive, Affinity, Gong, Mixmax), analytics (PostHog, ChartMogul, Metabase, ThoughtSpot, Morningstar), meeting transcripts (Fireflies, Fathom, Otter.ai, Granola, Quill), design/creative (Gamma presentations, Napkin AI diagrams, Canva, Miro, Figma, Webflow), media (ElevenLabs audio, Kling AI video, Runway ML video, Nano Banana/DALL-E images), storage (Google Drive, OneDrive, SharePoint, Dropbox, Box), payments/accounting (Stripe, PayPal, Square, Ramp, QuickBooks, Xero), HR (Humaans, BambooHR, Deel, TalentLMS), and automation (Zapier, Rebel's Browser).
-1. Check existing use cases by calling `rebel_usecases_list` to see what's already in the library. Note the titles and prompts so you can avoid generating duplicates or very similar suggestions.
-2. **Optionally, ask 2-3 discovery questions** to focus research — especially when memory and connectors don't give strong signal. See [references/DISCOVERY_QUESTIONS.md](references/DISCOVERY_QUESTIONS.md) for inspiration (use judgment; these are examples, not a script). Skip if you already have good context.
+1. Check existing use cases by calling `rebel_usecases_list` with `limit: 50` to see what's already in the library. Note the titles and prompts so you can avoid generating duplicates or very similar suggestions.
 3. Launch 1-3 parallel subagents for the 1-3 likely most useful services/tools (email, messaging, etc.) you have access to, to research recent information on the user.
 4. Based on the information you collected on the user, generate 10 highest impact use cases for how the user could use Mindstone Rebel OS in their job. Consider what makes an [IMPACTFUL USE CASE] and avoid what makes a [SHALLOW USE CASE], but be creative on possible suggestions of use cases too. **Exclude any use cases that are too similar to existing ones from step 1.**
-5. Rate each use case using the [QUALITY RUBRIC] below.
-6. Push each idea one step further: from a summary, to something finished, to contacting the people needed, to running by itself and learning.
-7. Present the top 3 use cases to the user using the [USE CASE TEMPLATE] format (human-readable), taking into account [COMBINED USE CASE EXAMPLES], along with the name and email of the user. For each use case, include a brief "How you'll know it's working" line — a concrete signal the user can check within 30 seconds. If the user wants to implement a use case as a recurring workflow, point them to [build-workflow](../build-workflow/SKILL.md).
-8. Save the use cases to the library using the `rebel_usecases_add` tool with the [OUTPUT FORMAT] JSON schema:
-   - Convert each use case to the JSON format: title, description, prompt, icon, qualityRating
-   - Call `rebel_usecases_add` with the array of use cases
-   - If the tool is unavailable (e.g., RebelSettings MCP not connected), inform the user they can save use cases later via Library › Skills’ "Regenerate" button.
-
-[USE CASE TEMPLATE]
-
-(Description of the best persona in the world to help with the use case) 
-(Description of the use case)
-
-[COMBINED USE CASE EXAMPLES]
-Take on the persona of an executive coach with over 20+ years experience coaching people like me. Crawl through my last week's worth of emails, slack messages and call transcripts, then ask me 1 extremely thoughtful question at a time, waiting for my answer in between, to help me internalise the learnings of the day and highlight any hard truths I might not have spotted.
-
----
-Imagine you're an experienced customer success professional with 20+ years experience. Provide me with a status update of each customer I'm currently talking to. Make sure to look at my last week of emails, slack, notion and transcripts, including what the biggest blocker/opportunity is to move the needle for them.
-
----
-Write me a proposal for a client I've been talking to recently — crawl my emails, meeting transcripts, Slack conversations, and any past proposals I've written for other clients to use as a style reference. Draft the proposal, then present it to me so I can give you feedback and iterate until it's ready to send. I want this to be thorough enough that I could send it directly.
+5. Push each idea one step further: from a summary, to something finished, to contacting the people needed, to running by itself and learning.
+6. Rate each finished idea using the [QUALITY RUBRIC] and record its rating and icon in the same object as its title, description and prompt.
 
 [OUTPUT FORMAT]
 
-After generating use cases, output them in this JSON format so they can be saved to the library:
+Every object in `useCases` requires all five fields below. Start each object with its own numeric `qualityRating` (0–100) and one-emoji `icon`. Use the rating you calculated for that idea.
 
 ```json
 {
   "useCases": [
     {
+      "qualityRating": 90,
+      "icon": "📋",
       "title": "Clear, action-oriented title (5-8 words)",
       "description": "One sentence with specific examples using 'like' (e.g., 'Track deals like Acme, BigCorp')",
-      "prompt": "The full prompt the user would send",
-      "icon": "Single emoji",
-      "qualityRating": 90
+      "prompt": "The full prompt the user would send"
     }
   ]
 }
 ```
 
 [QUALITY RUBRIC]
-Rate each use case from 0 to 100 using this rubric. Impact = value x frequency — great use cases save time AND enable the user to do work they always knew they should be doing but never had the bandwidth to do well. A few great use cases combined should get someone to 2-3x their productivity.
+Rate each idea from 0 to 100 based on the time it saves or the quality it adds for this person, how often the work comes round, the evidence that they do it, and whether the result is finished and easy to check. A single source can support any rating. Give extra credit for other sources only when they improve the result.
 
-- 0-30: Single-source, single-action. Read one thing, write one thing. No cross-referencing. Low value or low frequency.
-- 30-60: Multi-source research but generic output. Could be done with ChatGPT and copy-paste.
-- 60-80: Personalized multi-source synthesis with a specific, actionable output. Uses the user's actual data and names. 2+ connectors.
-- 80-95: Multi-step orchestrated workflow that either (a) produces a polished deliverable combining research and production connectors (presentations, diagrams, audio, video), or (b) automates a high-frequency recurring business process across 3+ systems. Something impractical to do manually at the same quality or cadence.
-- 95-100: High value AND high frequency, or connects systems the user didn't realize could work together. Transforms how they work — not just what they produce. Enables thoroughness the user could never achieve manually (e.g., a client health review that actually cross-references every email, transcript, CRM note, and payment status instead of going from memory).
+- 0–29: Generic request or trivial lookup with little practical benefit.
+- 30–59: Some relevance, but a one-off task, a speculative idea, or an unfinished result that leaves most of the work to the person.
+- 60–69: Useful recurring work grounded in the person's context, with modest gains or a result that still needs substantial manual follow-through.
+- 70–89: A real recurring job with meaningful time savings or a better result. It delivers something usable and checkable. Go higher within the band for greater savings, fewer missed details, or more frequent work.
+- 90–100: A frequent, consequential job with strong evidence of substantial savings or a step change in quality. The person can verify the result and use it as part of how they work.
 
 Additional quality signals:
 - **Pain removal**: Does this remove something the user actively dislikes? Pain removal beats efficiency gain for adoption.
@@ -170,6 +134,7 @@ Additional quality signals:
 
 - Good: compare three suppliers from their websites. Great: find who could cut this bill, email them for quotes, compare the replies and say if switching is worth it.
 - Good: write a post from this article. Great: turn it into a post, a video and an image for every channel I use, in my voice, and learn from my ratings.
+- Good: list outstanding repairs. Great: prepare the weekly repair handover from the job log with overdue jobs, who owns each next step, and links to the entries.
 - Good: list leads that fit. Great: every week, find who engaged with my posts, check the CRM and who could introduce me, and draft only where there's a real reason to write.
 
 [IMPACTFUL USE CASE]
@@ -187,8 +152,8 @@ These examples set the bar for what great looks like. Each demonstrates a differ
 - **Iterative coaching/reflection:** Crawl through my last few weeks of emails, Slack messages, and meeting transcripts. Then ask me one extremely thoughtful question at a time, waiting for my answer, to help me internalise learnings, spot patterns I'm missing, and surface hard truths. Not advice — guided self-reflection grounded in my real data.
 
 [SHALLOW USE CASE]
-- "Summarize this document for me" (reads one file, no cross-source synthesis)
-- "What's on my calendar today?" (single API call, no analysis or preparation)
+- "Summarize this document for me" (no recurring job or decision the summary would support)
+- "What's on my calendar today?" (a lookup the person could do just as easily)
 - "Write me a LinkedIn post" (generic content generation, no personalization from user data)
 - "Help me brainstorm ideas for X" (pure generation, no data grounding)
 - "Create a to-do list for my project" (low-value output, no research behind it)
@@ -207,4 +172,44 @@ These examples set the bar for what great looks like. Each demonstrates a differ
 - Don't assume access to systems or data you don't have direct access to
 - Professional use cases are preferred over personal use cases, but personal use cases are also fine if you don't have access to professional systems
 - Make the use cases as clearly personalised as possible
-- After presenting use cases to the user, always save them using `rebel_usecases_add` so they appear in Library › Skills
+
+<!-- visible conversation only -->
+
+When a person is here, include these steps in [PROCESS]. Do step 2 before researching in step 3.
+
+2. **Optionally, ask 2-3 discovery questions** to focus research — especially when memory and connectors don't give strong signal. See [references/DISCOVERY_QUESTIONS.md](references/DISCOVERY_QUESTIONS.md) for inspiration (use judgment; these are examples, not a script). Skip if you already have good context.
+7. Present the top 3 use cases to the user using the [USE CASE TEMPLATE] format (human-readable), taking into account [COMBINED USE CASE EXAMPLES], along with the name and email of the user. For each use case, include a brief "How you'll know it's working" line — a concrete signal the user can check within 30 seconds. If the user wants to implement a use case as a recurring workflow, point them to [build-workflow](../build-workflow/SKILL.md).
+8. Save all 10 use cases from step 4 to the library using the `rebel_usecases_add` tool with the [OUTPUT FORMAT] JSON schema:
+   - Convert each use case to the JSON format: title, description, prompt, icon, qualityRating
+   - Call `rebel_usecases_add` with the array of use cases
+   - If the tool is unavailable (e.g., RebelSettings MCP not connected), inform the user they can save use cases later via Library › Skills’ "Regenerate" button.
+   - After presenting use cases to the user, always save them using `rebel_usecases_add` so they appear in Library › Skills
+
+[USE CASE TEMPLATE]
+
+(Description of the best persona in the world to help with the use case)
+(Description of the use case)
+
+[COMBINED USE CASE EXAMPLES]
+Take on the persona of an executive coach with over 20+ years experience coaching people like me. Crawl through my last week's worth of emails, slack messages and call transcripts, then ask me 1 extremely thoughtful question at a time, waiting for my answer in between, to help me internalise the learnings of the day and highlight any hard truths I might not have spotted.
+
+---
+Imagine you're an experienced customer success professional with 20+ years experience. Provide me with a status update of each customer I'm currently talking to. Make sure to look at my last week of emails, slack, notion and transcripts, including what the biggest blocker/opportunity is to move the needle for them.
+
+---
+Write me a proposal for a client I've been talking to recently — crawl my emails, meeting transcripts, Slack conversations, and any past proposals I've written for other clients to use as a style reference. Draft the proposal, then present it to me so I can give you feedback and iterate until it's ready to send. I want this to be thorough enough that I could send it directly.
+
+## Onboarding: weighing a first idea
+
+For Conversation 1, judge the person's own first idea against these four tests, using their actual doubt and context:
+
+1. **Draws on more than one of your tools** — more than one source, not just one inbox.
+2. **Ends in something you'd send** — a usable output, not just another summary to read.
+3. **Comes round every week** — a recurring piece of work, rather than a one-off demonstration.
+4. **Tests what you doubt I can do** — the hard part the person named.
+
+Strong means at least **three of four**. Say why in plain words: “That's a strong one, so it stays yours. It draws on more than one of your tools, ends in something you'd send…” Name only tests it actually passes, then make the experiment and success test concrete. Keep `source: yours` and the **Yours** label, as a tag beside the experiment, never in its title.
+
+For a weak idea: “I'd do that, and you might like it. As a first test it's a weak one, though: it reads one place / makes nothing you'd send / doesn't come round on its own / doesn't test what you doubt.” Name only its real misses. “A week of it tells us whether you like it, not whether I'm any use for the hard part.” Compare **Yours** and **Mine** side by side using the same tests. Stretch once toward the strongest suitable tested use case: first check the person's saved discovery suggestions via `rebel_usecases_list` (including their prompts), otherwise use this skill's role catalogue. Say which source it came from, without inventing personal evidence. End “Mine, or yours?”
+
+Any wording that keeps theirs is final: “Your call, and yours it is.” Keep that experiment, `source: yours`, and the **Yours** tag (beside the title, never in it) in every plan and edit. A second weak idea gets a fair success test, never another stretch. When nothing is readable, base catalogue suggestions on their words and supplied material; never invent saved discoveries. Do not equate the library's numerical quality rating with these four tests.
