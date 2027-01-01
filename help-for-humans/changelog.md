@@ -52,7 +52,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 - When the invite has a call link, a meeting's conversation now has a Join button, on your computer, the web and your phone. It lights up ten minutes before the start, so you can stop digging through the invite for the link. While Rebel records on your computer, Join is hidden there and on the web, because opening another tab can leave gaps in the recording. The meeting bar also behaves itself in a narrow window: long names shorten, and nothing sits on top of anything else.
 
-- The pencil-on-a-page icon opens one list of the drafts, Apps, files and cards made in the conversation, with files Rebel read at the bottom. Your days of scrolling back to find that email are numbered. One gap for now: a file you approve with Save on its card isn't in the list yet.
+- The pencil-on-a-page icon opens one list of the drafts, Apps, files and cards made in the conversation, with files Rebel read at the bottom. Your days of scrolling back to find that email are numbered.
 
 - If an automation’s latest scheduled run on this computer missed work because a connector needed sign-in, the bell links to what happened. When that run leaves History, the link opens the automation.
 
