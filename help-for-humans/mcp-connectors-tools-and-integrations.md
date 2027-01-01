@@ -271,20 +271,22 @@ If the Connectors tab says **Connected tools need attention**, choose **Ask Rebe
 
 1. **Check Connectors tab** — Open Settings → Connectors and verify the service shows as "Connected". If it shows an error or "Disconnected", try clicking to reconnect.
 
-2. **Run System Check** — Go to Settings → Advanced and run the system check. This tests connectivity to all your MCP servers and reports any issues.
+2. **Give it a minute, then turn it off and on** — If a connector's card says its tools **aren't ready yet** or **took too long to load**, close the card and open it again in a minute. If they still don't load, turn the connector off (pause) and back on (play), then close the card and open it again. This keeps the connector's setup.
 
-3. **Look for skipped servers** — The health report shows which servers loaded successfully and which were skipped. Common reasons for skipping:
+3. **Run System Check** — Go to Settings → Advanced and run the system check. This tests connectivity to all your MCP servers and reports any issues.
+
+4. **Look for skipped servers** — The health report shows which servers loaded successfully and which were skipped. Common reasons for skipping:
    - Missing credentials (re-authenticate the service)
    - Invalid configuration (the service may have changed their MCP endpoint)
    - Server unreachable (network issues or service outage)
 
-4. **Disconnect and reconnect** — Sometimes OAuth tokens expire. Remove the connection and add it again to get fresh credentials.
+5. **Disconnect and reconnect** — Sometimes OAuth tokens expire. Remove the connection and add it again to get fresh credentials.
 
-5. **Sign-in expired** — If a connector shows **Sign-in expired** or you see a **needs reconnecting** notice, use the **Reconnect** button on that connector's card. See [Sign-in expired / needs reconnecting](#sign-in-expired--needs-reconnecting) above.
+6. **Sign-in expired** — If a connector shows **Sign-in expired** or you see a **needs reconnecting** notice, use the **Reconnect** button on that connector's card. See [Sign-in expired / needs reconnecting](#sign-in-expired--needs-reconnecting) above.
 
-6. **Update key / Update details** — Some connectors show an **Update key** or **Update details** button directly on the connector tile in Settings → Connectors. If you see it, click it to update your credentials in place without fully disconnecting and reconnecting. A Notice also appears in the conversation itself when credentials have expired, with the same button ready to hand — no need to go hunting in Settings.
+7. **Update key / Update details** — Some connectors show an **Update key** or **Update details** button directly on the connector tile in Settings → Connectors. If you see it, click it to update your credentials in place without fully disconnecting and reconnecting. A Notice also appears in the conversation itself when credentials have expired, with the same button ready to hand — no need to go hunting in Settings.
 
-7. **Restart the tools connection** — Go to Settings → Advanced and choose "Restart tools connection". This restarts the part of Rebel that manages all your connections. Usually fixes temporary glitches.
+8. **Restart the tools connection** — Go to Settings → Advanced and choose "Restart tools connection". This restarts the part of Rebel that manages all your connections. Usually fixes temporary glitches.
 
 ### "Queued" connector actions
 
