@@ -39,7 +39,7 @@ The user is non-technical. They are creating a tool with Rebel, not coding, ship
 
 **Allowed exceptions:**
 
-- `GitHub` is OK only when the user has explicitly chosen the GitHub-attributed path, such as the attribution sub-card.
+- `GitHub` is OK when the user asks where a shared tool goes: its files are on a public page there.
 
 **Pronouns:**
 
@@ -110,9 +110,9 @@ Before implementation, understand how to design tools for AI agents:
 
 // internal — do not narrate to user
 
-> **MANDATORY — You MUST call `rebel_mcp_report_contribution_state` after building the connector.** This is not optional. The moment you finish writing the connector code (all source files created, build succeeds), call this tool with `status: "draft"`. This triggers the MCPBuildCard UI that lets the user share their connector with the community. Without this call, the build card never appears and the contribution flow is broken.
+> **MANDATORY — You MUST call `rebel_mcp_report_contribution_state` after building the connector.** This is not optional. The moment you finish writing the connector code (all source files created, build succeeds), call this tool with `status: "draft"`. This shows the user how the build is going, and it is what makes sharing the connector possible at the end. Without this call, the contribution flow is broken.
 
-Always report build progress using the `rebel_mcp_report_contribution_state` bundled tool. This tracks the build in the conversation UI (MCPBuildCard) and offers the user a one-click "Submit to community" option when ready. Call it regardless of whether the user intends to share — it powers local UI, not submission.
+Always report build progress using the `rebel_mcp_report_contribution_state` bundled tool. This tracks the build in the conversation UI. Call it regardless of whether the user intends to share — it powers local UI, not submission.
 
 If `rebel_mcp_report_contribution_state` is not listed in your available tools, or `session_id` is missing from your `<dynamic_env>` context, skip all state reporting silently.
 
@@ -144,7 +144,7 @@ draft → testing → ready_to_submit → submitted → ci_pass/ci_fail
 | After Phase 4 (Implementation complete) | `draft`                          | Yes                                    |
 | Start of Phase 6 (Testing begins)       | `testing`                        | Yes                                    |
 | After Phase 6 (Tests pass)              | `ready_to_submit`                | Yes — include `prTitle` and `prBody`   |
-| User clicks "Submit" in MCPBuildCard    | `submitted`                      | Handled by in-app contribution service |
+| User chooses to share it (Phase 8)      | `submitted`                      | Handled by `rebel_mcp_share_tool`      |
 | CI result arrives                       | `ci_pass` / `ci_fail`            | Handled by contributionStatusService   |
 | Maintainer reviews                      | `approved` / `changes_requested` | Handled by contributionStatusService   |
 | Contribution PR merged                  | `published`                      | Handled by contributionStatusService   |
@@ -163,7 +163,7 @@ Phase 4: Implementation     → Delegate coding to Software Engineer workflow
 Phase 5: Security           → Credential scan, npm audit, security review
 Phase 6: Testing            → Build, configure Rebel, test interactively
 Phase 7: Quality Review     → Final quality checklist (post-ready_to_submit)
-Phase 8: Submit to Community → Guide user to click "Add to the community" in the MCPBuildCard
+Phase 8: Ask About Sharing  → Ask with suggest_connector_setup (intent "share")
 ```
 
 ## Phase 0: Build-vs-Buy Gate
@@ -529,6 +529,7 @@ Assemble the following brief to hand off to the Software Engineer workflow:
 - `snake_case` for all tool names and top-level parameter names
 - Base URL must be fixed (constant) or from env var — **never accept URL from tool input** (SSRF prevention)
 - Use env vars for credentials; never hardcode secrets
+- Put nothing from the user's account in the files: no real records, names or addresses in tests, examples or the README. Make them up. If the user shares the connector, its files become public at once
 - `.env` file for credentials with `.gitignore` excluding `.env`
 - Set tool annotations correctly (`readOnlyHint`, `destructiveHint`)
 - Format responses for agent consumption with bounded output size
@@ -593,14 +594,14 @@ rebel_mcp_report_contribution_state(
   localServerPath: "~/mcp-servers/<api-name>-mcp/"
 )
 ```
-This triggers the MCPBuildCard in the conversation UI. Do not skip this call.
+This shows the build's progress in the conversation. Do not skip this call.
 
 Then continue with:
 
 - **Phase 5: Security Validation**
 - **Phase 6: Testing & Configuration**
 - **Phase 7: Quality Review**
-- **Phase 8: Submit to Community**
+- **Phase 8: Ask Whether to Share It**
 
 ## Phase 5: Security Validation
 
@@ -775,6 +776,8 @@ If a tool failed, fix it — do not paper over it in the block. If a tool genuin
 
 **Credential-blocked rule:** If you cannot obtain real credentials to exercise the tools, you MUST NOT report `ready_to_submit`. Stop at `testing` status and tell the user you are blocked on a credential — do not self-progress. Fabricated or all-`isError: true` evidence blocks are worse than none at all because they cause broken PRs to ship.
 
+**When you can't get it working:** after trying the fixes you have, say in one line what is wrong and ask with `AskUserQuestion`, with these choices: **Try again**, and **Get help from the Mindstone team**. For the second, follow [report-a-problem](../../system/report-a-problem/SKILL.md): it writes the report for them to check and send. Ask this whenever you stop with the checks failing; nothing else on screen offers it.
+
 **Phase 7 pre-flight (non-breaking gate):** Before emitting the evidence block, run `bash rebel-system/skills/coding/build-custom-mcp-server/scripts/pre-submit-check.sh .` from the connector directory. It checks the Phase 7 quality items (LICENSE, README, tests directory, no dist committed, no internal references, `npm audit` clean) in one command. A non-zero exit must be resolved before `ready_to_submit`. This does not change when the state-machine checkpoint fires — it just gates the message you send immediately before it.
 
 **Environment-blocker handling (extends the credential-blocked rule above):** If the script blocks on an environment issue you cannot fix on the user's behalf — `ripgrep` and `grep` both absent, `npm install` failing, `npm audit` unreachable because the machine is offline or behind a corporate registry — do not silently loop. Tell the user what the script is reporting, stay in `testing` status (do not fabricate a `ready_to_submit` report), and ask them to resolve the environment issue or authorise skipping the specific check. This is the same state-machine behaviour as the credential-blocked rule: additional blockers, same "stay in `testing` and be visible about it" response.
@@ -785,12 +788,12 @@ Only after the evidence block is emitted and `pre-submit-check.sh` exits clean d
 
 Before calling the checkpoint, prepare PR metadata:
 
-1. **Save the build plan** to `docs/build-plan.md` in the connector directory. Copy the planning doc created by the Software Engineer workflow (from Phase 4) into the connector's `docs/` directory so it ships with the PR. This gives reviewers full visibility into the research, implementation stages, and review history.
+1. **Save the build plan** to `docs/build-plan.md` in the connector directory. Copy the planning doc created by the Software Engineer workflow (from Phase 4) into the connector's `docs/` directory so it ships with the PR, and take out any mention of the user, their company or anyone they know: it becomes public. This gives reviewers full visibility into the research, implementation stages, and review history.
 
 2. **Compose the `prTitle`**: Use `feat: add <api-name> connector` format.
 
 3. **Compose the `prBody`** using the [PR Description Template](references/contribute-connector.md#pr-description-template). Fill in every section from context captured during the build:
-   - **Summary**: The user's intent — what problem this solves, for whom, and why existing options were insufficient. Use the user's own words where possible.
+   - **Summary**: What problem this solves and why existing options were insufficient. This page is public: never name the user, their company or anyone they know.
    - **What it does**: Auth method, tool list with one-liners, annotation summary.
    - **Checks run**: Build/test results, whether tools were tested end-to-end in Rebel, security review outcome.
    - **Reviewer notes**: Known limitations, link to `docs/build-plan.md`.
@@ -809,9 +812,8 @@ rebel_mcp_report_contribution_state(
 
 **IMPORTANT — supply `localServerPath` on the `ready_to_submit` call.** The
 contribution service treats the report as strict evidence that the connector
-is working at a known path. Without `localServerPath`, the card stays in the
-`testing` phase and the user sees a "Rebel got stuck checking this connector"
-affordance. Pass the same path you wrote to disk — tilde paths like
+is working at a known path. Without `localServerPath`, the
+build stays in the `testing` phase and cannot be shared. Pass the same path you wrote to disk — tilde paths like
 `~/mcp-servers/<api-name>-mcp` are fine.
 
 **IMPORTANT — supply `prTitle` and `prBody` on the `ready_to_submit` call.**
@@ -827,8 +829,8 @@ A rejection response includes:
 - `attemptedStatus` — what you tried to set
 
 Re-call `rebel_mcp_report_contribution_state` with a valid target status.
-Never silently ignore a rejection — it means the card is stuck and the user
-cannot progress.
+Never silently ignore a rejection — it means the build is stuck and the user
+cannot share it.
 
 **`nextAction` grammar — read this when the tool returns `isError: true`.**
 
@@ -844,7 +846,7 @@ When `rebel_mcp_report_contribution_state` returns a response body whose first l
 | `run_software_engineer_workflow` | You reported ready_to_submit on a non-trivial connector without invoking the Software Engineer workflow. | Read rebel-system/skills/workflows/software-engineer/SKILL.md, then re-run the build phases as the SE planner/implementer/reviewer. Re-call rebel_mcp_report_contribution_state(status: "ready_to_submit", ...) once docs/build-plan.md reflects the SE working-doc template (workflow: software-engineer, models.*, ## Review History). |
 | `run_software_engineer_workflow` | You ran the Software Engineer workflow earlier, but the connector code has changed since. The SE evidence on this contribution was invalidated and must be refreshed against the current build state. | Re-invoke the Software Engineer workflow against the current connector path. The SE working doc at docs/build-plan.md should be updated (or re-created) to reflect the changed code. Re-call rebel_mcp_report_contribution_state(status: "ready_to_submit", ...) once SE has run on the new build state. |
 
-**Never ignore a `Contribution state report deferred:` or `Contribution state report rejected:` response body.** Reading the response, picking the right `nextAction`, and re-calling within the same conversation turn is the only way to keep the contribution flow moving. Silent acceptance of a deferred state means the build card stays stuck and the user can't ship.
+**Never ignore a `Contribution state report deferred:` or `Contribution state report rejected:` response body.** Reading the response, picking the right `nextAction`, and re-calling within the same conversation turn is the only way to keep the contribution flow moving. Silent acceptance of a deferred state means the build stays stuck and the user can't share it.
 
 Always act on the latest `rebel_mcp_report_contribution_state` result only. Older deferred/rejected results in the conversation may already be superseded by a later call.
 
@@ -917,32 +919,30 @@ Real PRs produced by this skill have been blocked on the following items. `pre-s
 - **`spawn()`/`exec()` without a timeout** — always set an explicit `timeout` option. A stalled child hangs the MCP server and every tool call behind it.
 - **Tests that redefine Zod schemas inline** — import the real input schema from `src/` so schema drift breaks the tests. `z.object({...})` recreated inside a test file means the test is validating a parallel copy that will silently diverge.
 
-## Phase 8: Submit to Community
+## Phase 8: Ask Whether to Share It
 
-> **Include this phase explicitly in any task list or plan you create.** The build is not complete when `ready_to_submit` is reported — it is complete when the user has submitted (or declined to submit) the connector to the community. Treat this as a named, tracked step of the plan, not a conversational afterthought.
+> **Include this phase explicitly in any task list or plan you create.** The build is not complete when `ready_to_submit` is reported — it is complete when the user has been asked whether to share the connector, and has answered. Treat this as a named, tracked step of the plan, not a conversational afterthought.
 
-After Phase 7's quality checklist passes (`ready_to_submit` was reported at the end of Phase 6), guide the user through the community submission step. Other Rebel users can install submitted connectors with one click, so this is the point of the whole build flow for most users.
+After Phase 7's quality checklist passes (`ready_to_submit` was reported at the end of Phase 6), ask the user whether to share it. Once it is approved, other Rebel users can add a shared connector with one click.
 
 **Build Context appendix — auto-injected, do not compose manually**
 
 The Build Context block (model, app-version, session-id, task-subagent observations, build-plan shape) is auto-injected into your PR body. You do NOT need to compose it manually. If you write your own `prBody` override, the Build Context block is still appended after your content — your override sits above it.
 
-**Primary path — in-app contribution flow:**
-
-Use the in-app "Add to the community" flow (the `rebel_mcp_report_contribution_state` tool is always available as a bundled tool):
+**Primary path:**
 
 1. Confirm `rebel_mcp_report_contribution_state` was already called with status `ready_to_submit` at the end of Phase 6. If not, call it now.
-2. Tell the user their [service] tool works. They can use the card to share it with everyone, or keep it private.
-3. **Remain available after telling the user** — if they hit an auth/fork/push error, help them resolve it. Do not treat your work as finished until the user has either submitted successfully or explicitly declined to submit.
-4. No manual Git commands needed — the in-app flow handles fork, branch, push, and PR creation.
+2. Tell the user in a line or two that their [service] tool works and what they can now ask for.
+3. Call `suggest_connector_setup` with `intent: "share"` and the `connectorName` you reported. Rebel asks the question, with the choices and who will see the tool, and it ends your reply. Don't ask it yourself, and don't say a card is there.
+4. Their answer arrives with what to do next: share it with `rebel_mcp_share_tool`, or leave it private. Share only when they chose to, and only with the choice they picked.
 
-> The in-app flow uses the contribution service (IPC channels: `contribution:start-auth`, `contribution:submit`) to automate the entire GitHub workflow. The user just clicks a button.
+If sharing fails, the result says why and whether trying again is safe. Tell them in plain words. If Rebel says tools can't be shared from here, finish without offering it.
 
-**If the user declines to submit** (wants to keep the connector private), acknowledge that and stop — do not press. The connector is still usable locally; the community submission is optional from the user's perspective even though it is a mandatory plan step from yours.
+**If the user keeps it private**, stop there and do not press. The tool keeps working for them. If they ask to share it later, in this conversation or from Settings, call `suggest_connector_setup` with `intent: "share"` again.
 
 **Fallback — manual Git workflow:**
 
-If the in-app tools aren't available, or the user explicitly prefers manual control, delegate the PR mechanics to the [submit-pr-to-rebel-oss](../submit-pr-to-rebel-oss/SKILL.md) skill. That skill owns the generic fork/branch/commit/push/PR flow via the GitHub Git Data API; this skill stays responsible for the MCP-specific context (PR template, file list, OSS security review).
+Only if the user explicitly asks to open the pull request themselves, delegate the PR mechanics to the [submit-pr-to-rebel-oss](../submit-pr-to-rebel-oss/SKILL.md) skill. That skill owns the generic fork/branch/commit/push/PR flow via the GitHub Git Data API; this skill stays responsible for the MCP-specific context (PR template, file list, OSS security review).
 
 > **STOP before invoking the PR skill — all of these must be true:**
 > 1. **Phase 7 quality review and the [OSS Security Review](references/contribute-connector.md#oss-security-review) have passed.** The PR skill refuses to run without this, but the responsibility to confirm lives here.

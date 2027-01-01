@@ -26,7 +26,7 @@ This skill is for when a user wants to **add a tool to an existing connector** �
 
 ## Contribution State Reporting
 
-Always report build progress at key checkpoints using the `rebel_mcp_report_contribution_state` bundled tool. This tracks the extension in the conversation UI (MCPBuildCard) and offers the user a one-click "Submit to community" option when ready. Call it regardless of whether the user intends to share — it powers local UI, not submission.
+Always report build progress at key checkpoints using the `rebel_mcp_report_contribution_state` bundled tool. This tracks the extension in the conversation UI. Call it regardless of whether the user intends to share — it powers local UI, not submission.
 
 If `rebel_mcp_report_contribution_state` is not listed in your available tools, or `session_id` is missing from your `<dynamic_env>` context, skip all state reporting silently.
 
@@ -251,7 +251,7 @@ Use the Rebel-managed workspace at `~/mcp-servers/mcp-servers-repo/`. Do not use
 
 Set the working path to `<workspace>/connectors/<name>/` for all subsequent phases.
 
-> **Important:** Do NOT fork on GitHub at this stage. GitHub forking is only needed at submission time (Phase 6) and is handled automatically by the in-app contribution flow. For the manual git fallback in Phase 6, create a feature branch locally:
+> **Important:** Do NOT fork on GitHub at this stage. Sharing it (Phase 6) needs no fork. For the manual git fallback in Phase 6, create a feature branch locally:
 > ```bash
 > git checkout -b feat/<connector>-<tool-name>
 > ```
@@ -490,27 +490,24 @@ tool: zendesk_search_macros (error case)
 
 If a tool failed, fix it — do not paper over it in the block. If a tool genuinely cannot be exercised without side effects on the user's account (e.g., a destructive `delete_*` tool), say so explicitly in the `actual` field and note how you otherwise verified it (unit test, mocked API, etc.).
 
+**When you can't get it working:** ask as [build-custom-mcp-server](../build-custom-mcp-server/SKILL.md) says under the same words (**Try again** or **Get help from the Mindstone team**), whenever you stop with the checks failing.
+
 Only after this block is emitted do you call `rebel_mcp_report_contribution_state` with `status: "ready_to_submit"` and the `prTitle` + `prBody` described in the Primary Path below.
 
-### Primary Path — In-App Contribution Flow
-
-The recommended way to submit your extension is through the in-app "Add to the community" flow. This handles all GitHub operations automatically — no manual Git commands needed.
+### Primary Path — Ask Whether to Share It
 
 **How it works:**
 
 1. Call `rebel_mcp_report_contribution_state` with status `ready_to_submit` (if not already reported)
-2. Tell the user they can click **"Add to the community"** in the MCPBuildCard to submit their changes — this handles GitHub authentication, forking, pushing files, and opening a PR automatically via the contribution service
-3. The in-app flow forks the `mcp-servers` repo (or reuses an existing fork), creates a branch, pushes the modified connector files via the Git Data API, and opens a PR with a structured description
-4. CI runs automatically on the PR — builds and tests on Node.js 20 and 22
-5. Status updates appear in the MCPBuildCard and notification surfaces
-
-> The in-app flow uses the contribution IPC channels (`contribution:start-auth`, `contribution:submit`, `contribution:refresh-status`) to orchestrate the entire process. No manual Git commands needed.
+2. Tell the user in a line or two what their tool can now do
+3. Call `suggest_connector_setup` with `intent: "share"` and the `connectorName` you reported. Rebel asks whether to share it, and it ends your reply; their answer arrives with what to do next
+4. Share with `rebel_mcp_share_tool` only when they chose to, and only with the choice they picked. It opens a PR with your `prTitle` and `prBody`; CI then builds and tests it on Node.js 20 and 22, and status updates appear in the conversation and notifications
 
 ---
 
 ### Fallback — Manual Git Workflow
 
-If the in-app flow isn't available, or the user explicitly prefers manual control, delegate the PR mechanics to the [`submit-pr-to-rebel-oss`](../submit-pr-to-rebel-oss/SKILL.md) skill. That skill owns the generic fork / branch / atomic-commit (via the GitHub Git Data API) / push / PR-open flow; this skill stays responsible for the extension-specific context (PR template, file list, test registration checks).
+Only if the user explicitly asks to open the pull request themselves, delegate the PR mechanics to the [`submit-pr-to-rebel-oss`](../submit-pr-to-rebel-oss/SKILL.md) skill. That skill owns the generic fork / branch / atomic-commit (via the GitHub Git Data API) / push / PR-open flow; this skill stays responsible for the extension-specific context (PR template, file list, test registration checks).
 
 > **STOP before invoking the PR skill — all of these must be true:**
 > 1. **Phase 5 local testing has passed** — `npm run build` and `npm test` both green, the new tool was exercised end-to-end in Rebel, existing tools still work, the `<testing_evidence>` block has been emitted.
@@ -566,7 +563,7 @@ Use this template for your PR description. It's different from the new-connector
 ## Summary
 
 Adds `<tool_name>` tool to the **<connector>** connector.
-<What the user needed this tool for — 1-2 sentences in plain language from the user's own words where possible.>
+<What this tool is needed for — 1-2 sentences in plain language. This page is public: never name the user, their company or anyone they know.>
 
 ## Tool Surface
 

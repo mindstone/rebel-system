@@ -41,23 +41,17 @@ Before contributing, verify your connector meets the [quality bar](#quality-bar-
 
 ### Primary Path — In-App Contribution Flow
 
-The recommended way to contribute your connector is through the in-app "Add to the community" flow. This handles all GitHub operations automatically — no manual Git commands needed.
+Rebel asks whether to share the connector once it works, as an ordinary question in the conversation. No GitHub account and no manual Git commands are needed.
 
 **How it works:**
 
-1. **Authenticate** — The in-app flow uses a separate GitHub OAuth flow with `public_repo` scope (independent from any existing Rebel GitHub connection). Click "Add to the community" in the MCPBuildCard and complete the GitHub authorization when prompted.
+1. **The choice** — share it with a first name, share it without a name, or keep it private. Keeping it private can be changed later, in the same conversation or from Settings → Connectors.
 
-2. **Automatic submission** — The contribution service handles everything:
-   - Forks the [`mcp-servers`](https://github.com/mindstone/mcp-servers) repository to your GitHub account (or reuses an existing fork)
-   - Creates a `contribution/<connector-name>` branch
-   - Pushes your connector files under `connectors/<service-name>/` via the Git Data API (single atomic commit)
-   - Opens a pull request with a structured description
+2. **Automatic submission** — Rebel opens a pull request on the public [`mcp-servers`](https://github.com/mindstone/mcp-servers) repository straight away, with the connector's files under `connectors/<service-name>/`. Credential files such as `.env` are left out.
 
-3. **Track progress** — Once the agent reports `ready_to_submit`, the MCPBuildCard appears in the conversation showing real-time status: submit-prompt → submitted → CI running → approved/changes requested. Earlier states (`draft`, `testing`) are tracked internally but don't surface a card unless something goes wrong — if tests fail, a `testing-error` card appears so the user can trigger a re-run.
+3. **Track progress** — A card in the conversation shows where the review is: waiting for checks, waiting for a reviewer, changes requested, approved.
 
-4. **CI runs automatically** — Once the PR is created, the `mcp-servers` CI pipeline builds and tests your connector on Node.js 20 and 22.
-
-> The in-app flow uses the contribution IPC channels (`contribution:start-auth`, `contribution:submit`, `contribution:refresh-status`) to orchestrate the entire process. Status updates appear in the MCPBuildCard and notification surfaces.
+4. **CI runs automatically** — The `mcp-servers` CI pipeline builds and tests the connector on Node.js 20 and 22.
 
 ### Connector File Structure
 
@@ -93,7 +87,7 @@ All tests must pass. The CI pipeline will run these same checks.
 
 ### Fallback — Manual Git Workflow
 
-If the in-app flow isn't available (e.g., running the skill outside a seeded conversation) or the user explicitly prefers manual control, delegate the PR mechanics to the [`submit-pr-to-rebel-oss`](../../submit-pr-to-rebel-oss/SKILL.md) skill. That skill owns the generic fork / branch / atomic-commit (via the GitHub Git Data API) / push / PR-open flow.
+Only if the user explicitly asks to open the pull request themselves, delegate the PR mechanics to the [`submit-pr-to-rebel-oss`](../../submit-pr-to-rebel-oss/SKILL.md) skill. That skill owns the generic fork / branch / atomic-commit (via the GitHub Git Data API) / push / PR-open flow.
 
 **Before invoking it, confirm:**
 
@@ -343,7 +337,7 @@ When contributing a connector, use this structured PR description. Rebel auto-ge
 ## Summary
 
 Adds the `<connector_name>` connector for **<service>**.
-<User's intent — what problem this solves, for whom, and why existing options were insufficient. 1-3 sentences, plain language from the user's own words where possible.>
+<User's intent — what problem this solves, for what kind of work, and why existing options were insufficient. 1-3 sentences, plain language. This page is public: never name the user, their company or anyone they know.>
 
 ## What it does
 
