@@ -144,7 +144,7 @@ See [Voice Recorders](rebel://library/rebel-system%2Fhelp-for-humans%2Fvoice-rec
 
 ## When Transcription Doesn't Stick
 
-If a recording fails to transcribe, Rebel doesn't silently lose it — your recording is saved as a standard audio file you can play back anytime.
+If a recording you make with the microphone in the message box on your computer fails to transcribe, Rebel doesn't silently lose it — your recording is saved as a standard audio file you can play back anytime.
 
 **What you'll see:** An indicator appears near the microphone button. Tap it to open the pending audio popover, which shows a plain-language explanation of what went wrong:
 - **Temporary glitch** — a brief hiccup; usually resolves on retry
@@ -152,13 +152,15 @@ If a recording fails to transcribe, Rebel doesn't silently lose it — your reco
 - **Authentication problem** — your API key or login may need refreshing
 - **Network error** — no internet connection at the moment
 - **Provider issue** — the transcription service is having problems
+- **Recording not accepted** — your voice service turned this recording down, or Rebel couldn't find any words in it
 
 **What you can do from the popover:**
 - **Retry** — try transcription again
 - **Reveal file** — open the saved recording in your file manager
-- **Settings** — jump to voice settings (shown for billing or authentication issues)
+- **Dismiss** — delete the recording
+- **Settings** — jump to voice settings (shown when a setting, your account or this computer is the problem)
 
-Voice notes auto-retry in the background with increasing delays, so most failures resolve themselves. The popover is there for when you want visibility or manual control.
+Voice notes auto-retry in the background with increasing delays, so most passing failures resolve themselves. If your voice service won't accept a recording, Rebel keeps it and stops sending it; choose **Retry** if you'd like another go, for example after switching voice service. The popover is there for when you want visibility or manual control.
 
 
 ## Custom Voice Providers (Bring Your Own)

@@ -183,14 +183,14 @@ Rebel handles connector failures gracefully. If one service is down or misconfig
 
 ### "Pending Audio" Indicator
 
-If you see a pending audio indicator, Rebel saved a voice recording that couldn't be transcribed (usually due to a network issue). 
+If you see a pending audio indicator, Rebel saved a voice recording that couldn't be transcribed (usually due to a network issue).
 
 To retry:
-1. Click the pending audio indicator in the header
+1. Click the indicator beside the message box
 2. Select "Retry" to attempt transcription again
 3. If it keeps failing, check your internet connection and API key settings
 
-Pending audio files are stored locally and can be retried later when connectivity is restored.
+Recordings are kept on your computer. Rebel tries again by itself after a passing problem, such as a lost connection. If your voice service won't accept a recording, Rebel stops sending it until you choose Retry.
 
 
 ### Transcription Quality Issues
