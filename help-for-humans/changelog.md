@@ -340,13 +340,13 @@ What's new in Rebel. We ship fast, so there's always something.
 
 ### Highlights
 
-- **Find fills the window** — press Cmd+K or Ctrl+K and Find takes the whole window, with your files, skills, memories, apps and now your conversations in one search. Press Esc and you are back where you were, half-typed sentence included.
+- **Find fills the window** — press Cmd+K or Ctrl+K and Find takes the whole window, with your files, skills, memories, apps and now your conversations in one search. Press Esc and you are back where you were, half-typed sentence included. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261230-find-fills-the-window.mp4)
 
-- **Your Inbox is now Base, and it comes with a town** — each Space is a neighbourhood, each Role has a house, and whoever needs you is standing outside. Press them to see what they want. Prefer a list? Yesterday's Inbox is under **List**, exactly as you left it, and Base remembers which view you like.
+- **Your Inbox is now Base, and it comes with a town** — each Space is a neighbourhood, each Role has a house, and whoever needs you is standing outside. Press them to see what they want. Prefer a list? Yesterday's Inbox is under **List**, exactly as you left it, and Base remembers which view you like. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261230-your-inbox-is-now-base.mp4)
 
 - **Watch the work happen in a little town** — when a reply uses more than one tool or brings in helpers, you see it: Rebel goes to the mail house, a helper reads in the next one, and everyone is back on the square when it's done. Press a building for its steps, or a person for what they brought back. It takes the place of Workshop, so there is one view and no setting to pick. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261227-watch-the-work-in-a-little-town.mp4)
 
-- **Automations, by when they happen** — the page now has four tabs: Now, Repeating, Just once and History. See what's running, what's coming up, and everything Rebel does by itself, most of it with its own switch. One search bar finds any of it, with filters for role, Space and what didn't finish. No more wondering who did that at 7am.
+- **Automations, by when they happen** — the page now has four tabs: Now, Repeating, Just once and History. See what's running, what's coming up, and everything Rebel does by itself, most of it with its own switch. One search bar finds any of it, with filters for role, Space and what didn't finish. No more wondering who did that at 7am. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261230-automations-by-when-they-happen.mp4)
 
 - **Examples** — a new page beside Library for the work you'd show someone as good, and the work you'd rather nobody saw again. Each one keeps its reason, sorted by kind, with a filter for the people, connectors and skills it goes with. Rebel files the next one when you tell it why. [▶ Watch it](https://storage.googleapis.com/mindstone-rebel/release-videos/261227-show-rebel-what-good-looks-like.mp4)
 
