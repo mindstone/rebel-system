@@ -190,6 +190,8 @@ When a repeating automation, including one that works for a Role such as Chief o
 
 Select a run to see its status, Rebel's closing message, and any notification sent, when available. If something went wrong, the run explains what happened and offers a next step or **Open conversation**. **Not sure it finished** means Rebel lost track of the run. Choose **Ask Rebel to check** before retrying so it can check for work that may already be done, such as a message the run sent.
 
+Rebel hides **Retry** when rerunning from the start could repeat an action you already approved. Open the original conversation or choose **Ask Rebel** to check what happened. If other requests still need your approval, choose **Review** beside the run.
+
 A recurring automation can build on a note left by its previous run, including when that run happened on your computer and the next one runs in your cloud. If a run leaves work unfinished, the next run can pick up where it left off.
 
 If Rebel sends a notification about a run to your computer, click it to open that run in **Automations → History**. When the run left items in Base's **List**, choose one under **Left in Base** to open it. If you already finished the item and it’s still in **List** under **Done**, the link opens its record there.
@@ -239,7 +241,7 @@ Automations also respect the price of the model you chose for them: if one outgr
 
 If an automation fails three times for a problem you can fix, Rebel gives you one notice with a route to the fix. A busy company AI provider is different: scheduled runs can spend up to 15 minutes retrying, so results may arrive later. A longer busy spell can still make the run fail.
 
-**Retry** on a meeting's failed notes tries that same meeting again. If its notes turn out to be saved already, Rebel writes nothing new, and the failed run then reads “fixed since”. When a failed run offers **Ask Rebel**, you'll find it next to **Retry**. On a notice about a missing skill or connector, it's next to **Dismiss**. Rebel fills in the details and you send the message. Problems with your AI provider or internet connection have their own fixes.
+**Retry** on a meeting's failed notes tries that same meeting again. If its notes turn out to be saved already, Rebel writes nothing new, and the failed run then reads “fixed since”. When a failed run offers **Ask Rebel**, choose it in **History**. On a notice about a missing skill or connector, it's next to **Dismiss**. Rebel fills in the details and you send the message. Problems with your AI provider or internet connection have their own fixes.
 
 ### It shows under “Couldn't load”
 
@@ -263,7 +265,7 @@ Ask Rebel, for example “what automations are running in my cloud?” or “whe
 ### It says “Some actions didn't run”
 
 - Some actions did not run. Read the recorded reasons in the run history, including any other work the run couldn't finish
-- Open Show details to see the full record or use Retry. If an approval request exists, review it in Notifications in the desktop app
+- Open **Show details** to see the full record. Use **Retry** when it appears. Review any waiting approval in Rebel's Notifications on your computer
 - If the run also left other work unfinished, it shows **Partly finished**
 
 ### It seems stuck
