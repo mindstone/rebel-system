@@ -382,7 +382,7 @@ For a shared Space, it may say **Saved. It applies when Rebel can reach your Spa
 
 The copy you chose stays named in the list while it waits. If approval is needed, it says **Saved, waiting for approval**.
 
-Both copies are kept while you decide. If either copy changes after you review it and before Rebel applies your answer, Rebel asks you to choose again. If another device has already settled it, the list tells you so.
+Both copies are kept while you decide. For files in your Library, your answer still counts if either copy changes before Rebel applies it: Rebel adds the new change to what you chose, and asks you again only when it can't safely put the changes together. For a file in a shared Space, Rebel asks you to choose again. If another device has already settled it, the list tells you so.
 
 **When Rebel combines the changes itself.** If the two changes are in different parts of a file in your Library (the folder of files Rebel keeps in sync), Rebel puts both into the file without asking you. It can then check the result with the AI model you already use. You only hear about it if that check doubts the result. Look for **Check how Rebel combined** and the file's name in Base's **List** on your computer. Open it to see what may be lost, doubled or out of place; Rebel can show you both versions and put either one back. It keeps both versions for 30 days, and nothing changes unless you ask. If the check couldn't run, for example because no AI model was available or the file is in a Blocked folder, no line appears; ask Rebel about the file in a conversation and it tells you the result wasn't checked.
 
