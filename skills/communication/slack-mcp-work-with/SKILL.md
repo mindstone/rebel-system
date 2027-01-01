@@ -83,14 +83,14 @@ teamDirectory:
 
 2) For action == "dm"
    - Construct the message text (optionally apply lightweight template formatting)
-   - Show it as a `rebel_canvas_view` draft (kind `message`, a To field with the recipient's name, the text as the body) and stop; never ask for approval of the message in prose
+   - Show it as a `rebel_canvas_view` draft (kind `message`, a To field with the recipient's name, the text as the body) and stop; never ask for approval of the message in prose. This card always sends as the person: for a message from Rebel, follow [IMPORTANT] instead
    - When the person presses Send, use the card's fields and body exactly as submitted: post the body as the authenticated user with the recipient's user ID (or email) as the channel; if the To field changed, look up the new person's user ID first
    - Return: `ok`, `channelId`, `ts`, and `permalink` if available
 
 3) For action == "channel_post"
    - Resolve `channelId` from `channelHint`
    - Apply optional `template: announcement` formatting (e.g., bold title, separators)
-   - Show it as a `rebel_canvas_view` draft (kind `message`, a Channel field, the text as the body) and stop; never ask for approval of the message in prose
+   - Show it as a `rebel_canvas_view` draft (kind `message`, a Channel field, the text as the body) and stop; never ask for approval of the message in prose. This card always sends as the person: for a message from Rebel, follow [IMPORTANT] instead
    - When the person presses Send, use the card's fields and body exactly as submitted: if the Channel field changed, resolve the new channel first; then post the body as the authenticated user. For a reply in a thread, use the thread-reply tool with that channel and the original thread
    - Return: `ok`, `channelId`, `ts`, `permalink`
 
@@ -105,7 +105,7 @@ teamDirectory:
 
 
 ## [IMPORTANT]
-- Send as the authenticated user only, and only a message the person has seen and sent from the draft card
+- Send as the authenticated user, and only a message the person has seen and sent from the draft card. When they ask for it to come from Rebel, show the text in your answer instead of a card, and once they agree send it with `as_app: true`
 - Address a DM to the person (user ID or email), not to a `D…` channel ID; a `D…` ID is sent only with `intended_recipient` naming its person
 - Leave personal data out of public channels unless the person asked for it
 - Always capture and return identifiers (`channelId`, `ts`, `permalink`) for auditability

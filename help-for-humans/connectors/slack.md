@@ -11,7 +11,7 @@ Search messages across your workspace, read channel history and threads, send me
 
 - **Search** messages across all channels with filters (`from:@alice`, `in:#general`, `after:2024-01-01`)
 - **Read** channel history, threads, and your saved ("Save for later") messages
-- **Send** messages and thread replies as yourself (editable in Slack)
+- **Send** messages and thread replies, as you or as Rebel
 - **Note to yourself** — drop a reminder in Slack as a DM *from Rebel*, so it actually notifies you (a DM you send yourself is silent — Slack treats it as already read)
 - **React** with emoji to messages
 - **Download** file attachments from messages
@@ -23,7 +23,7 @@ Search messages across your workspace, read channel history and threads, send me
 
 Rebel's Slack integration is designed for everyday use:
 
-- **Act as yourself**: Messages and reactions come from your account, not a bot. You can edit them in Slack after sending.
+- **Two senders, your choice**: Ask Rebel to post, reply or react and it does so as you, from your account, anywhere you can write. Say "post it as Rebel" and it comes from Rebel's Slack app instead. When you mention Rebel in Slack, it answers as itself too. As itself, Rebel can write only to one person or in channels its app has been added to, not in group DMs, and it can't upload files. Before a message goes out, the approval card shows who it's from. If that sender can't write there, Rebel tells you why and doesn't switch to the other.
 - **Self-notes that ping you**: For "remind me in Slack" notes, Rebel sends from the Rebel app rather than as you, so the note arrives with a real notification. Your normal messages to colleagues still come from your account — and there's no reconnecting or new permissions needed.
 - **Track what's unread**: See unread messages per channel using your personal read position, and mark channels as read.
 - **Get saved messages**: Retrieve items you've saved for later directly through Rebel. (Saving new items to "Later" isn't available — Slack doesn't offer that through its API.)
