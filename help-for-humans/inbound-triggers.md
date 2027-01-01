@@ -1,5 +1,6 @@
 ---
 description: "How Rebel monitors Slack @-mentions and responds automatically to messages directed at it"
+last_updated: "2026-12-25"
 ---
 
 # Inbound Triggers
@@ -52,6 +53,7 @@ Under **Answering in Slack**, the same card shows whether Rebel is answering, an
 
 - **Response time is 1–3 minutes** — This is due to how quickly Slack indexes messages for search, plus Rebel's polling interval. It's not instant, but it's hands-free.
 - **A follow-up mid-reply waits its turn** — If you mention Rebel again in a thread it's still answering, the new message waits and starts as soon as the reply finishes. Nothing is dropped, even if Rebel restarts in between.
+- **You'll hear if a reply may not have arrived** — Rebel usually says so in the Slack thread. If it can't, it warns you in Rebel, and the warning waits in your Inbox under **For you to know**.
 - **Works in channels Rebel is in** — With its own Slack app, you can also message Rebel directly.
 - **Conversations appear in the sidebar** — Each triggered conversation shows a clean summary of the Slack message that started it.
 - **Your full toolkit is available** — Rebel responds with access to all your connected tools and files, just like a regular conversation.

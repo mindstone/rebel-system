@@ -52,6 +52,12 @@ Rebel also adds items on your behalf. **Morning Triage** runs at 07:30 each day 
 
 All three use the same judgement: does something personally need you to act? If so, it becomes an Action. An outcome you'd want to know about but needn't act on, such as a deal that signed or a deployment that went fine, is saved as an update under **For you to know** instead. A meeting you missed can give you both. A newsletter or work that's already handled gets neither.
 
+When you ask Rebel to message your phone, or it has urgent news for you, the message waits under **For you to know** too. So do warnings that a Slack reply may not have arrived. Open a message to read it in full. If the message has a conversation, choose **Open conversation** to go to it.
+
+If an automation partly finished, didn't finish or keeps failing, the whole notice is here. If you got a phone notification, reading the notice clears it once your devices sync. Once you have the next version of Rebel on your phone, tapping that notification opens the notice.
+
+A notice without a conversation stays in your Inbox until you archive it. Reading a notice doesn't archive it. When an automation sends a newer notice with a conversation, Rebel can archive an older notice from that automation, even if you've read it. The older notice stays if you've changed it, if its run isn't finished, or if that run still has a question, approval, draft or file waiting for you. It can also stay when one run happened on your computer and the other in your cloud.
+
 ### Suggested Actions
 
 When Rebel is less sure something needs you, it suggests it instead of adding it. Suggestions sit in a **Suggested** group at the top of your Active list as Action cards. The newest one is open; past four, **Show all** lists the rest.
@@ -234,6 +240,8 @@ When Rebel finds a new Action in your email, chats or meetings, it keeps any dea
 **Changed your mind?** Choose **Undo** shortly after scheduling or snoozing to reverse it.
 
 **Auto-archived (what Rebel tidied away).** Rebel quietly clears out stale actions — meeting prep for meetings that already happened, "do this today" items from last week, and the like. It doesn't interrupt you to say so, but nothing disappears without a trace: everything it archived lives in the **Handled for you** view — separate from the things *you* dismissed — each with the reason it was cleared and a one-click **Restore**. Your own manually-added actions are never auto-archived. If Rebel tidied away something it shouldn't have, choose **Restore**.
+
+When an automation's newer message replaces an older one, the older one is archived, not deleted, and it isn't listed in **Handled for you**. To find it on desktop, turn on **Include For you to know** in **Done**. On the web or phone, expand **Archived**.
 
 With Cloud continuity, this cleanup can carry on while your computer is off and return to it when it reconnects.
 

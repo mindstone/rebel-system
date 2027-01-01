@@ -180,7 +180,7 @@ If an automation has never run, it simply shows **Not yet run**.
 
 ## Results and history
 
-Each run creates a conversation you can open later.
+A run usually creates a conversation you can open later.
 
 In Rebel on your computer, open [Automations](rebel://automations) and choose **History** to see what your automations did, newest first. To narrow the list, click the search bar at the top of the page and pick one or more filters: an automation, a time, a Space, a [Role such as Chief of Staff](#automations-that-work-for-a-role), or **Needs a look** to show only runs that need your attention. A run you stopped yourself isn't one of them. To see a day's successful runs, expand the row marked **completed** beside that day's count.
 
@@ -188,13 +188,21 @@ To find a run, type part of the automation's name or of its result in the same s
 
 When a repeating automation, including one that works for a Role such as Chief of Staff, records the same reason for leaving work unfinished again, Rebel tells you once. In **History**, the **Still waiting** row shows why it couldn't finish and when the problem first came up. To open an earlier run, expand **Waited** under its day. If the reason changes, Rebel tells you about the new problem. A finished run clears the sequence. **Run now** and **Retry** follow the same rule, and approval requests and questions still appear as usual.
 
-Select a run to see its status, Rebel's closing message, and any notification sent, when available. If something went wrong, the run explains what happened and offers a next step or **Open conversation**. **Not sure it finished** means Rebel lost track of the run. Choose **Ask Rebel to check** before retrying so it can check for work that may already be done, such as a message the run sent.
+When you ask an automation to message your phone, or it has urgent news for you, that message also waits in your Inbox, under **For you to know**. Open a message to read it in full. If the message has a conversation, choose **Open conversation** to go to it.
+
+If an automation partly finished, didn't finish or keeps failing, the whole notice is here and in **History**. If you got a phone notification, reading the notice clears it once your devices sync. Once you have the next version of Rebel on your phone, tapping that notification opens the notice.
+
+A notice without a conversation stays in your Inbox until you archive it. Reading a notice doesn't archive it. When an automation sends a newer notice with a conversation, Rebel can archive an older notice from that automation, even if you've read it. The older notice stays if you've changed it, if its run isn't finished, or if that run still has a question, approval, draft or file waiting for you. It can also stay when one run happened on your computer and the other in your cloud.
+
+Select a run to see its status and any closing message from Rebel, plus any update summary saved in your cloud or notification sent from your computer. If something went wrong, the run explains what happened and offers a next step or **Open conversation**. **Not sure it finished** means Rebel lost track of the run. Choose **Ask Rebel to check** before retrying so it can check for work that may already be done, such as a message the run sent.
 
 Rebel hides **Retry** when rerunning from the start could repeat an action you already approved. Open the original conversation or choose **Ask Rebel** to check what happened. If other requests still need your approval, choose **Review** beside the run.
 
 A recurring automation can build on a note left by its previous run, including when that run happened on your computer and the next one runs in your cloud. If a run leaves work unfinished, the next run can pick up where it left off.
 
 If Rebel sends a notification about a run to your computer, click it to open that run in **Automations → History**. When the run left items in Base's **List**, choose one under **Left in Base** to open it. If you already finished the item and it’s still in **List** under **Done**, the link opens its record there.
+
+If an automation needs your own opinion or experience to finish, Rebel can save the rest first, then ask you one question in the run.
 
 If the bell reports a missed scheduled run that needed a connector sign-in, choose **View History** to open the run, then **Connectors** to check the connection. If that run has left History, Rebel opens the automation.
 
