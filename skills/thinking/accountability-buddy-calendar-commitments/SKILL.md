@@ -9,7 +9,7 @@ last_updated: 2025-11-09
 
 ## See Also
 
-- [write-skill](../documentation/write-skill/SKILL.md) - standard structure for AI agent skills; this skill follows those conventions with [GOAL], [PERSONA], [CONTEXT], [IMPORTANT] sections
+- [write-skill](../../documentation/write-skill/SKILL.md) - standard structure for AI agent skills; this skill follows those conventions with [GOAL], [PERSONA], [CONTEXT], [IMPORTANT] sections
 - [calendar-create-event-MCP](../utilities/calendar-create-event-MCP/SKILL.md) - technical details for creating calendar events with Google Calendar MCP
 - [sounding-board-mode](sounding-board-mode/SKILL.md) - for exploratory conversation before accountability planning
 - [discuss-plan-implement-complex-task](discuss-plan-implement-complex-task/SKILL.md) - structured approach for complex initiatives

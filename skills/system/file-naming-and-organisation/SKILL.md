@@ -14,7 +14,7 @@ Naming conventions across Mindstone Rebel.
 
 ## See also
 
-- [write-skill](../documentation/write-skill/SKILL.md) - full skill writing guide
+- [write-skill](../../documentation/write-skill/SKILL.md) - full skill writing guide
 - [write-help-evergreen-doc](../documentation/write-help-evergreen-doc/SKILL.md) - documentation writing standards
 - [signposting-to-single-source-of-truth](../documentation/signposting-to-single-source-of-truth/SKILL.md) - cross-referencing and avoiding content duplication
 - [memory-folders-and-approvals.md](../../help-for-humans/memory-folders-and-approvals.md) - memory organisation
@@ -49,7 +49,7 @@ description: "..."     # What this skill does
 ---
 ```
 
-See [write-skill](../documentation/write-skill/SKILL.md) for full guide.
+See [write-skill](../../documentation/write-skill/SKILL.md) for full guide.
 
 
 ### Core system files (`help-for-humans/`, `scripts/`)

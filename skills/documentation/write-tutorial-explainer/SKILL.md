@@ -16,7 +16,7 @@ Create deep-dive tutorial explainers that help people build strong mental models
 - [write-deep-dive-as-doc.md](documentation/write-deep-dive-as-doc/SKILL.md) - For researching external technologies
 - [generate-Mermaid-diagram.md](documentation/generate-Mermaid-diagram/SKILL.md) - For creating visual flow diagrams
 - [sounding-board-mode.md](thinking/sounding-board-mode/SKILL.md) - For collaborative planning before writing
-- [write-skill.md](documentation/write-skill/SKILL.md) - For writing skill documentation specifically
+- [write-skill.md](../write-skill/SKILL.md) - For writing skill documentation specifically
 
 **Original inspiration**:
 - `<your-workspace>/tutorial-project/docs/instructions/WRITE_TUTORIAL_EXPLAINER.md` - Code tutorial writing guide
