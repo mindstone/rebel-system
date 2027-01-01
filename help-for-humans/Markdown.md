@@ -111,6 +111,8 @@ For editing Markdown files, you can:
 
 3. **Don't worry about perfection** - Markdown is forgiving. If you forget a symbol, the text still displays.
 
+If you're editing Markdown in Rebel when you quit or close its window, Rebel tries to save your text first. If **Still saving** appears, wait for the save to finish and the window to close, or choose **Keep Rebel open** to stay. If Rebel can't save or confirm the save, choose **Cancel** in the warning. Copy your text somewhere safe before you close the editor. Choosing **Quit Anyway** or **Close Anyway** in either dialog could lose your edits.
+
 ### Common Gotchas
 
 - **Blank lines matter**: Put a blank line before and after headings, lists, and quotes.

@@ -38,7 +38,12 @@ Use the left side for rough notes, half-formed ideas, reminders, or text you wan
 - **Private by default** — it lives in your Chief-of-Staff memory area
 - **Recent files strip** — the footer shows recently updated memory notes so you can jump straight into them
 
-If the scratchpad changes elsewhere while you are editing, Rebel shows a conflict notice. Choose **Keep my version** or **Keep external version** before saving continues. A failed save shows an error; keep the Scratchpad open until you have saved or copied any text you need.
+If the scratchpad changes elsewhere while you are editing, Rebel shows a conflict notice. Choose **Keep my version** or **Keep external version** before saving continues. If a save fails while you're working, keep the Scratchpad open. Use **Retry** once you've fixed the problem, or copy any text you need.
+
+When you quit Rebel or close its window, Rebel tries to save your latest Scratchpad edits before closing.
+
+- **Still saving** means the save is in progress. If it succeeds, Rebel finishes closing on its own. Choose **Keep Rebel open** (the default) to stay.
+- **Couldn't save** means Rebel reported a failure. **Couldn't confirm the save** means Rebel doesn't know whether your text was saved. In either case, choose **Cancel** (the default) to keep the Scratchpad open. Resolve any conflict, retry the save or copy the text you need. **Quit Anyway** or **Close Anyway** can lose unsaved changes.
 
 
 ## Turning scratchpad text into a proper note

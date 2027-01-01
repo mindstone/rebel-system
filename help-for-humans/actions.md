@@ -170,6 +170,8 @@ Context fields on both Today and Actions cards **auto-expand** as you type, so l
 
 Got the title slightly wrong, or want to tweak a draft before sending? Click into an item's title, or an Action's description or draft, and edit it in place; the pencil beside each does the same. Selecting words or clicking a link doesn't start an edit, so copying is safe. Your changes are saved as you go — no separate "edit mode" to toggle. A **For you to know** update's description is there to read, not edit: it shows as formatted text, links included, ready to select and copy.
 
+If you're editing a task in Actions when you quit Rebel on your computer, Rebel tries to save the title, description or draft you were typing. If you see **Still saving**, Rebel quits once the save succeeds. Choose **Keep Rebel open** to stay. If Rebel can't save or confirm the save, choose **Cancel** in the warning so you can copy your text or try again. Choosing **Quit Anyway** in either dialog could lose your edits.
+
 Edited the same draft on two devices while they couldn't sync? The newer edit becomes the draft, and the older one stays readable under **Earlier draft** in the item's detail view, on desktop, phone and web, with a **Copy** button on desktop. The same goes when Rebel rewrites a draft you'd already edited: its version becomes the draft, and yours waits under **Earlier draft**. Rebel keeps one earlier draft per Action, and doesn't read it when working on the Action.
 
 ### Sending a prepared draft

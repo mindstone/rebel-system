@@ -228,8 +228,8 @@ See [where-rebel-stores-things](library://rebel-system/help-for-humans/where-reb
 ## Troubleshooting
 
 **Settings not saving?**
-- Make sure Rebel has write access to its data folder
-- Try closing and reopening the app
+- If Rebel warns you about a save while quitting, choose **Cancel**. Copy any text you still need before you try again.
+- If the warning says you lack permission to write, find your folder under **Platform locations for app data** above. Ask whoever manages your computer to check that you can save files there.
 
 **Voice not working?**
 - Check microphone permissions in your system settings

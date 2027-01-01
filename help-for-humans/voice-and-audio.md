@@ -178,6 +178,8 @@ Teach Rebel words it might mishear. Great for:
 
 Enter one term per line. When you speak, Rebel pays extra attention to these words.
 
+Rebel tries to save your list of names and terms for dictation when you close Settings or quit, even if your cursor is still in **Custom vocabulary**. If the save fails when you quit, choose **Cancel** to keep your changes in view. Cancel stops Rebel from quitting. It doesn’t save the list. Copy your words somewhere safe, then click outside the field to try saving again.
+
 > **Note:** Custom vocabulary currently works with OpenAI Whisper only.
 
 
