@@ -142,6 +142,18 @@ Use **Search** above the list, and **From** (filter by source), **Priority**, **
 
 When an item is waiting, it says what for and, when known, how long: "Waiting for your answer · 20 min", say.
 
+### Tick an Action in a document
+
+In the browser and on your phone, a document shows each Action, person, meeting, conversation or file it links to as a row, when the link starts a line in a list. Choose a row's name to open it.
+
+In a document you can save, your own open Actions show when they're due, and you can choose the circle beside one to mark it done. Rebel updates your Actions list and ticks each list item in the document that starts with that Action. Other people's Actions show as the document has them, and only their owner can mark them done.
+
+In a document you can only view, or a preview that shows part of a long one, every Action shows as the document has it.
+
+If Rebel can't change the document, it says so; the Action is still done in your Actions list. If your change has to go to the document's owner as a suggestion, Rebel says that too, and the document stays as it is until they accept it.
+
+The desktop app doesn't show these rows in documents yet. It does on [project pages](projects.md).
+
 ### Opening an item
 
 Click any item to open its **detail view** — a focused panel showing the full title, description, any references (files, links, emails), and draft content if Rebel has prepared something. From here you can add context, execute, or dismiss the item without losing your place.

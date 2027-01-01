@@ -111,6 +111,7 @@ With **Enable cloud auto-update** turned on, Rebel can install its own updates i
 - Read an Action's **Earlier draft**, kept when you edited its draft on two devices that couldn't sync and the newer edit won ([Editing an item](actions.md#editing-an-item))
 - Read Chief of Staff's weekly review of your Actions under **This week's review**
 - Edit and send drafts in the **Ready to go** section, the same cards as on your computer ([Actions](actions.md#viewing-and-executing)). Choose **Drafts** and review one message at a time. Your other drafts wait under Ready to go. Only a confirmed **Send** advances to the next draft. A draft stays in **Drafts** when sending needs approval or fails. If Rebel says it may already have been sent, check the original app before trying again. **Remove** takes a draft out of Drafts without sending it, and **Undo** brings it back. A draft also steps aside, unsent, once Rebel sends a different message to the same person or chat; **Undo** brings it back too.
+- Tick off your own Actions from a document that lists them ([Tick an Action in a document](actions.md#tick-an-action-in-a-document))
 - Read and post to a shared Space's **Board**, reply in threads and add pictures ([The Space board](spaces.md#the-space-board))
 - Browse your **Examples**, what good and bad work look like to you, and add another
 - Open saved apps and read fresh data from your connected accounts. See [Apps](rebel://library/rebel-system%2Fhelp-for-humans%2Fapps.md#keep-it-current).

@@ -284,6 +284,8 @@ See [A failed step](rebel://library/rebel-system%2Fhelp-for-humans%2FRebel-inter
 
 **Projects:** **New project** and **Open project** on Actions and Calendar work on your phone and in the browser as on your computer. See [Projects](projects.md).
 
+**Actions, people and files in a document:** On your phone and in the browser, a link to one of them at the start of a list line shows as a row. In a document you can save, you can tick off your own Actions there. The desktop app doesn't show these rows in documents yet. See [Tick an Action in a document](actions.md#tick-an-action-in-a-document).
+
 **Meeting coach:** In the browser, Calendar lets you choose a live coach for an upcoming meeting, as on your computer. Coaching itself runs while Rebel is open on your computer. See [Choose a coach for a meeting](meetings-and-notetaker.md#choose-a-coach-for-a-meeting).
 
 **Word, Excel and PowerPoint files:** Open one in **Files** to read it and add comments. Your own comments appear on your computer, phone and the browser. See [Word, Excel and PowerPoint files](library://rebel-system/help-for-humans/reply-comment-annotations.md#word-excel-and-powerpoint-files).
