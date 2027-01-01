@@ -23,11 +23,31 @@ This is a Zendesk requirement, not a Rebel one — it's the same for any tool th
 - **Search** tickets and users, and **export** large result sets
 - **Create** tickets with priority, type, tags, and custom fields
 - **Update** ticket status, priority, assignee, and group
+- **Delete** one ticket after checking the account, ticket ID, and subject
 - **Comment** on tickets (public replies or internal notes)
 - **Apply macros** to tickets, and **list/search** available macros
 - **Browse** views, groups, organizations, and ticket fields — and **run a view** to list its tickets
 - **Search Help Center** (Guide) articles so replies can be grounded in your own knowledge base
 - **Review CSAT** — list customer satisfaction ratings for solved tickets
+
+
+### Delete a ticket
+
+You can ask Rebel to remove a ticket, such as a duplicate request, by moving it to **Deleted tickets** in Zendesk. The Zendesk agent whose email you connected to Rebel needs permission to delete tickets. If you're unsure, ask your Zendesk admin.
+
+First, ask Rebel to show you the ticket.
+
+> "Show me the full details of ticket 12345 from acme.zendesk.com, including the exact subject. Don't delete it yet."
+
+Check the Zendesk account, ticket ID, and exact subject. If anything looks wrong or you're unsure, stop there. Once you're sure it's the right ticket, include all three in your request.
+
+> "Delete ticket 12345 from acme.zendesk.com. The subject is 'Duplicate login request'."
+
+Rebel checks the ID and subject again in that account just before deleting. If either has changed or the subject is blank, Rebel won't delete the ticket.
+
+Restoring a ticket requires Zendesk permission and isn't always possible. If you might need the ticket again, check with your Zendesk admin before deleting it.
+
+If you stop Rebel partway through or Rebel can't confirm the deletion, look for the ticket in **Deleted tickets** in the same Zendesk account before trying again. If you can't see that list, ask your Zendesk admin to check.
 
 
 ## Setup
