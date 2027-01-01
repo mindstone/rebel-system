@@ -1,6 +1,6 @@
 ---
 description: "Open people and company pages, browse large workspaces, and understand when cloud files or search are unavailable"
-last_updated: "2026-12-23"
+last_updated: "2027-01-01"
 ---
 
 # Library and Very Large Workspaces
@@ -20,6 +20,8 @@ Open a file from the Library, where Rebel shows the files in your Spaces. Select
 Inside a document, a thin underline marks a link to another page in your Library: a person, a company, a project or a note. Rest your mouse on it, or press and hold it on your phone, and a small card shows who or what it is, a few details from that page and, when Rebel knows, who can see it: only you (**Private**), your team (**Team-only**) or more people. It also names the Space, the folder your files are grouped in, where the page is kept. Select it to open the page. If Rebel can't find the page, or can't tell which of two people a link means, the card says so. When you share or export the document, these links become plain words, because they only open in Rebel.
 
 When two or more people in a Space share a name, such as two people called Dana, Rebel marks that name in your notes. On your laptop, click the name with a dashed underline. On your phone, tap the name with a tinted background. Then choose the right person, and the name becomes a link to their page, with a solid underline. To use the keyboard on your laptop, move the text cursor onto the name and press **Alt+Enter** (**Option+Return** on Mac): on a dashed name it lets you choose, and on a name you've already chosen it opens their page. On very long notes, the dashed underlines may appear a moment after the text.
+
+Rebel can also suggest who a less clear name means, such as a nickname. After you save a note and close it, Rebel reads it once and marks those names the same way. Select one to see who Rebel thinks it is. Choose that person to add the link, or **Someone else** if the suggestion is wrong. Rebel then leaves the name alone in that place, for everyone in the Space. A note you wrote earlier gets suggestions after you next change and save it. Some notes don't get them, such as in a Space where a manager approves your changes.
 
 **Undo** stays just below that text, so you can take the choice back at any time. If you move the note to a different Space, the name loses its link, because the people there may be different. If two or more people there share the name, you can choose again.
 
