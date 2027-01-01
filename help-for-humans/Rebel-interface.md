@@ -130,7 +130,7 @@ Ask Rebel to show a comparison as a chart, figures as a table, or ideas as a min
 - **Kanban boards** — Move tasks between columns by dragging a card or choosing **Move**. A board linked to a connected service changes that service under your usual permissions. Shared boards remain read-only.
 - **Action lists** — Press a button beside an item, such as **Draft reminder** or **Snooze until Friday**, to ask Rebel to do it. The button shows **Asked** once Rebel receives the request. After checking the result, Rebel ticks the item off and shows what happened. A Draft button leaves the list as it is: the drafts appear in the conversation, and in a conversation the button comes back once Rebel has finished.
 - **Progress cards** — Show goals or budgets as bars or rings. **Update** changes a linked spreadsheet; **Refresh** reads it again. If an Update cannot be confirmed, Refresh before trying again to avoid changing it twice.
-- **Picture galleries** — Compare Library images, pick a favourite or ask for more like it.
+- **Galleries** — See posts, pictures, videos, slides and documents side by side. Open one, compare a few, pick a favourite or ask for more like it.
 
 Use **Pin** to keep a view beside or above the conversation. Drag its edge to resize it. On phone and web, open a pinned view from the bar at the top. Choose **Full screen** for a larger view; on your computer and on the web, zoom ranges from 25% to 400%. **Close full screen** takes you back, as does **Esc** on your computer. Choose **Save as app** to keep it in [Library → Apps](rebel://library?filter=apps).
 
