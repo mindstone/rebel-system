@@ -8,7 +8,7 @@ What's new in Rebel. We ship fast, so there's always something.
 
 ### Highlights
 
-- **Decisions in Base** — When one choice is holding up several Actions, Rebel now puts that question first in your list, on your computer, phone and the web, with its answers ready to press. Pick one, and Rebel gets on with what was waiting. Anything your answer only makes pointless waits in **For you to confirm**, because assuming is how things get awkward.
+- **Decisions in Base** — When one choice is holding up several Actions, Rebel now puts that question first in your list, on your computer, phone and the web, with its answers ready to press. Each answer says which Actions it starts or closes. Pick one, and Rebel gets on with those and leaves the rest alone, because assuming is how things get awkward.
 
 ### Improvements
 
