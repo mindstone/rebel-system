@@ -315,6 +315,15 @@ Open the recap Action to read, edit and send the emails from your mailbox. With 
 A calendar meeting has one conversation: open **Prep me**, come back when the recording starts,
 or open it afterward and you return to the same place. Each date of a repeating meeting has its own.
 
+When Rebel finds a video call link in the invite, the meeting card has **Join**, on your computer, the
+web and your phone. It opens the call in your browser or the call's own app, and leaves anything you were
+typing as it was. **Join** stands out from ten minutes before the start, except while
+the notetaker is recording, and goes away once the card says **Meeting ended**. While Rebel records a
+meeting on your computer, cards there and on the web have no **Join**: opening another tab in front of
+the call can leave gaps in that recording. So can covering the call with another window, Rebel's
+included, or minimising it. Keep the call visible, with its tab in front, until you stop. If there is no
+**Join** at other times, or nothing opens when you press it, use the link in your calendar.
+
 When your prep is ready, the meeting card has **Open prep** in its header, before, during and
 after the meeting. It opens the prep file as a plain document, with its lists, web links and tables:
 beside the conversation on your computer, in a file window on the web, full screen on your phone.

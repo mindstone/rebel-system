@@ -327,7 +327,7 @@ If a conversation seems missing, check the current filter, pull to refresh, and 
 
 ### Recording Meetings From Your Phone
 
-Open a calendar meeting on your phone to see its prep and return to the same conversation during or after the recording. The card links to the full prep and, once it is ready, the transcript. On an upcoming meeting you can change, tap the notetaker's status there to skip that date or ask Rebel to join; for a recurring meeting, **Skip series** appears when it can be used, just as on your computer: see [Choose from the calendar](rebel://library/rebel-system%2Fhelp-for-humans%2Fmeetings-and-notetaker.md#choose-from-the-calendar).
+Open a calendar meeting on your phone to see its prep and return to the same conversation during or after the recording. When Rebel finds a video call link in the invite, tap **Join** on the card to open the call; it goes away once the card says **Meeting ended**. The card links to the full prep and, once it is ready, the transcript. On an upcoming meeting you can change, tap the notetaker's status there to skip that date or ask Rebel to join; for a recurring meeting, **Skip series** appears when it can be used, just as on your computer: see [Choose from the calendar](rebel://library/rebel-system%2Fhelp-for-humans%2Fmeetings-and-notetaker.md#choose-from-the-calendar).
 
 Before the meeting, the card shows when Rebel is still trying to book the notetaker or has stopped trying.
 
