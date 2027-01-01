@@ -20,16 +20,16 @@ When you @-mention Rebel in Slack, it picks up your message, opens a new convers
 
 **What happens step by step:**
 
-1. You @-mention **Mindstone Rebel** in a Slack message
+1. You @-mention your Rebel in a Slack message: its own name if it has its own Slack app, otherwise **Mindstone Rebel**
 2. Rebel detects the mention within 1–3 minutes (Slack search indexing + polling interval)
-3. Rebel replies with an acknowledgment in the Slack thread ("On it!")
+3. Rebel usually adds an 👀 reaction to your message, so you know it has seen it
 4. A new conversation appears in Rebel with the response
 5. Rebel's reply is posted back to the Slack thread
 
 
 ## Privacy
 
-- **Only your mentions are detected** — Rebel monitors messages where *you* @-mention it. Other people's mentions of Rebel are ignored entirely.
+- **Who Rebel listens to** — With the shared app, only messages where *you* @-mention it. With your Rebel's own Slack app, colleagues can ask too: see [Who can message Rebel](library://rebel-system/help-for-humans/who-can-message-rebel.md).
 - **Public channel protection** — Rebel applies additional safety checks when responding to messages in public channels to avoid exposing sensitive information.
 - **Your Slack messages stay yours** — Rebel sends the AI model the messages that call it and the thread around them. If you turn on answers to mentions of you, that includes those messages and their threads.
 
@@ -42,21 +42,20 @@ You need an active Slack connection in **Settings → Connectors**. Some older S
 
 ### Enabling @-Mention Monitoring
 
-1. Open **Settings → Workspace → Messaging**.
-2. Connect Slack if prompted — Rebel needs the Slack connector before it can listen for @-mentions and reply in the thread.
-3. Set the toggle to **On**.
+1. Open **Settings → Connectors → Slack**.
+2. Connect Slack. Rebel starts answering your @-mentions; there is nothing else to switch on.
 
-The panel shows the current status: connected and monitoring, number of mentions handled, or any errors. If you ever need to manage your Slack connection from the Connectors panel, a link at the bottom of the Slack card points back here.
+Under **Answering in Slack**, the same card shows whether Rebel is answering, and whether it still answers when your computer is off.
 
 
 ## Tips
 
 - **Response time is 1–3 minutes** — This is due to how quickly Slack indexes messages for search, plus Rebel's polling interval. It's not instant, but it's hands-free.
 - **A follow-up mid-reply waits its turn** — If you mention Rebel again in a thread it's still answering, the new message waits and starts as soon as the reply finishes. Nothing is dropped, even if Rebel restarts in between.
-- **Works in channels and DMs** — Mention Rebel anywhere you'd normally message.
+- **Works in channels Rebel is in** — With its own Slack app, you can also message Rebel directly.
 - **Conversations appear in the sidebar** — Each triggered conversation shows a clean summary of the Slack message that started it.
 - **Your full toolkit is available** — Rebel responds with access to all your connected tools and files, just like a regular conversation.
-- **Colleagues can ask too** — When someone else in your workspace asks Rebel in a thread, look-ups run straight away, anything else is checked against your Safety Rules, and Rebel's answer in the thread always waits for your OK. If you let a colleague's requests use your usual permissions, that choice applies to requests and follow-up steps Rebel can trace to that colleague in the thread. See [When a colleague asks in Slack](library://rebel-system/help-for-humans/permissions.md#when-a-colleague-asks-in-slack).
+- **Colleagues can ask too** — If your Rebel has its own Slack app, look-ups a colleague asks for run straight away, anything else is checked against your Safety Rules unless you've allowed that tool for anyone in your workspace, and Rebel's answer in the thread always waits for your OK. If you let a colleague's requests use your usual permissions, that choice applies to requests and follow-up steps Rebel can trace to that colleague in the thread. See [When a colleague asks in Slack](library://rebel-system/help-for-humans/permissions.md#when-a-colleague-asks-in-slack).
 - **You can say how Rebel answers** — Type it in **How Rebel should answer**, on the Slack card in Settings: see [What Rebel does in your threads](library://rebel-system/help-for-humans/talking-to-rebel-from-slack.md#what-rebel-does-in-your-threads).
 - **It can answer mentions of you too** — With your own Rebel Slack app, Rebel can answer when a colleague mentions you: see [Answer when someone mentions you](library://rebel-system/help-for-humans/talking-to-rebel-from-slack.md#answer-when-someone-mentions-you).
 
@@ -65,9 +64,9 @@ The panel shows the current status: connected and monitoring, number of mentions
 
 | Problem | Solution |
 |---------|----------|
-| Toggle is disabled | Reconnect your Slack workspace in Settings to get the required permissions |
-| Mentions not being detected | Check that the toggle is enabled and Rebel is running. Detection takes 1–3 minutes |
-| "Error during last poll" | Hover over the error for details. Usually a temporary Slack API issue — it resolves on the next poll |
+| The Slack card says Rebel isn't answering until you sign in | Choose **Sign in again** on the card |
+| Mentions not being detected | Check that Slack is connected and Rebel is running. Detection takes 1–3 minutes |
+| "Can't check Slack right now" | Usually a temporary Slack problem. Rebel checks again by itself |
 | Feature not showing up | Make sure you have a Slack workspace connected in Settings → Connectors |
 
 

@@ -36,14 +36,16 @@ Most community Slack tools only support bot tokens (messages appear from "Slack 
 ## Setup
 
 1. Open **Settings → Connectors**
-2. Find **Slack** and click **Set up with Rebel**
-3. Sign in to your Slack workspace in the browser
-4. Authorize Rebel to access your workspace
+2. Find **Slack** and open it
+3. Give your Rebel its own Slack app, or choose **Use the shared connection**
+4. Sign in to your Slack workspace in the browser and authorize Rebel
+
+Once connected, the same card shows how Rebel answers in Slack: see [Talking to Rebel from Slack](library://rebel-system/help-for-humans/talking-to-rebel-from-slack.md).
 
 
 ## Multiple Workspaces
 
-Connect additional Slack workspaces by clicking **Set up with Rebel** again. Each workspace appears as a separate connection.
+Connect additional Slack workspaces with **Add workspace** on the Slack card. Each workspace appears in the list there.
 
 
 ## Tips

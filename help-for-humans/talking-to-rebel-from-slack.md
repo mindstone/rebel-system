@@ -8,8 +8,8 @@ Mention Rebel in a Slack thread and it can reply there, using the same conversat
 
 ## Getting started
 
-1. Open **Settings → Workspace → Messaging**.
-2. Connect Slack.
+1. Open **Settings → Connectors → Slack**.
+2. Connect Slack. What Rebel answers, and how, is on the same card.
 3. In Slack, mention Rebel in a thread.
 4. Keep talking in that thread if you want follow-up help.
 

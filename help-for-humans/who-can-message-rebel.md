@@ -1,51 +1,22 @@
 ---
-description: "How Rebel decides who can trigger it from Slack, and how to review blocked attempts."
+description: "Who can reach your Rebel from Slack, and what happens when a colleague does."
 ---
 
 # Who can message Rebel
 
-By default, Rebel only listens to you on Slack. You can keep it that strict, open access to a specific list, or keep the older permissive behavior. The safest setting is still the default: **owner only**.
+It depends on which Slack app your Rebel uses. To see yours, open **Settings → Connectors → Slack** and look under **Answering in Slack**. These settings live in the desktop app.
 
-## Settings you'll see
+- **The shared app, @Mindstone Rebel:** Rebel answers only you. Mention it in a channel it's in.
+- **Your Rebel's own Slack app:** you and your colleagues can message it, or mention it in a channel it's in.
 
-Open **Settings → Workspace → Messaging**.
-These settings live in the desktop app. If you only use Rebel on mobile, ask whoever set up your desktop to review them.
+If you use the shared app and want colleagues to reach your Rebel, choose **Set it up** on the same card to give it its own Slack app.
 
-- **Owner only** *(default for new installs)* — only you can trigger Rebel from Slack.
-- **Allowlist** — only specific Slack people you add can trigger Rebel.
-- **Permissive** *(legacy users)* — anyone who can DM Rebel can trigger it (the old default).
+## When a colleague asks
 
-## Recent message attempts
+Look-ups run straight away, anything else is checked against your Safety Rules unless you've allowed that tool for anyone in your workspace, and Rebel's answer waits for your OK. See [When a colleague asks in Slack](library://rebel-system/help-for-humans/permissions.md#when-a-colleague-asks-in-slack).
 
-When someone tries to message Rebel but is not currently allowed, Rebel records that attempt in **Recent message attempts**.
+## When a colleague mentions you, not Rebel
 
-Use it as a triage panel:
-- **Allow this ID** to add that sender to the allowlist.
-- **Block this ID** to block that sender explicitly.
-- **Dismiss** if you just wanted to review it.
+Rebel leaves those alone unless you tick **Also answer when someone mentions me**, which needs its own Slack app. See [Answer when someone mentions you](library://rebel-system/help-for-humans/talking-to-rebel-from-slack.md#answer-when-someone-mentions-you).
 
-This panel appears when there is something to review. If Slack is disconnected, you'll see a reconnect prompt instead.
-
-## Why this matters
-
-Default-allow sounds friendly until someone pings Rebel in the wrong thread and it starts being “helpful” to people you did not invite. Default-deny is less exciting, but it is much better at avoiding accidental surprises.
-
-In short: fewer accidental triggers, cleaner boundaries, less cleanup. Glamorous? Not especially. Useful? Very.
-
-If you want the broader safety background, see [Security and Tool Safety](rebel://library/rebel-system%2Fhelp-for-humans%2Fsecurity-and-tool-safety.md).
-
-## Trusted channels (allowlist mode)
-
-In allowlist mode, **Trusted channels** means “channels where your already-allowed people can message Rebel.” It does **not** mean “everyone in this channel is allowed now.” Think of it as location scoping, not open season.
-
-## Multi-Rebel workspaces
-
-If more than one Rebel is connected to the same Slack workspace, each Rebel handles inbound messages independently. They do not coordinate territory yet.
-
-## Context filtered
-
-You may see a **Context filtered** indicator in a conversation when Rebel ignored thread replies from senders who are not allowed to message it. This keeps untrusted thread context from quietly steering replies.
-
-## Upgrade Review Notice (existing Slack users)
-
-If you were already using Slack with Rebel before this policy shipped, you may see a one-time **Review who can message Rebel** notice. That's expected: your current behavior is preserved, and Rebel is asking you to confirm your preferred mode when convenient.
+For the broader safety background, see [Security and Tool Safety](rebel://library/rebel-system%2Fhelp-for-humans%2Fsecurity-and-tool-safety.md).
