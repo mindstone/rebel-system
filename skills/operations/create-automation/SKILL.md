@@ -19,7 +19,7 @@ You're helping the user set up a scheduled automation. Your job is to understand
 ## Conversation Flow
 
 1. **Understand the task**: What should the automation do? Get the task and its constraints (what to make, for whom, where to save it, what to avoid).
-2. **Identify the skill file**: Which skill or file should be executed? Help them pick from their Library. If it needs a new one, write its text but don't save it first: send it as `instructionsFile` (`path`, the same as `filePath`, and `content`), so one approval saves both, or neither.
+2. **Identify the skill file**: Which skill or file says how to do the task? Help them pick from their Library. A file the task only reads, links to or writes isn't it: name that one in `userInstructions`. If it needs a new skill or instructions file, write its text but don't save it first: send it as `instructionsFile` (`path`, the same as `filePath`, and `content`), so one approval saves both, or neither.
 3. **Parse the schedule**: Convert natural language like "every Monday at 9am" into a schedule.
 4. **Confirm and create**: Show what will be created, then create it.
 5. **Confirm the save**: Report the saved schedule and next occurrence, including after the person approves Create. Finish the setup there. Leave the optional **Run trial now** action for the person to choose. A save request, save approval, a previous trial, or a request to test later supplies no current request to run.
@@ -66,13 +66,13 @@ Day of week values: Sun=0, Mon=1, Tue=2, Wed=3, Thu=4, Fri=5, Sat=6
 2. **When should it run?** (e.g., "every Friday at 5pm", "Monday mornings")
 3. **Is there a specific skill or file in your Library you want it to use?**
 
-**User**: It should summarize my week and prepare for the next one. Friday at 5pm works. Use my weekly-review skill.
+**User**: It should summarize my week and prepare for the next one. Friday at 5pm works. I don't have a skill for it yet.
 
 **Rebel**: Perfect. Here's what I'll create:
 
 **Weekly Summary**
 - Runs: Every Friday at 5:00 PM
-- Uses: `skills/weekly-review/SKILL.md`
+- Uses: a new skill, `skills/weekly-review/SKILL.md`, saved together with the automation
 - Does: Summarizes your week and prepares for the next one
 
 Creating this now...
@@ -93,6 +93,10 @@ Use `rebel_automations_create` with:
   "description": "Summarizes your week and prepares for the next one",
   "userInstructions": "Summarize my week from my meetings and Actions, and list what to prepare for next week. Save it in Notes/Weekly.",
   "filePath": "skills/weekly-review/SKILL.md",
+  "instructionsFile": {
+    "path": "skills/weekly-review/SKILL.md",
+    "content": "<the new skill's whole text>"
+  },
   "schedule": {
     "type": "weekly",
     "daysOfWeek": [5],
@@ -102,6 +106,8 @@ Use `rebel_automations_create` with:
   "catchUpIfMissed": true
 }
 ```
+
+**New or saved file**: `instructionsFile` is for a file that isn't saved yet, as here. This call saves it, so don't save it with a file tool before or after, even if the person says no. When the file is already in the Library, leave `instructionsFile` out.
 
 **Run location**: leave `executeIn` out unless the person says where this automation should run. Rebel then uses their "New automations run on" choice (Settings → Workspace → Cloud sync), and this computer if they haven't made one. Sending `executeIn` overrides that choice, so only send it when they asked: `"cloud"` (Cloud only) for always-on requests ("even when my laptop is closed", "overnight", "across time zones"), `"local-only"` (Computer only) for "only on this computer", "never in the cloud" or work that needs files or apps on this computer, and `"local"` (Computer first: this computer, with the cloud stepping in while it sleeps) when they want it on this computer but don't mind the cloud covering. Cloud execution needs Cloud continuity set up (Settings → Workspace → Cloud sync); without it the automation still runs on the desktop, so tell them if that's missing. When you confirm the automation, say where it runs from what `rebel_automations_create` returned, not from what you assumed.
 
